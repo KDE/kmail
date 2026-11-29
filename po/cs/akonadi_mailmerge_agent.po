@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:26+0000\n"
-"PO-Revision-Date: 2026-02-10 08:43+0100\n"
-"Last-Translator:  Vít Pelčák <vit@pelcak.org>\n"
+"PO-Revision-Date: 2026-01-15 16:38+0100\n"
+"Last-Translator: Libor Filípek <filipek.libor@protonmail.com>\n"
 "Language-Team: \n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
@@ -66,10 +66,10 @@ msgstr "vit@pelcak.org"
 #: ui/mailmergeconfigurewidget.ui:31
 #, kde-format
 msgid "Modify…"
-msgstr ""
+msgstr "Změnit…"
 
 #. i18n: ectx: property (text), widget (QPushButton, removeItem)
 #: ui/mailmergeconfigurewidget.ui:38
 #, kde-format
 msgid "Remove"
-msgstr ""
+msgstr "Odstranit"
