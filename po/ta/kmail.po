@@ -23,7 +23,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:05+0000\n"
+"POT-Creation-Date: 2026-11-30 01:01+0000\n"
 "PO-Revision-Date: 2026-09-20 13:59+0200\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -3694,6 +3694,135 @@ msgstr "&கணினி அமைப்புகளிலுள்ள மதி
 msgctxt "@option:radio"
 msgid "&Duplicate existing identity"
 msgstr "&ஏற்கனவேயுள்ள அடையாளத்தின் நகலெடு"
+
+#: identity/signatureconfigurator.cpp:107
+#, fuzzy, kde-format
+#| msgid "&Enable signature"
+msgctxt "@option:check"
+msgid "&Enable signature"
+msgstr "கையெழுத்தை &செயல்படுத்து"
+
+#: identity/signatureconfigurator.cpp:109
+#, kde-format
+msgid ""
+"Check this box if you want KMail to append a signature to mails written with "
+"this identity."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:118
+#, kde-format
+msgid "Click on the widgets below to obtain help on the input methods."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:120
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Input Field Below"
+msgstr "உள்ளீடு புலம் கீழே உள்ளது"
+
+#: identity/signatureconfigurator.cpp:121
+#, fuzzy, kde-format
+#| msgid "File"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "File"
+msgstr "கோப்பு"
+
+#: identity/signatureconfigurator.cpp:122
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Output of Command"
+msgstr "கட்டளையில் வெளியீடு"
+
+#: identity/signatureconfigurator.cpp:123
+#, fuzzy, kde-format
+#| msgid "Obtain signature &text from:"
+msgctxt "@label:textbox"
+msgid "Obtain signature &text from:"
+msgstr "உரையிலிருந்து கையெழுத்தை வாங்கு:"
+
+#: identity/signatureconfigurator.cpp:163
+#, kde-format
+msgid "Use this field to enter an arbitrary static signature."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:203
+#, fuzzy, kde-format
+#| msgid "Use HTML"
+msgctxt "@option:check"
+msgid "&Use HTML"
+msgstr " HTMLயை பயன்படுத்து"
+
+#: identity/signatureconfigurator.cpp:219
+#, kde-format
+msgid "Text File (*.txt)"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:221
+#, kde-format
+msgid ""
+"Use this requester to specify a text file that contains your signature. It "
+"will be read every time you create a new mail or append a new signature."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:224
+#, fuzzy, kde-format
+#| msgid "S&pecify file:"
+msgctxt "@label:textbox"
+msgid "S&pecify file:"
+msgstr "கோப்பினை குறிப்பிடு:"
+
+#: identity/signatureconfigurator.cpp:231
+#, fuzzy, kde-format
+#| msgid "Edit &File"
+msgctxt "@action:button"
+msgid "Edit &File"
+msgstr "கோப்பினை தொகு"
+
+#: identity/signatureconfigurator.cpp:232
+#, kde-format
+msgid "Opens the specified file in a text editor."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:252
+#, kde-format
+msgid ""
+"You can add an arbitrary command here, either with or without path depending "
+"on whether or not the command is in your Path. For every new mail, KMail "
+"will execute the command and use what it outputs (to standard output) as a "
+"signature. Usual commands for use with this mechanism are \"fortune\" or "
+"\"ksig -random\". (Be careful, script needs a shebang line)."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:258
+#, fuzzy, kde-format
+#| msgid "S&pecify command:"
+msgctxt "@label:textbox"
+msgid "S&pecify command:"
+msgstr "ஆணையை குறிப்பிடு"
+
+#: identity/signatureconfigurator.cpp:418
+#, kde-format
+msgid "This text file size exceeds 1kb."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:418
+#, fuzzy, kde-format
+#| msgctxt "continuation of \"obtain signature text from\""
+#| msgid "File"
+msgctxt "@title:window"
+msgid "Text File Size"
+msgstr "கோப்பு"
+
+#: identity/signatureconfigurator.cpp:438
+#, fuzzy, kde-format
+#| msgid "Use HTML"
+msgid "&Use HTML"
+msgstr " HTMLயை பயன்படுத்து"
+
+#: identity/signatureconfigurator.cpp:448
+#, kde-format
+msgid "&Use HTML (disabling removes formatting)"
+msgstr ""
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format
@@ -9425,12 +9554,6 @@ msgstr "உருப்பெருக்கம்: %1%"
 #~| msgid "&Sending"
 #~ msgid "Index:"
 #~ msgstr "அனுப்புகிறது"
-
-#, fuzzy
-#~| msgctxt "continuation of \"obtain signature text from\""
-#~| msgid "File"
-#~ msgid "File size:"
-#~ msgstr "கோப்பு"
 
 #, fuzzy
 #~ msgid "MIME type:"
@@ -18397,34 +18520,6 @@ msgstr "உருப்பெருக்கம்: %1%"
 #~ msgctxt "Short toolbar text for the \"Manage Link...\" action"
 #~ msgid "Link"
 #~ msgstr "இணைப்பு"
-
-#~ msgid "&Enable signature"
-#~ msgstr "கையெழுத்தை &செயல்படுத்து"
-
-#~ msgctxt "continuation of \"obtain signature text from\""
-#~ msgid "Input Field Below"
-#~ msgstr "உள்ளீடு புலம் கீழே உள்ளது"
-
-#~ msgctxt "continuation of \"obtain signature text from\""
-#~ msgid "Output of Command"
-#~ msgstr "கட்டளையில் வெளியீடு"
-
-#~ msgid "Obtain signature &text from:"
-#~ msgstr "உரையிலிருந்து கையெழுத்தை வாங்கு:"
-
-#, fuzzy
-#~| msgid "Use HTML"
-#~ msgid "&Use HTML"
-#~ msgstr " HTMLயை பயன்படுத்து"
-
-#~ msgid "S&pecify file:"
-#~ msgstr "கோப்பினை குறிப்பிடு:"
-
-#~ msgid "Edit &File"
-#~ msgstr "கோப்பினை தொகு"
-
-#~ msgid "S&pecify command:"
-#~ msgstr "ஆணையை குறிப்பிடு"
 
 #~ msgid "Folder `%1' changed. Recreating index."
 #~ msgstr "அடைவு '%1' மாறியது. சுட்ட"

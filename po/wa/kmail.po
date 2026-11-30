@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:05+0000\n"
+"POT-Creation-Date: 2026-11-30 01:01+0000\n"
 "PO-Revision-Date: 2013-07-06 02:07+0200\n"
 "Last-Translator: Jean Cayron <jean.cayron@gmail.com>\n"
 "Language-Team: Walloon <linux-wa@walon.org>\n"
@@ -3952,6 +3952,137 @@ msgstr "Si &siervi des valixhances des apontiaedjes do sistinme"
 msgctxt "@option:radio"
 msgid "&Duplicate existing identity"
 msgstr "Ri&copyî l' idintité egzistante"
+
+#: identity/signatureconfigurator.cpp:107
+#, fuzzy, kde-format
+#| msgid "&Signature"
+msgctxt "@option:check"
+msgid "&Enable signature"
+msgstr "&Sinateure"
+
+#: identity/signatureconfigurator.cpp:109
+#, kde-format
+msgid ""
+"Check this box if you want KMail to append a signature to mails written with "
+"this identity."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:118
+#, kde-format
+msgid "Click on the widgets below to obtain help on the input methods."
+msgstr ""
+"Clitchîz so les ahessess padzo po-z esse aspalé so les metôdes d' intrêye."
+
+#: identity/signatureconfigurator.cpp:120
+#, fuzzy, kde-format
+#| msgctxt "continuation of \"obtain picture from\""
+#| msgid "Input Field Below"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Input Field Below"
+msgstr "Tchamp d' intrêye padzo"
+
+#: identity/signatureconfigurator.cpp:121
+#, fuzzy, kde-format
+#| msgid "&File"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "File"
+msgstr "&Fitchî"
+
+#: identity/signatureconfigurator.cpp:122
+#, fuzzy, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Output of Command"
+msgstr "&Sititchî on Fitchî..."
+
+#: identity/signatureconfigurator.cpp:123
+#, fuzzy, kde-format
+#| msgid "Obtain pic&ture from:"
+msgctxt "@label:textbox"
+msgid "Obtain signature &text from:"
+msgstr "Obtini imåd&je di :"
+
+#: identity/signatureconfigurator.cpp:163
+#, kde-format
+msgid "Use this field to enter an arbitrary static signature."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:203
+#, fuzzy, kde-format
+#| msgid "Use HTML"
+msgctxt "@option:check"
+msgid "&Use HTML"
+msgstr "Si siervi d' HTML"
+
+#: identity/signatureconfigurator.cpp:219
+#, kde-format
+msgid "Text File (*.txt)"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:221
+#, kde-format
+msgid ""
+"Use this requester to specify a text file that contains your signature. It "
+"will be read every time you create a new mail or append a new signature."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:224
+#, fuzzy, kde-format
+#| msgid "Specify e&ditor:"
+msgctxt "@label:textbox"
+msgid "S&pecify file:"
+msgstr "Sipecifyîz l' &aspougneu :"
+
+#: identity/signatureconfigurator.cpp:231
+#, fuzzy, kde-format
+#| msgid "&File"
+msgctxt "@action:button"
+msgid "Edit &File"
+msgstr "&Fitchî"
+
+#: identity/signatureconfigurator.cpp:232
+#, kde-format
+msgid "Opens the specified file in a text editor."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:252
+#, kde-format
+msgid ""
+"You can add an arbitrary command here, either with or without path depending "
+"on whether or not the command is in your Path. For every new mail, KMail "
+"will execute the command and use what it outputs (to standard output) as a "
+"signature. Usual commands for use with this mechanism are \"fortune\" or "
+"\"ksig -random\". (Be careful, script needs a shebang line)."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:258
+#, fuzzy, kde-format
+#| msgid "&Pre-command:"
+msgctxt "@label:textbox"
+msgid "S&pecify command:"
+msgstr "Kimande did di&vant:"
+
+#: identity/signatureconfigurator.cpp:418
+#, kde-format
+msgid "This text file size exceeds 1kb."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:418
+#, fuzzy, kde-format
+#| msgid "Files"
+msgctxt "@title:window"
+msgid "Text File Size"
+msgstr "Fitchîs"
+
+#: identity/signatureconfigurator.cpp:438
+#, fuzzy, kde-format
+#| msgid "Use HTML"
+msgid "&Use HTML"
+msgstr "Si siervi d' HTML"
+
+#: identity/signatureconfigurator.cpp:448
+#, kde-format
+msgid "&Use HTML (disabling removes formatting)"
+msgstr ""
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format
@@ -9186,20 +9317,9 @@ msgstr "Zoumer"
 #~ msgstr ""
 #~ "Çouchal est on prévoeyaedje di l' imådje tchoezeye/intrêye chal padzo."
 
-#~ msgid "Click on the widgets below to obtain help on the input methods."
-#~ msgstr ""
-#~ "Clitchîz so les ahessess padzo po-z esse aspalé so les metôdes d' intrêye."
-
 #~ msgctxt "continuation of \"obtain picture from\""
 #~ msgid "External Source"
 #~ msgstr "Difoûtrin sourdant"
-
-#~ msgctxt "continuation of \"obtain picture from\""
-#~ msgid "Input Field Below"
-#~ msgstr "Tchamp d' intrêye padzo"
-
-#~ msgid "Obtain pic&ture from:"
-#~ msgstr "Obtini imåd&je di :"
 
 #~ msgid "Select File..."
 #~ msgstr "Tchoezi fitchî..."
@@ -9913,11 +10033,6 @@ msgstr "Zoumer"
 #~| msgid "Indexing"
 #~ msgid "Index:"
 #~ msgstr "Indecsaedje"
-
-#, fuzzy
-#~| msgid "Files"
-#~ msgid "File size:"
-#~ msgstr "Fitchîs"
 
 #, fuzzy
 #~ msgid "MIME type:"
@@ -14887,9 +15002,6 @@ msgstr "Zoumer"
 #~ msgid "Include in &manual mail check"
 #~ msgstr "Mete divins l' verifi&aedje al mwin des noveas emiles"
 
-#~ msgid "&Pre-command:"
-#~ msgstr "Kimande did di&vant:"
-
 #~ msgctxt "to be continued with \"flat files\" and \"directories\", resp."
 #~ msgid "By default, &message folders on disk are:"
 #~ msgstr "Prémetou, les ridants des &messaedjes sol plake sont:"
@@ -16348,10 +16460,6 @@ msgstr "Zoumer"
 #~ msgstr "Fijhoz on conte po-z evoyî et s' rissayîz s' i vs plait."
 
 #, fuzzy
-#~ msgid "Insert Result of Command"
-#~ msgstr "&Sititchî on Fitchî..."
-
-#, fuzzy
 #~| msgid "My %1"
 #~ msgid "My %1 (%2)"
 #~ msgstr "Mi %1"
@@ -16675,9 +16783,6 @@ msgstr "Zoumer"
 
 #~ msgid "&Templates"
 #~ msgstr "&Modeles"
-
-#~ msgid "&Signature"
-#~ msgstr "&Sinateure"
 
 #~ msgid "A&dvanced"
 #~ msgstr "&Sipepieus"

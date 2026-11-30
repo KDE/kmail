@@ -22,7 +22,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:05+0000\n"
+"POT-Creation-Date: 2026-11-30 01:01+0000\n"
 "PO-Revision-Date: 2026-10-09 11:12+0300\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -3753,6 +3753,150 @@ msgstr "Käytä &järjestelmäasetusten arvoja"
 msgctxt "@option:radio"
 msgid "&Duplicate existing identity"
 msgstr "&Monista olemassa oleva henkilöys"
+
+#: identity/signatureconfigurator.cpp:107
+#, fuzzy, kde-format
+#| msgid "&Enable signature"
+msgctxt "@option:check"
+msgid "&Enable signature"
+msgstr "Käytä &allekirjoitusta"
+
+#: identity/signatureconfigurator.cpp:109
+#, kde-format
+msgid ""
+"Check this box if you want KMail to append a signature to mails written with "
+"this identity."
+msgstr ""
+"Valitse tämä asetus, jos haluat KMailin lisäävän allekirjoituksen tällä "
+"henkilöydellä kirjoitettuihin posteihin."
+
+#: identity/signatureconfigurator.cpp:118
+#, kde-format
+msgid "Click on the widgets below to obtain help on the input methods."
+msgstr "Napsauta alla olevia elementtejä saadaksesi ohjeita syöttötavoista."
+
+#: identity/signatureconfigurator.cpp:120
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Input Field Below"
+msgstr "Alla olevasta kentästä"
+
+#: identity/signatureconfigurator.cpp:121
+#, fuzzy, kde-format
+#| msgid "File"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "File"
+msgstr "Tiedosto"
+
+#: identity/signatureconfigurator.cpp:122
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Output of Command"
+msgstr "komennon tulosteesta"
+
+#: identity/signatureconfigurator.cpp:123
+#, fuzzy, kde-format
+#| msgid "Obtain signature &text from:"
+msgctxt "@label:textbox"
+msgid "Obtain signature &text from:"
+msgstr "Ota allekirjoituksen &teksti:"
+
+#: identity/signatureconfigurator.cpp:163
+#, kde-format
+msgid "Use this field to enter an arbitrary static signature."
+msgstr "Anna tähän kenttään mielivaltainen muuttumaton allekirjoitus."
+
+#: identity/signatureconfigurator.cpp:203
+#, fuzzy, kde-format
+#| msgid "Use HTML"
+msgctxt "@option:check"
+msgid "&Use HTML"
+msgstr "Käytä HTML:ää"
+
+#: identity/signatureconfigurator.cpp:219
+#, kde-format
+msgid "Text File (*.txt)"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:221
+#, kde-format
+msgid ""
+"Use this requester to specify a text file that contains your signature. It "
+"will be read every time you create a new mail or append a new signature."
+msgstr ""
+"Käytä tätä hakijaa määrätäksesi tekstitiedoston, joka sisältää "
+"allekirjoituksesi. Se luetaan aina kun luot uuden viestin tai lisäät uuden "
+"allekirjoituksen."
+
+#: identity/signatureconfigurator.cpp:224
+#, fuzzy, kde-format
+#| msgid "S&pecify file:"
+msgctxt "@label:textbox"
+msgid "S&pecify file:"
+msgstr "&Määritä tiedosto:"
+
+#: identity/signatureconfigurator.cpp:231
+#, fuzzy, kde-format
+#| msgid "Edit &File"
+msgctxt "@action:button"
+msgid "Edit &File"
+msgstr "&Muokkaa tiedostoa"
+
+#: identity/signatureconfigurator.cpp:232
+#, kde-format
+msgid "Opens the specified file in a text editor."
+msgstr "Avaa valitun tiedoston tekstieditorissa."
+
+#: identity/signatureconfigurator.cpp:252
+#, fuzzy, kde-format
+#| msgid ""
+#| "You can add an arbitrary command here, either with or without path "
+#| "depending on whether or not the command is in your Path. For every new "
+#| "mail, KMail will execute the command and use what it outputs (to standard "
+#| "output) as a signature. Usual commands for use with this mechanism are "
+#| "\"fortune\" or \"ksig -random\"."
+msgid ""
+"You can add an arbitrary command here, either with or without path depending "
+"on whether or not the command is in your Path. For every new mail, KMail "
+"will execute the command and use what it outputs (to standard output) as a "
+"signature. Usual commands for use with this mechanism are \"fortune\" or "
+"\"ksig -random\". (Be careful, script needs a shebang line)."
+msgstr ""
+"Voit lisätä tähän mielivaltaisen komennon, joko polun kanssa tai ilman "
+"riippuen siitä, onko komento Path-ympäristömuuttujassa. Jokaista uutta "
+"viestiä varten KMail suorittaa komennon ja käyttää sen tulostetta "
+"(oletussyötteeseen) allekirjoituksena. Tyypillisesti tämän toiminnon "
+"yhteydessä käytettävät komennot ovat ”fortune” tai ”ksig-random”."
+
+#: identity/signatureconfigurator.cpp:258
+#, fuzzy, kde-format
+#| msgid "S&pecify command:"
+msgctxt "@label:textbox"
+msgid "S&pecify command:"
+msgstr "&Määritä komento:"
+
+#: identity/signatureconfigurator.cpp:418
+#, kde-format
+msgid "This text file size exceeds 1kb."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:418
+#, fuzzy, kde-format
+#| msgid "File size:"
+msgctxt "@title:window"
+msgid "Text File Size"
+msgstr "Tiedostokoko:"
+
+#: identity/signatureconfigurator.cpp:438
+#, fuzzy, kde-format
+#| msgid "Use HTML"
+msgid "&Use HTML"
+msgstr "Käytä HTML:ää"
+
+#: identity/signatureconfigurator.cpp:448
+#, kde-format
+msgid "&Use HTML (disabling removes formatting)"
+msgstr ""
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format
@@ -8916,9 +9060,6 @@ msgstr "Lähennys: %1 %"
 #~ msgid "This is a preview of the picture selected/entered below."
 #~ msgstr "Tämä on alla valitun kuvan esikatselu."
 
-#~ msgid "Click on the widgets below to obtain help on the input methods."
-#~ msgstr "Napsauta alla olevia elementtejä saadaksesi ohjeita syöttötavoista."
-
 #~ msgctxt "continuation of \"obtain picture from\""
 #~ msgid "External Source"
 #~ msgstr "Ulkoisesta lähteestä"
@@ -9667,9 +9808,6 @@ msgstr "Lähennys: %1 %"
 
 #~ msgid "Comment:"
 #~ msgstr "Kommentti:"
-
-#~ msgid "File size:"
-#~ msgstr "Tiedostokoko:"
 
 #~ msgid "MIME type:"
 #~ msgstr "MIME-tyyppi:"
@@ -20329,69 +20467,6 @@ msgstr "Lähennys: %1 %"
 #~ msgctxt "Short toolbar text for the \"Manage Link...\" action"
 #~ msgid "Link"
 #~ msgstr "Linkki"
-
-#~ msgid "&Enable signature"
-#~ msgstr "Käytä &allekirjoitusta"
-
-#~ msgid ""
-#~ "Check this box if you want KMail to append a signature to mails written "
-#~ "with this identity."
-#~ msgstr ""
-#~ "Valitse tämä asetus, jos haluat KMailin lisäävän allekirjoituksen tällä "
-#~ "henkilöydellä kirjoitettuihin posteihin."
-
-#~ msgctxt "continuation of \"obtain signature text from\""
-#~ msgid "Input Field Below"
-#~ msgstr "Alla olevasta kentästä"
-
-#~ msgctxt "continuation of \"obtain signature text from\""
-#~ msgid "Output of Command"
-#~ msgstr "komennon tulosteesta"
-
-#~ msgid "Obtain signature &text from:"
-#~ msgstr "Ota allekirjoituksen &teksti:"
-
-#~ msgid "Use this field to enter an arbitrary static signature."
-#~ msgstr "Anna tähän kenttään mielivaltainen muuttumaton allekirjoitus."
-
-#, fuzzy
-#~| msgid "Use HTML"
-#~ msgid "&Use HTML"
-#~ msgstr "Käytä HTML:ää"
-
-#~ msgid ""
-#~ "Use this requester to specify a text file that contains your signature. "
-#~ "It will be read every time you create a new mail or append a new "
-#~ "signature."
-#~ msgstr ""
-#~ "Käytä tätä hakijaa määrätäksesi tekstitiedoston, joka sisältää "
-#~ "allekirjoituksesi. Se luetaan aina kun luot uuden viestin tai lisäät "
-#~ "uuden allekirjoituksen."
-
-#~ msgid "S&pecify file:"
-#~ msgstr "&Määritä tiedosto:"
-
-#~ msgid "Edit &File"
-#~ msgstr "&Muokkaa tiedostoa"
-
-#~ msgid "Opens the specified file in a text editor."
-#~ msgstr "Avaa valitun tiedoston tekstieditorissa."
-
-#~ msgid ""
-#~ "You can add an arbitrary command here, either with or without path "
-#~ "depending on whether or not the command is in your Path. For every new "
-#~ "mail, KMail will execute the command and use what it outputs (to standard "
-#~ "output) as a signature. Usual commands for use with this mechanism are "
-#~ "\"fortune\" or \"ksig -random\"."
-#~ msgstr ""
-#~ "Voit lisätä tähän mielivaltaisen komennon, joko polun kanssa tai ilman "
-#~ "riippuen siitä, onko komento Path-ympäristömuuttujassa. Jokaista uutta "
-#~ "viestiä varten KMail suorittaa komennon ja käyttää sen tulostetta "
-#~ "(oletussyötteeseen) allekirjoituksena. Tyypillisesti tämän toiminnon "
-#~ "yhteydessä käytettävät komennot ovat ”fortune” tai ”ksig-random”."
-
-#~ msgid "S&pecify command:"
-#~ msgstr "&Määritä komento:"
 
 #~ msgid "Folder `%1' changed. Recreating index."
 #~ msgstr "Kansion `%1' sisältö muuttui. Luodaan indeksi uudelleen."

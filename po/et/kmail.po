@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:05+0000\n"
+"POT-Creation-Date: 2026-11-30 01:01+0000\n"
 "PO-Revision-Date: 2020-03-23 10:56+0200\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -4039,6 +4039,139 @@ msgstr "Süsteemi seadist&uste väärtuste kasutamine"
 msgctxt "@option:radio"
 msgid "&Duplicate existing identity"
 msgstr "&Luuakse eksisteeriva identiteedi koopia"
+
+#: identity/signatureconfigurator.cpp:107
+#, fuzzy, kde-format
+#| msgid "<b>Bad</b> signature"
+msgctxt "@option:check"
+msgid "&Enable signature"
+msgstr "<b>Halb</b> signatuur"
+
+#: identity/signatureconfigurator.cpp:109
+#, kde-format
+msgid ""
+"Check this box if you want KMail to append a signature to mails written with "
+"this identity."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:118
+#, kde-format
+msgid "Click on the widgets below to obtain help on the input methods."
+msgstr "Klõpsa allpool olevatele elementidele nende kohta abi nägemiseks."
+
+#: identity/signatureconfigurator.cpp:120
+#, fuzzy, kde-format
+#| msgctxt "continuation of \"obtain picture from\""
+#| msgid "Input Field Below"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Input Field Below"
+msgstr "Allolevalt tekstiväljalt"
+
+#: identity/signatureconfigurator.cpp:121
+#, fuzzy, kde-format
+#| msgid "&File"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "File"
+msgstr "&Fail"
+
+#: identity/signatureconfigurator.cpp:122
+#, fuzzy, kde-format
+#| msgid "Execute Command"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Output of Command"
+msgstr "Käivita käsk"
+
+#: identity/signatureconfigurator.cpp:123
+#, fuzzy, kde-format
+#| msgid "Obtain pic&ture from:"
+msgctxt "@label:textbox"
+msgid "Obtain signature &text from:"
+msgstr "Pil&t hangitakse:"
+
+#: identity/signatureconfigurator.cpp:163
+#, fuzzy, kde-format
+#| msgid "Use this field to enter an arbitrary X-Face string."
+msgid "Use this field to enter an arbitrary static signature."
+msgstr ""
+"Sellele väljale saab sisestada just sellise X-Face'i stringi, nagu ise tahad."
+
+#: identity/signatureconfigurator.cpp:203
+#, fuzzy, kde-format
+#| msgid "Use HTML"
+msgctxt "@option:check"
+msgid "&Use HTML"
+msgstr "HTML-i kasutamine"
+
+#: identity/signatureconfigurator.cpp:219
+#, kde-format
+msgid "Text File (*.txt)"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:221
+#, kde-format
+msgid ""
+"Use this requester to specify a text file that contains your signature. It "
+"will be read every time you create a new mail or append a new signature."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:224
+#, fuzzy, kde-format
+#| msgid "Specify e&ditor:"
+msgctxt "@label:textbox"
+msgid "S&pecify file:"
+msgstr "&Määratud redaktor:"
+
+#: identity/signatureconfigurator.cpp:231
+#, fuzzy, kde-format
+#| msgid "&File"
+msgctxt "@action:button"
+msgid "Edit &File"
+msgstr "&Fail"
+
+#: identity/signatureconfigurator.cpp:232
+#, kde-format
+msgid "Opens the specified file in a text editor."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:252
+#, kde-format
+msgid ""
+"You can add an arbitrary command here, either with or without path depending "
+"on whether or not the command is in your Path. For every new mail, KMail "
+"will execute the command and use what it outputs (to standard output) as a "
+"signature. Usual commands for use with this mechanism are \"fortune\" or "
+"\"ksig -random\". (Be careful, script needs a shebang line)."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:258
+#, fuzzy, kde-format
+#| msgid "&Pre-command:"
+msgctxt "@label:textbox"
+msgid "S&pecify command:"
+msgstr "&Eelkäsk:"
+
+#: identity/signatureconfigurator.cpp:418
+#, kde-format
+msgid "This text file size exceeds 1kb."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:418
+#, fuzzy, kde-format
+#| msgid "File size:"
+msgctxt "@title:window"
+msgid "Text File Size"
+msgstr "Faili suurus:"
+
+#: identity/signatureconfigurator.cpp:438
+#, fuzzy, kde-format
+#| msgid "Use HTML"
+msgid "&Use HTML"
+msgstr "HTML-i kasutamine"
+
+#: identity/signatureconfigurator.cpp:448
+#, kde-format
+msgid "&Use HTML (disabling removes formatting)"
+msgstr ""
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format
@@ -9504,19 +9637,9 @@ msgstr "Suurendus: %1%"
 #~ msgid "This is a preview of the picture selected/entered below."
 #~ msgstr "See on allpool valitud pildi eelvaatlus."
 
-#~ msgid "Click on the widgets below to obtain help on the input methods."
-#~ msgstr "Klõpsa allpool olevatele elementidele nende kohta abi nägemiseks."
-
 #~ msgctxt "continuation of \"obtain picture from\""
 #~ msgid "External Source"
 #~ msgstr "Välisest allikast"
-
-#~ msgctxt "continuation of \"obtain picture from\""
-#~ msgid "Input Field Below"
-#~ msgstr "Allolevalt tekstiväljalt"
-
-#~ msgid "Obtain pic&ture from:"
-#~ msgstr "Pil&t hangitakse:"
 
 #~ msgid "Select File..."
 #~ msgstr "Vali fail..."
@@ -9535,11 +9658,6 @@ msgstr "Suurendus: %1%"
 #~ "address book entry."
 #~ msgstr ""
 #~ "Kasutada võib aadressiraamatu kirjes määratud pildi skaleeritud versiooni."
-
-#~ msgid "Use this field to enter an arbitrary X-Face string."
-#~ msgstr ""
-#~ "Sellele väljale saab sisestada just sellise X-Face'i stringi, nagu ise "
-#~ "tahad."
 
 #~ msgid "Common Options"
 #~ msgstr "Üldised valikud"
@@ -10255,9 +10373,6 @@ msgstr "Suurendus: %1%"
 
 #~ msgid "Comment:"
 #~ msgstr "Kommentaar:"
-
-#~ msgid "File size:"
-#~ msgstr "Faili suurus:"
 
 #~ msgid "MIME type:"
 #~ msgstr "MIME tüüp:"
@@ -12931,9 +13046,6 @@ msgstr "Suurendus: %1%"
 #~ msgid "Redirect To"
 #~ msgstr "Suuna ümber"
 
-#~ msgid "Execute Command"
-#~ msgstr "Käivita käsk"
-
 #~ msgid "Pipe Through"
 #~ msgstr "Filtreeri läbi käsu"
 
@@ -15491,9 +15603,6 @@ msgstr "Suurendus: %1%"
 #~ msgid "Good signature"
 #~ msgstr "Hea signatuur"
 
-#~ msgid "<b>Bad</b> signature"
-#~ msgstr "<b>Halb</b> signatuur"
-
 #~ msgid "No public key to verify the signature"
 #~ msgstr "Signatuuri õigsuse kontrollimiseks vajalik avalik võti puudub"
 
@@ -17784,9 +17893,6 @@ msgstr "Suurendus: %1%"
 
 #~ msgid "Include in &manual mail check"
 #~ msgstr "Kaasatakse uute kirjade kontrolli&misel käsitsi"
-
-#~ msgid "&Pre-command:"
-#~ msgstr "&Eelkäsk:"
 
 #~ msgctxt "to be continued with \"flat files\" and \"directories\", resp."
 #~ msgid "By default, &message folders on disk are:"

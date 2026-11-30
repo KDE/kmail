@@ -19,7 +19,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:05+0000\n"
+"POT-Creation-Date: 2026-11-30 01:01+0000\n"
 "PO-Revision-Date: 2026-11-11 09:40-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -3789,6 +3789,141 @@ msgstr "&Usar valores das configurações do sistema"
 msgctxt "@option:radio"
 msgid "&Duplicate existing identity"
 msgstr "&Duplicar uma identidade existente"
+
+#: identity/signatureconfigurator.cpp:107
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Pr&epend Signature"
+msgctxt "@option:check"
+msgid "&Enable signature"
+msgstr "Inserir as&sinatura no início da mensagem"
+
+#: identity/signatureconfigurator.cpp:109
+#, kde-format
+msgid ""
+"Check this box if you want KMail to append a signature to mails written with "
+"this identity."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:118
+#, kde-format
+msgid "Click on the widgets below to obtain help on the input methods."
+msgstr ""
+"Clique nos elementos abaixo para obter ajuda sobre os métodos de introdução "
+"de caracteres."
+
+#: identity/signatureconfigurator.cpp:120
+#, fuzzy, kde-format
+#| msgctxt "continuation of \"obtain picture from\""
+#| msgid "Input Field Below"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Input Field Below"
+msgstr "Campo de entrada abaixo"
+
+#: identity/signatureconfigurator.cpp:121
+#, fuzzy, kde-format
+#| msgid "File"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "File"
+msgstr "Arquivo"
+
+#: identity/signatureconfigurator.cpp:122
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Output of Command"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:123
+#, fuzzy, kde-format
+#| msgid "Obtain pic&ture from:"
+msgctxt "@label:textbox"
+msgid "Obtain signature &text from:"
+msgstr "Obter fi&gura de:"
+
+#: identity/signatureconfigurator.cpp:163
+#, fuzzy, kde-format
+#| msgid "Use this field to enter an arbitrary X-Face string."
+msgid "Use this field to enter an arbitrary static signature."
+msgstr "Use este campo para fornecer uma string X-Face arbitrária."
+
+#: identity/signatureconfigurator.cpp:203
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Use HTML"
+msgctxt "@option:check"
+msgid "&Use HTML"
+msgstr "Usar HTML"
+
+#: identity/signatureconfigurator.cpp:219
+#, kde-format
+msgid "Text File (*.txt)"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:221
+#, kde-format
+msgid ""
+"Use this requester to specify a text file that contains your signature. It "
+"will be read every time you create a new mail or append a new signature."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:224
+#, fuzzy, kde-format
+#| msgid "Specify e&ditor:"
+msgctxt "@label:textbox"
+msgid "S&pecify file:"
+msgstr "Especificar e&ditor:"
+
+#: identity/signatureconfigurator.cpp:231
+#, fuzzy, kde-format
+#| msgid "&File"
+msgctxt "@action:button"
+msgid "Edit &File"
+msgstr "&Arquivo"
+
+#: identity/signatureconfigurator.cpp:232
+#, kde-format
+msgid "Opens the specified file in a text editor."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:252
+#, kde-format
+msgid ""
+"You can add an arbitrary command here, either with or without path depending "
+"on whether or not the command is in your Path. For every new mail, KMail "
+"will execute the command and use what it outputs (to standard output) as a "
+"signature. Usual commands for use with this mechanism are \"fortune\" or "
+"\"ksig -random\". (Be careful, script needs a shebang line)."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:258
+#, fuzzy, kde-format
+#| msgid "Specify e&ditor:"
+msgctxt "@label:textbox"
+msgid "S&pecify command:"
+msgstr "Especificar e&ditor:"
+
+#: identity/signatureconfigurator.cpp:418
+#, kde-format
+msgid "This text file size exceeds 1kb."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:418
+#, kde-format
+msgctxt "@title:window"
+msgid "Text File Size"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:438
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Use HTML"
+msgid "&Use HTML"
+msgstr "Usar HTML"
+
+#: identity/signatureconfigurator.cpp:448
+#, kde-format
+msgid "&Use HTML (disabling removes formatting)"
+msgstr ""
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format
@@ -8971,21 +9106,9 @@ msgstr "Zoom: %1%"
 #~ msgid "This is a preview of the picture selected/entered below."
 #~ msgstr "Esta é uma visualização da imagem selecionada/informada abaixo."
 
-#~ msgid "Click on the widgets below to obtain help on the input methods."
-#~ msgstr ""
-#~ "Clique nos elementos abaixo para obter ajuda sobre os métodos de "
-#~ "introdução de caracteres."
-
 #~ msgctxt "continuation of \"obtain picture from\""
 #~ msgid "External Source"
 #~ msgstr "Fonte externa"
-
-#~ msgctxt "continuation of \"obtain picture from\""
-#~ msgid "Input Field Below"
-#~ msgstr "Campo de entrada abaixo"
-
-#~ msgid "Obtain pic&ture from:"
-#~ msgstr "Obter fi&gura de:"
 
 #~ msgid "Select File..."
 #~ msgstr "Selecionar arquivo..."
@@ -9005,9 +9128,6 @@ msgstr "Zoom: %1%"
 #~ msgstr ""
 #~ "Você pode usar uma versão reduzida da imagem que você definiu na sua "
 #~ "entrada do livro de endereços."
-
-#~ msgid "Use this field to enter an arbitrary X-Face string."
-#~ msgstr "Use este campo para fornecer uma string X-Face arbitrária."
 
 #~ msgid "Common Options"
 #~ msgstr "Opções comuns"

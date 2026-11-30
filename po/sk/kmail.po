@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:05+0000\n"
+"POT-Creation-Date: 2026-11-30 01:01+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -3751,6 +3751,140 @@ msgstr "&Použiť hodnoty systémového nastavenia"
 msgctxt "@option:radio"
 msgid "&Duplicate existing identity"
 msgstr "&Duplikovať existujúcu identitu"
+
+#: identity/signatureconfigurator.cpp:107
+#, fuzzy, kde-format
+#| msgctxt "@action"
+#| msgid "Pr&epend Signature"
+msgctxt "@option:check"
+msgid "&Enable signature"
+msgstr "Predradiť podpis"
+
+#: identity/signatureconfigurator.cpp:109
+#, kde-format
+msgid ""
+"Check this box if you want KMail to append a signature to mails written with "
+"this identity."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:118
+#, kde-format
+msgid "Click on the widgets below to obtain help on the input methods."
+msgstr "Kliknutím na ovládacie prvky dole získate popis metód vstupu."
+
+#: identity/signatureconfigurator.cpp:120
+#, fuzzy, kde-format
+#| msgctxt "continuation of \"obtain picture from\""
+#| msgid "Input Field Below"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Input Field Below"
+msgstr "vstupného poľa nižšie"
+
+#: identity/signatureconfigurator.cpp:121
+#, fuzzy, kde-format
+#| msgid "File"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "File"
+msgstr "Súbor"
+
+#: identity/signatureconfigurator.cpp:122
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Output of Command"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:123
+#, fuzzy, kde-format
+#| msgid "Obtain pic&ture from:"
+msgctxt "@label:textbox"
+msgid "Obtain signature &text from:"
+msgstr "Získať o&brázok z:"
+
+#: identity/signatureconfigurator.cpp:163
+#, fuzzy, kde-format
+#| msgid "Use this field to enter an arbitrary X-Face string."
+msgid "Use this field to enter an arbitrary static signature."
+msgstr "Použite toto poľe pre zadanie ľovoľného reťazca X-Face."
+
+#: identity/signatureconfigurator.cpp:203
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Use HTML"
+msgctxt "@option:check"
+msgid "&Use HTML"
+msgstr "Použiť HTML"
+
+#: identity/signatureconfigurator.cpp:219
+#, kde-format
+msgid "Text File (*.txt)"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:221
+#, kde-format
+msgid ""
+"Use this requester to specify a text file that contains your signature. It "
+"will be read every time you create a new mail or append a new signature."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:224
+#, fuzzy, kde-format
+#| msgid "Specify e&ditor:"
+msgctxt "@label:textbox"
+msgid "S&pecify file:"
+msgstr "&Zadajte editor:"
+
+#: identity/signatureconfigurator.cpp:231
+#, fuzzy, kde-format
+#| msgid "&File"
+msgctxt "@action:button"
+msgid "Edit &File"
+msgstr "&Súbor"
+
+#: identity/signatureconfigurator.cpp:232
+#, kde-format
+msgid "Opens the specified file in a text editor."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:252
+#, kde-format
+msgid ""
+"You can add an arbitrary command here, either with or without path depending "
+"on whether or not the command is in your Path. For every new mail, KMail "
+"will execute the command and use what it outputs (to standard output) as a "
+"signature. Usual commands for use with this mechanism are \"fortune\" or "
+"\"ksig -random\". (Be careful, script needs a shebang line)."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:258
+#, fuzzy, kde-format
+#| msgid "Specify e&ditor:"
+msgctxt "@label:textbox"
+msgid "S&pecify command:"
+msgstr "&Zadajte editor:"
+
+#: identity/signatureconfigurator.cpp:418
+#, kde-format
+msgid "This text file size exceeds 1kb."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:418
+#, fuzzy, kde-format
+#| msgid "File size:"
+msgctxt "@title:window"
+msgid "Text File Size"
+msgstr "Veľkosť súboru:"
+
+#: identity/signatureconfigurator.cpp:438
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Use HTML"
+msgid "&Use HTML"
+msgstr "Použiť HTML"
+
+#: identity/signatureconfigurator.cpp:448
+#, kde-format
+msgid "&Use HTML (disabling removes formatting)"
+msgstr ""
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format
@@ -8887,19 +9021,9 @@ msgstr "Priblíženie: %1%"
 #~ msgid "This is a preview of the picture selected/entered below."
 #~ msgstr "Toto je náhľad obrázku zvoleného/zadaného nižšie."
 
-#~ msgid "Click on the widgets below to obtain help on the input methods."
-#~ msgstr "Kliknutím na ovládacie prvky dole získate popis metód vstupu."
-
 #~ msgctxt "continuation of \"obtain picture from\""
 #~ msgid "External Source"
 #~ msgstr "Externého zdroja"
-
-#~ msgctxt "continuation of \"obtain picture from\""
-#~ msgid "Input Field Below"
-#~ msgstr "vstupného poľa nižšie"
-
-#~ msgid "Obtain pic&ture from:"
-#~ msgstr "Získať o&brázok z:"
 
 #~ msgid "Select File..."
 #~ msgstr "Vybrať súbor..."
@@ -8919,9 +9043,6 @@ msgstr "Priblíženie: %1%"
 #~ msgstr ""
 #~ "Môžete použiť zmenšenú verziu obrázku, ktorý máte nastavený v položke "
 #~ "adresára."
-
-#~ msgid "Use this field to enter an arbitrary X-Face string."
-#~ msgstr "Použite toto poľe pre zadanie ľovoľného reťazca X-Face."
 
 #~ msgid "Common Options"
 #~ msgstr "Obvyklé možnosti"
@@ -9632,9 +9753,6 @@ msgstr "Priblíženie: %1%"
 
 #~ msgid "Comment:"
 #~ msgstr "Komentár:"
-
-#~ msgid "File size:"
-#~ msgstr "Veľkosť súboru:"
 
 #~ msgid "MIME type:"
 #~ msgstr "Typ MIME:"

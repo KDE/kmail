@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:05+0000\n"
+"POT-Creation-Date: 2026-11-30 01:01+0000\n"
 "PO-Revision-Date: 2013-11-01 04:27+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -4051,6 +4051,149 @@ msgstr "Жүйе параметрлер мәндері қ&олданылсын"
 msgctxt "@option:radio"
 msgid "&Duplicate existing identity"
 msgstr "Бар іс-әлпетінің &көшірмесі жасалсын"
+
+#: identity/signatureconfigurator.cpp:107
+#, fuzzy, kde-format
+#| msgid "&Enable signature"
+msgctxt "@option:check"
+msgid "&Enable signature"
+msgstr "Қолтаңбалау рұқсат &етілсін"
+
+#: identity/signatureconfigurator.cpp:109
+#, kde-format
+msgid ""
+"Check this box if you want KMail to append a signature to mails written with "
+"this identity."
+msgstr ""
+"Бұл іс-әлпетінен жіберетін хаттарға қолтаңба қосылсын десеңіз, осы "
+"құсбелгіні қойыңыз."
+
+#: identity/signatureconfigurator.cpp:118
+#, kde-format
+msgid "Click on the widgets below to obtain help on the input methods."
+msgstr "Енгізу әдістерінің анықтамасын шығару үшін төмендегіні түртіңіз."
+
+#: identity/signatureconfigurator.cpp:120
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Input Field Below"
+msgstr "Төмендегі жазу өрісінен"
+
+#: identity/signatureconfigurator.cpp:121
+#, fuzzy, kde-format
+#| msgid "&File"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "File"
+msgstr "&Файл"
+
+#: identity/signatureconfigurator.cpp:122
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Output of Command"
+msgstr "Команданың шығысынан"
+
+#: identity/signatureconfigurator.cpp:123
+#, fuzzy, kde-format
+#| msgid "Obtain signature &text from:"
+msgctxt "@label:textbox"
+msgid "Obtain signature &text from:"
+msgstr "Қолтаңба &мәтіннің алатын көзі:"
+
+#: identity/signatureconfigurator.cpp:163
+#, kde-format
+msgid "Use this field to enter an arbitrary static signature."
+msgstr "Хатқа қосылатын қолтаңба осы өрісте келтіріледі."
+
+#: identity/signatureconfigurator.cpp:203
+#, fuzzy, kde-format
+#| msgid "Use HTML"
+msgctxt "@option:check"
+msgid "&Use HTML"
+msgstr "HTML-ды қолдану"
+
+#: identity/signatureconfigurator.cpp:219
+#, kde-format
+msgid "Text File (*.txt)"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:221
+#, kde-format
+msgid ""
+"Use this requester to specify a text file that contains your signature. It "
+"will be read every time you create a new mail or append a new signature."
+msgstr ""
+"Мұнда қолтаңбаңыздың мәтін файлының атауын келтіруге болады. Бұл файлдың "
+"жазуы әрбір жаңа хат жазғанда не хаттың соңына жаңа қолтаңбаны қосқанда, "
+"алынады."
+
+#: identity/signatureconfigurator.cpp:224
+#, fuzzy, kde-format
+#| msgid "S&pecify file:"
+msgctxt "@label:textbox"
+msgid "S&pecify file:"
+msgstr "&Файлды келтіріңіз:"
+
+#: identity/signatureconfigurator.cpp:231
+#, fuzzy, kde-format
+#| msgid "Edit &File"
+msgctxt "@action:button"
+msgid "Edit &File"
+msgstr "&Файлды өңдеу"
+
+#: identity/signatureconfigurator.cpp:232
+#, kde-format
+msgid "Opens the specified file in a text editor."
+msgstr "Келтірілген файлды мәтін өндегішінде ашу."
+
+#: identity/signatureconfigurator.cpp:252
+#, fuzzy, kde-format
+#| msgid ""
+#| "You can add an arbitrary command here, either with or without path "
+#| "depending on whether or not the command is in your Path. For every new "
+#| "mail, KMail will execute the command and use what it outputs (to standard "
+#| "output) as a signature. Usual commands for use with this mechanism are "
+#| "\"fortune\" or \"ksig -random\"."
+msgid ""
+"You can add an arbitrary command here, either with or without path depending "
+"on whether or not the command is in your Path. For every new mail, KMail "
+"will execute the command and use what it outputs (to standard output) as a "
+"signature. Usual commands for use with this mechanism are \"fortune\" or "
+"\"ksig -random\". (Be careful, script needs a shebang line)."
+msgstr ""
+"Мұнда кез келген команданы келтіруге болады, жолмен немесе жолсыз. Әрбір "
+"жаңа хат үшін KMail осы команданы орындайды да, оның шығыс хабарламасын "
+"хатқа қолтаңба ретінде қосылады. Әдетте мұнда \"fortune\" немесе \"ksig -"
+"random\" командалары қолданады."
+
+#: identity/signatureconfigurator.cpp:258
+#, fuzzy, kde-format
+#| msgid "S&pecify command:"
+msgctxt "@label:textbox"
+msgid "S&pecify command:"
+msgstr "&Командасы:"
+
+#: identity/signatureconfigurator.cpp:418
+#, kde-format
+msgid "This text file size exceeds 1kb."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:418
+#, fuzzy, kde-format
+#| msgid "Files"
+msgctxt "@title:window"
+msgid "Text File Size"
+msgstr "Файлдар"
+
+#: identity/signatureconfigurator.cpp:438
+#, fuzzy, kde-format
+#| msgid "Use HTML"
+msgid "&Use HTML"
+msgstr "HTML-ды қолдану"
+
+#: identity/signatureconfigurator.cpp:448
+#, kde-format
+msgid "&Use HTML (disabling removes formatting)"
+msgstr ""
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format
@@ -9522,9 +9665,6 @@ msgstr "Масштаб"
 #~ msgid "This is a preview of the picture selected/entered below."
 #~ msgstr "Мұнда таңдалған/келтірілген сурет көрсетіледі."
 
-#~ msgid "Click on the widgets below to obtain help on the input methods."
-#~ msgstr "Енгізу әдістерінің анықтамасын шығару үшін төмендегіні түртіңіз."
-
 #~ msgctxt "continuation of \"obtain picture from\""
 #~ msgid "External Source"
 #~ msgstr "Сырттан"
@@ -10298,11 +10438,6 @@ msgstr "Масштаб"
 #~| msgid "Indexing"
 #~ msgid "Index:"
 #~ msgstr "Индекстеу"
-
-#, fuzzy
-#~| msgid "Files"
-#~ msgid "File size:"
-#~ msgstr "Файлдар"
 
 #, fuzzy
 #~ msgid "MIME type:"
@@ -20639,68 +20774,6 @@ msgstr "Масштаб"
 #~ msgctxt "Short toolbar text for the \"Manage Link...\" action"
 #~ msgid "Link"
 #~ msgstr "Сілтеме"
-
-#~ msgid "&Enable signature"
-#~ msgstr "Қолтаңбалау рұқсат &етілсін"
-
-#~ msgid ""
-#~ "Check this box if you want KMail to append a signature to mails written "
-#~ "with this identity."
-#~ msgstr ""
-#~ "Бұл іс-әлпетінен жіберетін хаттарға қолтаңба қосылсын десеңіз, осы "
-#~ "құсбелгіні қойыңыз."
-
-#~ msgctxt "continuation of \"obtain signature text from\""
-#~ msgid "Input Field Below"
-#~ msgstr "Төмендегі жазу өрісінен"
-
-#~ msgctxt "continuation of \"obtain signature text from\""
-#~ msgid "Output of Command"
-#~ msgstr "Команданың шығысынан"
-
-#~ msgid "Obtain signature &text from:"
-#~ msgstr "Қолтаңба &мәтіннің алатын көзі:"
-
-#~ msgid "Use this field to enter an arbitrary static signature."
-#~ msgstr "Хатқа қосылатын қолтаңба осы өрісте келтіріледі."
-
-#, fuzzy
-#~| msgid "Use HTML"
-#~ msgid "&Use HTML"
-#~ msgstr "HTML-ды қолдану"
-
-#~ msgid ""
-#~ "Use this requester to specify a text file that contains your signature. "
-#~ "It will be read every time you create a new mail or append a new "
-#~ "signature."
-#~ msgstr ""
-#~ "Мұнда қолтаңбаңыздың мәтін файлының атауын келтіруге болады. Бұл файлдың "
-#~ "жазуы әрбір жаңа хат жазғанда не хаттың соңына жаңа қолтаңбаны қосқанда, "
-#~ "алынады."
-
-#~ msgid "S&pecify file:"
-#~ msgstr "&Файлды келтіріңіз:"
-
-#~ msgid "Edit &File"
-#~ msgstr "&Файлды өңдеу"
-
-#~ msgid "Opens the specified file in a text editor."
-#~ msgstr "Келтірілген файлды мәтін өндегішінде ашу."
-
-#~ msgid ""
-#~ "You can add an arbitrary command here, either with or without path "
-#~ "depending on whether or not the command is in your Path. For every new "
-#~ "mail, KMail will execute the command and use what it outputs (to standard "
-#~ "output) as a signature. Usual commands for use with this mechanism are "
-#~ "\"fortune\" or \"ksig -random\"."
-#~ msgstr ""
-#~ "Мұнда кез келген команданы келтіруге болады, жолмен немесе жолсыз. Әрбір "
-#~ "жаңа хат үшін KMail осы команданы орындайды да, оның шығыс хабарламасын "
-#~ "хатқа қолтаңба ретінде қосылады. Әдетте мұнда \"fortune\" немесе \"ksig -"
-#~ "random\" командалары қолданады."
-
-#~ msgid "S&pecify command:"
-#~ msgstr "&Командасы:"
 
 #~ msgid "Folder `%1' changed. Recreating index."
 #~ msgstr "`%1' қапшығы өзгертілген. Индексі қайта құрылуда."

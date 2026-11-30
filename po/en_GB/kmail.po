@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:05+0000\n"
+"POT-Creation-Date: 2026-11-30 01:01+0000\n"
 "PO-Revision-Date: 2024-11-23 12:08+0000\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English\n"
@@ -3760,6 +3760,140 @@ msgstr "&Use System Settings values"
 msgctxt "@option:radio"
 msgid "&Duplicate existing identity"
 msgstr "&Duplicate existing identity"
+
+#: identity/signatureconfigurator.cpp:107
+#, fuzzy, kde-format
+#| msgid "<b>Bad</b> signature"
+msgctxt "@option:check"
+msgid "&Enable signature"
+msgstr "<b>Bad</b> signature"
+
+#: identity/signatureconfigurator.cpp:109
+#, kde-format
+msgid ""
+"Check this box if you want KMail to append a signature to mails written with "
+"this identity."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:118
+#, kde-format
+msgid "Click on the widgets below to obtain help on the input methods."
+msgstr "Click on the widgets below to obtain help on the input methods."
+
+#: identity/signatureconfigurator.cpp:120
+#, fuzzy, kde-format
+#| msgctxt "continuation of \"obtain picture from\""
+#| msgid "Input Field Below"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Input Field Below"
+msgstr "Input Field Below"
+
+#: identity/signatureconfigurator.cpp:121
+#, fuzzy, kde-format
+#| msgid "&File"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "File"
+msgstr "&File"
+
+#: identity/signatureconfigurator.cpp:122
+#, fuzzy, kde-format
+#| msgid "Insert Result of Command"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Output of Command"
+msgstr "Insert Result of Command"
+
+#: identity/signatureconfigurator.cpp:123
+#, fuzzy, kde-format
+#| msgid "Obtain pic&ture from:"
+msgctxt "@label:textbox"
+msgid "Obtain signature &text from:"
+msgstr "Obtain pic&ture from:"
+
+#: identity/signatureconfigurator.cpp:163
+#, fuzzy, kde-format
+#| msgid "Use this field to enter an arbitrary X-Face string."
+msgid "Use this field to enter an arbitrary static signature."
+msgstr "Use this field to enter an arbitrary X-Face string."
+
+#: identity/signatureconfigurator.cpp:203
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Use HTML"
+msgctxt "@option:check"
+msgid "&Use HTML"
+msgstr "Use HTML"
+
+#: identity/signatureconfigurator.cpp:219
+#, kde-format
+msgid "Text File (*.txt)"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:221
+#, kde-format
+msgid ""
+"Use this requester to specify a text file that contains your signature. It "
+"will be read every time you create a new mail or append a new signature."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:224
+#, fuzzy, kde-format
+#| msgid "Specify e&ditor:"
+msgctxt "@label:textbox"
+msgid "S&pecify file:"
+msgstr "Specify e&ditor:"
+
+#: identity/signatureconfigurator.cpp:231
+#, fuzzy, kde-format
+#| msgid "&File"
+msgctxt "@action:button"
+msgid "Edit &File"
+msgstr "&File"
+
+#: identity/signatureconfigurator.cpp:232
+#, kde-format
+msgid "Opens the specified file in a text editor."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:252
+#, kde-format
+msgid ""
+"You can add an arbitrary command here, either with or without path depending "
+"on whether or not the command is in your Path. For every new mail, KMail "
+"will execute the command and use what it outputs (to standard output) as a "
+"signature. Usual commands for use with this mechanism are \"fortune\" or "
+"\"ksig -random\". (Be careful, script needs a shebang line)."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:258
+#, fuzzy, kde-format
+#| msgid "&Pre-command:"
+msgctxt "@label:textbox"
+msgid "S&pecify command:"
+msgstr "&Pre-command:"
+
+#: identity/signatureconfigurator.cpp:418
+#, kde-format
+msgid "This text file size exceeds 1kb."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:418
+#, fuzzy, kde-format
+#| msgid "File size:"
+msgctxt "@title:window"
+msgid "Text File Size"
+msgstr "File size:"
+
+#: identity/signatureconfigurator.cpp:438
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Use HTML"
+msgid "&Use HTML"
+msgstr "Use HTML"
+
+#: identity/signatureconfigurator.cpp:448
+#, kde-format
+msgid "&Use HTML (disabling removes formatting)"
+msgstr ""
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format
@@ -8946,19 +9080,9 @@ msgstr "Zoom: %1%"
 #~ msgid "This is a preview of the picture selected/entered below."
 #~ msgstr "This is a preview of the picture selected/entered below."
 
-#~ msgid "Click on the widgets below to obtain help on the input methods."
-#~ msgstr "Click on the widgets below to obtain help on the input methods."
-
 #~ msgctxt "continuation of \"obtain picture from\""
 #~ msgid "External Source"
 #~ msgstr "External Source"
-
-#~ msgctxt "continuation of \"obtain picture from\""
-#~ msgid "Input Field Below"
-#~ msgstr "Input Field Below"
-
-#~ msgid "Obtain pic&ture from:"
-#~ msgstr "Obtain pic&ture from:"
 
 #~ msgid "Select File..."
 #~ msgstr "Select File..."
@@ -8978,9 +9102,6 @@ msgstr "Zoom: %1%"
 #~ msgstr ""
 #~ "You can use a scaled-down version of the picture you have set in your "
 #~ "address book entry."
-
-#~ msgid "Use this field to enter an arbitrary X-Face string."
-#~ msgstr "Use this field to enter an arbitrary X-Face string."
 
 #~ msgid "Common Options"
 #~ msgstr "Common Options"
@@ -9694,9 +9815,6 @@ msgstr "Zoom: %1%"
 
 #~ msgid "Comment:"
 #~ msgstr "Comment:"
-
-#~ msgid "File size:"
-#~ msgstr "File size:"
 
 #~ msgid "MIME type:"
 #~ msgstr "MIME type:"
@@ -14974,9 +15092,6 @@ msgstr "Zoom: %1%"
 #~ msgid "Good signature"
 #~ msgstr "Good signature"
 
-#~ msgid "<b>Bad</b> signature"
-#~ msgstr "<b>Bad</b> signature"
-
 #~ msgid "No public key to verify the signature"
 #~ msgstr "No public key to verify the signature"
 
@@ -17284,9 +17399,6 @@ msgstr "Zoom: %1%"
 #~ msgid "Include in &manual mail check"
 #~ msgstr "Include in &manual mail check"
 
-#~ msgid "&Pre-command:"
-#~ msgstr "&Pre-command:"
-
 #~ msgctxt "to be continued with \"flat files\" and \"directories\", resp."
 #~ msgid "By default, &message folders on disk are:"
 #~ msgstr "By default, &message folders on disk are:"
@@ -19588,9 +19700,6 @@ msgstr "Zoom: %1%"
 
 #~ msgid "Please create an account for sending and try again."
 #~ msgstr "Please create an account for sending and try again."
-
-#~ msgid "Insert Result of Command"
-#~ msgstr "Insert Result of Command"
 
 #~ msgid "Set Cursor Position"
 #~ msgstr "Set Cursor Position"

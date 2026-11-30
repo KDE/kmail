@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:05+0000\n"
+"POT-Creation-Date: 2026-11-30 01:01+0000\n"
 "PO-Revision-Date: 2012-01-17 01:38+0330\n"
 "Last-Translator: Mohammad Reza Mirdamadi <mohi@ubuntu.ir>\n"
 "Language-Team: Farsi (Persian) <>\n"
@@ -4087,6 +4087,150 @@ msgstr ""
 msgctxt "@option:radio"
 msgid "&Duplicate existing identity"
 msgstr "&تکثیر هویت موجود‌"
+
+#: identity/signatureconfigurator.cpp:107
+#, fuzzy, kde-format
+#| msgid "&Enable signature"
+msgctxt "@option:check"
+msgid "&Enable signature"
+msgstr "&فعال‌سازی امضا‌"
+
+#: identity/signatureconfigurator.cpp:109
+#, kde-format
+msgid ""
+"Check this box if you want KMail to append a signature to mails written with "
+"this identity."
+msgstr ""
+"اگر می‌خواهید KMail به نامه‌های نوشته‌شده با این هویت، امضایی پیوست کند، این "
+"جعبه را علامت بزنید."
+
+#: identity/signatureconfigurator.cpp:118
+#, kde-format
+msgid "Click on the widgets below to obtain help on the input methods."
+msgstr "روی عناصر زیر فشار دهید، تا در مورد روشهای ورود کمک دریافت کنید."
+
+#: identity/signatureconfigurator.cpp:120
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Input Field Below"
+msgstr "حوزه ورودی زیر"
+
+#: identity/signatureconfigurator.cpp:121
+#, fuzzy, kde-format
+#| msgid "&File"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "File"
+msgstr "&پرونده‌"
+
+#: identity/signatureconfigurator.cpp:122
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Output of Command"
+msgstr "خروجی فرمان"
+
+#: identity/signatureconfigurator.cpp:123
+#, fuzzy, kde-format
+#| msgid "Obtain signature &text from:"
+msgctxt "@label:textbox"
+msgid "Obtain signature &text from:"
+msgstr "گرفتن &متن امضا از:‌"
+
+#: identity/signatureconfigurator.cpp:163
+#, kde-format
+msgid "Use this field to enter an arbitrary static signature."
+msgstr "برای وارد کردن امضای ایستای اختیاری، از این حوزه استفاده کنید."
+
+#: identity/signatureconfigurator.cpp:203
+#, fuzzy, kde-format
+#| msgid "Use HTML"
+msgctxt "@option:check"
+msgid "&Use HTML"
+msgstr "استفاده از زنگام"
+
+#: identity/signatureconfigurator.cpp:219
+#, kde-format
+msgid "Text File (*.txt)"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:221
+#, kde-format
+msgid ""
+"Use this requester to specify a text file that contains your signature. It "
+"will be read every time you create a new mail or append a new signature."
+msgstr ""
+"برای مشخص کردن پرونده متنی که حاوی امضای شماست، از این درخواست‌کننده استفاده "
+"کنید. هر بار که نامه‌ای جدید ایجاد می‌کنید یا امضای جدیدی پیوست می‌کنید، خوانده "
+"می‌شود."
+
+#: identity/signatureconfigurator.cpp:224
+#, fuzzy, kde-format
+#| msgid "S&pecify file:"
+msgctxt "@label:textbox"
+msgid "S&pecify file:"
+msgstr "&مشخص کردن پرونده:‌"
+
+#: identity/signatureconfigurator.cpp:231
+#, fuzzy, kde-format
+#| msgid "Edit &File"
+msgctxt "@action:button"
+msgid "Edit &File"
+msgstr "ویرایش &پرونده‌"
+
+#: identity/signatureconfigurator.cpp:232
+#, kde-format
+msgid "Opens the specified file in a text editor."
+msgstr "پرونده مشخص‌شده را در یک ویرایشگر متن باز می‌کند."
+
+#: identity/signatureconfigurator.cpp:252
+#, fuzzy, kde-format
+#| msgid ""
+#| "You can add an arbitrary command here, either with or without path "
+#| "depending on whether or not the command is in your Path. For every new "
+#| "mail, KMail will execute the command and use what it outputs (to standard "
+#| "output) as a signature. Usual commands for use with this mechanism are "
+#| "\"fortune\" or \"ksig -random\"."
+msgid ""
+"You can add an arbitrary command here, either with or without path depending "
+"on whether or not the command is in your Path. For every new mail, KMail "
+"will execute the command and use what it outputs (to standard output) as a "
+"signature. Usual commands for use with this mechanism are \"fortune\" or "
+"\"ksig -random\". (Be careful, script needs a shebang line)."
+msgstr ""
+"در اینجا می‌توانید فرمانی اختیاری را، با یا بدون مسیر، وابسته به این که آیا "
+"فرمان در مسیر شما هست یا خیر اضافه کنید. برای هر نامه جدید، KMail فرمان را "
+"اجرا می‌کند و از خروجی آن )به خروجی استاندارد( به عنوان یک امضا استفاده "
+"می‌نماید. فرمانهای معمول برای استفاده با این سازوکار، »fortune« یا »ksig -"
+"random« می‌باشند."
+
+#: identity/signatureconfigurator.cpp:258
+#, fuzzy, kde-format
+#| msgid "S&pecify command:"
+msgctxt "@label:textbox"
+msgid "S&pecify command:"
+msgstr "&مشخص کردن فرمان:‌"
+
+#: identity/signatureconfigurator.cpp:418
+#, kde-format
+msgid "This text file size exceeds 1kb."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:418
+#, fuzzy, kde-format
+#| msgid "Files"
+msgctxt "@title:window"
+msgid "Text File Size"
+msgstr "پرونده‌ها"
+
+#: identity/signatureconfigurator.cpp:438
+#, fuzzy, kde-format
+#| msgid "Use HTML"
+msgid "&Use HTML"
+msgstr "استفاده از زنگام"
+
+#: identity/signatureconfigurator.cpp:448
+#, kde-format
+msgid "&Use HTML (disabling removes formatting)"
+msgstr ""
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format
@@ -9571,9 +9715,6 @@ msgstr "بزرگ‌نمایی"
 #~ msgid "This is a preview of the picture selected/entered below."
 #~ msgstr "پیش‌نمایشی از تصویر برگزیده/وارد‌شده زیر می‌باشد."
 
-#~ msgid "Click on the widgets below to obtain help on the input methods."
-#~ msgstr "روی عناصر زیر فشار دهید، تا در مورد روشهای ورود کمک دریافت کنید."
-
 #~ msgctxt "continuation of \"obtain picture from\""
 #~ msgid "External Source"
 #~ msgstr "متن خارجی"
@@ -10317,11 +10458,6 @@ msgstr "بزرگ‌نمایی"
 #~| msgid "Indexing"
 #~ msgid "Index:"
 #~ msgstr "نمایه‌گذاری"
-
-#, fuzzy
-#~| msgid "Files"
-#~ msgid "File size:"
-#~ msgstr "پرونده‌ها"
 
 #, fuzzy
 #~| msgid "&Template type:"
@@ -20435,69 +20571,6 @@ msgstr "بزرگ‌نمایی"
 #~ msgctxt "Short toolbar text for the \"Manage Link...\" action"
 #~ msgid "Link"
 #~ msgstr "پیوند"
-
-#~ msgid "&Enable signature"
-#~ msgstr "&فعال‌سازی امضا‌"
-
-#~ msgid ""
-#~ "Check this box if you want KMail to append a signature to mails written "
-#~ "with this identity."
-#~ msgstr ""
-#~ "اگر می‌خواهید KMail به نامه‌های نوشته‌شده با این هویت، امضایی پیوست کند، این "
-#~ "جعبه را علامت بزنید."
-
-#~ msgctxt "continuation of \"obtain signature text from\""
-#~ msgid "Input Field Below"
-#~ msgstr "حوزه ورودی زیر"
-
-#~ msgctxt "continuation of \"obtain signature text from\""
-#~ msgid "Output of Command"
-#~ msgstr "خروجی فرمان"
-
-#~ msgid "Obtain signature &text from:"
-#~ msgstr "گرفتن &متن امضا از:‌"
-
-#~ msgid "Use this field to enter an arbitrary static signature."
-#~ msgstr "برای وارد کردن امضای ایستای اختیاری، از این حوزه استفاده کنید."
-
-#, fuzzy
-#~| msgid "Use HTML"
-#~ msgid "&Use HTML"
-#~ msgstr "استفاده از زنگام"
-
-#~ msgid ""
-#~ "Use this requester to specify a text file that contains your signature. "
-#~ "It will be read every time you create a new mail or append a new "
-#~ "signature."
-#~ msgstr ""
-#~ "برای مشخص کردن پرونده متنی که حاوی امضای شماست، از این درخواست‌کننده "
-#~ "استفاده کنید. هر بار که نامه‌ای جدید ایجاد می‌کنید یا امضای جدیدی پیوست "
-#~ "می‌کنید، خوانده می‌شود."
-
-#~ msgid "S&pecify file:"
-#~ msgstr "&مشخص کردن پرونده:‌"
-
-#~ msgid "Edit &File"
-#~ msgstr "ویرایش &پرونده‌"
-
-#~ msgid "Opens the specified file in a text editor."
-#~ msgstr "پرونده مشخص‌شده را در یک ویرایشگر متن باز می‌کند."
-
-#~ msgid ""
-#~ "You can add an arbitrary command here, either with or without path "
-#~ "depending on whether or not the command is in your Path. For every new "
-#~ "mail, KMail will execute the command and use what it outputs (to standard "
-#~ "output) as a signature. Usual commands for use with this mechanism are "
-#~ "\"fortune\" or \"ksig -random\"."
-#~ msgstr ""
-#~ "در اینجا می‌توانید فرمانی اختیاری را، با یا بدون مسیر، وابسته به این که "
-#~ "آیا فرمان در مسیر شما هست یا خیر اضافه کنید. برای هر نامه جدید، KMail "
-#~ "فرمان را اجرا می‌کند و از خروجی آن )به خروجی استاندارد( به عنوان یک امضا "
-#~ "استفاده می‌نماید. فرمانهای معمول برای استفاده با این سازوکار، »fortune« یا "
-#~ "»ksig -random« می‌باشند."
-
-#~ msgid "S&pecify command:"
-#~ msgstr "&مشخص کردن فرمان:‌"
 
 #~ msgid "Folder `%1' changed. Recreating index."
 #~ msgstr "پوشه »%1« تغییر کرد. ایجاد مجدد نمایه."

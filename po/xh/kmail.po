@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:05+0000\n"
+"POT-Creation-Date: 2026-11-30 01:01+0000\n"
 "PO-Revision-Date: 2002-11-04 10:19SAST\n"
 "Last-Translator: Lwandle Mgidlana <lwandle@translate.org.za>\n"
 "Language-Team: Xhosa <xhosa@translate.org.za>\n"
@@ -3808,6 +3808,134 @@ msgstr ""
 msgctxt "@option:radio"
 msgid "&Duplicate existing identity"
 msgstr "&Isiphindo sesazisi esikhoyo"
+
+#: identity/signatureconfigurator.cpp:107
+#, fuzzy, kde-format
+#| msgid "&Enable signature"
+msgctxt "@option:check"
+msgid "&Enable signature"
+msgstr "&Yenza utyikityo"
+
+#: identity/signatureconfigurator.cpp:109
+#, kde-format
+msgid ""
+"Check this box if you want KMail to append a signature to mails written with "
+"this identity."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:118
+#, kde-format
+msgid "Click on the widgets below to obtain help on the input methods."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:120
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Input Field Below"
+msgstr "Imveliso Yomhlaba Ngezantsi"
+
+#: identity/signatureconfigurator.cpp:121
+#, fuzzy, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "File"
+msgstr "Ifayile"
+
+#: identity/signatureconfigurator.cpp:122
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Output of Command"
+msgstr "Imveliso Yomyalelo"
+
+#: identity/signatureconfigurator.cpp:123
+#, fuzzy, kde-format
+#| msgid "Obtain signature &text from:"
+msgctxt "@label:textbox"
+msgid "Obtain signature &text from:"
+msgstr "Fumana utyikityo &lombhalo olu suka:"
+
+#: identity/signatureconfigurator.cpp:163
+#, kde-format
+msgid "Use this field to enter an arbitrary static signature."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:203
+#, kde-format
+msgctxt "@option:check"
+msgid "&Use HTML"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:219
+#, kde-format
+msgid "Text File (*.txt)"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:221
+#, kde-format
+msgid ""
+"Use this requester to specify a text file that contains your signature. It "
+"will be read every time you create a new mail or append a new signature."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:224
+#, fuzzy, kde-format
+#| msgid "S&pecify file:"
+msgctxt "@label:textbox"
+msgid "S&pecify file:"
+msgstr "K&hankanya ifayile:"
+
+#: identity/signatureconfigurator.cpp:231
+#, fuzzy, kde-format
+#| msgid "Edit &File"
+msgctxt "@action:button"
+msgid "Edit &File"
+msgstr "Hlela &Ifayile"
+
+#: identity/signatureconfigurator.cpp:232
+#, fuzzy, kde-format
+msgid "Opens the specified file in a text editor."
+msgstr ""
+"Ifayile ekhankanyiweyo ayisekho:\n"
+"%1"
+
+#: identity/signatureconfigurator.cpp:252
+#, kde-format
+msgid ""
+"You can add an arbitrary command here, either with or without path depending "
+"on whether or not the command is in your Path. For every new mail, KMail "
+"will execute the command and use what it outputs (to standard output) as a "
+"signature. Usual commands for use with this mechanism are \"fortune\" or "
+"\"ksig -random\". (Be careful, script needs a shebang line)."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:258
+#, fuzzy, kde-format
+#| msgid "S&pecify command:"
+msgctxt "@label:textbox"
+msgid "S&pecify command:"
+msgstr "K&hankanya umyalelo:"
+
+#: identity/signatureconfigurator.cpp:418
+#, kde-format
+msgid "This text file size exceeds 1kb."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:418
+#, fuzzy, kde-format
+#| msgctxt "continuation of \"obtain signature text from\""
+#| msgid "File"
+msgctxt "@title:window"
+msgid "Text File Size"
+msgstr "Ifayile"
+
+#: identity/signatureconfigurator.cpp:438
+#, kde-format
+msgid "&Use HTML"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:448
+#, kde-format
+msgid "&Use HTML (disabling removes formatting)"
+msgstr ""
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format
@@ -9388,12 +9516,6 @@ msgstr ""
 #~| msgid "&Sending"
 #~ msgid "Index:"
 #~ msgstr "&Ithumela"
-
-#, fuzzy
-#~| msgctxt "continuation of \"obtain signature text from\""
-#~| msgid "File"
-#~ msgid "File size:"
-#~ msgstr "Ifayile"
 
 #, fuzzy
 #~ msgid "MIME type:"
@@ -16667,35 +16789,6 @@ msgstr ""
 #~ msgctxt "Short toolbar text for the \"Manage Link...\" action"
 #~ msgid "Link"
 #~ msgstr "Ikhonkco"
-
-#~ msgid "&Enable signature"
-#~ msgstr "&Yenza utyikityo"
-
-#~ msgctxt "continuation of \"obtain signature text from\""
-#~ msgid "Input Field Below"
-#~ msgstr "Imveliso Yomhlaba Ngezantsi"
-
-#~ msgctxt "continuation of \"obtain signature text from\""
-#~ msgid "Output of Command"
-#~ msgstr "Imveliso Yomyalelo"
-
-#~ msgid "Obtain signature &text from:"
-#~ msgstr "Fumana utyikityo &lombhalo olu suka:"
-
-#~ msgid "S&pecify file:"
-#~ msgstr "K&hankanya ifayile:"
-
-#~ msgid "Edit &File"
-#~ msgstr "Hlela &Ifayile"
-
-#, fuzzy
-#~ msgid "Opens the specified file in a text editor."
-#~ msgstr ""
-#~ "Ifayile ekhankanyiweyo ayisekho:\n"
-#~ "%1"
-
-#~ msgid "S&pecify command:"
-#~ msgstr "K&hankanya umyalelo:"
 
 #~ msgid "Folder `%1' changed. Recreating index."
 #~ msgstr "Incwadi eneenkcukacha '%1' itshintshile. Yenza isalathisi kwakhona."

@@ -11,8 +11,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:05+0000\n"
-"PO-Revision-Date: 2026-11-19 15:52+0100\n"
+"POT-Creation-Date: 2026-11-30 01:01+0000\n"
+"PO-Revision-Date: 2026-11-30 00:44+0100\n"
 "Last-Translator: Luigi Toscano <luigi.toscano@tiscali.it>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -3786,6 +3786,149 @@ msgctxt "@option:radio"
 msgid "&Duplicate existing identity"
 msgstr "&Duplica un'identità esistente"
 
+#: identity/signatureconfigurator.cpp:107
+#, fuzzy, kde-format
+#| msgid "&Enable signature"
+msgctxt "@option:check"
+msgid "&Enable signature"
+msgstr "&Abilita firma"
+
+#: identity/signatureconfigurator.cpp:109
+#, kde-format
+msgid ""
+"Check this box if you want KMail to append a signature to mails written with "
+"this identity."
+msgstr ""
+"Seleziona questa casella se vuoi che KMail aggiunga una firma a tutti i "
+"messaggi scritti con questa identità."
+
+#: identity/signatureconfigurator.cpp:118
+#, kde-format
+msgid "Click on the widgets below to obtain help on the input methods."
+msgstr "Fai clic qui sotto per ottenere aiuto sui metodi di input."
+
+#: identity/signatureconfigurator.cpp:120
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Input Field Below"
+msgstr "Campo di immissione sottostante"
+
+#: identity/signatureconfigurator.cpp:121
+#, fuzzy, kde-format
+#| msgid "File"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "File"
+msgstr "File"
+
+#: identity/signatureconfigurator.cpp:122
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Output of Command"
+msgstr "Output del comando"
+
+#: identity/signatureconfigurator.cpp:123
+#, fuzzy, kde-format
+#| msgid "Obtain signature &text from:"
+msgctxt "@label:textbox"
+msgid "Obtain signature &text from:"
+msgstr "Ottieni il testo della &firma da:"
+
+#: identity/signatureconfigurator.cpp:163
+#, kde-format
+msgid "Use this field to enter an arbitrary static signature."
+msgstr "Utilizza questo campo per inserire una firma statica."
+
+#: identity/signatureconfigurator.cpp:203
+#, fuzzy, kde-format
+#| msgid "&Use HTML"
+msgctxt "@option:check"
+msgid "&Use HTML"
+msgstr "Utilizza HTML"
+
+#: identity/signatureconfigurator.cpp:219
+#, kde-format
+msgid "Text File (*.txt)"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:221
+#, kde-format
+msgid ""
+"Use this requester to specify a text file that contains your signature. It "
+"will be read every time you create a new mail or append a new signature."
+msgstr ""
+"Utilizza questo pulsante per specificare il file di testo che contiene la "
+"tua firma. Sarà letto ogni volta che crei un nuovo messaggio o aggiungi una "
+"nuova firma."
+
+#: identity/signatureconfigurator.cpp:224
+#, fuzzy, kde-format
+#| msgid "S&pecify file:"
+msgctxt "@label:textbox"
+msgid "S&pecify file:"
+msgstr "&Specifica file:"
+
+#: identity/signatureconfigurator.cpp:231
+#, fuzzy, kde-format
+#| msgid "Edit &File"
+msgctxt "@action:button"
+msgid "Edit &File"
+msgstr "Modifica &file"
+
+#: identity/signatureconfigurator.cpp:232
+#, kde-format
+msgid "Opens the specified file in a text editor."
+msgstr "Apre il file specificato in un editor di testi."
+
+#: identity/signatureconfigurator.cpp:252
+#, fuzzy, kde-format
+#| msgid ""
+#| "You can add an arbitrary command here, either with or without path "
+#| "depending on whether or not the command is in your Path. For every new "
+#| "mail, KMail will execute the command and use what it outputs (to standard "
+#| "output) as a signature. Usual commands for use with this mechanism are "
+#| "\"fortune\" or \"ksig -random\"."
+msgid ""
+"You can add an arbitrary command here, either with or without path depending "
+"on whether or not the command is in your Path. For every new mail, KMail "
+"will execute the command and use what it outputs (to standard output) as a "
+"signature. Usual commands for use with this mechanism are \"fortune\" or "
+"\"ksig -random\". (Be careful, script needs a shebang line)."
+msgstr ""
+"Puoi aggiungere un commando arbitrario qui, con o senza percorso completo a "
+"seconda se il comando è presente o no nella variabile d'ambiente PATH. Per "
+"ogni nuovo messaggio, KMail, eseguirà questo comando ed utilizzerà il suo "
+"risultato come firma. In genere i comandi utilizzati con questo sistema sono "
+"\"fortune\" oppure \"ksig -random\"."
+
+#: identity/signatureconfigurator.cpp:258
+#, fuzzy, kde-format
+#| msgid "S&pecify command:"
+msgctxt "@label:textbox"
+msgid "S&pecify command:"
+msgstr "S&pecifica comando:"
+
+#: identity/signatureconfigurator.cpp:418
+#, kde-format
+msgid "This text file size exceeds 1kb."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:418
+#, fuzzy, kde-format
+#| msgid "File size:"
+msgctxt "@title:window"
+msgid "Text File Size"
+msgstr "Dimensione del file:"
+
+#: identity/signatureconfigurator.cpp:438
+#, kde-format
+msgid "&Use HTML"
+msgstr "Utilizza HTML"
+
+#: identity/signatureconfigurator.cpp:448
+#, kde-format
+msgid "&Use HTML (disabling removes formatting)"
+msgstr ""
+
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format
 msgid "Face"
@@ -4539,10 +4682,9 @@ msgid "Followup Reminder Agent was not registered."
 msgstr "L'agente per gli avvisi delle azioni da seguire non era registrato."
 
 #: kmlaunchexternalcomponent.cpp:69
-#, fuzzy, kde-format
-#| msgid "Send Later Agent was not registered."
+#, kde-format
 msgid "Snooze Agent was not registered."
-msgstr "L'agente per l'invio posticipato non era registrato."
+msgstr "L'agente per la sospensione non era registrato."
 
 #: kmlaunchexternalcomponent.cpp:81 kmlaunchexternalcomponent.cpp:89
 #, kde-format
@@ -6258,11 +6400,10 @@ msgid "Archive Message"
 msgstr "Archivia messaggio"
 
 #: messageactions.cpp:89
-#, fuzzy, kde-format
-#| msgid "&Configure KMail…"
+#, kde-format
 msgctxt "@action"
 msgid "&Configure Snooze…"
-msgstr "&Configura KMail…"
+msgstr "&Configura sospensione…"
 
 #: messageactions.cpp:90
 #, kde-format
@@ -6911,7 +7052,7 @@ msgstr "Specifica la politica usata quando viene mostrata la politica"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Snooze"
-msgstr ""
+msgstr "Sospendi"
 
 #: snooze/snoozemenu.cpp:21
 #, kde-format
@@ -6947,7 +7088,7 @@ msgstr "personalizzato…"
 #, kde-format
 msgctxt "@title:window"
 msgid "Snooze Until"
-msgstr ""
+msgstr "Sospendi fino a"
 
 #: snooze/snoozeselectdatetimedialog.cpp:35
 #, kde-format
@@ -9043,9 +9184,6 @@ msgstr "Ingrandimento: %1%"
 #~ msgid "This is a preview of the picture selected/entered below."
 #~ msgstr "Questa è un'anteprima dell'immagine selezionata/inserita sotto."
 
-#~ msgid "Click on the widgets below to obtain help on the input methods."
-#~ msgstr "Fai clic qui sotto per ottenere aiuto sui metodi di input."
-
 #~ msgctxt "continuation of \"obtain picture from\""
 #~ msgid "External Source"
 #~ msgstr "Sorgente esterna"
@@ -9798,9 +9936,6 @@ msgstr "Ingrandimento: %1%"
 
 #~ msgid "Comment:"
 #~ msgstr "Commento:"
-
-#~ msgid "File size:"
-#~ msgstr "Dimensione del file:"
 
 #~ msgid "MIME type:"
 #~ msgstr "Tipo MIME:"
@@ -20124,67 +20259,6 @@ msgstr "Ingrandimento: %1%"
 #~ msgctxt "Short toolbar text for the \"Manage Link...\" action"
 #~ msgid "Link"
 #~ msgstr "Collegamento"
-
-#~ msgid "&Enable signature"
-#~ msgstr "&Abilita firma"
-
-#~ msgid ""
-#~ "Check this box if you want KMail to append a signature to mails written "
-#~ "with this identity."
-#~ msgstr ""
-#~ "Seleziona questa casella se vuoi che KMail aggiunga una firma a tutti i "
-#~ "messaggi scritti con questa identità."
-
-#~ msgctxt "continuation of \"obtain signature text from\""
-#~ msgid "Input Field Below"
-#~ msgstr "Campo di immissione sottostante"
-
-#~ msgctxt "continuation of \"obtain signature text from\""
-#~ msgid "Output of Command"
-#~ msgstr "Output del comando"
-
-#~ msgid "Obtain signature &text from:"
-#~ msgstr "Ottieni il testo della &firma da:"
-
-#~ msgid "Use this field to enter an arbitrary static signature."
-#~ msgstr "Utilizza questo campo per inserire una firma statica."
-
-#~ msgid "&Use HTML"
-#~ msgstr "Utilizza HTML"
-
-#~ msgid ""
-#~ "Use this requester to specify a text file that contains your signature. "
-#~ "It will be read every time you create a new mail or append a new "
-#~ "signature."
-#~ msgstr ""
-#~ "Utilizza questo pulsante per specificare il file di testo che contiene la "
-#~ "tua firma. Sarà letto ogni volta che crei un nuovo messaggio o aggiungi "
-#~ "una nuova firma."
-
-#~ msgid "S&pecify file:"
-#~ msgstr "&Specifica file:"
-
-#~ msgid "Edit &File"
-#~ msgstr "Modifica &file"
-
-#~ msgid "Opens the specified file in a text editor."
-#~ msgstr "Apre il file specificato in un editor di testi."
-
-#~ msgid ""
-#~ "You can add an arbitrary command here, either with or without path "
-#~ "depending on whether or not the command is in your Path. For every new "
-#~ "mail, KMail will execute the command and use what it outputs (to standard "
-#~ "output) as a signature. Usual commands for use with this mechanism are "
-#~ "\"fortune\" or \"ksig -random\"."
-#~ msgstr ""
-#~ "Puoi aggiungere un commando arbitrario qui, con o senza percorso completo "
-#~ "a seconda se il comando è presente o no nella variabile d'ambiente PATH. "
-#~ "Per ogni nuovo messaggio, KMail, eseguirà questo comando ed utilizzerà il "
-#~ "suo risultato come firma. In genere i comandi utilizzati con questo "
-#~ "sistema sono \"fortune\" oppure \"ksig -random\"."
-
-#~ msgid "S&pecify command:"
-#~ msgstr "S&pecifica comando:"
 
 #~ msgid "Folder `%1' changed. Recreating index."
 #~ msgstr "Cartella \"%1\" modificata. Rigenerazione indice in corso."

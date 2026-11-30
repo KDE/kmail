@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:26+0000\n"
-"PO-Revision-Date: 2025-08-20 08:06+0200\n"
+"PO-Revision-Date: 2026-11-29 08:05+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.10\n"
 
 #: mailmergeconfiguredialog.cpp:32
 #, kde-format
@@ -66,10 +66,10 @@ msgstr "Temuri.doghonadze@gmail.com"
 #: ui/mailmergeconfigurewidget.ui:31
 #, kde-format
 msgid "Modify…"
-msgstr ""
+msgstr "ჩასწორება…"
 
 #. i18n: ectx: property (text), widget (QPushButton, removeItem)
 #: ui/mailmergeconfigurewidget.ui:38
 #, kde-format
 msgid "Remove"
-msgstr ""
+msgstr "წაშლა"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:05+0000\n"
+"POT-Creation-Date: 2026-11-30 01:01+0000\n"
 "PO-Revision-Date: 2007-09-10 16:41+0545\n"
 "Last-Translator: Nabin Gautam <nabin@mpp.org.np>\n"
 "Language-Team: Nepali <info@mpp.org.np>\n"
@@ -4096,6 +4096,148 @@ msgstr ""
 msgctxt "@option:radio"
 msgid "&Duplicate existing identity"
 msgstr "अवस्थित परिचय नक्कल गर्नुहोस्"
+
+#: identity/signatureconfigurator.cpp:107
+#, fuzzy, kde-format
+#| msgid "&Enable signature"
+msgctxt "@option:check"
+msgid "&Enable signature"
+msgstr "हस्ताक्षर सक्षम पार्नुहोस्"
+
+#: identity/signatureconfigurator.cpp:109
+#, kde-format
+msgid ""
+"Check this box if you want KMail to append a signature to mails written with "
+"this identity."
+msgstr ""
+"तपाईँले यो परिचयमा लेखिएका मेलमा हस्ताक्षर थप्न केडीई मेल चानुहुन्छ भने यो बाकस चेक गर्नुहोस् "
+"।"
+
+#: identity/signatureconfigurator.cpp:118
+#, kde-format
+msgid "Click on the widgets below to obtain help on the input methods."
+msgstr "आगत विधिमा मद्दत प्राप्त गर्न तलको विजेटमा क्लिक गर्नुहोस् ।"
+
+#: identity/signatureconfigurator.cpp:120
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Input Field Below"
+msgstr "आगत फिल्डको तल"
+
+#: identity/signatureconfigurator.cpp:121
+#, fuzzy, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "File"
+msgstr "फाइल"
+
+#: identity/signatureconfigurator.cpp:122
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Output of Command"
+msgstr "आदेशको प्रतिफल"
+
+#: identity/signatureconfigurator.cpp:123
+#, fuzzy, kde-format
+#| msgid "Obtain signature &text from:"
+msgctxt "@label:textbox"
+msgid "Obtain signature &text from:"
+msgstr "यसबाट हस्ताक्षर पाठ प्राप्त गर्नुहोस्:"
+
+#: identity/signatureconfigurator.cpp:163
+#, kde-format
+msgid "Use this field to enter an arbitrary static signature."
+msgstr "एउटा स्वेच्छिक निश्चित हस्ताक्षर प्रविष्ट गर्न यो फिल्ड प्रयोग गर्नुहोस् ।"
+
+#: identity/signatureconfigurator.cpp:203
+#, fuzzy, kde-format
+#| msgid "Use HTML"
+msgctxt "@option:check"
+msgid "&Use HTML"
+msgstr "HTML प्रयोग गर्नुहोस्"
+
+#: identity/signatureconfigurator.cpp:219
+#, kde-format
+msgid "Text File (*.txt)"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:221
+#, kde-format
+msgid ""
+"Use this requester to specify a text file that contains your signature. It "
+"will be read every time you create a new mail or append a new signature."
+msgstr ""
+"तपाईँको हस्ताक्षर समावेश गर्ने एउटा पाठ फाइल निर्दिष्ट गर्न यो अनुरोधकर्ता प्रयोग गर्नुहोस् "
+"। यो प्रत्येक समय पढिने छ तपाईँले नयाँ  मेल सिर्जना गर्नुहोस् वा नयाँ हस्ताक्षर थप्नुहोस् ।"
+
+#: identity/signatureconfigurator.cpp:224
+#, fuzzy, kde-format
+#| msgid "S&pecify file:"
+msgctxt "@label:textbox"
+msgid "S&pecify file:"
+msgstr "फाइल निर्दिष्ट गर्नुहोस्:"
+
+#: identity/signatureconfigurator.cpp:231
+#, fuzzy, kde-format
+#| msgid "Edit &File"
+msgctxt "@action:button"
+msgid "Edit &File"
+msgstr "फाइल सम्पादन गर्नुहोस्"
+
+#: identity/signatureconfigurator.cpp:232
+#, kde-format
+msgid "Opens the specified file in a text editor."
+msgstr "पाठ सम्पादकमा निर्दिष्ट गरिएको फाइल खोल्दछ ।"
+
+#: identity/signatureconfigurator.cpp:252
+#, fuzzy, kde-format
+#| msgid ""
+#| "You can add an arbitrary command here, either with or without path "
+#| "depending on whether or not the command is in your Path. For every new "
+#| "mail, KMail will execute the command and use what it outputs (to standard "
+#| "output) as a signature. Usual commands for use with this mechanism are "
+#| "\"fortune\" or \"ksig -random\"."
+msgid ""
+"You can add an arbitrary command here, either with or without path depending "
+"on whether or not the command is in your Path. For every new mail, KMail "
+"will execute the command and use what it outputs (to standard output) as a "
+"signature. Usual commands for use with this mechanism are \"fortune\" or "
+"\"ksig -random\". (Be careful, script needs a shebang line)."
+msgstr ""
+"बाटोमा निर्भर रहेर वा नरहेर आदेश तपाईँको बाटोमा भएमा वा नभएमा, तपाईँले यहाँ एउटा "
+"स्वेच्छिक आदेश थप्न सक्नुहुन्छ । प्रत्येक नयाँ मेलका लागि, केडीई मेलले आदेश कार्यान्वयन गर्नेछ र "
+"यसको प्रतिफल (मानक निर्गतमा) हस्ताक्षरका रूपमा प्रयोग गर्छ । यो संयन्त्र प्रयोगका लागि "
+"नियमित आदेश \"fortune\" वा \"ksig -random\" हुन् ।"
+
+#: identity/signatureconfigurator.cpp:258
+#, fuzzy, kde-format
+#| msgid "S&pecify command:"
+msgctxt "@label:textbox"
+msgid "S&pecify command:"
+msgstr "आदेश निर्दिष्ट गर्नुहोस्:"
+
+#: identity/signatureconfigurator.cpp:418
+#, kde-format
+msgid "This text file size exceeds 1kb."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:418
+#, fuzzy, kde-format
+#| msgctxt "continuation of \"obtain signature text from\""
+#| msgid "File"
+msgctxt "@title:window"
+msgid "Text File Size"
+msgstr "फाइल"
+
+#: identity/signatureconfigurator.cpp:438
+#, fuzzy, kde-format
+#| msgid "Use HTML"
+msgid "&Use HTML"
+msgstr "HTML प्रयोग गर्नुहोस्"
+
+#: identity/signatureconfigurator.cpp:448
+#, kde-format
+msgid "&Use HTML (disabling removes formatting)"
+msgstr ""
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format
@@ -9548,9 +9690,6 @@ msgstr ""
 #~ msgid "This is a preview of the picture selected/entered below."
 #~ msgstr "यो तल चयन गरिएको/प्रविष्ट गरिएको तस्वीरको एउटा पूर्वावलोकन हो ।"
 
-#~ msgid "Click on the widgets below to obtain help on the input methods."
-#~ msgstr "आगत विधिमा मद्दत प्राप्त गर्न तलको विजेटमा क्लिक गर्नुहोस् ।"
-
 #~ msgctxt "continuation of \"obtain picture from\""
 #~ msgid "External Source"
 #~ msgstr "बाह्य स्रोत"
@@ -10305,12 +10444,6 @@ msgstr ""
 #~| msgid "&Sending"
 #~ msgid "Index:"
 #~ msgstr "प्रेषण"
-
-#, fuzzy
-#~| msgctxt "continuation of \"obtain signature text from\""
-#~| msgid "File"
-#~ msgid "File size:"
-#~ msgstr "फाइल"
 
 #, fuzzy
 #~| msgid "&Template type:"
@@ -20865,68 +20998,6 @@ msgstr ""
 #~ msgctxt "Short toolbar text for the \"Manage Link...\" action"
 #~ msgid "Link"
 #~ msgstr "लिङ्क"
-
-#~ msgid "&Enable signature"
-#~ msgstr "हस्ताक्षर सक्षम पार्नुहोस्"
-
-#~ msgid ""
-#~ "Check this box if you want KMail to append a signature to mails written "
-#~ "with this identity."
-#~ msgstr ""
-#~ "तपाईँले यो परिचयमा लेखिएका मेलमा हस्ताक्षर थप्न केडीई मेल चानुहुन्छ भने यो बाकस चेक "
-#~ "गर्नुहोस् ।"
-
-#~ msgctxt "continuation of \"obtain signature text from\""
-#~ msgid "Input Field Below"
-#~ msgstr "आगत फिल्डको तल"
-
-#~ msgctxt "continuation of \"obtain signature text from\""
-#~ msgid "Output of Command"
-#~ msgstr "आदेशको प्रतिफल"
-
-#~ msgid "Obtain signature &text from:"
-#~ msgstr "यसबाट हस्ताक्षर पाठ प्राप्त गर्नुहोस्:"
-
-#~ msgid "Use this field to enter an arbitrary static signature."
-#~ msgstr "एउटा स्वेच्छिक निश्चित हस्ताक्षर प्रविष्ट गर्न यो फिल्ड प्रयोग गर्नुहोस् ।"
-
-#, fuzzy
-#~| msgid "Use HTML"
-#~ msgid "&Use HTML"
-#~ msgstr "HTML प्रयोग गर्नुहोस्"
-
-#~ msgid ""
-#~ "Use this requester to specify a text file that contains your signature. "
-#~ "It will be read every time you create a new mail or append a new "
-#~ "signature."
-#~ msgstr ""
-#~ "तपाईँको हस्ताक्षर समावेश गर्ने एउटा पाठ फाइल निर्दिष्ट गर्न यो अनुरोधकर्ता प्रयोग "
-#~ "गर्नुहोस् । यो प्रत्येक समय पढिने छ तपाईँले नयाँ  मेल सिर्जना गर्नुहोस् वा नयाँ हस्ताक्षर "
-#~ "थप्नुहोस् ।"
-
-#~ msgid "S&pecify file:"
-#~ msgstr "फाइल निर्दिष्ट गर्नुहोस्:"
-
-#~ msgid "Edit &File"
-#~ msgstr "फाइल सम्पादन गर्नुहोस्"
-
-#~ msgid "Opens the specified file in a text editor."
-#~ msgstr "पाठ सम्पादकमा निर्दिष्ट गरिएको फाइल खोल्दछ ।"
-
-#~ msgid ""
-#~ "You can add an arbitrary command here, either with or without path "
-#~ "depending on whether or not the command is in your Path. For every new "
-#~ "mail, KMail will execute the command and use what it outputs (to standard "
-#~ "output) as a signature. Usual commands for use with this mechanism are "
-#~ "\"fortune\" or \"ksig -random\"."
-#~ msgstr ""
-#~ "बाटोमा निर्भर रहेर वा नरहेर आदेश तपाईँको बाटोमा भएमा वा नभएमा, तपाईँले यहाँ एउटा "
-#~ "स्वेच्छिक आदेश थप्न सक्नुहुन्छ । प्रत्येक नयाँ मेलका लागि, केडीई मेलले आदेश कार्यान्वयन गर्नेछ "
-#~ "र यसको प्रतिफल (मानक निर्गतमा) हस्ताक्षरका रूपमा प्रयोग गर्छ । यो संयन्त्र प्रयोगका "
-#~ "लागि नियमित आदेश \"fortune\" वा \"ksig -random\" हुन् ।"
-
-#~ msgid "S&pecify command:"
-#~ msgstr "आदेश निर्दिष्ट गर्नुहोस्:"
 
 #~ msgid "Folder `%1' changed. Recreating index."
 #~ msgstr "परिवर्तित फोल्डर `%1' । अनुक्रमणिका पुन: सिर्जना गर्दैछ ।"

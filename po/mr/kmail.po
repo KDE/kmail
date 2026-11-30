@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:05+0000\n"
+"POT-Creation-Date: 2026-11-30 01:01+0000\n"
 "PO-Revision-Date: 2013-04-15 11:18+0530\n"
 "Last-Translator: Chetan Khona <chetan@kompkin.com>\n"
 "Language-Team: Marathi <kde-i18n-doc@kde.org>\n"
@@ -3983,6 +3983,138 @@ msgstr "प्रणाली संयोजनेची मूल्ये व
 msgctxt "@option:radio"
 msgid "&Duplicate existing identity"
 msgstr "अस्तित्वातील ऑनलाईन ओळखीची दुसरी प्रत (&D)"
+
+#: identity/signatureconfigurator.cpp:107
+#, fuzzy, kde-format
+#| msgid "Pr&epend Signature"
+msgctxt "@option:check"
+msgid "&Enable signature"
+msgstr "स्वाक्षरी आधी जोडा (&E)"
+
+#: identity/signatureconfigurator.cpp:109
+#, kde-format
+msgid ""
+"Check this box if you want KMail to append a signature to mails written with "
+"this identity."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:118
+#, kde-format
+msgid "Click on the widgets below to obtain help on the input methods."
+msgstr ""
+"समाविष्ट करण्याच्या प्रक्रियेला मदत मिळविण्यासाठी खालील विजेट्सवर(widgets) क्लिक करा."
+
+#: identity/signatureconfigurator.cpp:120
+#, fuzzy, kde-format
+#| msgctxt "continuation of \"obtain picture from\""
+#| msgid "Input Field Below"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Input Field Below"
+msgstr "समाविष्ट करण्याचे प्रक्षेत्र खाली आहे"
+
+#: identity/signatureconfigurator.cpp:121
+#, fuzzy, kde-format
+#| msgid "&File"
+msgctxt "continuation of \"obtain signature text from\""
+msgid "File"
+msgstr "फाईल (&F)"
+
+#: identity/signatureconfigurator.cpp:122
+#, kde-format
+msgctxt "continuation of \"obtain signature text from\""
+msgid "Output of Command"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:123
+#, fuzzy, kde-format
+#| msgid "Obtain pic&ture from:"
+msgctxt "@label:textbox"
+msgid "Obtain signature &text from:"
+msgstr "याकडून चित्र मिळवा (&T):"
+
+#: identity/signatureconfigurator.cpp:163
+#, fuzzy, kde-format
+#| msgid "Use this field to enter an arbitrary X-Face string."
+msgid "Use this field to enter an arbitrary static signature."
+msgstr "स्वेछानुसारी/स्वैर X-Face स्ट्रिंगची नोंद करण्यासाठी हे प्रक्षेत्र उपयोगात आणा."
+
+#: identity/signatureconfigurator.cpp:203
+#, fuzzy, kde-format
+#| msgid "Use HTML"
+msgctxt "@option:check"
+msgid "&Use HTML"
+msgstr "HTML वापरा"
+
+#: identity/signatureconfigurator.cpp:219
+#, kde-format
+msgid "Text File (*.txt)"
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:221
+#, kde-format
+msgid ""
+"Use this requester to specify a text file that contains your signature. It "
+"will be read every time you create a new mail or append a new signature."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:224
+#, fuzzy, kde-format
+#| msgid "Specify e&ditor:"
+msgctxt "@label:textbox"
+msgid "S&pecify file:"
+msgstr "संपादक निर्देशीत करा (&D):"
+
+#: identity/signatureconfigurator.cpp:231
+#, fuzzy, kde-format
+#| msgid "&File"
+msgctxt "@action:button"
+msgid "Edit &File"
+msgstr "फाईल (&F)"
+
+#: identity/signatureconfigurator.cpp:232
+#, kde-format
+msgid "Opens the specified file in a text editor."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:252
+#, kde-format
+msgid ""
+"You can add an arbitrary command here, either with or without path depending "
+"on whether or not the command is in your Path. For every new mail, KMail "
+"will execute the command and use what it outputs (to standard output) as a "
+"signature. Usual commands for use with this mechanism are \"fortune\" or "
+"\"ksig -random\". (Be careful, script needs a shebang line)."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:258
+#, fuzzy, kde-format
+#| msgid "Specify e&ditor:"
+msgctxt "@label:textbox"
+msgid "S&pecify command:"
+msgstr "संपादक निर्देशीत करा (&D):"
+
+#: identity/signatureconfigurator.cpp:418
+#, kde-format
+msgid "This text file size exceeds 1kb."
+msgstr ""
+
+#: identity/signatureconfigurator.cpp:418
+#, fuzzy, kde-format
+#| msgid "Files"
+msgctxt "@title:window"
+msgid "Text File Size"
+msgstr "फाईल्स"
+
+#: identity/signatureconfigurator.cpp:438
+#, fuzzy, kde-format
+#| msgid "Use HTML"
+msgid "&Use HTML"
+msgstr "HTML वापरा"
+
+#: identity/signatureconfigurator.cpp:448
+#, kde-format
+msgid "&Use HTML (disabling removes formatting)"
+msgstr ""
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format
@@ -9385,21 +9517,9 @@ msgstr "झूम"
 #~ msgid "This is a preview of the picture selected/entered below."
 #~ msgstr "निवडलेल्या/खाली नोंद केलेल्या चित्राचे हे पूर्वावलोकन आहे"
 
-#~ msgid "Click on the widgets below to obtain help on the input methods."
-#~ msgstr ""
-#~ "समाविष्ट करण्याच्या प्रक्रियेला मदत मिळविण्यासाठी खालील विजेट्सवर(widgets) क्लिक "
-#~ "करा."
-
 #~ msgctxt "continuation of \"obtain picture from\""
 #~ msgid "External Source"
 #~ msgstr "बाह्य स्त्रोत"
-
-#~ msgctxt "continuation of \"obtain picture from\""
-#~ msgid "Input Field Below"
-#~ msgstr "समाविष्ट करण्याचे प्रक्षेत्र खाली आहे"
-
-#~ msgid "Obtain pic&ture from:"
-#~ msgstr "याकडून चित्र मिळवा (&T):"
 
 #~ msgid "Select File..."
 #~ msgstr "फाईल निवडा ..."
@@ -9418,9 +9538,6 @@ msgstr "झूम"
 #~ "address book entry."
 #~ msgstr ""
 #~ "तुम्ही तुमच्या पत्ते नोंदवहीत नोंद केलेली चित्राची लहान आकारातील आवृत्ती वापरू शकता."
-
-#~ msgid "Use this field to enter an arbitrary X-Face string."
-#~ msgstr "स्वेछानुसारी/स्वैर X-Face स्ट्रिंगची नोंद करण्यासाठी हे प्रक्षेत्र उपयोगात आणा."
 
 #~ msgid "Common Options"
 #~ msgstr "सामान्य पर्याय"
@@ -9961,11 +10078,6 @@ msgstr "झूम"
 #~| msgid "Indexing"
 #~ msgid "Index:"
 #~ msgstr "अनुक्रमीत करणे"
-
-#, fuzzy
-#~| msgid "Files"
-#~ msgid "File size:"
-#~ msgstr "फाईल्स"
 
 #, fuzzy
 #~| msgid "Folder type:"
