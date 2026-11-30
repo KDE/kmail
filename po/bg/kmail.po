@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 03:08+0000\n"
-"PO-Revision-Date: 2026-11-24 22:23+0100\n"
+"PO-Revision-Date: 2026-11-29 12:13+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -1870,7 +1870,7 @@ msgstr "Опашка"
 #: editor/kmcomposerwin.cpp:1298
 #, kde-format
 msgid "Save as &Draft"
-msgstr "Запис като &чернова"
+msgstr "Запазване като &чернова"
 
 #: editor/kmcomposerwin.cpp:1300
 #, kde-format
@@ -1880,7 +1880,7 @@ msgstr "Запазване на имейл в папка \"Чернова"
 #: editor/kmcomposerwin.cpp:1304
 #, kde-format
 msgid "Save as &Template"
-msgstr "Запис като &шаблон"
+msgstr "Запазване като &шаблон"
 
 #: editor/kmcomposerwin.cpp:1305
 #, kde-format
@@ -1932,7 +1932,7 @@ msgstr "Избор на &получатели…"
 #, kde-format
 msgctxt "@action"
 msgid "Save &Distribution List…"
-msgstr "Запис на списък за &разпращане…"
+msgstr "Запазване на списък за &разпращане…"
 
 #: editor/kmcomposerwin.cpp:1369
 #, kde-format
@@ -2171,7 +2171,7 @@ msgstr "&Нов запис като чернова"
 #: editor/kmcomposerwin.cpp:2066
 #, kde-format
 msgid "&Save as Draft"
-msgstr "&Запис като чернова"
+msgstr "&Запазване като чернова"
 
 #: editor/kmcomposerwin.cpp:2067
 #, kde-format
@@ -2188,8 +2188,8 @@ msgid ""
 "Save this message in the Drafts folder. It can then be edited and sent at a "
 "later time."
 msgstr ""
-"Запис на съобщението в папка \"Чернови\". По-късно може да бъде редактирано "
-"и изпратено."
+"Запазване на съобщението в папка \"Чернови\". По-късно може да бъде "
+"редактирано и изпратено."
 
 #: editor/kmcomposerwin.cpp:2073
 #, kde-format
@@ -4024,7 +4024,7 @@ msgstr "Грешка при премахване на дубликати"
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File as"
-msgstr "Запис на файла като"
+msgstr "Запазване на файла като"
 
 #: kmail_options.h:17
 #, kde-format
@@ -4944,7 +4944,7 @@ msgstr "Работа в мрежата"
 #: kmmainwidget.cpp:2948
 #, kde-format
 msgid "Save &As…"
-msgstr "&Запис като…"
+msgstr "&Запазване като…"
 
 #: kmmainwidget.cpp:2959
 #, kde-format
@@ -5234,7 +5234,7 @@ msgstr "&Игнорирана"
 #: kmmainwidget.cpp:3324 kmreadermainwin.cpp:491
 #, kde-format
 msgid "Save A&ttachments…"
-msgstr "&Запис на прикрепените файлове…"
+msgstr "&Запазване на прикрепените файлове…"
 
 #: kmmainwidget.cpp:3328
 #, kde-format
@@ -5814,7 +5814,7 @@ msgstr "Редактиране на контакт…"
 #, kde-format
 msgctxt "@action"
 msgid "Save Link As…"
-msgstr "Запис на препратка като…"
+msgstr "Запазване на препратка като…"
 
 #: kmreaderwin.cpp:170
 #, kde-format
@@ -6420,7 +6420,7 @@ msgstr "Като &прикрепен файл…"
 #: searchdialog/searchwindowdialog.cpp:196
 #, kde-format
 msgid "Save Attachments…"
-msgstr "Запис на прикрепени файлове…"
+msgstr "Запазване на прикрепени файлове…"
 
 #: searchdialog/searchwindowdialog.cpp:202
 #, kde-format
