@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 01:01+0000\n"
-"PO-Revision-Date: 2026-11-11 23:00+0200\n"
+"PO-Revision-Date: 2026-11-30 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -3815,19 +3815,17 @@ msgid "&Duplicate existing identity"
 msgstr "Скопировать существующий &профиль"
 
 #: identity/signatureconfigurator.cpp:107
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Pr&epend Signature"
+#, kde-format
 msgctxt "@option:check"
 msgid "&Enable signature"
-msgstr "Вставить подпись в &начало"
+msgstr "&Добавлять подпись"
 
 #: identity/signatureconfigurator.cpp:109
 #, kde-format
 msgid ""
 "Check this box if you want KMail to append a signature to mails written with "
 "this identity."
-msgstr ""
+msgstr "Позволяет добавлять подпись в письма, отправляемые из данного профиля."
 
 #: identity/signatureconfigurator.cpp:118
 #, kde-format
@@ -3835,51 +3833,44 @@ msgid "Click on the widgets below to obtain help on the input methods."
 msgstr "Доступна справка по всем методам добавления подписи."
 
 #: identity/signatureconfigurator.cpp:120
-#, fuzzy, kde-format
-#| msgctxt "continuation of \"obtain picture from\""
-#| msgid "Input Field Below"
+#, kde-format
 msgctxt "continuation of \"obtain signature text from\""
 msgid "Input Field Below"
 msgstr "Из поля ввода ниже"
 
 #: identity/signatureconfigurator.cpp:121
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgctxt "continuation of \"obtain signature text from\""
 msgid "File"
-msgstr "Файл"
+msgstr "Из файла"
 
 #: identity/signatureconfigurator.cpp:122
 #, kde-format
 msgctxt "continuation of \"obtain signature text from\""
 msgid "Output of Command"
-msgstr ""
+msgstr "Из вывода команды"
 
 #: identity/signatureconfigurator.cpp:123
-#, fuzzy, kde-format
-#| msgid "Obtain pic&ture from:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Obtain signature &text from:"
-msgstr "&Картинка:"
+msgstr "&Брать текст подписи:"
 
 #: identity/signatureconfigurator.cpp:163
-#, fuzzy, kde-format
-#| msgid "Use this field to enter an arbitrary X-Face string."
+#, kde-format
 msgid "Use this field to enter an arbitrary static signature."
-msgstr "Укажите строку X-Face."
+msgstr "Укажите подпись, которая будет добавляться в письмо."
 
 #: identity/signatureconfigurator.cpp:203
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Use HTML"
+#, kde-format
 msgctxt "@option:check"
 msgid "&Use HTML"
-msgstr "Обрабатывать HTML"
+msgstr "&Использовать HTML"
 
 #: identity/signatureconfigurator.cpp:219
 #, kde-format
 msgid "Text File (*.txt)"
-msgstr ""
+msgstr "Текстовый файл (*.txt)"
 
 #: identity/signatureconfigurator.cpp:221
 #, kde-format
@@ -3887,25 +3878,25 @@ msgid ""
 "Use this requester to specify a text file that contains your signature. It "
 "will be read every time you create a new mail or append a new signature."
 msgstr ""
+"Укажите текстовый файл с подписью. Он будет считываться при каждом создании "
+"нового письма или добавлении новой подписи."
 
 #: identity/signatureconfigurator.cpp:224
-#, fuzzy, kde-format
-#| msgid "Specify e&ditor:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "S&pecify file:"
-msgstr "&Редактор:"
+msgstr "&Файл:"
 
 #: identity/signatureconfigurator.cpp:231
-#, fuzzy, kde-format
-#| msgid "&File"
+#, kde-format
 msgctxt "@action:button"
 msgid "Edit &File"
-msgstr "&Файл"
+msgstr "&Редактировать"
 
 #: identity/signatureconfigurator.cpp:232
 #, kde-format
 msgid "Opens the specified file in a text editor."
-msgstr ""
+msgstr "Открыть файл в текстовом редакторе."
 
 #: identity/signatureconfigurator.cpp:252
 #, kde-format
@@ -3916,37 +3907,38 @@ msgid ""
 "signature. Usual commands for use with this mechanism are \"fortune\" or "
 "\"ksig -random\". (Be careful, script needs a shebang line)."
 msgstr ""
+"Здесь можно указать любую команду, с путём или без пути, если она доступна "
+"через переменную PATH. Для каждого нового письма KMail выполнит эту команду "
+"и использует её вывод (stdout) в качестве подписи. Обычно используют "
+"программы «fortune» и «ksig -random». Внимание: в сценарии должна "
+"присутствовать строка «#!»."
 
 #: identity/signatureconfigurator.cpp:258
-#, fuzzy, kde-format
-#| msgid "Specify e&ditor:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "S&pecify command:"
-msgstr "&Редактор:"
+msgstr "&Команда:"
 
 #: identity/signatureconfigurator.cpp:418
 #, kde-format
 msgid "This text file size exceeds 1kb."
-msgstr ""
+msgstr "Размер этого текстового файла превышает 1 КБ."
 
 #: identity/signatureconfigurator.cpp:418
-#, fuzzy, kde-format
-#| msgid "File size:"
+#, kde-format
 msgctxt "@title:window"
 msgid "Text File Size"
-msgstr "Размер файла:"
+msgstr "Размер текстового файла"
 
 #: identity/signatureconfigurator.cpp:438
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Use HTML"
+#, kde-format
 msgid "&Use HTML"
-msgstr "Обрабатывать HTML"
+msgstr "&Использовать HTML"
 
 #: identity/signatureconfigurator.cpp:448
 #, kde-format
 msgid "&Use HTML (disabling removes formatting)"
-msgstr ""
+msgstr "&Использовать HTML (отключение удаляет форматирование)"
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format

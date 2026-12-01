@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 01:01+0000\n"
-"PO-Revision-Date: 2026-11-26 19:10+0300\n"
+"PO-Revision-Date: 2026-11-30 22:03+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -3749,12 +3749,10 @@ msgid "&Duplicate existing identity"
 msgstr "&Var olan kimliği çoğalt"
 
 #: identity/signatureconfigurator.cpp:107
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Pr&epend Signature"
+#, kde-format
 msgctxt "@option:check"
 msgid "&Enable signature"
-msgstr "Üst İm&za"
+msgstr "İmzayı &etkinleştir"
 
 #: identity/signatureconfigurator.cpp:109
 #, kde-format
@@ -3762,21 +3760,24 @@ msgid ""
 "Check this box if you want KMail to append a signature to mails written with "
 "this identity."
 msgstr ""
+"KMail’in bu kimlikle yazılan postalara imza eklemesini istiyorsanız bu "
+"kutuyu işaretleyin."
 
 #: identity/signatureconfigurator.cpp:118
 #, kde-format
 msgid "Click on the widgets below to obtain help on the input methods."
 msgstr ""
+"Giriş yöntemleri hakkında bilgi ve yardım almak için aşağıdaki araç "
+"takımlarına tıklayın."
 
 #: identity/signatureconfigurator.cpp:120
 #, kde-format
 msgctxt "continuation of \"obtain signature text from\""
 msgid "Input Field Below"
-msgstr ""
+msgstr "Aşağıdaki Alandan"
 
 #: identity/signatureconfigurator.cpp:121
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgctxt "continuation of \"obtain signature text from\""
 msgid "File"
 msgstr "Dosya"
@@ -3785,31 +3786,29 @@ msgstr "Dosya"
 #, kde-format
 msgctxt "continuation of \"obtain signature text from\""
 msgid "Output of Command"
-msgstr ""
+msgstr "Komut Çıktısı"
 
 #: identity/signatureconfigurator.cpp:123
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Obtain signature &text from:"
-msgstr ""
+msgstr "İmza metnini şuradan &al:"
 
 #: identity/signatureconfigurator.cpp:163
 #, kde-format
 msgid "Use this field to enter an arbitrary static signature."
-msgstr ""
+msgstr "İsteğe bağlı, sabit bir imza girmek için bu alanı kullanın."
 
 #: identity/signatureconfigurator.cpp:203
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Use HTML"
+#, kde-format
 msgctxt "@option:check"
 msgid "&Use HTML"
-msgstr "HTML Kullan"
+msgstr "&HTML kullan"
 
 #: identity/signatureconfigurator.cpp:219
 #, kde-format
 msgid "Text File (*.txt)"
-msgstr ""
+msgstr "Metin dosyası (*.txt)"
 
 #: identity/signatureconfigurator.cpp:221
 #, kde-format
@@ -3817,25 +3816,26 @@ msgid ""
 "Use this requester to specify a text file that contains your signature. It "
 "will be read every time you create a new mail or append a new signature."
 msgstr ""
+"İmzanızı içeren bir metin dosyasını belirtmek için bu iletişim kutusunu "
+"kullanın. Yeni bir e-posta oluşturduğunuzda veya yeni bir imza eklediğinizde "
+"bu dosya okunacaktır."
 
 #: identity/signatureconfigurator.cpp:224
-#, fuzzy, kde-format
-#| msgid "Specify e&ditor:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "S&pecify file:"
-msgstr "Düzenleyiciyi &belirt:"
+msgstr "Dosya &belirt:"
 
 #: identity/signatureconfigurator.cpp:231
-#, fuzzy, kde-format
-#| msgid "&File"
+#, kde-format
 msgctxt "@action:button"
 msgid "Edit &File"
-msgstr "&Dosya"
+msgstr "Dosyayı Dü&zenle"
 
 #: identity/signatureconfigurator.cpp:232
 #, kde-format
 msgid "Opens the specified file in a text editor."
-msgstr ""
+msgstr "Belirtilen dosyayı bir metin düzenleyicisinde açın."
 
 #: identity/signatureconfigurator.cpp:252
 #, kde-format
@@ -3846,36 +3846,39 @@ msgid ""
 "signature. Usual commands for use with this mechanism are \"fortune\" or "
 "\"ksig -random\". (Be careful, script needs a shebang line)."
 msgstr ""
+"Komutun yolunuzda olup olmamasına bağlı olarak buraya yollu veya yolsuz "
+"olarak isteğe bağlı bir komut ekleyebilirsiniz. Her yeni posta için KMail "
+"komutu yürütecek ve çıktısını (standart çıktıya) imza olarak kullanacaktır. "
+"Bu mekanizmayla kullanılan genel komutlar “fortune” veya “ksig -random”dur. "
+"(Dikkatli olun, senaryonun bir niteleyici karakterler (shebang) satırına "
+"gereksinimi vardır)."
 
 #: identity/signatureconfigurator.cpp:258
-#, fuzzy, kde-format
-#| msgid "Specify e&ditor:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "S&pecify command:"
-msgstr "Düzenleyiciyi &belirt:"
+msgstr "Komutu &belirt:"
 
 #: identity/signatureconfigurator.cpp:418
 #, kde-format
 msgid "This text file size exceeds 1kb."
-msgstr ""
+msgstr "Bu metin dosyasının boyutu 1 KB’yi aşıyor."
 
 #: identity/signatureconfigurator.cpp:418
 #, kde-format
 msgctxt "@title:window"
 msgid "Text File Size"
-msgstr ""
+msgstr "Metin Dosyası Boyutu"
 
 #: identity/signatureconfigurator.cpp:438
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Use HTML"
+#, kde-format
 msgid "&Use HTML"
-msgstr "HTML Kullan"
+msgstr "&HTML kullan"
 
 #: identity/signatureconfigurator.cpp:448
 #, kde-format
 msgid "&Use HTML (disabling removes formatting)"
-msgstr ""
+msgstr "H&TML kullan (devre dışı bırakmak, biçimlendirmeyi kaldırır)"
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format
