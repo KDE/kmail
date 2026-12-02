@@ -49,6 +49,7 @@
         "Name[ta]": "அணுகற்தன்மை",
         "Name[tr]": "Erişilebilirlik",
         "Name[uk]": "Доступність",
+        "Name[zh_CN]": "无障碍辅助功能",
         "ServiceTypes": [
             "KCModule"
         ]
