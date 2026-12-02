@@ -3826,7 +3826,10 @@ msgid "&Enable signature"
 msgstr "Signatur &aktivieren"
 
 #: identity/signatureconfigurator.cpp:109
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Check this box if you want KMail to append a signature to mails written "
+#| "with this identity."
 msgid ""
 "Check this box if you want KMail to append a signature to mails written with "
 "this identity."
@@ -3841,7 +3844,9 @@ msgstr ""
 "Klicken Sie auf die Bedienelemente unten, um Hilfe zur Eingabe zu erhalten."
 
 #: identity/signatureconfigurator.cpp:120
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "continuation of \"obtain signature text from\""
+#| msgid "Input Field Below"
 msgctxt "continuation of \"obtain signature text from\""
 msgid "Input Field Below"
 msgstr "dem Eingabefeld unten"
@@ -3854,7 +3859,9 @@ msgid "File"
 msgstr "Datei"
 
 #: identity/signatureconfigurator.cpp:122
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "continuation of \"obtain signature text from\""
+#| msgid "Output of Command"
 msgctxt "continuation of \"obtain signature text from\""
 msgid "Output of Command"
 msgstr "der Befehlsausgabe"
@@ -3867,7 +3874,8 @@ msgid "Obtain signature &text from:"
 msgstr "Signatur &verwenden aus:"
 
 #: identity/signatureconfigurator.cpp:163
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Use this field to enter an arbitrary static signature."
 msgid "Use this field to enter an arbitrary static signature."
 msgstr ""
 "Verwenden Sie dieses Feld zur Eingabe einer beliebigen gleichbleibenden "
@@ -3886,7 +3894,11 @@ msgid "Text File (*.txt)"
 msgstr ""
 
 #: identity/signatureconfigurator.cpp:221
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Use this requester to specify a text file that contains your signature. "
+#| "It will be read every time you create a new mail or append a new "
+#| "signature."
 msgid ""
 "Use this requester to specify a text file that contains your signature. It "
 "will be read every time you create a new mail or append a new signature."
@@ -3909,7 +3921,8 @@ msgid "Edit &File"
 msgstr "&Datei bearbeiten"
 
 #: identity/signatureconfigurator.cpp:232
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Opens the specified file in a text editor."
 msgid "Opens the specified file in a text editor."
 msgstr "Öffnet die angegebene Datei in einem Texteditor."
 

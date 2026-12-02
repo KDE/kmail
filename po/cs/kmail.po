@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 01:01+0000\n"
-"PO-Revision-Date: 2026-10-31 11:35+0100\n"
+"PO-Revision-Date: 2026-12-01 13:36+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -3752,12 +3752,10 @@ msgid "&Duplicate existing identity"
 msgstr "&Duplikovat existující identitu"
 
 #: identity/signatureconfigurator.cpp:107
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Pr&epend Signature"
+#, kde-format
 msgctxt "@option:check"
 msgid "&Enable signature"
-msgstr "Př&ipojit podpis před"
+msgstr "&Povolit podpis"
 
 #: identity/signatureconfigurator.cpp:109
 #, kde-format
@@ -3765,21 +3763,23 @@ msgid ""
 "Check this box if you want KMail to append a signature to mails written with "
 "this identity."
 msgstr ""
+"Zaškrtněte toto políčko pokud si přejete aby KMail přiřadil podpis poště "
+"napsané s touto identitou."
 
 #: identity/signatureconfigurator.cpp:118
 #, kde-format
 msgid "Click on the widgets below to obtain help on the input methods."
 msgstr ""
+"Kliknutím na prvky umístěné níže získáte nápovědu k jednotlivým možnostem."
 
 #: identity/signatureconfigurator.cpp:120
 #, kde-format
 msgctxt "continuation of \"obtain signature text from\""
 msgid "Input Field Below"
-msgstr ""
+msgstr "Vstupní pole níže"
 
 #: identity/signatureconfigurator.cpp:121
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgctxt "continuation of \"obtain signature text from\""
 msgid "File"
 msgstr "Soubor"
@@ -3788,31 +3788,29 @@ msgstr "Soubor"
 #, kde-format
 msgctxt "continuation of \"obtain signature text from\""
 msgid "Output of Command"
-msgstr ""
+msgstr "Výstup z příkazu"
 
 #: identity/signatureconfigurator.cpp:123
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Obtain signature &text from:"
-msgstr ""
+msgstr "Získa&t text podpisu z:"
 
 #: identity/signatureconfigurator.cpp:163
 #, kde-format
 msgid "Use this field to enter an arbitrary static signature."
-msgstr ""
+msgstr "Toto pole použijte pro zadání libovolného statického podpisu."
 
 #: identity/signatureconfigurator.cpp:203
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Use HTML"
+#, kde-format
 msgctxt "@option:check"
 msgid "&Use HTML"
-msgstr "Použít HTML"
+msgstr "Po&užít HTML"
 
 #: identity/signatureconfigurator.cpp:219
 #, kde-format
 msgid "Text File (*.txt)"
-msgstr ""
+msgstr "Textový soubor (*.txt)"
 
 #: identity/signatureconfigurator.cpp:221
 #, kde-format
@@ -3820,25 +3818,25 @@ msgid ""
 "Use this requester to specify a text file that contains your signature. It "
 "will be read every time you create a new mail or append a new signature."
 msgstr ""
+"Použijte tento požadavek k určení textového souboru obsahujícího váš podpis. "
+"Bude přečten vždy když vytvoříte nový mail nebo připojíte nový podpis."
 
 #: identity/signatureconfigurator.cpp:224
-#, fuzzy, kde-format
-#| msgid "Specify e&ditor:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "S&pecify file:"
-msgstr "Zvolte e&ditor:"
+msgstr "Zadat sou&bor:"
 
 #: identity/signatureconfigurator.cpp:231
-#, fuzzy, kde-format
-#| msgid "&File"
+#, kde-format
 msgctxt "@action:button"
 msgid "Edit &File"
-msgstr "&Soubor"
+msgstr "&Upravit soubor"
 
 #: identity/signatureconfigurator.cpp:232
 #, kde-format
 msgid "Opens the specified file in a text editor."
-msgstr ""
+msgstr "Otevře vybraný soubor v textovém editoru."
 
 #: identity/signatureconfigurator.cpp:252
 #, kde-format
@@ -3849,36 +3847,38 @@ msgid ""
 "signature. Usual commands for use with this mechanism are \"fortune\" or "
 "\"ksig -random\". (Be careful, script needs a shebang line)."
 msgstr ""
+"Zde můžete přidat libovolný příkaz, s cestou nebo bez v závislosti na tom "
+"zda příkaz je nebo není ve vaší Path. Pro každý nový e-mail KMail vykoná "
+"příkaz a použije jeho výstup (do standardního výstupu) jako podpis. Obvyklé "
+"příkazy pro použití s tímto mechanismem jsou \"fortune\" nebo \"ksig -random"
+"\". (Opatrně, skript vyžaduje řádek shebang)."
 
 #: identity/signatureconfigurator.cpp:258
-#, fuzzy, kde-format
-#| msgid "Specify e&ditor:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "S&pecify command:"
-msgstr "Zvolte e&ditor:"
+msgstr "Zadat &příkaz:"
 
 #: identity/signatureconfigurator.cpp:418
 #, kde-format
 msgid "This text file size exceeds 1kb."
-msgstr ""
+msgstr "Velikost tohoto textového souboru přesahuje 1 kB."
 
 #: identity/signatureconfigurator.cpp:418
 #, kde-format
 msgctxt "@title:window"
 msgid "Text File Size"
-msgstr ""
+msgstr "Velikost textového souboru"
 
 #: identity/signatureconfigurator.cpp:438
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Use HTML"
+#, kde-format
 msgid "&Use HTML"
-msgstr "Použít HTML"
+msgstr "Po&užít HTML"
 
 #: identity/signatureconfigurator.cpp:448
 #, kde-format
 msgid "&Use HTML (disabling removes formatting)"
-msgstr ""
+msgstr "Po&užít HTML (zakázáním vypnete formátování)"
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format

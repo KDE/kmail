@@ -3625,12 +3625,10 @@ msgid "&Duplicate existing identity"
 msgstr "复制已有身份(&D)"
 
 #: identity/signatureconfigurator.cpp:107
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Pr&epend Signature"
+#, kde-format
 msgctxt "@option:check"
 msgid "&Enable signature"
-msgstr "在开头附加签名(&E)"
+msgstr ""
 
 #: identity/signatureconfigurator.cpp:109
 #, kde-format
@@ -3651,11 +3649,10 @@ msgid "Input Field Below"
 msgstr ""
 
 #: identity/signatureconfigurator.cpp:121
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgctxt "continuation of \"obtain signature text from\""
 msgid "File"
-msgstr "文件"
+msgstr ""
 
 #: identity/signatureconfigurator.cpp:122
 #, kde-format
@@ -3675,12 +3672,10 @@ msgid "Use this field to enter an arbitrary static signature."
 msgstr ""
 
 #: identity/signatureconfigurator.cpp:203
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Use HTML"
+#, kde-format
 msgctxt "@option:check"
 msgid "&Use HTML"
-msgstr "使用 HTML"
+msgstr ""
 
 #: identity/signatureconfigurator.cpp:219
 #, kde-format
@@ -3695,18 +3690,16 @@ msgid ""
 msgstr ""
 
 #: identity/signatureconfigurator.cpp:224
-#, fuzzy, kde-format
-#| msgid "Specify e&ditor:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "S&pecify file:"
-msgstr "指定编辑器(&D)："
+msgstr ""
 
 #: identity/signatureconfigurator.cpp:231
-#, fuzzy, kde-format
-#| msgid "&File"
+#, kde-format
 msgctxt "@action:button"
 msgid "Edit &File"
-msgstr "文件(&F)"
+msgstr ""
 
 #: identity/signatureconfigurator.cpp:232
 #, kde-format
@@ -3724,11 +3717,10 @@ msgid ""
 msgstr ""
 
 #: identity/signatureconfigurator.cpp:258
-#, fuzzy, kde-format
-#| msgid "Specify e&ditor:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "S&pecify command:"
-msgstr "指定编辑器(&D)："
+msgstr ""
 
 #: identity/signatureconfigurator.cpp:418
 #, kde-format
@@ -3742,11 +3734,9 @@ msgid "Text File Size"
 msgstr ""
 
 #: identity/signatureconfigurator.cpp:438
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Use HTML"
+#, kde-format
 msgid "&Use HTML"
-msgstr "使用 HTML"
+msgstr ""
 
 #: identity/signatureconfigurator.cpp:448
 #, kde-format

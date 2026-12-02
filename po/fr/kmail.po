@@ -3846,8 +3846,7 @@ msgid ""
 msgstr ""
 
 #: identity/signatureconfigurator.cpp:118
-#, fuzzy, kde-format
-#| msgid "Click on the widgets below to obtain help on the input methods."
+#, kde-format
 msgid "Click on the widgets below to obtain help on the input methods."
 msgstr ""
 "Cliquez avec le bouton droit sur les éléments ci-dessous pour obtenir de "

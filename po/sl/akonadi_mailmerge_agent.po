@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:26+0000\n"
-"PO-Revision-Date: 2025-08-20 06:14+0200\n"
+"PO-Revision-Date: 2026-12-01 11:24+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.10\n"
 
 #: mailmergeconfiguredialog.cpp:32
 #, kde-format
@@ -66,10 +66,10 @@ msgstr "matjaz.jeran@amis.net"
 #: ui/mailmergeconfigurewidget.ui:31
 #, kde-format
 msgid "Modify…"
-msgstr ""
+msgstr "Spremeni…"
 
 #. i18n: ectx: property (text), widget (QPushButton, removeItem)
 #: ui/mailmergeconfigurewidget.ui:38
 #, kde-format
 msgid "Remove"
-msgstr ""
+msgstr "Odstrani"
