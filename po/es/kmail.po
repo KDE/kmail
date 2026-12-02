@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 03:08+0000\n"
-"PO-Revision-Date: 2026-10-31 01:06+0100\n"
+"PO-Revision-Date: 2026-12-01 23:49+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -2429,20 +2429,19 @@ msgstr "&Editar destinatarios"
 msgid ""
 "Turning HTML mode off will cause the text to lose the formatting. Are you "
 "sure?"
-msgstr ""
-"Al desactivar el modo HTML perderá el formateo del texto, ¿está seguro?"
+msgstr "Al desactivar el modo HTML perderá el formato del texto. ¿Está seguro?"
 
 #: editor/kmcomposerwin.cpp:3211
 #, kde-format
 msgctxt "@title:window"
 msgid "Lose the formatting?"
-msgstr "¿Perder el formateo?"
+msgstr "¿Perder el formato?"
 
 #: editor/kmcomposerwin.cpp:3212
 #, kde-format
 msgctxt "@action:button"
 msgid "Lose Formatting"
-msgstr "Perder formateo"
+msgstr "Perder formato"
 
 #: editor/kmcomposerwin.cpp:3213
 #, kde-format
@@ -7606,7 +7605,7 @@ msgstr ""
 "p><p>Mostrar la parte HTML muestra el mensaje con mejor apariencia, pero a "
 "la vez, incrementa el riesgo de que se exploten agujeros de seguridad.</"
 "p><p>Mostrar la parte de texto sin formato hace que se pierda gran parte del "
-"formateo del mensaje, pero hace casi <em>imposible</em> que se exploten "
+"formato del mensaje, pero hace casi <em>imposible</em> que se exploten "
 "agujeros de seguridad en el motor de HTML (QtWebEngine).</p><p>La opción de "
 "abajo le protege contra mal usos de mensajes HTML, pero no puede protegerle "
 "contra otros fallos de seguridad que no fueran conocidos en el momento en el "
