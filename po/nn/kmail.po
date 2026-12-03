@@ -3645,7 +3645,7 @@ msgstr ""
 #: identity/signatureconfigurator.cpp:118
 #, kde-format
 msgid "Click on the widgets below to obtain help on the input methods."
-msgstr ""
+msgstr "Trykk på elementa under for å få hjelp om dei ulike inndatametodane."
 
 #: identity/signatureconfigurator.cpp:120
 #, kde-format
