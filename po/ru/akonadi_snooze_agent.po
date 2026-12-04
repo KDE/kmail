@@ -1,0 +1,109 @@
+# Translation of akonadi_snooze_agent into Russian.
+# This file is distributed under the same license as the kmail package.
+# Alexander Yavorsky <kekcuha@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: akonadi_snooze_agent\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-05 00:56+0000\n"
+"PO-Revision-Date: 2026-12-03 15:15+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
+"Language-Team: Russian <kde-russian@lists.kde.ru>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+
+#: snoozeagent.cpp:38
+#, kde-format
+msgid "Snooze Agent"
+msgstr "Агент отложенных писем"
+
+#: snoozeagent.cpp:172
+#, kde-format
+msgid "Snoozed"
+msgstr "Отложенные"
+
+#: snoozeconfigurewidget.cpp:54
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Удалить"
+
+#: snoozeconfigurewidget.cpp:55
+#, kde-format
+msgctxt "@action:button"
+msgid "Wake Up Now"
+msgstr "Вернуть сейчас"
+
+#: snoozeconfigurewidget.cpp:64
+#, kde-format
+msgctxt "@title:column send mail from"
+msgid "From"
+msgstr "Отправитель"
+
+#: snoozeconfigurewidget.cpp:65
+#, kde-format
+msgctxt "@title:column mail subject"
+msgid "Subject"
+msgstr "Тема"
+
+#: snoozeconfigurewidget.cpp:66
+#, kde-format
+msgctxt "@title:column when the message comes back"
+msgid "Wake Up"
+msgstr "Время возврата"
+
+#: snoozeconfigurewidget.cpp:136
+#, kde-format
+msgid ""
+"Do you want to unsnooze the selected message?\n"
+"It will come back without notification."
+msgid_plural ""
+"Do you want to unsnooze the %1 selected messages?\n"
+"They will come back without notification."
+msgstr[0] ""
+"Отменить откладывание %1 выбранного письма?\n"
+"Письма вернутся без уведомления."
+msgstr[1] ""
+"Отменить откладывание %1 выбранных писем?\n"
+"Письма вернутся без уведомления."
+msgstr[2] ""
+"Отменить откладывание %1 выбранных писем?\n"
+"Письма вернутся без уведомления."
+msgstr[3] ""
+"Отменить откладывание выбранного письма?\n"
+"Оно вернётся без уведомления."
+
+#: snoozeconfigurewidget.cpp:139
+#, kde-format
+msgctxt "@title:window"
+msgid "Unsnooze Messages"
+msgstr "Отмена откладывания"
+
+#: snoozeconfigurewidget.cpp:140
+#, kde-format
+msgctxt "@action:button"
+msgid "Unsnooze"
+msgstr "Отменить откладывание"
+
+#: snoozeconfigurewidget.cpp:177
+#, kde-format
+msgctxt "@action"
+msgid "Show Message"
+msgstr "Показать письмо"
+
+#: snoozeconfigurewidget.cpp:180
+#, kde-format
+msgctxt "@action"
+msgid "Wake Up Now"
+msgstr "Вернуть сейчас"
+
+#: snoozeconfigurewidget.cpp:182
+#, kde-format
+msgctxt "@action"
+msgid "Unsnooze"
+msgstr "Отменить откладывание"
