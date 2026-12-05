@@ -16,6 +16,7 @@
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KMessageBox>
+#include <kconfig_version.h>
 
 #include <QRegularExpression>
 #include <QStringList>
@@ -159,7 +160,11 @@ void SendLaterManager::removeInfo(Akonadi::Item::Id id)
 {
     KConfigGroup group = mConfig->group(SendLaterUtil::sendLaterPattern().arg(id));
     group.deleteGroup();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 void SendLaterManager::sendError(MessageComposer::SendLaterInfo *info, ErrorType type, const QString &errorMessage)

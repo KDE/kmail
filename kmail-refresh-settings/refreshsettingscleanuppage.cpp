@@ -12,6 +12,7 @@
 #include <QHBoxLayout>
 #include <QPushButton>
 #include <QRegularExpression>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 RefreshSettingsCleanupPage::RefreshSettingsCleanupPage(QWidget *parent)
@@ -48,7 +49,11 @@ void RefreshSettingsCleanupPage::removeTipOfDay(const QString &configName)
     if (const QString tipOfDayStr = u"TipOfDay"_s; settingsrc->hasGroup(tipOfDayStr)) {
         settingsrc->deleteGroup(tipOfDayStr);
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    settingsrc->syncNow();
+#else
     settingsrc->sync();
+#endif
     Q_EMIT cleanDoneInfo(i18n("Remove obsolete \"TipOfDay\" settings: Done"));
 }
 
@@ -60,7 +65,11 @@ void RefreshSettingsCleanupPage::initCleanDialogSettings(const QString &configNa
     for (const QString &str : dialogList) {
         settingsrc->deleteGroup(str);
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    settingsrc->syncNow();
+#else
     settingsrc->sync();
+#endif
     Q_EMIT cleanDoneInfo(i18n("Delete Dialog settings in file `%1`: Done", configName));
 }
 
@@ -72,7 +81,11 @@ void RefreshSettingsCleanupPage::initCleanupFiltersSettings(const QString &confi
     for (const QString &str : filterList) {
         settingsrc->deleteGroup(str);
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    settingsrc->syncNow();
+#else
     settingsrc->sync();
+#endif
     Q_EMIT cleanDoneInfo(i18n("Delete Filters settings in file `%1`: Done", configName));
 }
 
@@ -88,7 +101,11 @@ void RefreshSettingsCleanupPage::initCleanupFolderSettings(const QString &config
             oldGroup.deleteGroup();
         }
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    settingsrc->syncNow();
+#else
     settingsrc->sync();
+#endif
     Q_EMIT cleanDoneInfo(i18n("Clean Folder Settings in setting file `%1`: Done", configName));
 }
 
@@ -137,7 +154,11 @@ void RefreshSettingsCleanupPage::initCleanupDialogSettings(const QString &config
         KConfigGroup oldGroup = settingsrc->group(str);
         cleanupFolderSettings(oldGroup);
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    settingsrc->syncNow();
+#else
     settingsrc->sync();
+#endif
     Q_EMIT cleanDoneInfo(i18n("Clean Dialog Size in setting file `%1`: Done", configName));
 }
 

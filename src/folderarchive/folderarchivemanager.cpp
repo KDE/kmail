@@ -18,6 +18,7 @@
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KNotification>
+#include <kconfig_version.h>
 
 #include <QRegularExpression>
 using namespace Qt::Literals::StringLiterals;
@@ -48,7 +49,11 @@ void FolderArchiveManager::slotCollectionRemoved(const Akonadi::Collection &coll
             info->writeConfig(group);
         }
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
     load();
 }
 
@@ -128,7 +133,11 @@ void FolderArchiveManager::removeInfo(const QString &instanceName)
     KConfig config(FolderArchive::FolderArchiveUtil::configFileName());
     KConfigGroup group = config.group(FolderArchive::FolderArchiveUtil::groupConfigPattern() + instanceName);
     group.deleteGroup(QLatin1StringView());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }
 
 void FolderArchiveManager::load()

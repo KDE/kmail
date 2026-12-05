@@ -6,6 +6,7 @@
 
 #include "sendlaterconfigtest.h"
 #include "sendlaterutil.h"
+#include <kconfig_version.h>
 
 #include <MessageComposer/SendLaterInfo>
 
@@ -34,7 +35,11 @@ void SendLaterConfigTest::cleanup()
     for (const QString &group : filterGroups) {
         mConfig->deleteGroup(group);
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    mConfig->syncNow();
+#else
     mConfig->sync();
+#endif
     mConfig->reparseConfiguration();
 }
 

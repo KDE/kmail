@@ -17,6 +17,7 @@
 #include <QFileDialog>
 #include <QIcon>
 #include <QVBoxLayout>
+#include <kconfig_version.h>
 
 #include <QAction>
 #include <QCheckBox>
@@ -220,7 +221,11 @@ FilterLogDialog::~FilterLogDialog()
     disconnect(mTextEdit->editor(), &TextCustomEditor::PlainTextEditor::textChanged, this, &FilterLogDialog::slotTextChanged);
     KConfigGroup myGroup(KSharedConfig::openStateConfig(), u"Geometry"_s);
     myGroup.writeEntry("filterLogSize", size());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    myGroup.syncNow();
+#else
     myGroup.sync();
+#endif
 }
 
 void FilterLogDialog::writeConfig()
@@ -237,7 +242,11 @@ void FilterLogDialog::writeConfig()
     group.writeEntry("LogPatternResult", FilterLog::instance()->isContentTypeEnabled(FilterLog::PatternResult));
     group.writeEntry("LogAppliedAction", FilterLog::instance()->isContentTypeEnabled(FilterLog::AppliedAction));
     group.writeEntry("maxLogSize", static_cast<int>(FilterLog::instance()->maxLogSize()));
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 void FilterLogDialog::slotLogEntryAdded(const QString &logEntry)

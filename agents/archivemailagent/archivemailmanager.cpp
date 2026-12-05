@@ -16,6 +16,7 @@
 
 #include "archivemailagent_debug.h"
 #include <KConfigGroup>
+#include <kconfig_version.h>
 
 #include <QDate>
 #include <QFile>
@@ -77,7 +78,11 @@ void ArchiveMailManager::removeCollectionId(Akonadi::Collection::Id id)
     if (const QString groupname = ArchiveMailAgentUtil::archivePattern.arg(id); mConfig->hasGroup(groupname)) {
         KConfigGroup group = mConfig->group(groupname);
         group.deleteGroup();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        mConfig->syncNow();
+#else
         mConfig->sync();
+#endif
         mConfig->reparseConfiguration();
         const auto lst = mListArchiveInfo;
         for (ArchiveMailInfo *info : lst) {

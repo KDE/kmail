@@ -11,6 +11,7 @@
 #include <MessageComposer/SendLaterInfo>
 
 #include <KConfigGroup>
+#include <kconfig_version.h>
 
 #include <QStringList>
 using namespace Qt::Literals::StringLiterals;
@@ -117,7 +118,11 @@ void SendLaterUtil::writeSendLaterInfo(KSharedConfig::Ptr config, MessageCompose
     group.writeEntry("itemId", info->itemId());
     group.writeEntry("subject", info->subject());
     group.writeEntry("to", info->to());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
     config->reparseConfiguration();
     qCDebug(SENDLATERAGENT_LOG) << " reparse config";
 }

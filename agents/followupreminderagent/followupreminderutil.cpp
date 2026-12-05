@@ -7,6 +7,7 @@
 #include "followupreminderutil.h"
 #include "followupreminderinfo.h"
 #include <Akonadi/ServerManager>
+#include <kconfig_version.h>
 
 #include "followupreminderagentsettings.h"
 #include <QDBusInterface>
@@ -83,7 +84,11 @@ void FollowUpReminder::FollowUpReminderUtil::writeFollowupReminderInfo(const KSh
 
     general.writeEntry("Number", value);
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
     config->reparseConfiguration();
     if (forceReload) {
         reload();
@@ -114,7 +119,11 @@ bool FollowUpReminder::FollowUpReminderUtil::removeFollowupReminderInfo(const KS
     if (needSaveConfig) {
         general.writeEntry("Number", value);
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        config->syncNow();
+#else
         config->sync();
+#endif
         config->reparseConfiguration();
         if (forceReload) {
             reload();

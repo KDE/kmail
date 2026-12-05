@@ -9,6 +9,7 @@
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <QDir>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 ArchiveMailInfo::ArchiveMailInfo() = default;
@@ -174,7 +175,11 @@ void ArchiveMailInfo::writeConfig(KConfigGroup &config)
     config.writeEntry("enabled", mIsEnabled);
     config.writeEntry("useRange", mUseRange);
     config.writeEntry("ranges", mRanges);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }
 
 QUrl ArchiveMailInfo::url() const

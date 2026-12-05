@@ -28,6 +28,7 @@
 
 #include <KLocalizedString>
 #include <QIcon>
+#include <kconfig_version.h>
 
 #include <KIO/Global>
 #include <MessageCore/AttachmentPart>
@@ -96,7 +97,11 @@ void AttachmentView::restoreHeaderState()
 void AttachmentView::saveHeaderState()
 {
     mGroup.writeEntry("State", header()->saveState());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    mGroup.syncNow();
+#else
     mGroup.sync();
+#endif
 }
 
 void AttachmentView::contextMenuEvent([[maybe_unused]] QContextMenuEvent *event)

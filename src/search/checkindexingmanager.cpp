@@ -20,6 +20,7 @@
 #include <QDBusInterface>
 #include <QTimer>
 #include <chrono>
+#include <kconfig_version.h>
 
 using namespace std::chrono_literals;
 using namespace Qt::Literals::StringLiterals;
@@ -122,7 +123,11 @@ void CheckIndexingManager::indexingFinished(qint64 col, bool reindexCollection)
         KConfigGroup grp = cfg->group(u"General"_s);
         grp.writeEntry(u"lastCheck"_s, QDateTime::currentDateTime());
         grp.deleteEntry(u"collectionsIndexed"_s);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        grp.syncNow();
+#else
         grp.sync();
+#endif
     }
 }
 

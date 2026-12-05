@@ -23,6 +23,7 @@
 #include <QMenu>
 #include <QRegularExpression>
 #include <QTreeWidget>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 // #define DEBUG_MESSAGE_ID
@@ -185,7 +186,11 @@ bool FollowUpReminderInfoWidget::save() const
     ++i;
     KConfigGroup general = config->group(u"General"_s);
     general.writeEntry("Number", i);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
     return true;
 }
 

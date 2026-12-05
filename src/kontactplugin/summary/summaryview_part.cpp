@@ -17,6 +17,7 @@ using PimCommon::BroadcastStatus;
 
 #include <KIdentityManagementCore/Identity>
 #include <KIdentityManagementCore/IdentityManager>
+#include <kconfig_version.h>
 
 #include <KontactInterface/Core>
 #include <KontactInterface/Plugin>
@@ -488,7 +489,11 @@ void SummaryViewPart::saveLayout()
     grp.writeEntry("LeftColumnSummaries", mLeftColumnSummaries);
     grp.writeEntry("RightColumnSummaries", mRightColumnSummaries);
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }
 
 QString SummaryViewPart::widgetName(QWidget *widget) const

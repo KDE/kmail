@@ -8,6 +8,7 @@
 
 #include "settings/kmailsettings.h"
 #include <QTimer>
+#include <kconfig_version.h>
 
 KMailSettings *KMailSettings::mSelf = nullptr;
 
@@ -37,7 +38,11 @@ void KMailSettings::requestSync()
 
 void KMailSettings::slotSyncNow()
 {
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config()->syncNow();
+#else
     config()->sync();
+#endif
 }
 
 KMailSettings::~KMailSettings() = default;

@@ -18,6 +18,7 @@
 #include <QIcon>
 #include <QMenu>
 #include <QPointer>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 namespace
@@ -189,7 +190,11 @@ bool SendLaterWidget::save()
             SendLaterUtil::writeSendLaterInfo(config, mailItem->info());
         }
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
     config->reparseConfiguration();
     return true;
 }

@@ -12,6 +12,7 @@
 #include <Akonadi/ETMViewStateSaver>
 #include <KMime/Message>
 #include <PimCommonAkonadi/CheckedCollectionWidget>
+#include <kconfig_version.h>
 
 #include <KAcceleratorManager>
 #include <KConfig>
@@ -81,7 +82,11 @@ void KCMKMailSummary::storeFolders()
     KConfigGroup config(&_config, u"General"_s);
     mModelState->saveState();
     config.writeEntry("showFolderPaths", mFullPath->isChecked());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }
 
 void KCMKMailSummary::load()

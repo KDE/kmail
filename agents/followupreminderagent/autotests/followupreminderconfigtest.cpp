@@ -7,6 +7,7 @@
 #include "followupreminderconfigtest.h"
 #include "../followupreminderinfo.h"
 #include "../followupreminderutil.h"
+#include <kconfig_version.h>
 
 #include <QStandardPaths>
 #include <QTest>
@@ -33,7 +34,11 @@ void FollowUpReminderConfigTest::cleanup()
     for (const QString &group : filterGroups) {
         mConfig->deleteGroup(group);
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    mConfig->syncNow();
+#else
     mConfig->sync();
+#endif
     mConfig->reparseConfiguration();
 }
 

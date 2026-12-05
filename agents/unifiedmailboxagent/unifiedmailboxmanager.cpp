@@ -12,6 +12,7 @@
 #include "unifiedmailboxagent_debug.h"
 
 #include <KLocalizedString>
+#include <kconfig_version.h>
 
 #include <Akonadi/CollectionFetchJob>
 #include <Akonadi/CollectionFetchScope>
@@ -242,7 +243,11 @@ void UnifiedMailboxManager::saveBoxes()
         auto boxGroup = group.group(boxIt.second->id());
         boxIt.second->save(boxGroup);
     }
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    mConfig->syncNow();
+#else
     mConfig->sync();
+#endif
     mConfig->reparseConfiguration();
 }
 

@@ -43,6 +43,7 @@
 #include <MailCommon/MailKernel>
 #include <MailCommon/MailUtil>
 #include <MailCommon/SearchRuleStatus>
+#include <kconfig_version.h>
 
 #include "collectionpage/collectionmailinglistpage.h"
 #include "collectionpage/collectionquotapage.h"
@@ -618,7 +619,11 @@ void KMMainWidget::readFolderConfig()
         const bool useHtml = group.readEntry("htmlMailOverride", false);
         mFolderDisplayFormatPreference = useHtml ? MessageViewer::Viewer::Html : MessageViewer::Viewer::Text;
         group.deleteEntry("htmlMailOverride");
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        group.syncNow();
+#else
         group.sync();
+#endif
     } else {
         mFolderDisplayFormatPreference = static_cast<MessageViewer::Viewer::DisplayFormatMessage>(
             group.readEntry("displayFormatOverride", static_cast<int>(MessageViewer::Viewer::UseGlobalSetting)));
@@ -970,7 +975,11 @@ void KMMainWidget::writeConfig(bool force)
                 group.deleteEntry("Current");
             }
 #endif
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+            group.syncNow();
+#else
             group.sync();
+#endif
         }
 
         if (mMsgView) {

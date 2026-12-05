@@ -6,6 +6,7 @@
 #include "followupreminderinfo.h"
 
 #include <KConfigGroup>
+#include <kconfig_version.h>
 using namespace FollowUpReminder;
 using namespace Qt::Literals::StringLiterals;
 
@@ -85,7 +86,11 @@ void FollowUpReminderInfo::writeConfig(KConfigGroup &config, qint32 identifier)
     config.writeEntry("answerMessageItemId", mAnswerMessageItemId);
     config.writeEntry("todoId", mTodoId);
     config.writeEntry("identifier", identifier);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
 }
 
 Akonadi::Item::Id FollowUpReminderInfo::originalMessageItemId() const

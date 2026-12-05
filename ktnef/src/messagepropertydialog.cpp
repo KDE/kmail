@@ -15,6 +15,7 @@
 #include "attachpropertydialog.h"
 
 #include <KTNEF/KTNEFMessage>
+#include <kconfig_version.h>
 
 #include <KLocalizedString>
 #include <KStandardGuiItem>
@@ -88,7 +89,11 @@ void MessagePropertyDialog::writeConfig()
 {
     KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myMessagePropertyDialogGroupName));
     group.writeEntry("HeaderState", mListView->header()->saveState());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 #include "moc_messagepropertydialog.cpp"

@@ -9,6 +9,7 @@
 #include "snoozeinfo.h"
 #include <Akonadi/ServerManager>
 #include <QDBusInterface>
+#include <kconfig_version.h>
 using namespace Qt::Literals::StringLiterals;
 using namespace Snooze;
 
@@ -106,7 +107,11 @@ void SnoozeUtil::writeSnoozeInfo(const KSharedConfig::Ptr &config, Snooze::Snooz
     KConfigGroup group = config->group(groupName);
     info->writeConfig(group, identifier);
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
     config->reparseConfiguration();
     if (forceReload) {
         reload();
@@ -128,7 +133,11 @@ bool SnoozeUtil::removeSnoozeInfo(const KSharedConfig::Ptr &config, const QList<
         }
     }
     if (needSaveConfig) {
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        config->syncNow();
+#else
         config->sync();
+#endif
         config->reparseConfiguration();
         if (forceReload) {
             reload();

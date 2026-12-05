@@ -39,6 +39,7 @@ using PimCommon::RecentAddresses;
 #include <KIdentityManagementCore/IdentityManager>
 #include <MailTransport/Transport>
 #include <MailTransport/TransportManager>
+#include <kconfig_version.h>
 
 #include "mailserviceimpl.h"
 #include <KSieveCore/SieveImapInstanceInterfaceManager>
@@ -1702,7 +1703,11 @@ void KMKernel::slotCollectionRemoved(const Akonadi::Collection &col)
 {
     KConfigGroup group(KMKernel::config(), MailCommon::FolderSettings::configGroupName(col));
     group.deleteGroup();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
     const QString colStr = QString::number(col.id());
     TemplateParser::Util::deleteTemplate(colStr);
     MessageList::Util::deleteConfig(colStr);
@@ -1828,7 +1833,11 @@ void KMKernel::slotInstanceRemoved(const Akonadi::AgentInstance &instance)
     if (const QString resourceGroup = u"Resource %1"_s.arg(identifier); KMKernel::config()->hasGroup(resourceGroup)) {
         KConfigGroup group(KMKernel::config(), resourceGroup);
         group.deleteGroup();
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        group.syncNow();
+#else
         group.sync();
+#endif
     }
     if (mResourceCryptoSettingCache.contains(identifier)) {
         mResourceCryptoSettingCache.remove(identifier);
