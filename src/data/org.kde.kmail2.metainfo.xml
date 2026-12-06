@@ -56,6 +56,7 @@
   <name xml:lang="tr">KMail</name>
   <name xml:lang="ug">KMail  تور خەت</name>
   <name xml:lang="uk">KMail</name>
+  <name xml:lang="uz">KMail</name>
   <name xml:lang="zh-CN">KMail</name>
   <name xml:lang="zh-TW">KMail</name>
   <summary>A feature-rich email application</summary>
@@ -97,6 +98,7 @@
   <summary xml:lang="ta">பல அம்சங்களைக் கொண்ட மின்னஞ்சல் செயலி</summary>
   <summary xml:lang="tr">Çok özellikli bir e-posta uygulaması</summary>
   <summary xml:lang="uk">Багата на можливості програма для роботи з електронною пошти</summary>
+  <summary xml:lang="uz">Imkoniyatlarga boy elektron poçta ilovasi</summary>
   <summary xml:lang="zh-CN">功能丰富的电子邮件应用程序</summary>
   <summary xml:lang="zh-TW">多功能的電子郵件應用程式</summary>
   <description>
@@ -139,6 +141,7 @@
     <p xml:lang="sv">Kmail är en toppmodern e-postprogram som är väl integrerad med använda i stor utsträckning, såsom GMail. Det tillhandahåller många verktyg och funktioner för att maximera din produktivitet och gör det snabbt och enkelt att arbeta med stora e-postkonton. Kmail stöder ett stort antal e-postprotokoll: POP3, IMAP, Microsoft Exchange (EWS) med flera.</p>
     <p xml:lang="tr">KMail, yaygın kullanılan e-posta sağlayıcıları ile sorunsuzca çalışan gelişmiş bir e-posta istemcisidir. Üretkenliğinizi artıracak ve büyük e-posta hesaplarıyla çalışmanızı kolaylaştıracak pek çok özellik ve araçla gelir. KMail, geniş bir e-posta protokolü listesini destekler — POP3, IMAP, Microsoft Exchange (EWS) ve çok daha fazlası.</p>
     <p xml:lang="uk">KMail — самодостатня програма для роботи з електронною поштою, яка дуже просто інтегрується зі службами надання послуг електронної пошти, зокрема GMail. У ній передбачено багато засобів та можливостей максимального сприяння вашій продуктивності. Вона робить роботу із об'ємними архівами електронної пошти простою і швидкою. У KMail передбачено підтримку широкого діапазону протоколів електронної пошти — POP3, IMAP, Microsoft Exchange (EWS) тощо.</p>
+    <p xml:lang="uz">KMail — Gmail kabi keng tarqalgan poçta provayderlari bilan yaxşi integratsiyalaşadigan zamonaviy elektron poçta mijozi. U POP3, IMAP, Microsoft Exchange (EWS) va boşqa köplab protokollarni qöllab-quvvatlaydi.</p>
     <p xml:lang="zh-CN">KMail 是一款功能先进的电子邮件客户端，能与 GMail 等常用电子邮件服务提供商进行整合。它提供了多种工具，能让您方便快捷地管理包含大量邮件的账户，提高工作效率。KMail 支持各种电子邮件协议，包括 POP3、IMAP、Microsoft Exchange (EWS) 等。</p>
     <p>Features:</p>
     <p xml:lang="ar">الميزات:</p>
@@ -189,6 +192,7 @@
     <p xml:lang="tr">Özellikler:</p>
     <p xml:lang="ug">ئىقتىدار:</p>
     <p xml:lang="uk">Можливості:</p>
+    <p xml:lang="uz">Xususiyatlari:</p>
     <p xml:lang="zh-CN">程序功能：</p>
     <p xml:lang="zh-TW">功能：</p>
     <ul>
@@ -229,6 +233,7 @@
       <li xml:lang="sv">Säkert: Kmail har säkra standardinställningar för att skydda din integritet, enastående genomgående krypteringsstöd, och skräppostdetektering.</li>
       <li xml:lang="tr">Güvenli — KMail varsayılan ayarları gizliliğinizi korur, uçtan uca şifreleme ve istenmeyen posta algılama desteği sunar.</li>
       <li xml:lang="uk">Безпека — типові параметри роботи KMail є безпечними, вони захистять ваші конфіденційні дані, забезпечать наскрізне шифрування даних та запобігатимуть появі спаму.</li>
+      <li xml:lang="uz">Xavfsiz — KMail maxfiyligingizni himoya qiliş uçun xavfsiz standart sozlamalarga, şifrlaşga va spamni aniqlaşga ega.</li>
       <li xml:lang="zh-CN">安全可靠 - KMail 具有安全的默认设置、良好的端到端加密支持、可靠的垃圾邮件检测功能，为您的隐私保驾护航。</li>
       <li xml:lang="zh-TW">安全 — KMail 的預設值安全保護您的隱私，也支援偵測垃圾信以及點對點加密。</li>
       <li>Powerful - Features include offline support, multiple sender identities, multi-language support, powerful filtering, searching and tagging functionality, mailing list management and very flexible configuration.</li>
@@ -268,6 +273,7 @@
       <li xml:lang="sv">Kraftfullt: Funktioner omfattar stöd för nerkopplad användning, flera avsändaridentiteter, stöd för flera språk, kraftfull filtrering, sökning och etikettfunktion, hantering av sändlistor och mycket flexibel inställning.</li>
       <li xml:lang="tr">Güçlü — Çevrim dışı çalışma desteği, çoklu gönderici kimlikleri, çoklu dil desteği, güçlü süzme, arama ve künyeleme yetenekleri, posta listesi yönetimi ve esnek yapılandırma özellikleri sunar.</li>
       <li xml:lang="uk">Потужність — серед можливостей програми можливість роботи у автономному режимі (без з'єднання із інтернетом), робота із декількома профілями надсилання повідомлень, підтримка багатомовності, потужні можливості з фільтрування, пошуку та встановлення міток, керування повідомленнями зі списків листування та надзвичайна гнучкість у налаштовуванні.</li>
+      <li xml:lang="uz">Kuçli — oflayn rejim, bir neçta yuboruvçi şaxsiyatlari, köp tillilik, kuçli filtrlaş, qidiruv, teglaş va moslaşuvçan sozlamalarni öz içiga oladi.</li>
       <li xml:lang="zh-CN">功能强大 - 包括离线支持、多个发件人身份、多语言支持、强大的过滤、搜索和标记功能、邮件列表管理和灵活的配置。</li>
       <li xml:lang="zh-TW">強大 — 功能包含離線支援、多重寄件者身份、多語言支援，強大的過濾、搜尋及標籤功能，郵件論壇管理以及靈活的設定。</li>
       <li>Integrated - Meeting invitations can be easily added as events into KOrganizer, address auto-completion, avatars and crypto preferences are loaded from KAddressBook.</li>
@@ -307,6 +313,7 @@
       <li xml:lang="sv">Integrerat: Mötesinbjudan kan enkelt läggas till som händelser i Korganizer, automatisk komplettering av adresser, avatarer och kryptoinställningar läses in från adressboken.</li>
       <li xml:lang="tr">Tümleşik — Toplantı davetleri KOrganizer’a kolaylıkla eklenebilir, adres otomatik tamamlaması, avatarlar ve kripto tercihleri KAddressbook’dan yüklenir.</li>
       <li xml:lang="uk">Інтеграція — реалізовано можливості простого додавання запрошень на зустрічі як записів подій у KOrganizer, дані автоматичного доповнення адрес, аватари та параметри шифрування завантажуються напряму з KAddressBook.</li>
+      <li xml:lang="uz">Integratsiyalaşgan — uçraşuv takliflarini KOrganizer ga tadbir sifatida qöşiş, manzillar va avatarlarni KAddressBook dan yuklaş mumkin.</li>
       <li xml:lang="zh-CN">全面整合 - 会议邀请可轻松添加为 KOrganizer 事件，从 KAddressBook 加载地址自动完成数据、头像和加密首选项。</li>
       <li xml:lang="zh-TW">整合 — 會議要求可以輕鬆加入 KOrganizer 成為事件、地址自動完成、從 KAddressBook 載入大頭貼和加密設定。</li>
       <li>Standard Compliant - Supports standard mail protocols, push email, server-side filtering and inline OpenPGP, PGP/MIME and S/MIME.</li>
@@ -346,6 +353,7 @@
       <li xml:lang="sv">Standardkompatibelt: Stöder standardiserade e-postprotokoll, push e-post, filtrering på serversidan samt OpenPGP, PGP/MIME och S/MIME på plats.</li>
       <li xml:lang="tr">Standartlara Uygun — Standart posta protokollerini, anlık iletilen e-postaları, sunucu taraflı süzmeyi ve satır içi olarak OpenPGP, PGP/MIME ve S/MIME protokollerini destekler.</li>
       <li xml:lang="uk">Сумісність зі стандартами – передбачено підтримку стандартних протоколів електронної пошти, надсилання пошти, фільтрування на боці сервера та вбудованих засобі OpenPGP, PGP/MIME та S/MIME.</li>
+      <li xml:lang="uz">Standartlarga mos — standart poçta protokollari, puş-poçta, server tomonida filtrlaş hamda OpenPGP, PGP/MIME va S/MIME ni qöllab-quvvatlaydi.</li>
       <li xml:lang="zh-CN">符合标准 - 支持各种标准电子邮件协议的推送电子邮件、服务器端过滤和行内 OpenPGP、PGP/MIME 和 S/MIME。</li>
       <li xml:lang="zh-TW">符合標準 — 支援標準郵件協定、推送電子郵件、伺服器的過濾，以及文內 OpenPGP、PGP/MIME 和 S/MIME。</li>
     </ul>
@@ -403,6 +411,7 @@
       <caption xml:lang="ta">அஞ்சல் அடைவுகளையும் மின்னஞ்சல்களையும் காட்டும் கேமெயிலின் பிரதான சாளரம்.</caption>
       <caption xml:lang="tr">E-posta klasörleri ve iletileriyle birlikte KMail ana penceresi</caption>
       <caption xml:lang="uk">Головне вікно KMail зі списком тек та повідомлень електронної пошти.</caption>
+      <caption xml:lang="uz">Elektron poçta jildlari va xatlar röyxati körsatilgan KMail asosiy oynasi.</caption>
       <caption xml:lang="zh-CN">列出电子邮件文件夹和电子邮件的 KMail 主窗口。</caption>
       <caption xml:lang="zh-TW">KMail 主視窗，包含郵件資料夾清單以及電子郵件。</caption>
     </screenshot>
@@ -441,6 +450,7 @@
       <caption xml:lang="ta">உட்பொதிந்த மொழிபெயர்ப்பியைக் கொண்ட அஞ்சல் திருத்தி</caption>
       <caption xml:lang="tr">Gömülü bir çevirmen içeren e-posta oluşturucusu</caption>
       <caption xml:lang="uk">Редактор повідомлення із вбудованим перекладачем</caption>
+      <caption xml:lang="uz">Örnatilgan tarjimonga ega xat tuzuvçi</caption>
       <caption xml:lang="zh-CN">带有内置翻译器的电子邮件撰写器</caption>
       <caption xml:lang="zh-TW">郵件撰寫工具以及內嵌的翻譯工具</caption>
     </screenshot>
@@ -481,6 +491,7 @@
           <li xml:lang="sl">Dodaj agenta za dremež</li>
           <li xml:lang="tr">Erteleme Aracısı eklendi.</li>
           <li xml:lang="uk">Додано агент відкладання</li>
+          <li xml:lang="uz">Keçiktiriş agenti qöşildi</li>
           <li>Implement Plasma Activities.</li>
           <li xml:lang="ar">التكامل مع أنشطة بلازما.</li>
           <li xml:lang="bg">Внедряване на Действия на Plasma</li>
@@ -500,6 +511,7 @@
           <li xml:lang="sl">Implemenira Plasmine dejavnosti.</li>
           <li xml:lang="tr">Plasma Etkinlikler desteği eklendi.</li>
           <li xml:lang="uk">Реалізовано простори дій Плазми.</li>
+          <li xml:lang="uz">Plasma faoliyatlari amalga oşirildi.</li>
         </ul>
       </description>
     </release>
@@ -536,6 +548,7 @@
           <li xml:lang="sv">HTML-brev visas normalt med sina avsedda färger. Avmarkera alternativet "Utseende -&gt; Färger -&gt; Ändra inte färg från HTML-originalbrevet" för att överskrida det.</li>
           <li xml:lang="tr">HTML iletileri artık olması gereken renklerle gösteriliyor. Bunu geçersiz kılmak için “Görünüş → Renkler → Özgün HTML iletisindeki renkleri değiştirme” seçeneğini işaretleyin.</li>
           <li xml:lang="uk">Типово, повідомлення HTML буде показано із визначеними відправником кольорами. Щоб перевизначити ці кольори, зніміть позначення з пункту «Вигляд-&gt;Кольори-&gt;Не змінювати колір з початкового повідомлення HTML».</li>
+          <li xml:lang="uz">HTML xabarlar sukut böyiça asl ranglarida körsatiladi. Buni özgartiriş uçun "Köriniş-&gt;Ranglar-&gt;Asl HTML xat rangini özgartirmaslik" bandidan belgini olib taşlang</li>
         </ul>
       </description>
     </release>
@@ -568,6 +581,7 @@
           <li xml:lang="sv">Tillåt att exportera text i automatiskt genererade editorinsticksprogram</li>
           <li xml:lang="tr">Düzenleyici eklentilerine metin dışa aktarmaya olanak tanı</li>
           <li xml:lang="uk">Уможливлено експортування тексту у додатках автоматичного породження до редактора.</li>
+          <li xml:lang="uz">Avtomatik yaratuvçi muharrir plaginlarida matnni eksport qilişga ruxsat berildi.</li>
           <li>Fix text to speech support (enqueue messages)</li>
           <li xml:lang="ar">إصلاح دعم تحويل النص إلى كلام (رسائل في قائمة الانتظار)</li>
           <li xml:lang="bg">Поправяне на поддръжката за текст към говор (редуване на съобщения)</li>
@@ -591,6 +605,7 @@
           <li xml:lang="sv">Rätta stöd för text till tal (köade brev)</li>
           <li xml:lang="tr">Konuşma desteğini onar (iletileri kuyrukla)</li>
           <li xml:lang="uk">Виправлено підтримку озвучення тексту (черга повідомлень)</li>
+          <li xml:lang="uz">Matnni nutqqa aylantiriş qöllab-quvvatlovi tuzatildi (xabarlarni navbatga qöyiş)</li>
         </ul>
       </description>
     </release>
@@ -624,6 +639,7 @@
           <li xml:lang="tr">“Neler Yeni” araç takımı</li>
           <li xml:lang="ug">يېڭىلىق ئەپچە قوشىدۇ.</li>
           <li xml:lang="uk">Додано новий віджет зі списком можливостей нової версії.</li>
+          <li xml:lang="uz">Yangi nima yangiliklar vidjeti qöşildi.</li>
           <li>New plugin: show collection size.</li>
           <li xml:lang="ar">ملحقة جديدة: عرض حجم التجميعة</li>
           <li xml:lang="bg">Нов плъгин: показване на размера на колекцията.</li>
@@ -647,6 +663,7 @@
           <li xml:lang="sv">Nytt insticksprogram: Visa samlingsstorlek.</li>
           <li xml:lang="tr">Yeni eklenti: Koleksiyon boyutunu göster</li>
           <li xml:lang="uk">Новий додаток: показ розміру збірки.</li>
+          <li xml:lang="uz">Yangi plagin: töplam hajmini körsatiş.</li>
         </ul>
       </description>
     </release>
@@ -692,6 +709,7 @@
         <p xml:lang="sv">E-postläsaren Kmail tar bort reklam och spårningskod från e-postmeddelanden med hjälp av kraftfullare reklamblockering skriven i Rust. E-postläsarens verktyg visar nu direkt giltigheten och tillförlitlighetsnivån för mottagares OpenPGP-nycklar och varnar när en av deras nycklar nästan har gått ut eller har gått ut.</p>
         <p xml:lang="tr">KMail e-posta görüntüleyicisi, Rust dilinde yazılmış daha güçlü bir reklâm engelleyici kullanarak e-postalarınızdan reklâmları ve izleme kodlarını temizler. E-posta oluşturucusu, artık alıcılarınızın OpenPGP anahtarlarının geçerliliğini ve güven düzeyini doğrudan gösterir; anahtarlardan birinin süresi dolmak üzere olduğunda veya dolduğunda sizi uyarır.</p>
         <p xml:lang="uk">Засіб перегляду електронної пошти KMail вилучає з листів рекламу та код відстеження, використовуючи потужніший блокувальник реклами, написаний мовою Rust. У вікні створення листа буде безпосередньо показано чинність ключів OpenPGP ваших отримувачів та рівень довіри до них; програма також попереджає, якщо термін дії одного з таких ключів добігає кінця або вже сплив.</p>
+        <p xml:lang="uz">KMail xat köruvçisi Rust da yozilgan kuçliroq reklama bloklagiç yordamida reklama va kuzatuv kodlarini olib taşlaydi. Xat tuzuvçi endi qabul qiluvçilarning OpenPGP kalitlari amal qiliş muddatini hamda işonçlilik darajasini körsatadi.</p>
         <p xml:lang="zh-CN">KMail 电子邮件查看器使用更强大的使用 Rust 编写的广告拦截器从您的电子邮件中移除广告和跟踪代码。电子邮件编写器现在直接显示您收件人的 OpenPGP 密钥的有效性和信任程度，并在其中一个密钥即将过期或过期时警告您。</p>
         <p>In addition of a variety of pre-existing online services, KMail now supports a few offline and open source AI features. Translations can be configured to use the Bergamot translation model, also used by Firefox. It can also use the vosk-api engine to convert speech to text.</p>
         <p xml:lang="ar">بالإضافة إلى مجموعة متنوعة من الخدمات المتوفرة مسبقًا عبر الإنترنت، يدعم بريدك الآن بعض ميزات الذكاء الاصطناعي المفتوحة المصدر والتي تعمل دون اتصال. يمكن ضبط الترجمات لاستخدام نموذج ترجمة "بيرغاموت" (Bergamot)، وهو ذاته المستخدم في متصفح "فايرفوكس". كما يمكنه استخدام محرك (vosk-api) لتحويل الكلام إلى نص.</p>
@@ -716,6 +734,7 @@
         <p xml:lang="sv">Utöver en mängd befintliga nättjänster stöder Kmail nu ett fåtal AI-funktioner med öppen källkod i nerkopplat läge. Översättningar kan ställas in att använda översättningsmodellen Bergamot, som också används av Firefox. Den kan också använda programmeringsgränssnittet vosk för att konvertera tal till text.</p>
         <p xml:lang="tr">KMail, var olan çeşitli çevrim içi hizmetlere ek olarak, artık birkaç çevrim dışı ve açık kaynaklı yapay zekâ özelliğini de destekliyor. Çeviriler, Firefox tarafından da kullanılan Bergamot çeviri modelini kullanacak şekilde yapılandırılabilir. Ayrıca, dikteyi dönüştürmek için vosk-api işletkesi de kullanılabilir.</p>
         <p xml:lang="uk">Окрім низки наявних онлайн-служб, у новій версії KMail передбачено підтримку кількох автономний можливостей та можливостей використання штучного інтелекту з відкритим кодом. Переклади можна налаштувати на використання моделі перекладу Bergamot, яка також використовується Firefox. Програма також може використовувати рушій vosk-api для перетворення мовлення у текст.</p>
+        <p xml:lang="uz">Mavjud onlayn xizmatlardan taşqari, KMail endi bir neçta oflayn va oçiq kodli SI imkoniyatlarini (Bergamot tarjima modeli va vosk-api nutqni taniş) qöllab-quvvatlaydi.</p>
         <p xml:lang="zh-CN">除了各种原有的在线服务外，KMail 现在支持一些离线和开源的 AI 功能。 翻译可以配置为使用 Bergamot 翻译模型，同一个模型也被 Firefox 使用。它还可以使用 vosk-api 引擎将语音转换成文本。</p>
         <p>Note that by default, all these AI features are disabled and you need to explicitly enable them in the KMail settings.</p>
         <p xml:lang="ar">لاحظ أن جميع ميزات الذكاء الاصطناعي هذه مُعطلة مبدئيًّا، ويتعين عليك تفعيلها صراحةً في إعدادات بريدك.</p>
@@ -742,6 +761,7 @@
         <p xml:lang="ta">இயல்பிருப்பாக, மேற்கண்ட AI (செயற்கை நுண்ணறிவு) அம்சங்கள் முடக்கப்பிருக்கும். அவற்றை கேமெயிலின் அமைப்புகளுக்குள் சென்று கைமுறையாக இயக்க வேண்டும்.</p>
         <p xml:lang="tr">Varsayılan olarak tüm bu yapay zekâ özelliklerinin devre dışı olduğunu ve bunları KMail ayarlarında açıkça etkinleştirmeniz gerektiğini unutmayın.</p>
         <p xml:lang="uk">Зауважте, що типово усі ці можливості ШІ вимкнено, і вам слід явним чином увімкнути їх у параметрах KMail.</p>
+        <p xml:lang="uz">Eʼtibor bering, sukut böyiça barça SI imkoniyatlari öçirilgan bölib, ularni KMail sozlamalarida alohida yoqişingiz kerak.</p>
         <p xml:lang="zh-CN">注意默认情况下，所有这些AI功能都被禁用，您需要在 KMail 设置中明确启用它们。</p>
       </description>
     </release>
