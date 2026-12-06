@@ -24,6 +24,7 @@ Comment[sv]=Uppskjutningsmodul
 Comment[ta]=அஞ்சலை தற்காலிகமாக மறைக்கும் சேவை
 Comment[tr]=Erteleme aracısı
 Comment[uk]=Агент відкладення
+Comment[uz]=Keçiktiriş agenti
 Comment[zh_CN]=稍后提醒代理
 
 [Event/snoozemessagewokeup]
@@ -51,6 +52,7 @@ Name[sv]=Uppskjutet brev är tillbaka
 Name[ta]=அஞ்சலை தற்காலிகமாக மறைத்தது காலாவதியாகியுள்ளது
 Name[tr]=Ertelenen İleti Geri Geldi
 Name[uk]=Повернулося відкладене повідомлення
+Name[uz]=Keçiktirilgan xabar qaytdi
 Name[zh_CN]=已延后的邮件已恢复
 Comment=A snoozed message came back to your inbox
 Comment[ar]=عادت رسالة مؤجلة إلى صندوق واردك
@@ -76,5 +78,6 @@ Comment[sv]=Ett Uppskjutet brev kom tillbaka till inkorgen
 Comment[ta]=தற்காலிகமாக மறைத்த ஓர் அஞ்சல் மறுபடியும் உங்கள் உள்பெட்டியில் காட்டப்படுகிறது
 Comment[tr]=Ertelenmiş bir ileti, gelen kutunuza geri geldi
 Comment[uk]=Відкладене повідомлення повернулося до вашої теки «Вхідні»
+Comment[uz]=Keçiktirilgan xabar kiriş qutingizga qaytdi
 Comment[zh_CN]=一封已延后的邮件已返回到你的收件箱
 Action=Popup

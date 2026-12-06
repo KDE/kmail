@@ -24,6 +24,7 @@
         "Description[ta]": "அணுகற்தன்மை அமைப்புகள்",
         "Description[tr]": "Erişilebilirlik ayarları",
         "Description[uk]": "Параметри доступності",
+        "Description[uz]": "Qulaylik sozlamalari",
         "Icon": "preferences-desktop-accessibility",
         "Name": "Accessibility",
         "Name[ar]": "الإتاحة",
@@ -49,6 +50,7 @@
         "Name[ta]": "அணுகற்தன்மை",
         "Name[tr]": "Erişilebilirlik",
         "Name[uk]": "Доступність",
+        "Name[uz]": "Maxsus imkoniyatlar",
         "Name[zh_CN]": "无障碍辅助功能",
         "ServiceTypes": [
             "KCModule"
