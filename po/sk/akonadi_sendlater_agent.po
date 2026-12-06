@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi_sendlater_agent\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-22 00:51+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2021-07-20 17:51+0200\n"
 "Last-Translator: Matej Mrenica <matejm98mthw@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -16,59 +16,59 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Lokalize 21.07.80\n"
 
-#: sendlaterconfigurewidget.cpp:58
+#: sendlaterconfigurewidget.cpp:59
 #, kde-format
 msgid "To"
 msgstr "Pre"
 
-#: sendlaterconfigurewidget.cpp:58
+#: sendlaterconfigurewidget.cpp:59
 #, kde-format
 msgid "Subject"
 msgstr "Predmet"
 
-#: sendlaterconfigurewidget.cpp:58
+#: sendlaterconfigurewidget.cpp:59
 #, kde-format
 msgid "Send around"
 msgstr "Poslať okolo"
 
-#: sendlaterconfigurewidget.cpp:58
+#: sendlaterconfigurewidget.cpp:59
 #, kde-format
 msgid "Recurrent"
 msgstr "Opakované"
 
-#: sendlaterconfigurewidget.cpp:60
+#: sendlaterconfigurewidget.cpp:61
 #, kde-format
 msgid "Message Id"
 msgstr "ID správy"
 
-#: sendlaterconfigurewidget.cpp:71
+#: sendlaterconfigurewidget.cpp:72
 #, kde-format
 msgid "No messages waiting…"
 msgstr "Žiadna čakajúca správa…"
 
-#: sendlaterconfigurewidget.cpp:95
+#: sendlaterconfigurewidget.cpp:96
 #, kde-format
 msgctxt "@action"
 msgid "Send now"
 msgstr "Poslať teraz"
 
-#: sendlaterconfigurewidget.cpp:98
+#: sendlaterconfigurewidget.cpp:99
 #, kde-format
 msgctxt "@action"
 msgid "Delete"
 msgstr "Vymazať"
 
-#: sendlaterconfigurewidget.cpp:156
+#: sendlaterconfigurewidget.cpp:157
 #, kde-format
 msgid "Yes"
 msgstr "Áno"
 
-#: sendlaterconfigurewidget.cpp:156
+#: sendlaterconfigurewidget.cpp:157
 #, kde-format
 msgid "No"
 msgstr "Nie"
 
-#: sendlaterconfigurewidget.cpp:206
+#: sendlaterconfigurewidget.cpp:211
 #, kde-format
 msgid "Do you want to delete the selected item?"
 msgid_plural "Do you want to delete the selected items?"
@@ -76,13 +76,13 @@ msgstr[0] "Chcete vymazať vybranú položku?"
 msgstr[1] "Chcete vymazať vybrané položky?"
 msgstr[2] "Chcete vymazať vybrané položky?"
 
-#: sendlaterconfigurewidget.cpp:207
+#: sendlaterconfigurewidget.cpp:212
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Items"
 msgstr "Vymazať"
 
-#: sendlaterconfigurewidget.cpp:215
+#: sendlaterconfigurewidget.cpp:220
 #, kde-format
 msgid "Do you want to delete the message as well?"
 msgid_plural "Do you want to delete the messages as well?"
@@ -90,13 +90,13 @@ msgstr[0] "Chcete odstrániť aj správy?"
 msgstr[1] "Chcete odstrániť aj správy?"
 msgstr[2] "Chcete odstrániť aj správy?"
 
-#: sendlaterconfigurewidget.cpp:216
+#: sendlaterconfigurewidget.cpp:221
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Messages"
 msgstr "Odstrániť správy"
 
-#: sendlaterconfigurewidget.cpp:218
+#: sendlaterconfigurewidget.cpp:223
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Delete"
@@ -142,7 +142,7 @@ msgstr "Nemôžem poslať správu."
 msgid "Message sent"
 msgstr "Správa odoslaná"
 
-#: sendlatermanager.cpp:190
+#: sendlatermanager.cpp:195
 #, kde-format
 msgid ""
 "An error was found:\n"
@@ -153,13 +153,13 @@ msgstr ""
 "%1\n"
 "Chcete ju poslať znova?"
 
-#: sendlatermanager.cpp:191
+#: sendlatermanager.cpp:196
 #, kde-format
 msgctxt "@title:window"
 msgid "Error found"
 msgstr "Našla sa chyba"
 
-#: sendlatermanager.cpp:192
+#: sendlatermanager.cpp:197
 #, kde-format
 msgctxt "@action:button"
 msgid "Resend"

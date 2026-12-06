@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2026-01-28 19:17+0200\n"
 "Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -24,25 +24,25 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
 
-#: filterlogdialog.cpp:47
+#: filterlogdialog.cpp:48
 #, kde-format
 msgctxt "@action:button"
 msgid "Share…"
 msgstr "Опубликовать…"
 
-#: filterlogdialog.cpp:49
+#: filterlogdialog.cpp:50
 #, kde-format
 msgctxt "@title:window"
 msgid "Filter Log Viewer"
 msgstr "Просмотр журнала фильтрации"
 
-#: filterlogdialog.cpp:71
+#: filterlogdialog.cpp:72
 #, kde-format
 msgctxt "@option:check"
 msgid "&Log filter activities"
 msgstr "&Записывать действия фильтра"
 
-#: filterlogdialog.cpp:76
+#: filterlogdialog.cpp:77
 #, kde-format
 msgid ""
 "You can turn logging of filter activities on and off here. Of course, log "
@@ -52,24 +52,24 @@ msgstr ""
 "Разумеется, журнал будет содержать какую-либо информацию, только если запись "
 "включена. "
 
-#: filterlogdialog.cpp:97
+#: filterlogdialog.cpp:98
 #, kde-format
 msgid "Logging Details"
 msgstr "Параметры журнала"
 
-#: filterlogdialog.cpp:104
+#: filterlogdialog.cpp:105
 #, kde-format
 msgctxt "@option:check"
 msgid "Log pattern description"
 msgstr "Записывать описание шаблона"
 
-#: filterlogdialog.cpp:109
+#: filterlogdialog.cpp:110
 #, kde-format
 msgctxt "@option:check"
 msgid "Log filter &rule evaluation"
 msgstr "Записывать обработку п&равил"
 
-#: filterlogdialog.cpp:114
+#: filterlogdialog.cpp:115
 #, kde-format
 msgid ""
 "You can control the feedback in the log concerning the evaluation of the "
@@ -83,36 +83,36 @@ msgstr ""
 "подробные сведения о каждом правиле фильтра; в противном случае в журнале "
 "окажется только запись о результате обработки всех правил данного фильтра."
 
-#: filterlogdialog.cpp:121
+#: filterlogdialog.cpp:122
 #, kde-format
 msgctxt "@option:check"
 msgid "Log filter pattern evaluation"
 msgstr "Записывать результат применения шаблона"
 
-#: filterlogdialog.cpp:126
+#: filterlogdialog.cpp:127
 #, kde-format
 msgctxt "@option:check"
 msgid "Log filter actions"
 msgstr "Записывать действия фильтра"
 
-#: filterlogdialog.cpp:136
+#: filterlogdialog.cpp:137
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Log size limit:"
 msgstr "Предельный размер журнала:"
 
-#: filterlogdialog.cpp:144
+#: filterlogdialog.cpp:145
 #, kde-format
 msgid " KB"
 msgstr " КБ"
 
-#: filterlogdialog.cpp:145
+#: filterlogdialog.cpp:146
 #, kde-format
 msgctxt "@label:spinbox Set the size of the logfile to unlimited."
 msgid "unlimited"
 msgstr "не ограничен"
 
-#: filterlogdialog.cpp:148
+#: filterlogdialog.cpp:149
 #, kde-format
 msgid ""
 "Collecting log data uses memory to temporarily store the log data; here you "
@@ -125,7 +125,7 @@ msgstr ""
 "превысит этот предел, самые старые записи будут удалены, чтобы освободить "
 "место для новых. "
 
-#: filterlogdialog.cpp:326
+#: filterlogdialog.cpp:335
 #, kde-format
 msgid ""
 "Could not write the file %1:\n"
@@ -134,7 +134,7 @@ msgstr ""
 "Не удалось записать файл %1:\n"
 "Подробное описание ошибки: «%2»."
 
-#: filterlogdialog.cpp:330
+#: filterlogdialog.cpp:339
 #, kde-format
 msgctxt "@title:window"
 msgid "KMail Error"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2024-12-19 22:53+0100\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.io>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -18,62 +18,62 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 24.12.0\n"
 
-#: followupreminderinfowidget.cpp:66
+#: followupreminderinfowidget.cpp:67
 #, kde-format
 msgid "To"
 msgstr "Para"
 
-#: followupreminderinfowidget.cpp:66
+#: followupreminderinfowidget.cpp:67
 #, kde-format
 msgid "Subject"
 msgstr "Asunto"
 
-#: followupreminderinfowidget.cpp:66
+#: followupreminderinfowidget.cpp:67
 #, kde-format
 msgid "Deadline"
 msgstr "Data límite"
 
-#: followupreminderinfowidget.cpp:66
+#: followupreminderinfowidget.cpp:67
 #, kde-format
 msgid "Answer"
 msgstr "Resposta"
 
-#: followupreminderinfowidget.cpp:148
+#: followupreminderinfowidget.cpp:149
 #, kde-format
 msgid "Received"
 msgstr "Recibido"
 
-#: followupreminderinfowidget.cpp:148
+#: followupreminderinfowidget.cpp:149
 #, kde-format
 msgid "On hold"
 msgstr "Á espera"
 
-#: followupreminderinfowidget.cpp:216
+#: followupreminderinfowidget.cpp:221
 #, kde-format
 msgctxt "@action"
 msgid "Show Message"
 msgstr "Amosar a mensaxe"
 
-#: followupreminderinfowidget.cpp:219
+#: followupreminderinfowidget.cpp:224
 #, kde-format
 msgctxt "@action"
 msgid "Show Original Message"
 msgstr "Amosar a mensaxe orixinal"
 
-#: followupreminderinfowidget.cpp:222
+#: followupreminderinfowidget.cpp:227
 #, kde-format
 msgctxt "@action"
 msgid "Delete"
 msgstr "Eliminar"
 
-#: followupreminderinfowidget.cpp:249
+#: followupreminderinfowidget.cpp:254
 #, kde-format
 msgid "Do you want to delete this selected item?"
 msgid_plural "Do you want to delete these %1 selected items?"
 msgstr[0] "Quere eliminar o elemento seleccionado?"
 msgstr[1] "Quere eliminar os %1 elementos seleccionados?"
 
-#: followupreminderinfowidget.cpp:250
+#: followupreminderinfowidget.cpp:255
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Items"

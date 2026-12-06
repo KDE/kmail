@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2020-09-20 09:30+0300\n"
 "Last-Translator: Stelios <sstavra@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -19,25 +19,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 20.04.2\n"
 
-#: filterlogdialog.cpp:47
+#: filterlogdialog.cpp:48
 #, kde-format
 msgctxt "@action:button"
 msgid "Share…"
 msgstr "Διαμοιρασμός…"
 
-#: filterlogdialog.cpp:49
+#: filterlogdialog.cpp:50
 #, kde-format
 msgctxt "@title:window"
 msgid "Filter Log Viewer"
 msgstr "Προβολέας καταγραφών φίλτρου"
 
-#: filterlogdialog.cpp:71
+#: filterlogdialog.cpp:72
 #, kde-format
 msgctxt "@option:check"
 msgid "&Log filter activities"
 msgstr "&Καταγραφές δραστηριοτήτων φίλτρου"
 
-#: filterlogdialog.cpp:76
+#: filterlogdialog.cpp:77
 #, kde-format
 msgid ""
 "You can turn logging of filter activities on and off here. Of course, log "
@@ -47,24 +47,24 @@ msgstr ""
 "καταγραφή δεδομένων συλλέγεται και εμφανίζεται μόνο όταν η καταγραφή είναι "
 "ενεργή. "
 
-#: filterlogdialog.cpp:97
+#: filterlogdialog.cpp:98
 #, kde-format
 msgid "Logging Details"
 msgstr "Λεπτομέρειες καταγραφής"
 
-#: filterlogdialog.cpp:104
+#: filterlogdialog.cpp:105
 #, kde-format
 msgctxt "@option:check"
 msgid "Log pattern description"
 msgstr "Περιγραφή μοτίβου καταγραφής"
 
-#: filterlogdialog.cpp:109
+#: filterlogdialog.cpp:110
 #, kde-format
 msgctxt "@option:check"
 msgid "Log filter &rule evaluation"
 msgstr "Αξιολόγηση κανόνων φίλτ&ρου καταγραφής"
 
-#: filterlogdialog.cpp:114
+#: filterlogdialog.cpp:115
 #, kde-format
 msgid ""
 "You can control the feedback in the log concerning the evaluation of the "
@@ -79,36 +79,36 @@ msgstr ""
 "θα δοθεί μόνο ανάδραση για το αποτέλεσμα της αξιολόγησης όλων των κανόνων "
 "ενός φίλτρου."
 
-#: filterlogdialog.cpp:121
+#: filterlogdialog.cpp:122
 #, kde-format
 msgctxt "@option:check"
 msgid "Log filter pattern evaluation"
 msgstr "Αξιολόγηση μοτίβου φίλτρου καταγραφής"
 
-#: filterlogdialog.cpp:126
+#: filterlogdialog.cpp:127
 #, kde-format
 msgctxt "@option:check"
 msgid "Log filter actions"
 msgstr "Ενέργειες φίλτρου καταγραφής"
 
-#: filterlogdialog.cpp:136
+#: filterlogdialog.cpp:137
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Log size limit:"
 msgstr "Όριο μεγέθους καταγραφής:"
 
-#: filterlogdialog.cpp:144
+#: filterlogdialog.cpp:145
 #, kde-format
 msgid " KB"
 msgstr " KB"
 
-#: filterlogdialog.cpp:145
+#: filterlogdialog.cpp:146
 #, kde-format
 msgctxt "@label:spinbox Set the size of the logfile to unlimited."
 msgid "unlimited"
 msgstr "απεριόριστο"
 
-#: filterlogdialog.cpp:148
+#: filterlogdialog.cpp:149
 #, kde-format
 msgid ""
 "Collecting log data uses memory to temporarily store the log data; here you "
@@ -122,7 +122,7 @@ msgstr ""
 "καταγραφής υπερβαίνει το όριο αυτό τότε τα παλαιότερα δεδομένα θα "
 "απορριφθούν μέχρι την παύση της υπέρβασης του ορίου. "
 
-#: filterlogdialog.cpp:326
+#: filterlogdialog.cpp:335
 #, kde-format
 msgid ""
 "Could not write the file %1:\n"
@@ -131,7 +131,7 @@ msgstr ""
 "Αδυναμία εγγραφής του αρχείου %1:\n"
 "\"%2\" είναι η λεπτομερής περιγραφή σφάλματος."
 
-#: filterlogdialog.cpp:330
+#: filterlogdialog.cpp:339
 #, kde-format
 msgctxt "@title:window"
 msgid "KMail Error"

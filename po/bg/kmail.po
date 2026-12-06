@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:01+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-11-29 12:23+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -322,7 +322,7 @@ msgid "Fixed many IMAP bugs"
 msgstr "Коригирани много грешки в IMAP"
 
 #: aboutdata.cpp:195 collectionpage/collectionmailinglistpage.cpp:79
-#: kmmainwidget.cpp:211 kmmainwidget.cpp:4213 kmreaderwin.cpp:261
+#: kmmainwidget.cpp:212 kmmainwidget.cpp:4222 kmreaderwin.cpp:261
 #: kmsystemtray.cpp:45 kmsystemtray.cpp:74
 #, kde-format
 msgid "KMail"
@@ -1661,7 +1661,7 @@ msgctxt "@title:window for archiving a folder"
 msgid "Archive Folder"
 msgstr "Архивна папка"
 
-#: dialog/archivefolderdialog.cpp:63 kmmainwidget.cpp:3680
+#: dialog/archivefolderdialog.cpp:63 kmmainwidget.cpp:3689
 #, kde-format
 msgctxt "@action"
 msgid "Archive"
@@ -1739,20 +1739,20 @@ msgctxt "@title:window"
 msgid "Notification"
 msgstr "Известие"
 
-#: editor/attachment/attachmentview.cpp:169
+#: editor/attachment/attachmentview.cpp:174
 #, kde-format
 msgid "1 attachment (%2)"
 msgid_plural "%1 attachments (%2)"
 msgstr[0] "1 прикачен файл (%2)"
 msgstr[1] "%1 прикачени файлове (%2)"
 
-#: editor/attachment/attachmentview.cpp:201
+#: editor/attachment/attachmentview.cpp:206
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide attachment list"
 msgstr "Скриване на списъка с прикачени файлове"
 
-#: editor/attachment/attachmentview.cpp:203
+#: editor/attachment/attachmentview.cpp:208
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show attachment list"
@@ -1907,7 +1907,7 @@ msgstr "&Вмъкване на текстов файл…"
 msgid "&Insert Recent Text File"
 msgstr "&Вмъкване на скорошен текстов файл"
 
-#: editor/kmcomposerwin.cpp:1328 kmmainwidget.cpp:3005
+#: editor/kmcomposerwin.cpp:1328 kmmainwidget.cpp:3014
 #, kde-format
 msgid "&Address Book"
 msgstr "&Адресник"
@@ -2909,27 +2909,27 @@ msgstr ""
 msgid "Cannot move messages."
 msgstr "Съобщенията не могат да бъдат преместени."
 
-#: folderarchive/folderarchivemanager.cpp:68
+#: folderarchive/folderarchivemanager.cpp:73
 #, kde-format
 msgid "Unable to fetch folder. Error reported: %1"
 msgstr "Папката не може да се извлече. Съобщена за грешка: %1"
 
-#: folderarchive/folderarchivemanager.cpp:74
+#: folderarchive/folderarchivemanager.cpp:79
 #, kde-format
 msgid "No folder returned."
 msgstr "Не е върната папка."
 
-#: folderarchive/folderarchivemanager.cpp:86
+#: folderarchive/folderarchivemanager.cpp:91
 #, kde-format
 msgid "Unable to fetch parent folder. Error reported: %1"
 msgstr "Не може да се извлече родителска папка. Отчетена грешка: %1"
 
-#: folderarchive/folderarchivemanager.cpp:92
+#: folderarchive/folderarchivemanager.cpp:97
 #, kde-format
 msgid "Unable to return list of folders."
 msgstr "Не може да се върне списък с папки."
 
-#: folderarchive/folderarchivemanager.cpp:155
+#: folderarchive/folderarchivemanager.cpp:164
 #, kde-format
 msgid "Messages archived"
 msgstr "Съобщенията са архивирани"
@@ -4334,7 +4334,7 @@ msgid "F&older"
 msgstr "&Папка"
 
 #. i18n: ectx: Menu (apply_filters_folder_actions)
-#: kmail_part.rc:135 kmail_part.rc:288 kmmainwidget.cpp:3521 kmmainwin.rc:135
+#: kmail_part.rc:135 kmail_part.rc:288 kmmainwidget.cpp:3530 kmmainwin.rc:135
 #: kmmainwin.rc:290
 #, kde-format
 msgid "Apply Filters on Folder"
@@ -4366,7 +4366,7 @@ msgid "&Forward"
 msgstr "П&репращане"
 
 #. i18n: ectx: Menu (apply_filter_actions)
-#: kmail_part.rc:192 kmmainwidget.cpp:3345 kmmainwin.rc:192
+#: kmail_part.rc:192 kmmainwidget.cpp:3354 kmmainwin.rc:192
 #, kde-format
 msgid "A&pply Filter"
 msgstr "Прилага&не на филтър"
@@ -4508,27 +4508,27 @@ msgstr "HTML лента с инструменти"
 msgid "Text Direction Toolbar"
 msgstr "Лента с инструменти за посока на текст"
 
-#: kmkernel.cpp:729
+#: kmkernel.cpp:730
 #, kde-format
 msgid "KMail is set to be offline; all network jobs are suspended"
 msgstr "KMail е изключена от мрежата. Всички задачи са преустановени."
 
-#: kmkernel.cpp:746 kmmainwidget.cpp:2510 kmmainwidget.cpp:2521
+#: kmkernel.cpp:747 kmmainwidget.cpp:2519 kmmainwidget.cpp:2530
 #, kde-format
 msgid "Send Email"
 msgstr "Изпращане на имейл"
 
-#: kmkernel.cpp:746 kmmainwidget.cpp:2510 kmmainwidget.cpp:2521
+#: kmkernel.cpp:747 kmmainwidget.cpp:2519 kmmainwidget.cpp:2530
 #, kde-format
 msgid "Impossible to send email"
 msgstr "Изпращането на имейли е невъзможно"
 
-#: kmkernel.cpp:770
+#: kmkernel.cpp:771
 #, kde-format
 msgid "KMail is set to be online; all network jobs resumed"
 msgstr "KMail е включена в мрежата. Всички задачи са възстановени."
 
-#: kmkernel.cpp:772
+#: kmkernel.cpp:773
 #, kde-format
 msgid ""
 "KMail is set to be online; all network jobs will resume when a network "
@@ -4537,40 +4537,40 @@ msgstr ""
 "KMail е настроен да бъде онлайн; всички мрежови задачи ще се възобновят, "
 "когато бъде открита мрежова връзка"
 
-#: kmkernel.cpp:851
+#: kmkernel.cpp:852
 #, kde-format
 msgid "KMail is currently in offline mode. How do you want to proceed?"
 msgstr "В момента KMail не е включена в мрежата. Какъв режим ще изберете?"
 
-#: kmkernel.cpp:853
+#: kmkernel.cpp:854
 #, kde-format
 msgctxt "@title:window"
 msgid "Online/Offline"
 msgstr "Вкл/Изкл"
 
-#: kmkernel.cpp:854
+#: kmkernel.cpp:855
 #, kde-format
 msgctxt "@action:button"
 msgid "Work Online"
 msgstr "Работа в мрежата"
 
-#: kmkernel.cpp:855
+#: kmkernel.cpp:856
 #, kde-format
 msgctxt "@action:button"
 msgid "Work Offline"
 msgstr "Работа извън мрежа"
 
-#: kmkernel.cpp:879
+#: kmkernel.cpp:880
 #, kde-format
 msgid "Network connection detected, all network jobs resumed"
 msgstr "Открита е мрежова връзка, всички мрежови задачи са възобновени"
 
-#: kmkernel.cpp:882
+#: kmkernel.cpp:883
 #, kde-format
 msgid "No network connection detected, all network jobs are suspended"
 msgstr "Не е открита мрежова връзка, всички мрежови задачи са спрени"
 
-#: kmkernel.cpp:976
+#: kmkernel.cpp:977
 #, kde-format
 msgid ""
 "Failed to open autosave file at %1.\n"
@@ -4579,13 +4579,13 @@ msgstr ""
 "Неуспешно автоматично запазване на файла на %1.\n"
 "Причина: %2"
 
-#: kmkernel.cpp:977
+#: kmkernel.cpp:978
 #, kde-format
 msgctxt "@title:window"
 msgid "Opening Autosave File Failed"
 msgstr "Отварянето на файл с автоматично запазване е неуспешно"
 
-#: kmkernel.cpp:1530
+#: kmkernel.cpp:1531
 #, kde-format
 msgid "This identity has been changed to use the default transport:"
 msgid_plural ""
@@ -4596,7 +4596,7 @@ msgstr[1] ""
 "Тези %1 самоличности бяха променени да ползват пощенския транспорт по "
 "подразбиране:"
 
-#: kmkernel.cpp:1552
+#: kmkernel.cpp:1553
 #, kde-format
 msgid "This identity has been changed to use the modified transport:"
 msgid_plural ""
@@ -4604,17 +4604,17 @@ msgid_plural ""
 msgstr[0] "Самоличността бе променена да ползва пощенския транспорт:"
 msgstr[1] "Тези %1 самоличности бяха променени да ползва пощенския транспорт:"
 
-#: kmkernel.cpp:1567
+#: kmkernel.cpp:1568
 #, kde-format
 msgid "Sending messages"
 msgstr "Изпращане на съобщения"
 
-#: kmkernel.cpp:1568
+#: kmkernel.cpp:1569
 #, kde-format
 msgid "Initiating sending process…"
 msgstr "Иницииране на процеса на изпращане…"
 
-#: kmkernel.cpp:1644
+#: kmkernel.cpp:1645
 #, kde-format
 msgid ""
 "Resource %1 is broken.\n"
@@ -4623,7 +4623,7 @@ msgstr ""
 "Ресурсът %1 е нарушен \n"
 "%2"
 
-#: kmkernel.cpp:1815 kmkernel.cpp:1821
+#: kmkernel.cpp:1820 kmkernel.cpp:1826
 #, kde-format
 msgctxt "<source>: <error message>"
 msgid "%1: %2"
@@ -4713,92 +4713,92 @@ msgctxt "@title:window"
 msgid "Unable to start ImportWizard"
 msgstr "Не може да се стартира ImportWizard"
 
-#: kmmainwidget.cpp:320
+#: kmmainwidget.cpp:321
 #, kde-format
 msgid "Another mailer was found on system. Do you want to import data from it?"
 msgstr ""
 "В системата бе намерен друг пощенски имейл. Искате ли да импортирате данни "
 "от него?"
 
-#: kmmainwidget.cpp:323
+#: kmmainwidget.cpp:324
 #, kde-format
 msgctxt "@action:button"
 msgid "Import"
 msgstr "Импортиране"
 
-#: kmmainwidget.cpp:324
+#: kmmainwidget.cpp:325
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Import"
 msgstr "Да не се импортира"
 
-#: kmmainwidget.cpp:329
+#: kmmainwidget.cpp:330
 #, kde-format
 msgid "Could not start the import wizard. Please check your installation."
 msgstr ""
 "Съветникът за импортиране не можа да стартира. Моля, проверете вашата "
 "инсталация."
 
-#: kmmainwidget.cpp:331
+#: kmmainwidget.cpp:332
 #, kde-format
 msgid "Unable to start import wizard"
 msgstr "Не може да стартира съветника за импортиране"
 
-#: kmmainwidget.cpp:1408
+#: kmmainwidget.cpp:1417
 #, kde-format
 msgctxt "@action"
 msgid "(loading templates…)"
 msgstr "(зареждане на шаблони…)"
 
-#: kmmainwidget.cpp:1432
+#: kmmainwidget.cpp:1441
 #, kde-format
 msgid "No Subject"
 msgstr "Без тема"
 
-#: kmmainwidget.cpp:1445
+#: kmmainwidget.cpp:1454
 #, kde-format
 msgid "(no templates)"
 msgstr "(няма шаблони)"
 
-#: kmmainwidget.cpp:1496
+#: kmmainwidget.cpp:1505
 #, kde-format
 msgid "This folder does not have any expiry options set"
 msgstr "Папката няма настройки за срок на валидност"
 
-#: kmmainwidget.cpp:1502
+#: kmmainwidget.cpp:1511
 #, kde-format
 msgid "<qt>Are you sure you want to expire the folder <b>%1</b>?</qt>"
 msgstr "<qt>Наистина ли искате да маркирате изтекла папката <b>%1</b>?</qt>"
 
-#: kmmainwidget.cpp:1503
+#: kmmainwidget.cpp:1512
 #, kde-format
 msgid "Expire Folder"
 msgstr "Маркиране на папка като изтекла"
 
-#: kmmainwidget.cpp:1503
+#: kmmainwidget.cpp:1512
 #, kde-format
 msgctxt "@action:button"
 msgid "&Expire"
 msgstr "&Маркиране като изтекла"
 
-#: kmmainwidget.cpp:1520
+#: kmmainwidget.cpp:1529
 #, kde-format
 msgctxt "@title:window"
 msgid "Empty Trash"
 msgstr "Изпразване на кошчето"
 
-#: kmmainwidget.cpp:1520
+#: kmmainwidget.cpp:1529
 #, kde-format
 msgctxt "@title:window"
 msgid "Move to Trash"
 msgstr "Преместване в кошчето"
 
-#: kmmainwidget.cpp:1521
+#: kmmainwidget.cpp:1530
 #, kde-format
 msgid "Are you sure you want to empty the trash folder?"
 msgstr "Сигурни ли сте, че искате кошчето да бъде изпразнено?"
 
-#: kmmainwidget.cpp:1523
+#: kmmainwidget.cpp:1532
 #, kde-format
 msgid ""
 "<qt>Are you sure you want to move all messages from folder <b>%1</b> to the "
@@ -4807,30 +4807,30 @@ msgstr ""
 "<qt>Сигурни ли сте, че искате всички съобщения от папка <b>%1</b> да бъдат "
 "преместени в кошчето?</qt>"
 
-#: kmmainwidget.cpp:1546
+#: kmmainwidget.cpp:1555
 #, kde-format
 msgid "Moved all messages to the trash"
 msgstr "Всички съобщения са преместени в кошчето"
 
-#: kmmainwidget.cpp:1600
+#: kmmainwidget.cpp:1609
 #, kde-format
 msgid "Are you sure you want to expire all old messages?"
 msgstr ""
 "Сигурни ли сте, че искате всички стари съобщения да бъдат маркирани като "
 "изтекли?"
 
-#: kmmainwidget.cpp:1601
+#: kmmainwidget.cpp:1610
 #, kde-format
 msgid "Expire Old Messages?"
 msgstr "Маркиране на старите съобщения като изтекли?"
 
-#: kmmainwidget.cpp:1602
+#: kmmainwidget.cpp:1611
 #, kde-format
 msgctxt "@action:button"
 msgid "Expire"
 msgstr "Маркиране като изтекла"
 
-#: kmmainwidget.cpp:1627
+#: kmmainwidget.cpp:1636
 #, kde-format
 msgid ""
 "Loading external references in html mail will make you more vulnerable to "
@@ -4840,19 +4840,19 @@ msgstr ""
 "Зареждането на външни препратки в html поща ще ви направи по-уязвими за спам "
 "и и може да увеличи риска от проблеми със сигурността."
 
-#: kmmainwidget.cpp:1630 kmmainwidget.cpp:4904
+#: kmmainwidget.cpp:1639 kmmainwidget.cpp:4913
 #, kde-format
 msgctxt "@title:window"
 msgid "Security Warning"
 msgstr "Предупреждение за сигурността"
 
-#: kmmainwidget.cpp:1631
+#: kmmainwidget.cpp:1640
 #, kde-format
 msgctxt "@action:button"
 msgid "Load External References"
 msgstr "Зареждане на външни препратки"
 
-#: kmmainwidget.cpp:1704
+#: kmmainwidget.cpp:1713
 #, kde-format
 msgid ""
 "<qt>Do you really want to delete the selected message?<br />Once deleted, it "
@@ -4867,137 +4867,137 @@ msgstr[1] ""
 "<qt>Наистина ли искате маркираните %1 съобщения да бъдат изтрити?<br /"
 ">Веднъж изтрити, те повече не могат да бъдат възстановени.</qt>"
 
-#: kmmainwidget.cpp:1709
+#: kmmainwidget.cpp:1718
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Messages"
 msgstr "Изтриване на съобщения"
 
-#: kmmainwidget.cpp:1709
+#: kmmainwidget.cpp:1718
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Message"
 msgstr "Изтриване на съобщение"
 
-#: kmmainwidget.cpp:1724
+#: kmmainwidget.cpp:1733
 #, kde-format
 msgid "Moving messages…"
 msgstr "Преместване на съобщенията…"
 
-#: kmmainwidget.cpp:1726 kmmainwidget.cpp:1919
+#: kmmainwidget.cpp:1735 kmmainwidget.cpp:1928
 #, kde-format
 msgid "Deleting messages…"
 msgstr "Изтриване на съобщенията…"
 
-#: kmmainwidget.cpp:1741 kmmainwidget.cpp:1943
+#: kmmainwidget.cpp:1750 kmmainwidget.cpp:1952
 #, kde-format
 msgid "Messages deleted successfully."
 msgstr "Съобщенията бяха изтрити успешно."
 
-#: kmmainwidget.cpp:1743
+#: kmmainwidget.cpp:1752
 #, kde-format
 msgid "Messages moved successfully."
 msgstr "Съобщенията бяха преместени успешно."
 
-#: kmmainwidget.cpp:1748 kmmainwidget.cpp:1956
+#: kmmainwidget.cpp:1757 kmmainwidget.cpp:1965
 #, kde-format
 msgid "Deleting messages failed."
 msgstr "Грешка при изтриване на съобщения."
 
-#: kmmainwidget.cpp:1750 kmmainwidget.cpp:1969
+#: kmmainwidget.cpp:1759 kmmainwidget.cpp:1978
 #, kde-format
 msgid "Deleting messages canceled."
 msgstr "Изтриването на съобщенията беше отменено."
 
-#: kmmainwidget.cpp:1754
+#: kmmainwidget.cpp:1763
 #, kde-format
 msgid "Moving messages failed."
 msgstr "Грешка при преместването на съобщения."
 
-#: kmmainwidget.cpp:1756
+#: kmmainwidget.cpp:1765
 #, kde-format
 msgid "Moving messages canceled."
 msgstr "Преместването на съобщенията беше отменено."
 
-#: kmmainwidget.cpp:1825
+#: kmmainwidget.cpp:1834
 #, kde-format
 msgctxt "@title:window"
 msgid "Move Messages to Folder"
 msgstr "Преместване на съобщения в папка"
 
-#: kmmainwidget.cpp:1850
+#: kmmainwidget.cpp:1859
 #, kde-format
 msgid "Copying messages…"
 msgstr "Копиране на писмата…"
 
-#: kmmainwidget.cpp:1858
+#: kmmainwidget.cpp:1867
 #, kde-format
 msgid "Messages copied successfully."
 msgstr "Съобщенията бяха копирани успешно."
 
-#: kmmainwidget.cpp:1861
+#: kmmainwidget.cpp:1870
 #, kde-format
 msgid "Copying messages failed."
 msgstr "Копирането на съобщения е неуспешно."
 
-#: kmmainwidget.cpp:1863
+#: kmmainwidget.cpp:1872
 #, kde-format
 msgid "Copying messages canceled."
 msgstr "Копирането на съобщения е отменено."
 
-#: kmmainwidget.cpp:1873
+#: kmmainwidget.cpp:1882
 #, kde-format
 msgctxt "@title:window"
 msgid "Copy Messages to Folder"
 msgstr "Копиране на съобщения в папка"
 
-#: kmmainwidget.cpp:1916
+#: kmmainwidget.cpp:1925
 #, kde-format
 msgid "Moving messages to trash…"
 msgstr "Преместване на съобщения в кошчето…"
 
-#: kmmainwidget.cpp:1923
+#: kmmainwidget.cpp:1932
 #, kde-format
 msgid "Deleting and moving messages to trash…"
 msgstr "Изтриване и преместване на съобщения в кошчето…"
 
-#: kmmainwidget.cpp:1940
+#: kmmainwidget.cpp:1949
 #, kde-format
 msgid "Messages moved to trash successfully."
 msgstr "Съобщенията бяха преместени в кошчето успешно."
 
-#: kmmainwidget.cpp:1947
+#: kmmainwidget.cpp:1956
 #, kde-format
 msgid "Messages moved to trash or deleted successfully"
 msgstr "Съобщенията бяха преместени в кошчето или изтрити успешно"
 
-#: kmmainwidget.cpp:1953
+#: kmmainwidget.cpp:1962
 #, kde-format
 msgid "Moving messages to trash failed."
 msgstr "Преместването на съобщения в кошчето е неуспешно."
 
-#: kmmainwidget.cpp:1960
+#: kmmainwidget.cpp:1969
 #, kde-format
 msgid "Deleting or moving messages to trash failed."
 msgstr "Изтриването или преместването на съобщения в кошчето е неуспешно."
 
-#: kmmainwidget.cpp:1966
+#: kmmainwidget.cpp:1975
 #, kde-format
 msgid "Moving messages to trash canceled."
 msgstr "Преместването на съобщения в кошчето е анулирано."
 
-#: kmmainwidget.cpp:1973
+#: kmmainwidget.cpp:1982
 #, kde-format
 msgid "Deleting or moving messages to trash canceled."
 msgstr "Изтриването или преместването на съобщения в кошчето е анулирано."
 
-#: kmmainwidget.cpp:2250
+#: kmmainwidget.cpp:2259
 #, kde-format
 msgctxt "@title:window"
 msgid "Jump to Folder"
 msgstr "Преминаване към папка"
 
-#: kmmainwidget.cpp:2443
+#: kmmainwidget.cpp:2452
 #, kde-format
 msgid ""
 "The selected message is encrypted. It's currently not possible to delete "
@@ -5012,7 +5012,7 @@ msgstr[1] ""
 " Избраните съобщения са криптирани. Понастоящем не е възможно да се изтрият "
 "прикачени файлове от криптирани съобщения."
 
-#: kmmainwidget.cpp:2446
+#: kmmainwidget.cpp:2455
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Attachments from Encrypted Message"
@@ -5020,7 +5020,7 @@ msgid_plural "Delete Attachments from Encrypted Messages"
 msgstr[0] "Изтриване на прикачени файлове от криптирано съобщение"
 msgstr[1] "Изтриване на прикачени файлове от криптирани съобщения"
 
-#: kmmainwidget.cpp:2451
+#: kmmainwidget.cpp:2460
 #, kde-format
 msgid ""
 "<html><p>Do you really want to delete all attachments from the selected "
@@ -5035,7 +5035,7 @@ msgstr[1] ""
 "<qt>Наистина ли искате маркираните %1 съобщения да бъдат изтрити?<br /"
 ">Веднъж изтрити, те повече не могат да бъдат възстановени.</qt>"
 
-#: kmmainwidget.cpp:2458
+#: kmmainwidget.cpp:2467
 #, kde-format
 msgid ""
 "<html><p>Note that deleting attachments from a cryptographically signed "
@@ -5044,7 +5044,7 @@ msgstr ""
 "<html><p>Имайте предвид, че изтриването на прикачени файлове от "
 "криптографски подписано писмо ще направи подписа му невалиден.</p></html>"
 
-#: kmmainwidget.cpp:2463
+#: kmmainwidget.cpp:2472
 #, kde-format
 msgid ""
 "<html><p>It's not currently possible to delete attachments from encrypted "
@@ -5054,473 +5054,473 @@ msgstr ""
 "криптирани съобщения.<br />Криптираните съобщения ще бъдат игнорирани.</p></"
 "html>"
 
-#: kmmainwidget.cpp:2468
+#: kmmainwidget.cpp:2477
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Attachments"
 msgstr "Изтриване на прикачени файлове"
 
-#: kmmainwidget.cpp:2497
+#: kmmainwidget.cpp:2506
 #, kde-format
 msgid "Work Offline"
 msgstr "Работа извън мрежа"
 
-#: kmmainwidget.cpp:2500
+#: kmmainwidget.cpp:2509
 #, kde-format
 msgid "Work Online"
 msgstr "Работа в мрежата"
 
-#: kmmainwidget.cpp:2948
+#: kmmainwidget.cpp:2957
 #, kde-format
 msgid "Save &As…"
 msgstr "&Запазване като…"
 
-#: kmmainwidget.cpp:2959
+#: kmmainwidget.cpp:2968
 #, kde-format
 msgctxt "@action"
 msgid "&Expire All Folders"
 msgstr "&Маркиране на всички папки като изтекли"
 
-#: kmmainwidget.cpp:2964
+#: kmmainwidget.cpp:2973
 #, kde-format
 msgid "Check &Mail"
 msgstr "Пр&оверка на пощата"
 
-#: kmmainwidget.cpp:2972
+#: kmmainwidget.cpp:2981
 #, kde-format
 msgid "Check Mail In"
 msgstr "Проверка за поща в"
 
-#: kmmainwidget.cpp:2977
+#: kmmainwidget.cpp:2986
 #, kde-format
 msgid "Check Mail"
 msgstr "Проверка за поща"
 
-#: kmmainwidget.cpp:2978
+#: kmmainwidget.cpp:2987
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Check Mail"
 msgstr "Проверка за поща"
 
-#: kmmainwidget.cpp:2982
+#: kmmainwidget.cpp:2991
 #, kde-format
 msgid "&Send Queued Messages"
 msgstr "Изп&ращане на съобщенията от опашката"
 
-#: kmmainwidget.cpp:2990
+#: kmmainwidget.cpp:2999
 #, kde-format
 msgid "Online status (unknown)"
 msgstr "Онлайн състояние (неизвестно)"
 
-#: kmmainwidget.cpp:2995
+#: kmmainwidget.cpp:3004
 #, kde-format
 msgid "Send Queued Messages Via"
 msgstr "Изпращане на съобщенията от опашката с"
 
-#: kmmainwidget.cpp:3014
+#: kmmainwidget.cpp:3023
 #, kde-format
 msgid "Certificate Manager"
 msgstr "Мениджър на сертификати"
 
-#: kmmainwidget.cpp:3024
+#: kmmainwidget.cpp:3033
 #, kde-format
 msgid "&Import Messages…"
 msgstr "&Импортиране на съобщения…"
 
-#: kmmainwidget.cpp:3034
+#: kmmainwidget.cpp:3043
 #, kde-format
 msgctxt "@action"
 msgid "&Debug Sieve…"
 msgstr "&Търсене на грешки в Sieve…"
 
-#: kmmainwidget.cpp:3041
+#: kmmainwidget.cpp:3050
 #, kde-format
 msgctxt "@action"
 msgid "Filter &Log Viewer…"
 msgstr "Филтриране на прегледа на &дневника…"
 
-#: kmmainwidget.cpp:3046
+#: kmmainwidget.cpp:3055
 #, kde-format
 msgctxt "@action"
 msgid "Notification History…"
 msgstr "История на известията…"
 
-#: kmmainwidget.cpp:3051
+#: kmmainwidget.cpp:3060
 #, kde-format
 msgctxt "@action"
 msgid "&Import from another Email Client…"
 msgstr "&Импортиране от друг имейл клиент…"
 
-#: kmmainwidget.cpp:3056
+#: kmmainwidget.cpp:3065
 #, kde-format
 msgctxt "@action"
 msgid "Edit \"Out of Office\" Replies…"
 msgstr "Редактиране на отговорите \"Извън офиса\"…"
 
-#: kmmainwidget.cpp:3073
+#: kmmainwidget.cpp:3082
 #, kde-format
 msgctxt "@action"
 msgid "Expand All"
 msgstr "Разгъване на всички нишки"
 
-#: kmmainwidget.cpp:3078
+#: kmmainwidget.cpp:3087
 #, kde-format
 msgctxt "@action"
 msgid "Collapse All"
 msgstr "Сгъване на всички нишки"
 
-#: kmmainwidget.cpp:3089 util.cpp:189
+#: kmmainwidget.cpp:3098 util.cpp:189
 #, kde-format
 msgctxt "@action Hard delete, bypassing trash"
 msgid "&Delete"
 msgstr "&Изтриване"
 
-#: kmmainwidget.cpp:3094
+#: kmmainwidget.cpp:3103
 #, kde-format
 msgctxt "@action"
 msgid "M&ove Thread to Trash"
 msgstr "Пр&еместване на нишка в кошчето"
 
-#: kmmainwidget.cpp:3098
+#: kmmainwidget.cpp:3107
 #, kde-format
 msgid "Move thread to trashcan"
 msgstr "Преместване на нишката в кошчето"
 
-#: kmmainwidget.cpp:3101 kmmainwidget.cpp:4162
+#: kmmainwidget.cpp:3110 kmmainwidget.cpp:4171
 #, kde-format
 msgid "Delete T&hread"
 msgstr "Изтриване на н&ишка"
 
-#: kmmainwidget.cpp:3110 kmmainwidget.cpp:4164
+#: kmmainwidget.cpp:3119 kmmainwidget.cpp:4173
 #, kde-format
 msgid "&Find Messages…"
 msgstr "&Намиране на съобщения…"
 
-#: kmmainwidget.cpp:3116
+#: kmmainwidget.cpp:3125
 #, kde-format
 msgctxt "@action"
 msgid "Select &All Messages"
 msgstr "Ма&ркиране на всички съобщения"
 
-#: kmmainwidget.cpp:3123
+#: kmmainwidget.cpp:3132
 #, kde-format
 msgctxt "@action"
 msgid "&Mailing List Management…"
 msgstr "Управление на &пощенски списък…"
 
-#: kmmainwidget.cpp:3131
+#: kmmainwidget.cpp:3140
 #, kde-format
 msgctxt "@action"
 msgid "&Clear Akonadi Cache…"
 msgstr "&Изчистване на кеш-паметта на Akonadi…"
 
-#: kmmainwidget.cpp:3136
+#: kmmainwidget.cpp:3145
 #, kde-format
 msgctxt "@action"
 msgid "&Clear Akonadi Cache in This Folder and All its Subfolders"
 msgstr "&Изчистване на кеша на Akonadi в тази папка и всички нейни подпапки"
 
-#: kmmainwidget.cpp:3141
+#: kmmainwidget.cpp:3150
 #, kde-format
 msgid "&Assign Shortcut…"
 msgstr "&Настройване на пряк път…"
 
-#: kmmainwidget.cpp:3159
+#: kmmainwidget.cpp:3168
 #, kde-format
 msgctxt "@action"
 msgid "&Expiration Settings"
 msgstr "Настройки за &изтичане на давност"
 
-#: kmmainwidget.cpp:3184
+#: kmmainwidget.cpp:3193
 #, kde-format
 msgctxt "@action"
 msgid "&Archive Folder…"
 msgstr "&Архивна папка…"
 
-#: kmmainwidget.cpp:3192
+#: kmmainwidget.cpp:3201
 #, kde-format
 msgctxt "@action"
 msgid "Load E&xternal References"
 msgstr "Зареждане на въ&ншни препратки"
 
-#: kmmainwidget.cpp:3215
+#: kmmainwidget.cpp:3224
 #, kde-format
 msgid "Copy Message To…"
 msgstr "Копиране на съобщение в…"
 
-#: kmmainwidget.cpp:3217
+#: kmmainwidget.cpp:3226
 #, kde-format
 msgid "Move Message To…"
 msgstr "Преместване на съобщение в…"
 
-#: kmmainwidget.cpp:3222
+#: kmmainwidget.cpp:3231
 #, kde-format
 msgid "&New Message…"
 msgstr "&Ново съобщение…"
 
-#: kmmainwidget.cpp:3224
+#: kmmainwidget.cpp:3233
 #, kde-format
 msgctxt "@action:intoolbar New Empty Message"
 msgid "New"
 msgstr "Ново"
 
-#: kmmainwidget.cpp:3232
+#: kmmainwidget.cpp:3241
 #, kde-format
 msgid "Message From &Template"
 msgstr "Съобщение от &шаблон"
 
-#: kmmainwidget.cpp:3238
+#: kmmainwidget.cpp:3247
 #, kde-format
 msgid "New Message t&o Mailing-List…"
 msgstr "&Ново съобщение до пощенски списък…"
 
-#: kmmainwidget.cpp:3244
+#: kmmainwidget.cpp:3253
 #, kde-format
 msgid "&Create Filter"
 msgstr "С&ъздаване на филтър"
 
-#: kmmainwidget.cpp:3248
+#: kmmainwidget.cpp:3257
 #, kde-format
 msgctxt "@action"
 msgid "Filter on &Subject…"
 msgstr "Филтриране по &Тема…"
 
-#: kmmainwidget.cpp:3255
+#: kmmainwidget.cpp:3264
 #, kde-format
 msgctxt "@action"
 msgid "Filter on &From…"
 msgstr "Филтриране по &От…"
 
-#: kmmainwidget.cpp:3261
+#: kmmainwidget.cpp:3270
 #, kde-format
 msgctxt "@action"
 msgid "Filter on &To…"
 msgstr "Филтриране по &До…"
 
-#: kmmainwidget.cpp:3267
+#: kmmainwidget.cpp:3276
 #, kde-format
 msgctxt "@action"
 msgid "Filter on &Cc…"
 msgstr "Филтриране по &Копие до…"
 
-#: kmmainwidget.cpp:3281
+#: kmmainwidget.cpp:3290
 #, kde-format
 msgid "Mark &Thread"
 msgstr "Маркиране на ни&шка като"
 
-#: kmmainwidget.cpp:3284
+#: kmmainwidget.cpp:3293
 #, kde-format
 msgid "Mark Thread as &Read"
 msgstr "&Прочетена"
 
-#: kmmainwidget.cpp:3287
+#: kmmainwidget.cpp:3296
 #, kde-format
 msgid "Mark all messages in the selected thread as read"
 msgstr "Маркиране на всички съобщения в избраната нишка като прочетени"
 
-#: kmmainwidget.cpp:3290
+#: kmmainwidget.cpp:3299
 #, kde-format
 msgid "Mark Thread as &Unread"
 msgstr "Н&епрочетена"
 
-#: kmmainwidget.cpp:3293
+#: kmmainwidget.cpp:3302
 #, kde-format
 msgid "Mark all messages in the selected thread as unread"
 msgstr "Маркиране на всички съобщения в избраната нишка като непрочетени"
 
-#: kmmainwidget.cpp:3299
+#: kmmainwidget.cpp:3308
 #, kde-format
 msgid "Mark Thread as &Important"
 msgstr "&Важна"
 
-#: kmmainwidget.cpp:3302
+#: kmmainwidget.cpp:3311
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove &Important Thread Mark"
 msgstr "Размаркиране на нишката като &важна"
 
-#: kmmainwidget.cpp:3305
+#: kmmainwidget.cpp:3314
 #, kde-format
 msgid "Mark Thread as &Action Item"
 msgstr "&Действие"
 
-#: kmmainwidget.cpp:3308
+#: kmmainwidget.cpp:3317
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove &Action Item Thread Mark"
 msgstr "Премахване &маркиране на нишка за елемент на действие"
 
-#: kmmainwidget.cpp:3312
+#: kmmainwidget.cpp:3321
 #, kde-format
 msgid "&Watch Thread"
 msgstr "&Следена"
 
-#: kmmainwidget.cpp:3316
+#: kmmainwidget.cpp:3325
 #, kde-format
 msgid "&Ignore Thread"
 msgstr "&Игнорирана"
 
-#: kmmainwidget.cpp:3324 kmreadermainwin.cpp:491
+#: kmmainwidget.cpp:3333 kmreadermainwin.cpp:491
 #, kde-format
 msgid "Save A&ttachments…"
 msgstr "&Запазване на прикрепените файлове…"
 
-#: kmmainwidget.cpp:3328
+#: kmmainwidget.cpp:3337
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Delete All Attachments"
 msgstr "Изтриване на всички прикачени файлове"
 
-#: kmmainwidget.cpp:3336
+#: kmmainwidget.cpp:3345
 #, kde-format
 msgid "Copy Decrypted To…"
 msgstr "Копиране на дешифрираните в…"
 
-#: kmmainwidget.cpp:3340
+#: kmmainwidget.cpp:3349
 #, kde-format
 msgid "Appl&y All Filters"
 msgstr "Прила&гане на всички филтри"
 
-#: kmmainwidget.cpp:3349
+#: kmmainwidget.cpp:3358
 #, kde-format
 msgctxt "View->"
 msgid "&Expand Thread / Group"
 msgstr "&Разгъване на нишка/група"
 
-#: kmmainwidget.cpp:3352
+#: kmmainwidget.cpp:3361
 #, kde-format
 msgid "Expand the current thread or group"
 msgstr "Разгъване на текущата нишка или група"
 
-#: kmmainwidget.cpp:3356
+#: kmmainwidget.cpp:3365
 #, kde-format
 msgctxt "View->"
 msgid "&Collapse Thread / Group"
 msgstr "&Сгъване на нишка/група"
 
-#: kmmainwidget.cpp:3359
+#: kmmainwidget.cpp:3368
 #, kde-format
 msgid "Collapse the current thread or group"
 msgstr "Сгъване на текущата нишка или група"
 
-#: kmmainwidget.cpp:3363
+#: kmmainwidget.cpp:3372
 #, kde-format
 msgctxt "View->"
 msgid "Ex&pand All Threads"
 msgstr "Раз&гъване на всички нишки"
 
-#: kmmainwidget.cpp:3366
+#: kmmainwidget.cpp:3375
 #, kde-format
 msgid "Expand all threads in the current folder"
 msgstr "Разгъване на всички нишки в текущата папка"
 
-#: kmmainwidget.cpp:3370
+#: kmmainwidget.cpp:3379
 #, kde-format
 msgctxt "View->"
 msgid "C&ollapse All Threads"
 msgstr "Сгъване на вси&чки нишки"
 
-#: kmmainwidget.cpp:3373
+#: kmmainwidget.cpp:3382
 #, kde-format
 msgid "Collapse all threads in the current folder"
 msgstr "Сгъване на всички нишки в текущата папка"
 
-#: kmmainwidget.cpp:3377
+#: kmmainwidget.cpp:3386
 #, kde-format
 msgctxt "@action"
 msgid "&Display Message"
 msgstr "&Показване на съобщение"
 
-#: kmmainwidget.cpp:3384
+#: kmmainwidget.cpp:3393
 #, kde-format
 msgctxt "@action"
 msgid "&Next Message"
 msgstr "След&ващо съобщение"
 
-#: kmmainwidget.cpp:3387
+#: kmmainwidget.cpp:3396
 #, kde-format
 msgid "Go to the next message"
 msgstr "Преминаване към следващото съобщение"
 
-#: kmmainwidget.cpp:3391
+#: kmmainwidget.cpp:3400
 #, kde-format
 msgctxt "@action"
 msgid "Next &Unread Message"
 msgstr "&Следващо непрочетено съобщение"
 
-#: kmmainwidget.cpp:3399
+#: kmmainwidget.cpp:3408
 #, kde-format
 msgctxt "@action:inmenu Goto next unread message"
 msgid "Next"
 msgstr "Следващо"
 
-#: kmmainwidget.cpp:3400
+#: kmmainwidget.cpp:3409
 #, kde-format
 msgid "Go to the next unread message"
 msgstr "Преминаване към следващото непрочетено съобщение"
 
-#: kmmainwidget.cpp:3404
+#: kmmainwidget.cpp:3413
 #, kde-format
 msgctxt "@action"
 msgid "&Previous Message"
 msgstr "Пре&дишно съобщение"
 
-#: kmmainwidget.cpp:3406
+#: kmmainwidget.cpp:3415
 #, kde-format
 msgid "Go to the previous message"
 msgstr "Преминаване към предишното непрочетено съобщение"
 
-#: kmmainwidget.cpp:3411
+#: kmmainwidget.cpp:3420
 #, kde-format
 msgctxt "@action"
 msgid "Previous Unread &Message"
 msgstr "Предишн&о непрочетено съобщение"
 
-#: kmmainwidget.cpp:3419
+#: kmmainwidget.cpp:3428
 #, kde-format
 msgctxt "@action:inmenu Goto previous unread message."
 msgid "Previous"
 msgstr "Предишно"
 
-#: kmmainwidget.cpp:3420
+#: kmmainwidget.cpp:3429
 #, kde-format
 msgid "Go to the previous unread message"
 msgstr "Преминаване към предишното непрочетено съобщение"
 
-#: kmmainwidget.cpp:3424
+#: kmmainwidget.cpp:3433
 #, kde-format
 msgctxt "@action"
 msgid "Next Unread &Folder"
 msgstr "С&ледваща непрочетена папка"
 
-#: kmmainwidget.cpp:3430
+#: kmmainwidget.cpp:3439
 #, kde-format
 msgid "Go to the next folder with unread messages"
 msgstr "Преминаване към следващата папка с непрочетени съобщения"
 
-#: kmmainwidget.cpp:3433
+#: kmmainwidget.cpp:3442
 #, kde-format
 msgctxt "@action"
 msgid "Previous Unread F&older"
 msgstr "Преди&шна непрочетена папка"
 
-#: kmmainwidget.cpp:3439
+#: kmmainwidget.cpp:3448
 #, kde-format
 msgid "Go to the previous folder with unread messages"
 msgstr "Преминаване към предишната папка с непрочетени съобщения"
 
-#: kmmainwidget.cpp:3443
+#: kmmainwidget.cpp:3452
 #, kde-format
 msgctxt "Go->"
 msgid "Next Unread &Text"
 msgstr "Следващ непрочетен &текст"
 
-#: kmmainwidget.cpp:3446
+#: kmmainwidget.cpp:3455
 #, kde-format
 msgid "Go to the next unread text"
 msgstr "Преминаване към следващия непрочетен текст"
 
-#: kmmainwidget.cpp:3448
+#: kmmainwidget.cpp:3457
 #, kde-format
 msgid ""
 "Scroll down current message. If at end of current message, go to next unread "
@@ -5529,181 +5529,181 @@ msgstr ""
 "Превъртане надолу на текущото съобщение. При достигане на краят му "
 "преминаване към следващото непрочетено съобщение."
 
-#: kmmainwidget.cpp:3456
+#: kmmainwidget.cpp:3465
 #, kde-format
 msgid "Configure &Filters…"
 msgstr "&Настройване на филтри…"
 
-#: kmmainwidget.cpp:3462
+#: kmmainwidget.cpp:3471
 #, kde-format
 msgctxt "@action"
 msgid "Manage &Sieve Scripts…"
 msgstr "Управление на &Sieve скриптове…"
 
-#: kmmainwidget.cpp:3467
+#: kmmainwidget.cpp:3476
 #, kde-format
 msgid "&Add Account…"
 msgstr "&Добавяне на акаунт…"
 
-#: kmmainwidget.cpp:3472
+#: kmmainwidget.cpp:3481
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "What's new"
 msgstr "Какво ново"
 
-#: kmmainwidget.cpp:3479
+#: kmmainwidget.cpp:3488
 #, kde-format
 msgid "Configure &Notifications…"
 msgstr "Конфигуриране на &известията…"
 
-#: kmmainwidget.cpp:3486
+#: kmmainwidget.cpp:3495
 #, kde-format
 msgid "&Configure KMail…"
 msgstr "&Настройване на KMail…"
 
-#: kmmainwidget.cpp:3493
+#: kmmainwidget.cpp:3502
 #, kde-format
 msgctxt "@action"
 msgid "Expire…"
 msgstr "Изтичане…"
 
-#: kmmainwidget.cpp:3499
+#: kmmainwidget.cpp:3508
 #, kde-format
 msgid "Add Favorite Folder…"
 msgstr "Добавяне на любима папка…"
 
-#: kmmainwidget.cpp:3505 kmmainwidget.cpp:3513
+#: kmmainwidget.cpp:3514 kmmainwidget.cpp:3522
 #, kde-format
 msgid "Apply All Filters"
 msgstr "Прилагане на всички филтри"
 
-#: kmmainwidget.cpp:3526
+#: kmmainwidget.cpp:3535
 #, kde-format
 msgid "Apply Filters on Folder and All its Subfolders"
 msgstr "Прилагане на филтри върху папка и всички нейни подпапки"
 
-#: kmmainwidget.cpp:3531
+#: kmmainwidget.cpp:3540
 #, kde-format
 msgid "Import/Export KMail Data…"
 msgstr "Импортиране/експортиране на KMail данни…"
 
-#: kmmainwidget.cpp:3537
+#: kmmainwidget.cpp:3546
 #, kde-format
 msgid "New AddressBook Contact…"
 msgstr "Нов контакт с адресната книга…"
 
-#: kmmainwidget.cpp:3552 kmmainwidget.cpp:4197
+#: kmmainwidget.cpp:3561 kmmainwidget.cpp:4206
 #, kde-format
 msgid "Account &Settings"
 msgstr "Настройки на акаунт"
 
-#: kmmainwidget.cpp:3556
+#: kmmainwidget.cpp:3565
 #, kde-format
 msgid "Restart Account"
 msgstr "Рестартиране на акаунт"
 
-#: kmmainwidget.cpp:3573
+#: kmmainwidget.cpp:3582
 #, kde-format
 msgctxt "@action"
 msgid "Copy Message to Folder"
 msgstr "Копиране на съобщение в папка"
 
-#: kmmainwidget.cpp:3579
+#: kmmainwidget.cpp:3588
 #, kde-format
 msgid "Jump to Folder…"
 msgstr "Преминаване към папка…"
 
-#: kmmainwidget.cpp:3585
+#: kmmainwidget.cpp:3594
 #, kde-format
 msgctxt "@action"
 msgid "Abort Current Operation"
 msgstr "Прекъсване на текущата операция"
 
-#: kmmainwidget.cpp:3591
+#: kmmainwidget.cpp:3600
 #, kde-format
 msgctxt "@action"
 msgid "Focus on Next Folder"
 msgstr "Фокусиране върху следващата папка"
 
-#: kmmainwidget.cpp:3597
+#: kmmainwidget.cpp:3606
 #, kde-format
 msgctxt "@action"
 msgid "Focus on Previous Folder"
 msgstr "Фокусиране върху предишната папка"
 
-#: kmmainwidget.cpp:3603
+#: kmmainwidget.cpp:3612
 #, kde-format
 msgctxt "@action"
 msgid "Select Folder with Focus"
 msgstr "Избор на папка за фокусиране"
 
-#: kmmainwidget.cpp:3610
+#: kmmainwidget.cpp:3619
 #, kde-format
 msgctxt "@action"
 msgid "Focus on First Folder"
 msgstr "Фокус върху първа папка"
 
-#: kmmainwidget.cpp:3616
+#: kmmainwidget.cpp:3625
 #, kde-format
 msgctxt "@action"
 msgid "Focus on Last Folder"
 msgstr "Фокус върху последната папка"
 
-#: kmmainwidget.cpp:3622
+#: kmmainwidget.cpp:3631
 #, kde-format
 msgctxt "@action"
 msgid "Focus on Next Message"
 msgstr "Фокусиране върху следващо съобщение"
 
-#: kmmainwidget.cpp:3628
+#: kmmainwidget.cpp:3637
 #, kde-format
 msgctxt "@action"
 msgid "Focus on Previous Message"
 msgstr "Фокусиране върху предишно съобщение"
 
-#: kmmainwidget.cpp:3634
+#: kmmainwidget.cpp:3643
 #, kde-format
 msgctxt "@action"
 msgid "Select First Message"
 msgstr "Избиране на първо съобщение"
 
-#: kmmainwidget.cpp:3640
+#: kmmainwidget.cpp:3649
 #, kde-format
 msgctxt "@action"
 msgid "Select Last Message"
 msgstr "Избиране на последно съобщение"
 
-#: kmmainwidget.cpp:3646
+#: kmmainwidget.cpp:3655
 #, kde-format
 msgctxt "@action"
 msgid "Select Message with Focus"
 msgstr "Избор на съобщения с фокусиране"
 
-#: kmmainwidget.cpp:3653
+#: kmmainwidget.cpp:3662
 #, kde-format
 msgctxt "@action"
 msgid "Set Focus to Quick Search"
 msgstr "Фокусиране на бързо търсене"
 
-#: kmmainwidget.cpp:3661
+#: kmmainwidget.cpp:3670
 #, kde-format
 msgctxt "@action"
 msgid "Extend Selection to Previous Message"
 msgstr "Фокусиране върху предишно съобщение"
 
-#: kmmainwidget.cpp:3667
+#: kmmainwidget.cpp:3676
 #, kde-format
 msgctxt "@action"
 msgid "Extend Selection to Next Message"
 msgstr "Фокусиране върху следващо съобщение"
 
-#: kmmainwidget.cpp:3674
+#: kmmainwidget.cpp:3683
 #, kde-format
 msgctxt "@action"
 msgid "Move Message to Folder"
 msgstr "Преместване на съобщение в папка"
 
-#: kmmainwidget.cpp:3684
+#: kmmainwidget.cpp:3693
 #, kde-format
 msgctxt "@action"
 msgid "Mark All Messages As Read in This Folder and All its Subfolder"
@@ -5711,92 +5711,92 @@ msgstr ""
 "Маркиране на всички съобщения като прочетени в тази папка и всички нейни "
 "подпапки"
 
-#: kmmainwidget.cpp:3689
+#: kmmainwidget.cpp:3698
 #, kde-format
 msgctxt "@action"
 msgid "Remove Duplicates in This Folder and All its Subfolder"
 msgstr "Премахване на дубликати в тази папка и всички нейни подпапки"
 
-#: kmmainwidget.cpp:3695
+#: kmmainwidget.cpp:3704
 #, kde-format
 msgctxt "@action"
 msgid "Previous Selected Folder"
 msgstr "Предишна избрана папка"
 
-#: kmmainwidget.cpp:3702
+#: kmmainwidget.cpp:3711
 #, kde-format
 msgctxt "@action"
 msgid "Next Selected Folder"
 msgstr "Следваща избрана папка"
 
-#: kmmainwidget.cpp:3731
+#: kmmainwidget.cpp:3740
 #, kde-format
 msgctxt "@title:window"
 msgid "Add Favorite Folder"
 msgstr "Добавяне на любима папка"
 
-#: kmmainwidget.cpp:4150
+#: kmmainwidget.cpp:4159
 #, kde-format
 msgid "&Delete Search"
 msgstr "&Изтриване на търсене"
 
-#: kmmainwidget.cpp:4162
+#: kmmainwidget.cpp:4171
 #, kde-format
 msgid "M&ove Thread to Trash"
 msgstr "Пр&еместване на нишка в кошчето"
 
-#: kmmainwidget.cpp:4164
+#: kmmainwidget.cpp:4173
 #, kde-format
 msgid "Edit Search…"
 msgstr "Редактиране на търсене…"
 
-#: kmmainwidget.cpp:4195
+#: kmmainwidget.cpp:4204
 #, kde-format
 msgid "Configure Unified Mailbox"
 msgstr "Конфигуриране на Унифицирани пощенски кутии"
 
-#: kmmainwidget.cpp:4206
+#: kmmainwidget.cpp:4215
 #, kde-format
 msgid "E&mpty Trash"
 msgstr "Из&празване на кошчето"
 
-#: kmmainwidget.cpp:4206
+#: kmmainwidget.cpp:4215
 #, kde-format
 msgid "&Move All Messages to Trash"
 msgstr "Преместване на всички съобщения в ко&шчето"
 
-#: kmmainwidget.cpp:4254
+#: kmmainwidget.cpp:4263
 #, kde-format
 msgid "&Undo"
 msgstr "&Отмяна"
 
-#: kmmainwidget.cpp:4256
+#: kmmainwidget.cpp:4265
 #, kde-format
 msgid "&Undo: \"%1\""
 msgstr "&Отмяна: „%1“"
 
-#: kmmainwidget.cpp:4266
+#: kmmainwidget.cpp:4275
 #, kde-format
 msgid "&Redo"
 msgstr "&Повтаряне"
 
-#: kmmainwidget.cpp:4268
+#: kmmainwidget.cpp:4277
 #, kde-format
 msgid "&Redo: \"%1\""
 msgstr "&Повтаряне: \"%1\""
 
-#: kmmainwidget.cpp:4325
+#: kmmainwidget.cpp:4334
 #, kde-format
 msgid "Filter %1"
 msgstr "Филтър %1"
 
-#: kmmainwidget.cpp:4893
+#: kmmainwidget.cpp:4902
 #, kde-format
 msgctxt "Show shortcut for focus quick search. Don't change it"
 msgid "Search… <%1>"
 msgstr "Търсене… < %1>"
 
-#: kmmainwidget.cpp:4901
+#: kmmainwidget.cpp:4910
 #, kde-format
 msgid ""
 "Use of HTML in mail will make you more vulnerable to \"spam\" and may "
@@ -5806,13 +5806,13 @@ msgstr ""
 "Използването на HTML в писма ще ви направи по-уязвими към спам и може да "
 "увеличи риска от проблеми със сигурността."
 
-#: kmmainwidget.cpp:4905
+#: kmmainwidget.cpp:4914
 #, kde-format
 msgctxt "@action:button"
 msgid "Use HTML"
 msgstr "Използване на HTML"
 
-#: kmmainwidget.cpp:5056
+#: kmmainwidget.cpp:5065
 #, kde-format
 msgid ""
 "You have more than one email account set up.\n"
@@ -5828,41 +5828,41 @@ msgstr ""
 "персонализирани или\n"
 "деактивирайте функцията напълно в настройките на приставката на KMail."
 
-#: kmmainwidget.cpp:5059
+#: kmmainwidget.cpp:5068
 #, kde-format
 msgid "Enable Unified Mailboxes?"
 msgstr "Активиране на унифицирани пощенски кутии?"
 
-#: kmmainwidget.cpp:5060
+#: kmmainwidget.cpp:5069
 #, kde-format
 msgctxt "@action:button"
 msgid "Enable Unified Mailboxes"
 msgstr "Активиране на унифицирани пощенски кутии"
 
-#: kmmainwidget.cpp:5061
+#: kmmainwidget.cpp:5070
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "Отказ"
 
-#: kmmainwidget.cpp:5095
+#: kmmainwidget.cpp:5104
 #, kde-format
 msgid "Do you want to restart Akonadi?"
 msgstr "Искате ли да рестартирате Akonadi?"
 
-#: kmmainwidget.cpp:5096
+#: kmmainwidget.cpp:5105
 #, kde-format
 msgctxt "@title:window"
 msgid "Restart Akonadi"
 msgstr "Рестартиране на Akonadi"
 
-#: kmmainwidget.cpp:5097
+#: kmmainwidget.cpp:5106
 #, kde-format
 msgctxt "@action:button"
 msgid "Restart"
 msgstr "Рестартиране"
 
-#: kmmainwidget.cpp:5104
+#: kmmainwidget.cpp:5113
 #, kde-format
 msgid "Akonadi restarted."
 msgstr "Akonadi е рестартиран."
@@ -6060,19 +6060,19 @@ msgstr "Преместване на съобщенията"
 msgid "Change Messages Status"
 msgstr "Промяна на статуса на съобщенията"
 
-#: kontactplugin/kmail/kcmkmailsummary.cpp:31
+#: kontactplugin/kmail/kcmkmailsummary.cpp:32
 #, kde-format
 msgctxt "@option:check"
 msgid "Show full path for folders"
 msgstr "Показване на пълния път за папки"
 
-#: kontactplugin/kmail/kcmkmailsummary.cpp:52
+#: kontactplugin/kmail/kcmkmailsummary.cpp:53
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show full path for each folder"
 msgstr "Показване на пълния път за всяка папка"
 
-#: kontactplugin/kmail/kcmkmailsummary.cpp:54
+#: kontactplugin/kmail/kcmkmailsummary.cpp:55
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -6155,23 +6155,23 @@ msgstr ""
 "Избиране на резюметата на приставките, които да се показват на страницата с "
 "резюмето."
 
-#: kontactplugin/summary/summaryview_part.cpp:47
+#: kontactplugin/summary/summaryview_part.cpp:48
 #, kde-format
 msgid "&Configure Summary View…"
 msgstr "&Конфигуриране на обобщен изглед…"
 
-#: kontactplugin/summary/summaryview_part.cpp:49
+#: kontactplugin/summary/summaryview_part.cpp:50
 #: kontactplugin/summary/summaryview_plugin.cpp:101
 #, kde-format
 msgid "Kontact Summary"
 msgstr "Резюме на Kontact"
 
-#: kontactplugin/summary/summaryview_part.cpp:60
+#: kontactplugin/summary/summaryview_part.cpp:61
 #, kde-format
 msgid "Configure the summary view"
 msgstr "Конфигуриране на обобщения изглед"
 
-#: kontactplugin/summary/summaryview_part.cpp:64
+#: kontactplugin/summary/summaryview_part.cpp:65
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -6182,12 +6182,12 @@ msgstr ""
 "кои резюмета искате да видите, а също така да ви позволи да конфигурирате "
 "резюметата по ваш вкус."
 
-#: kontactplugin/summary/summaryview_part.cpp:108
+#: kontactplugin/summary/summaryview_part.cpp:109
 #, kde-format
 msgid "Summary for %1"
 msgstr "Обобщение за %1"
 
-#: kontactplugin/summary/summaryview_part.cpp:363
+#: kontactplugin/summary/summaryview_part.cpp:364
 #, kde-format
 msgid "What's next?"
 msgstr "Какво следва?"

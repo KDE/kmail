@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2025-10-17 06:31+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -22,25 +22,25 @@ msgstr ""
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
 "X-Generator: Poedit 3.7\n"
 
-#: filterlogdialog.cpp:47
+#: filterlogdialog.cpp:48
 #, kde-format
 msgctxt "@action:button"
 msgid "Share…"
 msgstr "Deli…"
 
-#: filterlogdialog.cpp:49
+#: filterlogdialog.cpp:50
 #, kde-format
 msgctxt "@title:window"
 msgid "Filter Log Viewer"
 msgstr "Pregledovalnik dnevnika filtrov"
 
-#: filterlogdialog.cpp:71
+#: filterlogdialog.cpp:72
 #, kde-format
 msgctxt "@option:check"
 msgid "&Log filter activities"
 msgstr "Be&leži dejanja filtrov"
 
-#: filterlogdialog.cpp:76
+#: filterlogdialog.cpp:77
 #, kde-format
 msgid ""
 "You can turn logging of filter activities on and off here. Of course, log "
@@ -49,24 +49,24 @@ msgstr ""
 "Tu lahko vklopite in izklopite beleženje dejanj filtrov. Seveda se podatki "
 "zbirajo in prikažejo le, če je beleženje vključeno. "
 
-#: filterlogdialog.cpp:97
+#: filterlogdialog.cpp:98
 #, kde-format
 msgid "Logging Details"
 msgstr "Podrobnosti beleženja"
 
-#: filterlogdialog.cpp:104
+#: filterlogdialog.cpp:105
 #, kde-format
 msgctxt "@option:check"
 msgid "Log pattern description"
 msgstr "Beleži opis vzorca"
 
-#: filterlogdialog.cpp:109
+#: filterlogdialog.cpp:110
 #, kde-format
 msgctxt "@option:check"
 msgid "Log filter &rule evaluation"
 msgstr "Beleži v&rednotenje filtrirnega pravila"
 
-#: filterlogdialog.cpp:114
+#: filterlogdialog.cpp:115
 #, kde-format
 msgid ""
 "You can control the feedback in the log concerning the evaluation of the "
@@ -80,36 +80,36 @@ msgstr ""
 "vsako posamezno pravilo filtra. V nasprotnem primeru bo prikazan samo odziv "
 "vrednotenja vseh pravil posameznega filtra."
 
-#: filterlogdialog.cpp:121
+#: filterlogdialog.cpp:122
 #, kde-format
 msgctxt "@option:check"
 msgid "Log filter pattern evaluation"
 msgstr "Beleži vrednotenje filtrirnega vzorca"
 
-#: filterlogdialog.cpp:126
+#: filterlogdialog.cpp:127
 #, kde-format
 msgctxt "@option:check"
 msgid "Log filter actions"
 msgstr "Beleži dejanja filtra"
 
-#: filterlogdialog.cpp:136
+#: filterlogdialog.cpp:137
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Log size limit:"
 msgstr "Omejitev velikosti dnevnika:"
 
-#: filterlogdialog.cpp:144
+#: filterlogdialog.cpp:145
 #, kde-format
 msgid " KB"
 msgstr " KB"
 
-#: filterlogdialog.cpp:145
+#: filterlogdialog.cpp:146
 #, kde-format
 msgctxt "@label:spinbox Set the size of the logfile to unlimited."
 msgid "unlimited"
 msgstr "neomejeno"
 
-#: filterlogdialog.cpp:148
+#: filterlogdialog.cpp:149
 #, kde-format
 msgid ""
 "Collecting log data uses memory to temporarily store the log data; here you "
@@ -122,7 +122,7 @@ msgstr ""
 "uporabi: če velikost zbranih zapisov preseže to mejo, potem bodo najstarejši "
 "zapisi zavrženi dokler meja ni več presežena. "
 
-#: filterlogdialog.cpp:326
+#: filterlogdialog.cpp:335
 #, kde-format
 msgid ""
 "Could not write the file %1:\n"
@@ -131,7 +131,7 @@ msgstr ""
 "Ni bilo mogoče pisati v datoteko %1:\n"
 "»%2« je podroben opis napake."
 
-#: filterlogdialog.cpp:330
+#: filterlogdialog.cpp:339
 #, kde-format
 msgctxt "@title:window"
 msgid "KMail Error"

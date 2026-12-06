@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi_mailfilter_agent\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2026-08-31 00:04+0200\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -19,25 +19,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 26.08.0\n"
 
-#: filterlogdialog.cpp:47
+#: filterlogdialog.cpp:48
 #, kde-format
 msgctxt "@action:button"
 msgid "Share…"
 msgstr "Teilen …"
 
-#: filterlogdialog.cpp:49
+#: filterlogdialog.cpp:50
 #, kde-format
 msgctxt "@title:window"
 msgid "Filter Log Viewer"
 msgstr "Betrachter für Filter-Protokoll"
 
-#: filterlogdialog.cpp:71
+#: filterlogdialog.cpp:72
 #, kde-format
 msgctxt "@option:check"
 msgid "&Log filter activities"
 msgstr "&Filtervorgänge protokollieren"
 
-#: filterlogdialog.cpp:76
+#: filterlogdialog.cpp:77
 #, kde-format
 msgid ""
 "You can turn logging of filter activities on and off here. Of course, log "
@@ -47,24 +47,24 @@ msgstr ""
 "werden. Protokolle werden nur geschrieben und angezeigt, wenn diese "
 "Einstellung aktiviert ist."
 
-#: filterlogdialog.cpp:97
+#: filterlogdialog.cpp:98
 #, kde-format
 msgid "Logging Details"
 msgstr "Details zur Protokollierung"
 
-#: filterlogdialog.cpp:104
+#: filterlogdialog.cpp:105
 #, kde-format
 msgctxt "@option:check"
 msgid "Log pattern description"
 msgstr "Beschreibung der Protokollmuster"
 
-#: filterlogdialog.cpp:109
+#: filterlogdialog.cpp:110
 #, kde-format
 msgctxt "@option:check"
 msgid "Log filter &rule evaluation"
 msgstr "Protokollierung der Filter&regeln"
 
-#: filterlogdialog.cpp:114
+#: filterlogdialog.cpp:115
 #, kde-format
 msgid ""
 "You can control the feedback in the log concerning the evaluation of the "
@@ -78,36 +78,36 @@ msgstr ""
 "Filterregel ausführlich protokolliert; anderenfalls wird nur das Ergebnis "
 "der Anwendung aller Regeln eines Filters protokolliert."
 
-#: filterlogdialog.cpp:121
+#: filterlogdialog.cpp:122
 #, kde-format
 msgctxt "@option:check"
 msgid "Log filter pattern evaluation"
 msgstr "Protokollierung der Filtermusterauswertung"
 
-#: filterlogdialog.cpp:126
+#: filterlogdialog.cpp:127
 #, kde-format
 msgctxt "@option:check"
 msgid "Log filter actions"
 msgstr "Filteraktionen protokollieren"
 
-#: filterlogdialog.cpp:136
+#: filterlogdialog.cpp:137
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Log size limit:"
 msgstr "Maximale Protokollgröße:"
 
-#: filterlogdialog.cpp:144
+#: filterlogdialog.cpp:145
 #, kde-format
 msgid " KB"
 msgstr " kB"
 
-#: filterlogdialog.cpp:145
+#: filterlogdialog.cpp:146
 #, kde-format
 msgctxt "@label:spinbox Set the size of the logfile to unlimited."
 msgid "unlimited"
 msgstr "unbegrenzt"
 
-#: filterlogdialog.cpp:148
+#: filterlogdialog.cpp:149
 #, kde-format
 msgid ""
 "Collecting log data uses memory to temporarily store the log data; here you "
@@ -120,7 +120,7 @@ msgstr ""
 "der Protokolldaten diese Grenze überschreitet, werden die ältesten Daten "
 "verworfen. "
 
-#: filterlogdialog.cpp:326
+#: filterlogdialog.cpp:335
 #, kde-format
 msgid ""
 "Could not write the file %1:\n"
@@ -129,7 +129,7 @@ msgstr ""
 "Die Datei %1 kann nicht geschrieben werden:\n"
 "Die ausführliche Fehlerbeschreibung lautet: „%2“."
 
-#: filterlogdialog.cpp:330
+#: filterlogdialog.cpp:339
 #, kde-format
 msgctxt "@title:window"
 msgid "KMail Error"

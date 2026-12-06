@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi_sendlater_agent\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-22 00:51+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-10-22 09:42-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -21,86 +21,86 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Lokalize 26.08.2\n"
 
-#: sendlaterconfigurewidget.cpp:58
+#: sendlaterconfigurewidget.cpp:59
 #, kde-format
 msgid "To"
 msgstr "Para"
 
-#: sendlaterconfigurewidget.cpp:58
+#: sendlaterconfigurewidget.cpp:59
 #, kde-format
 msgid "Subject"
 msgstr "Assunto"
 
 # Manter a tradução com o menor tamanho possível. (Alvarenga)
-#: sendlaterconfigurewidget.cpp:58
+#: sendlaterconfigurewidget.cpp:59
 #, kde-format
 msgid "Send around"
 msgstr "Enviar em"
 
-#: sendlaterconfigurewidget.cpp:58
+#: sendlaterconfigurewidget.cpp:59
 #, kde-format
 msgid "Recurrent"
 msgstr "Recorrente"
 
-#: sendlaterconfigurewidget.cpp:60
+#: sendlaterconfigurewidget.cpp:61
 #, kde-format
 msgid "Message Id"
 msgstr "ID da mensagem"
 
-#: sendlaterconfigurewidget.cpp:71
+#: sendlaterconfigurewidget.cpp:72
 #, kde-format
 msgid "No messages waiting…"
 msgstr "Não há mensagens em espera…"
 
-#: sendlaterconfigurewidget.cpp:95
+#: sendlaterconfigurewidget.cpp:96
 #, kde-format
 msgctxt "@action"
 msgid "Send now"
 msgstr "Enviar agora"
 
-#: sendlaterconfigurewidget.cpp:98
+#: sendlaterconfigurewidget.cpp:99
 #, kde-format
 msgctxt "@action"
 msgid "Delete"
 msgstr "Excluir"
 
-#: sendlaterconfigurewidget.cpp:156
+#: sendlaterconfigurewidget.cpp:157
 #, kde-format
 msgid "Yes"
 msgstr "Sim"
 
-#: sendlaterconfigurewidget.cpp:156
+#: sendlaterconfigurewidget.cpp:157
 #, kde-format
 msgid "No"
 msgstr "Não"
 
-#: sendlaterconfigurewidget.cpp:206
+#: sendlaterconfigurewidget.cpp:211
 #, kde-format
 msgid "Do you want to delete the selected item?"
 msgid_plural "Do you want to delete the selected items?"
 msgstr[0] "Deseja excluir o item selecionado?"
 msgstr[1] "Deseja excluir os itens selecionados?"
 
-#: sendlaterconfigurewidget.cpp:207
+#: sendlaterconfigurewidget.cpp:212
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Items"
 msgstr "Excluir itens"
 
-#: sendlaterconfigurewidget.cpp:215
+#: sendlaterconfigurewidget.cpp:220
 #, kde-format
 msgid "Do you want to delete the message as well?"
 msgid_plural "Do you want to delete the messages as well?"
 msgstr[0] "Deseja excluir a mensagem também?"
 msgstr[1] "Deseja excluir as mensagens também?"
 
-#: sendlaterconfigurewidget.cpp:216
+#: sendlaterconfigurewidget.cpp:221
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Messages"
 msgstr "Excluir mensagens"
 
-#: sendlaterconfigurewidget.cpp:218
+#: sendlaterconfigurewidget.cpp:223
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Delete"
@@ -146,7 +146,7 @@ msgstr "Não é possível enviar a mensagem."
 msgid "Message sent"
 msgstr "Mensagem enviada"
 
-#: sendlatermanager.cpp:190
+#: sendlatermanager.cpp:195
 #, kde-format
 msgid ""
 "An error was found:\n"
@@ -157,13 +157,13 @@ msgstr ""
 "%1\n"
 "Deseja tentar enviá-la novamente?"
 
-#: sendlatermanager.cpp:191
+#: sendlatermanager.cpp:196
 #, kde-format
 msgctxt "@title:window"
 msgid "Error found"
 msgstr "Erro encontrado"
 
-#: sendlatermanager.cpp:192
+#: sendlatermanager.cpp:197
 #, kde-format
 msgctxt "@action:button"
 msgid "Resend"

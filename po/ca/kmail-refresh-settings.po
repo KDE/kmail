@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-06-23 08:42+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -72,31 +72,31 @@ msgstr "Neteja la configuració"
 msgid "Finish"
 msgstr "Finalitza"
 
-#: refreshsettingscleanuppage.cpp:23
+#: refreshsettingscleanuppage.cpp:24
 #, kde-format
 msgctxt "@action:button"
 msgid "Clean"
 msgstr "Neteja"
 
-#: refreshsettingscleanuppage.cpp:52
+#: refreshsettingscleanuppage.cpp:57
 #, kde-format
 msgid "Remove obsolete \"TipOfDay\" settings: Done"
 msgstr "Elimina la configuració «TipOfDay» obsoleta: Fet"
 
 # skip-rule: rst-link0italic,rst-italic2
-#: refreshsettingscleanuppage.cpp:64
+#: refreshsettingscleanuppage.cpp:73
 #, kde-format
 msgid "Delete Dialog settings in file `%1`: Done"
 msgstr "Eliminació de la configuració dels diàlegs en el fitxer «%1»: Fet"
 
 # skip-rule: rst-link0italic,rst-italic2
-#: refreshsettingscleanuppage.cpp:76
+#: refreshsettingscleanuppage.cpp:89
 #, kde-format
 msgid "Delete Filters settings in file `%1`: Done"
 msgstr "Eliminació de la configuració dels filtres en el fitxer «%1»: Fet"
 
 # skip-rule: rst-link0italic,rst-italic2
-#: refreshsettingscleanuppage.cpp:92
+#: refreshsettingscleanuppage.cpp:109
 #, kde-format
 msgid "Clean Folder Settings in setting file `%1`: Done"
 msgstr ""
@@ -104,7 +104,7 @@ msgstr ""
 "«%1»: Fet"
 
 # skip-rule: rst-link0italic,rst-italic2
-#: refreshsettingscleanuppage.cpp:141
+#: refreshsettingscleanuppage.cpp:162
 #, kde-format
 msgid "Clean Dialog Size in setting file `%1`: Done"
 msgstr "Neteja la mida del diàleg en el fitxer de configuració «%1»: Fet"

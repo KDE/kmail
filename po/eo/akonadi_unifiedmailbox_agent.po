@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2024-07-03 21:54+0200\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
@@ -100,17 +100,17 @@ msgstr "Elekti piktogramon..."
 msgid "Icon:"
 msgstr "Piktogramo:"
 
-#: unifiedmailboxmanager.cpp:299
+#: unifiedmailboxmanager.cpp:304
 #, kde-format
 msgid "Inbox"
 msgstr "Enirkesto"
 
-#: unifiedmailboxmanager.cpp:306
+#: unifiedmailboxmanager.cpp:311
 #, kde-format
 msgid "Sent"
 msgstr "Sendita"
 
-#: unifiedmailboxmanager.cpp:313
+#: unifiedmailboxmanager.cpp:318
 #, kde-format
 msgid "Drafts"
 msgstr "Malnetoj"

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi_mailfilter_agent\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2025-10-31 20:23+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -21,25 +21,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 25.04.0\n"
 
-#: filterlogdialog.cpp:47
+#: filterlogdialog.cpp:48
 #, kde-format
 msgctxt "@action:button"
 msgid "Share…"
 msgstr "Jaa…"
 
-#: filterlogdialog.cpp:49
+#: filterlogdialog.cpp:50
 #, kde-format
 msgctxt "@title:window"
 msgid "Filter Log Viewer"
 msgstr "Suodatinlokikatselin"
 
-#: filterlogdialog.cpp:71
+#: filterlogdialog.cpp:72
 #, kde-format
 msgctxt "@option:check"
 msgid "&Log filter activities"
 msgstr "Kirjaa suodatustapahtumat &lokiin"
 
-#: filterlogdialog.cpp:76
+#: filterlogdialog.cpp:77
 #, kde-format
 msgid ""
 "You can turn logging of filter activities on and off here. Of course, log "
@@ -48,24 +48,24 @@ msgstr ""
 "Tässä voit ottaa suodatustapahtumien kirjauksen lokiin käyttöön tai poistaa "
 "sen käytöstä."
 
-#: filterlogdialog.cpp:97
+#: filterlogdialog.cpp:98
 #, kde-format
 msgid "Logging Details"
 msgstr "Kirjaamisen yksityiskohdat"
 
-#: filterlogdialog.cpp:104
+#: filterlogdialog.cpp:105
 #, kde-format
 msgctxt "@option:check"
 msgid "Log pattern description"
 msgstr "Lokihahmon kuvaus"
 
-#: filterlogdialog.cpp:109
+#: filterlogdialog.cpp:110
 #, kde-format
 msgctxt "@option:check"
 msgid "Log filter &rule evaluation"
 msgstr "Kirjaa lokiin &suodinsääntöjen suoritus"
 
-#: filterlogdialog.cpp:114
+#: filterlogdialog.cpp:115
 #, kde-format
 msgid ""
 "You can control the feedback in the log concerning the evaluation of the "
@@ -79,36 +79,36 @@ msgstr ""
 "kustakin yksittäisestä suodinsäännöstä, muuten kerrotaan vain yksittäisen "
 "suotimen kaikkien sääntöjen tulos."
 
-#: filterlogdialog.cpp:121
+#: filterlogdialog.cpp:122
 #, kde-format
 msgctxt "@option:check"
 msgid "Log filter pattern evaluation"
 msgstr "Kirjaa lokiin suodinhahmojen suoritus"
 
-#: filterlogdialog.cpp:126
+#: filterlogdialog.cpp:127
 #, kde-format
 msgctxt "@option:check"
 msgid "Log filter actions"
 msgstr "Kirjaa lokii suotimen toiminnot"
 
-#: filterlogdialog.cpp:136
+#: filterlogdialog.cpp:137
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Log size limit:"
 msgstr "Lokikoon rajoitus:"
 
-#: filterlogdialog.cpp:144
+#: filterlogdialog.cpp:145
 #, kde-format
 msgid " KB"
 msgstr " kt"
 
-#: filterlogdialog.cpp:145
+#: filterlogdialog.cpp:146
 #, kde-format
 msgctxt "@label:spinbox Set the size of the logfile to unlimited."
 msgid "unlimited"
 msgstr "ei rajoitusta"
 
-#: filterlogdialog.cpp:148
+#: filterlogdialog.cpp:149
 #, kde-format
 msgid ""
 "Collecting log data uses memory to temporarily store the log data; here you "
@@ -121,7 +121,7 @@ msgstr ""
 "kerätyn lokitiedon koko ylittää tämän rajan, vanhimpia tietoja hylätään, "
 "kunnes raja ei enää ylity. "
 
-#: filterlogdialog.cpp:326
+#: filterlogdialog.cpp:335
 #, kde-format
 msgid ""
 "Could not write the file %1:\n"
@@ -130,7 +130,7 @@ msgstr ""
 "Ei voitu kirjoittaa tiedostoon %1:\n"
 "”%2” on virheen yksityiskohtainen kuvaus."
 
-#: filterlogdialog.cpp:330
+#: filterlogdialog.cpp:339
 #, kde-format
 msgctxt "@title:window"
 msgid "KMail Error"

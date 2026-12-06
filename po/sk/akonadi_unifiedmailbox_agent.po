@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi_unifiedmailbox_agent\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2021-07-20 17:52+0200\n"
 "Last-Translator: Matej Mrenica <matejm98mthw@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -94,17 +94,17 @@ msgstr "Vybrať ikonu…"
 msgid "Icon:"
 msgstr "Ikona:"
 
-#: unifiedmailboxmanager.cpp:299
+#: unifiedmailboxmanager.cpp:304
 #, kde-format
 msgid "Inbox"
 msgstr "Inbox"
 
-#: unifiedmailboxmanager.cpp:306
+#: unifiedmailboxmanager.cpp:311
 #, kde-format
 msgid "Sent"
 msgstr "Odoslané"
 
-#: unifiedmailboxmanager.cpp:313
+#: unifiedmailboxmanager.cpp:318
 #, kde-format
 msgid "Drafts"
 msgstr "Koncepty"

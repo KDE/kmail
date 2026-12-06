@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2013-09-30 02:24+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -318,20 +318,20 @@ msgstr "Авторы, Qt4/KDE4 жүесіне бейімдеген"
 msgid "An optional argument 'file' "
 msgstr "Міндетті емес 'file' аргументі "
 
-#: messagepropertydialog.cpp:42
+#: messagepropertydialog.cpp:43
 #, fuzzy, kde-format
 #| msgid "Message Properties"
 msgctxt "@title:window"
 msgid "Message Properties"
 msgstr "Хабарламаның қасиеттері"
 
-#: messagepropertydialog.cpp:55
+#: messagepropertydialog.cpp:56
 #, kde-format
 msgctxt "@title:column property name"
 msgid "Name"
 msgstr "Атауы"
 
-#: messagepropertydialog.cpp:55
+#: messagepropertydialog.cpp:56
 #, kde-format
 msgctxt "@title:column property value"
 msgid "Value"

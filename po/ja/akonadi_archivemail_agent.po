@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: archivemailagent\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2012-04-12 22:43-0700\n"
 "Last-Translator: Japanese KDE translation team <kde-jp@kde.org>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -67,7 +67,7 @@ msgstr ""
 msgid "unlimited"
 msgstr ""
 
-#: archivemailinfo.cpp:69 archivemailinfo.cpp:85
+#: archivemailinfo.cpp:70 archivemailinfo.cpp:86
 #, kde-format
 msgctxt "Start of the filename for a mail archive file"
 msgid "Archive"

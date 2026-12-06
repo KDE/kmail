@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2026-11-04 20:08+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: \n"
@@ -71,7 +71,7 @@ msgstr "Maximální počet archivů:"
 msgid "unlimited"
 msgstr "bez omezení"
 
-#: archivemailinfo.cpp:69 archivemailinfo.cpp:85
+#: archivemailinfo.cpp:70 archivemailinfo.cpp:86
 #, kde-format
 msgctxt "Start of the filename for a mail archive file"
 msgid "Archive"

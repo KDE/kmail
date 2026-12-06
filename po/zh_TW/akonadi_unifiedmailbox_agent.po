@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-15 00:46+0000\n"
+"POT-Creation-Date: 2026-12-05 18:52+0000\n"
 "PO-Revision-Date: 2025-09-25 02:24+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -95,17 +95,17 @@ msgstr "選取圖示…"
 msgid "Icon:"
 msgstr "圖示："
 
-#: unifiedmailboxmanager.cpp:299
+#: unifiedmailboxmanager.cpp:304
 #, kde-format
 msgid "Inbox"
 msgstr "收件匣"
 
-#: unifiedmailboxmanager.cpp:306
+#: unifiedmailboxmanager.cpp:311
 #, kde-format
 msgid "Sent"
 msgstr "寄件備份"
 
-#: unifiedmailboxmanager.cpp:313
+#: unifiedmailboxmanager.cpp:318
 #, kde-format
 msgid "Drafts"
 msgstr "草稿匣"
