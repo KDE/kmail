@@ -23,7 +23,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:08+0000\n"
-"PO-Revision-Date: 2026-10-09 11:12+0300\n"
+"PO-Revision-Date: 2026-11-06 19:04+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -543,19 +543,18 @@ msgstr "Noutoasetukset"
 #: configuredialog/configureaccessibilitypage.cpp:28
 #, kde-format
 msgid "Text to Speech"
-msgstr ""
+msgstr "Puhesynteesi"
 
 #: configuredialog/configureaccessibilitypage.cpp:32
-#, fuzzy, kde-format
-#| msgid "Rich Text"
+#, kde-format
 msgid "Speech to Text"
-msgstr "Muotoiltu teksti"
+msgstr "Puheentunnistus"
 
 #: configuredialog/configureaccessibilitypage.cpp:82
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable Speech To Text"
-msgstr ""
+msgstr "Käytä puhesynteesiä"
 
 #: configuredialog/configureaccountpage.cpp:56
 #, kde-format
@@ -3762,7 +3761,10 @@ msgid "&Enable signature"
 msgstr "Käytä &allekirjoitusta"
 
 #: identity/signatureconfigurator.cpp:109
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Check this box if you want KMail to append a signature to mails written "
+#| "with this identity."
 msgid ""
 "Check this box if you want KMail to append a signature to mails written with "
 "this identity."
@@ -3776,7 +3778,9 @@ msgid "Click on the widgets below to obtain help on the input methods."
 msgstr "Napsauta alla olevia elementtejä saadaksesi ohjeita syöttötavoista."
 
 #: identity/signatureconfigurator.cpp:120
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "continuation of \"obtain signature text from\""
+#| msgid "Input Field Below"
 msgctxt "continuation of \"obtain signature text from\""
 msgid "Input Field Below"
 msgstr "Alla olevasta kentästä"
@@ -3789,7 +3793,9 @@ msgid "File"
 msgstr "Tiedosto"
 
 #: identity/signatureconfigurator.cpp:122
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "continuation of \"obtain signature text from\""
+#| msgid "Output of Command"
 msgctxt "continuation of \"obtain signature text from\""
 msgid "Output of Command"
 msgstr "komennon tulosteesta"
@@ -3802,7 +3808,8 @@ msgid "Obtain signature &text from:"
 msgstr "Ota allekirjoituksen &teksti:"
 
 #: identity/signatureconfigurator.cpp:163
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Use this field to enter an arbitrary static signature."
 msgid "Use this field to enter an arbitrary static signature."
 msgstr "Anna tähän kenttään mielivaltainen muuttumaton allekirjoitus."
 
@@ -3819,7 +3826,11 @@ msgid "Text File (*.txt)"
 msgstr ""
 
 #: identity/signatureconfigurator.cpp:221
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Use this requester to specify a text file that contains your signature. "
+#| "It will be read every time you create a new mail or append a new "
+#| "signature."
 msgid ""
 "Use this requester to specify a text file that contains your signature. It "
 "will be read every time you create a new mail or append a new signature."
@@ -3843,7 +3854,8 @@ msgid "Edit &File"
 msgstr "&Muokkaa tiedostoa"
 
 #: identity/signatureconfigurator.cpp:232
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Opens the specified file in a text editor."
 msgid "Opens the specified file in a text editor."
 msgstr "Avaa valitun tiedoston tekstieditorissa."
 
@@ -4635,10 +4647,9 @@ msgid "Followup Reminder Agent was not registered."
 msgstr "Vastaamisen seurannasta muistuttaja -agenttia ei ole rekisteröity."
 
 #: kmlaunchexternalcomponent.cpp:69
-#, fuzzy, kde-format
-#| msgid "Send Later Agent was not registered."
+#, kde-format
 msgid "Snooze Agent was not registered."
-msgstr "Lähetä myöhemmin -agenttia ei ole rekisteröity."
+msgstr "Torkutusagenttia ei ole rekisteröity."
 
 #: kmlaunchexternalcomponent.cpp:81 kmlaunchexternalcomponent.cpp:89
 #, kde-format
@@ -6330,11 +6341,10 @@ msgid "Archive Message"
 msgstr "Arkistoi viesti"
 
 #: messageactions.cpp:89
-#, fuzzy, kde-format
-#| msgid "&Configure KMail…"
+#, kde-format
 msgctxt "@action"
 msgid "&Configure Snooze…"
-msgstr "&KMailin asetukset…"
+msgstr "T&orkutuksen asetukset…"
 
 #: messageactions.cpp:90
 #, kde-format
@@ -6682,7 +6692,7 @@ msgstr "Viimeisimmäksi valittu hakemisto hakemistovalintaikkunassa."
 #: settings/kmail.kcfg:77
 #, kde-format
 msgid "Enable speech to text"
-msgstr ""
+msgstr "Käytä puhesynteesiä"
 
 #. i18n: ectx: label, entry (SystemTrayEnabled), group (General)
 #: settings/kmail.kcfg:87
@@ -6968,55 +6978,50 @@ msgstr "Määrittää käytännettä esitettäessä käytettävän käytänteen"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Snooze"
-msgstr ""
+msgstr "Torkuta"
 
 #: snooze/snoozemenu.cpp:21
 #, kde-format
 msgctxt "@action"
 msgid "One hour later"
-msgstr ""
+msgstr "Tuntia myöhemmin"
 
 #: snooze/snoozemenu.cpp:26
 #, kde-format
 msgctxt "@action"
 msgid "Eight hours later"
-msgstr ""
+msgstr "Kahdeksan tuntia myöhemmin"
 
-# *** TARKISTA: Oletan näiden jatkavan joko jonoa ”Next archive in” tai jonoa ”Archive will be done %1” (tai kumpaakin!)
+# *** TARKISTA: Vaikea tietää, mitä nämä jonot jatkavat!
 #: snooze/snoozemenu.cpp:31
-#, fuzzy, kde-format
-#| msgid "Tomorrow"
-#| msgid_plural "%1 days"
+#, kde-format
 msgctxt "@action"
 msgid "Tomorrow"
-msgstr "huomenna"
+msgstr "Huomenna"
 
 #: snooze/snoozemenu.cpp:36
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "&Next Message"
+#, kde-format
 msgctxt "@action"
 msgid "Next week"
-msgstr "&Seuraava viesti"
+msgstr "Ensi viikolla"
 
 #: snooze/snoozemenu.cpp:42
-#, fuzzy, kde-format
-#| msgid "Custom Account…"
+#, kde-format
 msgctxt "@action"
 msgid "Custom…"
-msgstr "Mukautettu tili…"
+msgstr "Mukautettu…"
 
 #: snooze/snoozeselectdatetimedialog.cpp:21
 #, kde-format
 msgctxt "@title:window"
 msgid "Snooze Until"
-msgstr ""
+msgstr "Torkuta"
 
 #: snooze/snoozeselectdatetimedialog.cpp:35
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Wake up on:"
-msgstr ""
+msgstr "Herää:"
 
 #: tag/tagactionmanager.cpp:87 tag/tagactionmanager.cpp:204
 #, kde-format
