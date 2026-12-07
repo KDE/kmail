@@ -1,0 +1,103 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kmail package.
+# SPDX-FileCopyrightText: 2026 Tommi Nieminen <translator@legisign.org>
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kmail\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-05 00:56+0000\n"
+"PO-Revision-Date: 2026-11-06 19:02+0200\n"
+"Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
+"Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 25.04.0\n"
+
+#: snoozeagent.cpp:38
+#, kde-format
+msgid "Snooze Agent"
+msgstr "Torkutusagentti"
+
+#: snoozeagent.cpp:172
+#, kde-format
+msgid "Snoozed"
+msgstr "Torkutettu"
+
+#: snoozeconfigurewidget.cpp:54
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Poista"
+
+#: snoozeconfigurewidget.cpp:55
+#, kde-format
+msgctxt "@action:button"
+msgid "Wake Up Now"
+msgstr "Herää nyt"
+
+#: snoozeconfigurewidget.cpp:64
+#, kde-format
+msgctxt "@title:column send mail from"
+msgid "From"
+msgstr "Lähettäjä"
+
+#: snoozeconfigurewidget.cpp:65
+#, kde-format
+msgctxt "@title:column mail subject"
+msgid "Subject"
+msgstr "Aihe"
+
+#: snoozeconfigurewidget.cpp:66
+#, kde-format
+msgctxt "@title:column when the message comes back"
+msgid "Wake Up"
+msgstr "Herätys"
+
+#: snoozeconfigurewidget.cpp:136
+#, kde-format
+msgid ""
+"Do you want to unsnooze the selected message?\n"
+"It will come back without notification."
+msgid_plural ""
+"Do you want to unsnooze the %1 selected messages?\n"
+"They will come back without notification."
+msgstr[0] ""
+"Haluatko poistaa valitun viestin torkutuksen?\n"
+"Se palaa ilmoituksitta."
+msgstr[1] ""
+"Haluatko poistaa valittujen %1 viestin torkutuksen?\n"
+"Ne palaavat ilmoituksitta."
+
+#: snoozeconfigurewidget.cpp:139
+#, kde-format
+msgctxt "@title:window"
+msgid "Unsnooze Messages"
+msgstr "Poista viestien torkutus"
+
+#: snoozeconfigurewidget.cpp:140
+#, kde-format
+msgctxt "@action:button"
+msgid "Unsnooze"
+msgstr "Poista torkutus"
+
+#: snoozeconfigurewidget.cpp:177
+#, kde-format
+msgctxt "@action"
+msgid "Show Message"
+msgstr "Näytä viesti"
+
+#: snoozeconfigurewidget.cpp:180
+#, kde-format
+msgctxt "@action"
+msgid "Wake Up Now"
+msgstr "Herää nyt"
+
+#: snoozeconfigurewidget.cpp:182
+#, kde-format
+msgctxt "@action"
+msgid "Unsnooze"
+msgstr "Poista torkutus"
