@@ -2251,10 +2251,8 @@ void KMComposerWin::slotInsertFile()
 
 void KMComposerWin::slotRecentListFileClear()
 {
-    KSharedConfig::Ptr config = KMKernel::self()->config();
-    KConfigGroup group(config, u"Composer"_s);
-    group.deleteEntry("recent-urls");
-    group.deleteEntry("recent-encoding");
+    KMailSettings::self()->setRecentUrls({});
+    KMailSettings::self()->setRecentEncodings({});
     KMailSettings::self()->save();
 }
 
