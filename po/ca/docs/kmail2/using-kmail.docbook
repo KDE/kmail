@@ -3467,7 +3467,7 @@ into your configured archive folder for easy viewing later on.
 <listitem>
 <para
 >Aquesta característica exporta la configuració i el correu local a un fitxer comprimit. Per a més detalls, vegeu <ulink url="help:/pimsettingexporter"
->Exportador de les dades PIM</ulink
+>Exportador de dades PIM</ulink
 >.</para>
 </listitem>
 </varlistentry>
@@ -3495,8 +3495,8 @@ into your configured archive folder for easy viewing later on.
 ></term>
 <listitem>
 <para
->Si heu utilitzat l'Exportador de les dades PIM per a crear còpies de seguretat del correu electrònic i o de la configuració local, si us plau, utilitzeu-lo de nou per a restaurar les dades al &kmail;. Per a més detalls, vegeu <ulink url="help:/pimsettingexporter"
->Exportador de les dades PIM</ulink
+>Si heu utilitzat l'Exportador de dades PIM per a crear còpies de seguretat del correu electrònic i o de la configuració local, si us plau, utilitzeu-lo de nou per a restaurar les dades al &kmail;. Per a més detalls, vegeu <ulink url="help:/pimsettingexporter"
+>Exportador de dades PIM</ulink
 >.</para>
 </listitem
 ></varlistentry>

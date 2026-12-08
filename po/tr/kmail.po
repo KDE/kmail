@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:08+0000\n"
-"PO-Revision-Date: 2026-12-05 20:54+0300\n"
+"PO-Revision-Date: 2026-12-07 17:40+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -2877,7 +2877,7 @@ msgstr "Koleksiyon listesi boş. %1"
 #, kde-format
 msgid ""
 "This folder %1 is read only. Please verify the configuration of account %2"
-msgstr "%1 klasörü saltokunur. Lütfen şu hesap için ayarları onaylayın: %2"
+msgstr "%1 klasörü salt okunur. Lütfen şu hesap için ayarları onaylayın: %2"
 
 #: folderarchive/folderarchiveagentjob.cpp:103
 #, kde-format
@@ -6645,7 +6645,7 @@ msgstr ""
 #: settings/kmail.kcfg:55
 #, kde-format
 msgid "Allow local flags in read-only folders"
-msgstr "Saltokunur klasörlerde yerel bayraklara izin ver"
+msgstr "Salt okunur klasörlerde yerel bayraklara izin ver"
 
 #. i18n: ectx: label, entry (SendOnCheck), group (Behaviour)
 #: settings/kmail.kcfg:59

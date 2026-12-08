@@ -2885,8 +2885,8 @@
 ></term>
   <listitem
 ><para
->Llança el diàleg Exportador de les dades PIM, el qual assisteix en exportar les opcions de configuració i el correu electrònic, o a restaurar des d'una còpia de seguretat. Per a més detalls, vegeu <ulink url="help:/pimdataexporter"
->Exportador de les dades PIM</ulink
+>Llança el diàleg Exportador de dades PIM, el qual assisteix en exportar les opcions de configuració i el correu electrònic, o a restaurar des d'una còpia de seguretat. Per a més detalls, vegeu <ulink url="help:/pimdataexporter"
+>Exportador de dades PIM</ulink
 >.</para
 ></listitem>
 </varlistentry>
@@ -4642,7 +4642,7 @@
 >Estil</guilabel
 >, <guilabel
 >Lletra / Mida</guilabel
->, &etc;) i Direcció del text (en cas que feu servir un alfabet de dreta a esquerra). Recordeu que la barra d'eines HTML s'activa i desactiva amb facilitat mitjançant el botó <guibutton
+>, &etc;) i Direcció del text (en cas que feu servir una escriptura de dreta a esquerra). Recordeu que la barra d'eines HTML s'activa i desactiva amb facilitat mitjançant el botó <guibutton
 >Text enriquit</guibutton
 > de la barra d'eines principal.</para
 ></listitem>
