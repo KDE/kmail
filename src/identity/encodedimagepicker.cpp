@@ -127,12 +127,13 @@ void EncodedImagePicker::selectFromAddressBookDone(KJob *job)
 {
     const Akonadi::ContactSearchJob *searchJob = qobject_cast<Akonadi::ContactSearchJob *>(job);
 
-    if (searchJob->contacts().isEmpty()) {
+    const KContacts::Addressee::List contacts = searchJob->contacts();
+    if (contacts.isEmpty()) {
         KMessageBox::information(this, i18n("You do not have your own contact defined in the address book."), i18nc("@title:window", "No Picture"));
         return;
     }
 
-    if (const Addressee contact = searchJob->contacts().constFirst(); contact.photo().isIntern()) {
+    if (const Addressee contact = contacts.constFirst(); contact.photo().isIntern()) {
         if (const QImage photo = contact.photo().data(); photo.isNull()) {
             KMessageBox::information(this, i18n("No picture set for your address book entry."), i18nc("@title:window", "No Picture"));
         } else {
