@@ -204,7 +204,7 @@ AboutData::AboutData()
     using KMail::credits;
     const unsigned int numberAuthors(sizeof authors / sizeof *authors);
     for (unsigned int i = 0; i < numberAuthors; ++i) {
-        addAuthor(i18n(authors[i].name),
+        addAuthor(QString::fromUtf8(authors[i].name),
                   authors[i].desc.untranslatedText() ? authors[i].desc.toString() : QString(),
                   QLatin1StringView(authors[i].email),
                   QLatin1StringView(authors[i].web));
@@ -212,7 +212,7 @@ AboutData::AboutData()
 
     const unsigned int numberCredits(sizeof credits / sizeof *credits);
     for (unsigned int i = 0; i < numberCredits; ++i) {
-        addCredit(i18n(credits[i].name),
+        addCredit(QString::fromUtf8(credits[i].name),
                   credits[i].desc.untranslatedText() ? credits[i].desc.toString() : QString(),
                   QLatin1StringView(credits[i].email),
                   QLatin1StringView(credits[i].web));
