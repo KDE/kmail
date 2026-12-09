@@ -265,6 +265,10 @@ void MessageActions::slotSnoozeRequested(SnoozeMenu::SnoozeType type)
         return;
     }
 
+    if (wakeUpDateTime <= QDateTime::currentDateTime()) {
+        return;
+    }
+
     auto job = new SnoozeMessagesJob(this);
     job->setItems(items);
     job->setWakeUpDateTime(wakeUpDateTime);
