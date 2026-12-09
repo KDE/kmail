@@ -106,6 +106,7 @@ void CreateNewContactJob::slotResourceCreationDone(KJob *job)
     }
 
     auto configureDialog = new Akonadi::AgentConfigurationDialog(createAgentJob->instance(), mParentWidget);
+    configureDialog->setAttribute(Qt::WA_DeleteOnClose);
     connect(configureDialog, &QDialog::accepted, this, [this] {
         createContact();
         emitResult();
