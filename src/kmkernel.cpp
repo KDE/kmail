@@ -1701,6 +1701,7 @@ void KMKernel::stopAgentInstance()
 
 void KMKernel::slotCollectionRemoved(const Akonadi::Collection &col)
 {
+    mFolderArchiveManager->slotCollectionRemoved(col);
     KConfigGroup group(KMKernel::config(), MailCommon::FolderSettings::configGroupName(col));
     group.deleteGroup();
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
