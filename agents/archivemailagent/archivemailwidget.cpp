@@ -185,7 +185,7 @@ void ArchiveMailWidget::updateDiffDate(ArchiveMailItem *item, ArchiveMailInfo *i
 {
     const QDate diffDate = ArchiveMailAgentUtil::diffDate(info);
     const qint64 diff = QDate::currentDate().daysTo(diffDate);
-    const QString dateStr{i18np("Tomorrow", "%1 days", diff)};
+    const QString dateStr{diff < 0 ? i18n("Overdue") : i18np("Tomorrow", "%1 days", diff)};
     item->setText(ArchiveMailWidget::NextArchive, dateStr);
     if (diff < 0) {
         if (info->isEnabled()) {
