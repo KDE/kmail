@@ -116,7 +116,7 @@ void OpenComposerJob::slotOpenComposer()
     QMimeDatabase mimeDb;
     for (QList<QUrl>::ConstIterator it = attachURLs.constBegin(); it != endAttachment; ++it) {
         if (mimeDb.mimeTypeForUrl(*it).name() == "inode/directory"_L1) {
-            const int answer = KMessageBox::questionTwoActions(nullptr,
+            const int answer = KMessageBox::questionTwoActions(cWin,
                                                                i18n("Do you want to attach this folder \"%1\"?", (*it).toDisplayString()),
                                                                i18nc("@title:window", "Attach Folder"),
                                                                KGuiItem(i18nc("@action:button", "Attach"), u"dialog-ok"_s),
