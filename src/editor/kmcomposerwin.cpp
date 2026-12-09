@@ -2986,10 +2986,8 @@ void KMComposerWin::slotSendLater()
     mComposerBase->setSendLaterInfo(nullptr);
     if (mComposerBase->editor()->checkExternalEditorFinished()) {
         if (sendLaterRegistered()) {
-            MessageComposer::SendLaterInfo *info = nullptr;
-            QPointer<MessageComposer::SendLaterDialog> dlg = new MessageComposer::SendLaterDialog(info, this);
+            QPointer<MessageComposer::SendLaterDialog> dlg = new MessageComposer::SendLaterDialog(nullptr, this);
             if (dlg->exec() && !dlg.isNull()) {
-                info = dlg->info();
                 switch (dlg->action()) {
                 case MessageComposer::SendLaterDialog::Unknown:
                     qCDebug(KMAIL_LOG) << "Sendlater action \"Unknown\": Need to fix it.";
@@ -3001,6 +2999,7 @@ void KMComposerWin::slotSendLater()
                     doSend(MessageComposer::MessageSender::SendLater);
                     break;
                 case MessageComposer::SendLaterDialog::SendDeliveryAtTime:
+                    auto info = dlg->info();
                     mComposerBase->setSendLaterInfo(info);
                     if (info->isRecurrence()) {
                         doSend(MessageComposer::MessageSender::SendLater, MessageComposer::MessageSender::SaveInTemplates, true);
