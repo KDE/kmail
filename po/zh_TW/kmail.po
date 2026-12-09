@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 03:08+0000\n"
-"PO-Revision-Date: 2026-12-02 17:52+0900\n"
+"PO-Revision-Date: 2026-12-09 00:43+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -292,7 +292,7 @@ msgstr "PGP6 支援的 Beta 測試"
 
 #: aboutdata.cpp:178
 msgid "Bug fixes, cleaned up context menus"
-msgstr "錯誤修正、清理內文選單"
+msgstr "錯誤修正、清理情境選單"
 
 #: aboutdata.cpp:181
 msgid "Port to MS Windows®"
