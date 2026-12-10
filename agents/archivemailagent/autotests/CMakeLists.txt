@@ -35,7 +35,6 @@ macro(archivemail_agent _source)
         Qt::Core
         KPim6::MailCommon
         KPim6::AkonadiCore
-        KF6::XmlGui
         KF6::KIOWidgets
         KF6::I18n
     )
@@ -61,7 +60,6 @@ add_akonadi_isolated_test(SOURCE archivemailwidgettest.cpp ADDITIONAL_SOURCES ${
     Qt::Core
     KPim6::MailCommon
     KPim6::AkonadiCore
-    KF6::XmlGui
     KF6::KIOWidgets
     KF6::I18n
 )

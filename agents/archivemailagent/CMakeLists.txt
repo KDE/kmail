@@ -85,10 +85,7 @@ target_link_libraries(
     archivemailagent
     KPim6::AkonadiCore
     KPim6::IdentityManagementCore
-    KPim6::AkonadiMime
     KPim6::AkonadiAgentWidgetBase
-    KF6::DBusAddons
-    KF6::XmlGui
     KF6::KIOWidgets
     KF6::Notifications
     KPim6::MailCommon
@@ -156,7 +153,6 @@ target_link_libraries(
     archivemailagentconfig
     archivemailagent
     KPim6::AkonadiCore
-    KF6::XmlGui
     KF6::I18n
 )
 #if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)

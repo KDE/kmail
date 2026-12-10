@@ -4,10 +4,7 @@ add_executable(sievedebugdialog sievedebugdialog.cpp)
 
 target_link_libraries(
     sievedebugdialog
-    KPim6::KSieve
     KPim6::KSieveUi
-    KPim6::AkonadiCore
-    KF6::SyntaxHighlighting
     kmailprivate
     qt6keychain
 )

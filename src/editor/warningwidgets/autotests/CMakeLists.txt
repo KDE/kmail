@@ -12,7 +12,8 @@ ecm_mark_as_test(kmail_incorrectidentityfolderwarningtest)
 target_link_libraries(
     kmail_incorrectidentityfolderwarningtest
     Qt::Test
-    KPim6::PimCommon
+    Qt::Widgets
+    KF6::WidgetsAddons
     KF6::I18n
     kmailprivate
 )
@@ -27,7 +28,8 @@ ecm_mark_as_test(kmail_externaleditorwarningtest)
 target_link_libraries(
     kmail_externaleditorwarningtest
     Qt::Test
-    KPim6::PimCommon
+    Qt::Widgets
+    KF6::WidgetsAddons
     KF6::I18n
     kmailprivate
 )
@@ -42,7 +44,8 @@ ecm_mark_as_test(kmail_nearexpirywarningtest)
 target_link_libraries(
     kmail_nearexpirywarningtest
     Qt::Test
-    KPim6::PimCommon
+    Qt::Widgets
+    KF6::WidgetsAddons
     KF6::I18n
     kmailprivate
 )

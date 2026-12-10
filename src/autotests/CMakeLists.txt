@@ -35,7 +35,6 @@ target_link_libraries(
     identityaddvcarddialogtest
     Qt::Test
     Qt::Widgets
-    KF6::Completion
     KF6::KIOWidgets
     KF6::I18n
     kmailprivate
@@ -53,7 +52,6 @@ target_link_libraries(
     Qt::Test
     Qt::Widgets
     KPim6::AkonadiCore
-    KF6::CalendarCore
     KF6::Mime
     KPim6::MessageComposer
     kmailprivate
@@ -70,7 +68,6 @@ ecm_mark_as_test(cryptostateindicatorwidgettest)
 target_link_libraries(
     cryptostateindicatorwidgettest
     Qt::Test
-    KPim6::MessageCore
     Qt::Widgets
     KF6::I18n
     kmailprivate
@@ -103,7 +100,6 @@ target_link_libraries(
     KPim6::AkonadiMime
     KF6::WidgetsAddons
     KF6::I18n
-    KF6::ConfigGui
     kmailprivate
 )
 
@@ -111,7 +107,6 @@ add_akonadi_isolated_test(SOURCE kmcomposerwintest.cpp LINK_LIBRARIES
     Qt::Test
     KPim6::IdentityManagementWidgets
     KPim6::Libkleo
-    KPim6::MessageCore
     KPim6::MessageComposer
     KPim6::TemplateParser
     KF6::XmlGui
@@ -128,7 +123,6 @@ add_akonadi_isolated_test(SOURCE tagselectdialogtest.cpp LINK_LIBRARIES
     KF6::ItemViews
     KPim6::TemplateParser
     KF6::XmlGui
-    KF6::Completion
     KF6::I18n
 )
 
@@ -143,7 +137,6 @@ add_akonadi_isolated_test(SOURCE kmcommandstest.cpp LINK_LIBRARIES
     KPim6::IdentityManagementCore
     KF6::KIOCore
     KF6::KIOFileWidgets
-    KPim6::MessageCore
     KPim6::MessageComposer
     KPim6::MessageList
     KPim6::MessageViewer
@@ -167,7 +160,6 @@ target_link_libraries(
     KPim6::AkonadiMime
     KF6::WidgetsAddons
     KF6::I18n
-    KF6::ConfigGui
     kmailprivate
 )
 

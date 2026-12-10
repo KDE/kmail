@@ -75,14 +75,11 @@ target_sources(
 target_link_libraries(
     followupreminderagent
     KPim6::AkonadiCore
-    KPim6::IdentityManagementCore
     KPim6::AkonadiMime
     KPim6::AkonadiAgentWidgetBase
-    KF6::DBusAddons
-    KF6::XmlGui
-    KF6::KIOWidgets
+    KF6::WidgetsAddons
+    KF6::TextAddonsWidgets
     KF6::Notifications
-    KPim6::MailCommon
     KF6::I18n
     KF6::CalendarCore
 )
@@ -102,12 +99,9 @@ target_link_libraries(
     KPim6::AkonadiAgentWidgetBase
     KF6::Mime
     KF6::CalendarCore
-    KF6::DBusAddons
     Qt::Widgets
     KF6::Notifications
     KF6::I18n
-    KF6::XmlGui
-    KF6::Service
 )
 
 if(APPLE)
@@ -162,6 +156,5 @@ target_link_libraries(
     followupreminderagentconfig
     followupreminderagent
     KPim6::AkonadiCore
-    KF6::XmlGui
     KF6::I18n
 )

@@ -524,7 +524,6 @@ target_link_libraries(
         KF6::Completion
         KPim6::LdapWidgets
         KPim6::WebEngineViewer
-        KF6::SyntaxHighlighting
         KF6::GuiAddons
         KF6::TextUtils
         KF6::TextAutoCorrectionWidgets

@@ -16,7 +16,6 @@ macro(historyclosedreader_kmail _source)
         ${_name}
         Qt::Test
         KPim6::AkonadiCore
-        KF6::ConfigCore
         kmailprivate
     )
 endmacro()

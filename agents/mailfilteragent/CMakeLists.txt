@@ -140,9 +140,7 @@ target_link_libraries(
     KPim6::AkonadiAgentWidgetBase
     KF6::Mime
     KPim6::IdentityManagementCore
-    KF6::DBusAddons
     KF6::Notifications
-    KF6::WindowSystem
     KF6::I18n
     mailfilteragentprivate
 )

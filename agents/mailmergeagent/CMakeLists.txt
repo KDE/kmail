@@ -70,22 +70,16 @@ target_link_libraries(
     mailmergeagent
     KPim6::AkonadiCore
     KPim6::AkonadiMime
-    KPim6::MessageComposer
-    KPim6::MessageCore
-    KF6::DBusAddons
+    KPim6::PimCommon
+    KF6::TextAddonsWidgets
     KF6::WindowSystem
     KF6::XmlGui
     KF6::I18n
-    KF6::Notifications
     KPim6::AkonadiAgentWidgetBase
 )
 
 add_executable(akonadi_mailmerge_agent)
-target_link_libraries(
-    akonadi_mailmerge_agent
-    mailmergeagent
-    KPim6::AkonadiAgentBase
-)
+target_link_libraries(akonadi_mailmerge_agent mailmergeagent)
 
 if(APPLE)
     set_target_properties(

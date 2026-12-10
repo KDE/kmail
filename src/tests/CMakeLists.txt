@@ -9,7 +9,6 @@ add_executable(dbustest ${dbustest_SRCS})
 add_dependencies(dbustest kmail_xml)
 target_link_libraries(
     dbustest
-    KF6::KIOCore
     KF6::I18n
     Qt::DBus
 )

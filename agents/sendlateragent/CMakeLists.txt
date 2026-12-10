@@ -77,11 +77,7 @@ target_link_libraries(
     KPim6::MailTransport
     KF6::Mime
     KPim6::MessageComposer
-    KPim6::MessageCore
     KPim6::PimCommon
-    KF6::DBusAddons
-    KF6::WindowSystem
-    KF6::XmlGui
     KF6::Notifications
     KF6::I18n
 )
@@ -134,6 +130,5 @@ target_link_libraries(
     sendlateragentconfig
     sendlateragent
     KPim6::AkonadiCore
-    KF6::XmlGui
     KF6::I18n
 )

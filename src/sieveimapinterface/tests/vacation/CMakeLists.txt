@@ -5,7 +5,6 @@ target_link_libraries(
     vacationmultiservertest
     KPim6::KSieveUi
     KF6::I18n
-    KPim6::AkonadiCore
     kmailprivate
     qt6keychain
 )
