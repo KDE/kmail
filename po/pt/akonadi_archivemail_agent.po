@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: archivemailagent\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-10 01:03+0000\n"
 "PO-Revision-Date: 2022-03-25 16:28+0000\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -134,6 +134,11 @@ msgstr "Apagar"
 #, kde-format
 msgid "Folder: %1"
 msgstr "Pasta: %1"
+
+#: archivemailwidget.cpp:188
+#, kde-format
+msgid "Overdue"
+msgstr ""
 
 #: archivemailwidget.cpp:188
 #, kde-format

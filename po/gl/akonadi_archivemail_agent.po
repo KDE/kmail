@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-10 01:03+0000\n"
 "PO-Revision-Date: 2024-07-30 17:31+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.io>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -127,6 +127,11 @@ msgstr "Eliminar"
 #, kde-format
 msgid "Folder: %1"
 msgstr "Cartafol: %1"
+
+#: archivemailwidget.cpp:188
+#, kde-format
+msgid "Overdue"
+msgstr ""
 
 #: archivemailwidget.cpp:188
 #, kde-format

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:07+0000\n"
+"POT-Creation-Date: 2026-12-10 01:03+0000\n"
 "PO-Revision-Date: 2026-12-03 14:36+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -387,7 +387,7 @@ msgctxt "@label:textbox"
 msgid "URL for mailing list posting:"
 msgstr "عنوان قائمة النشر البريديّة:"
 
-#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:556
+#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:560
 #, kde-format
 msgid "Subscribe to List"
 msgstr "اشتراك بالقائمة"
@@ -2105,7 +2105,7 @@ msgctxt "@title:window"
 msgid "Hide menu bar"
 msgstr "أخفِ شريط القوائم"
 
-#: editor/kmcomposerwin.cpp:1679 editor/kmcomposerwin.cpp:3999
+#: editor/kmcomposerwin.cpp:1679 editor/kmcomposerwin.cpp:3998
 #, kde-format
 msgctxt "Shows the linenumber of the cursor position."
 msgid " Line: %1 "
@@ -2351,30 +2351,30 @@ msgid ""
 "draft."
 msgstr "عليك تحديد مستلم واحد على الأقل لتعمّي مسودّة."
 
-#: editor/kmcomposerwin.cpp:3082
+#: editor/kmcomposerwin.cpp:3081
 #, kde-format
 msgid "About to send email…"
 msgstr "على وشك إرسال الرّسالة…"
 
-#: editor/kmcomposerwin.cpp:3083
+#: editor/kmcomposerwin.cpp:3082
 #, kde-format
 msgctxt "@title:window"
 msgid "Send Confirmation"
 msgstr "أرسل تأكيد"
 
-#: editor/kmcomposerwin.cpp:3084
+#: editor/kmcomposerwin.cpp:3083
 #, kde-format
 msgctxt "@action:button"
 msgid "&Send Now"
 msgstr "أ&رسل الآن"
 
-#: editor/kmcomposerwin.cpp:3085
+#: editor/kmcomposerwin.cpp:3084
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Later"
 msgstr "أرسل لا&حقًا"
 
-#: editor/kmcomposerwin.cpp:3162
+#: editor/kmcomposerwin.cpp:3161
 #, kde-format
 msgid ""
 "You are trying to send the mail to more than %1 recipient. Send message "
@@ -2392,50 +2392,50 @@ msgstr[3] ""
 msgstr[4] "أنت تحاول إرسال البريد إلى أكثر من %1 مستلمًا. أأرسل البريد بأيّ حال؟"
 msgstr[5] "أنت تحاول إرسال البريد إلى أكثر من %1 مستلم. أأرسل البريد بأيّ حال؟"
 
-#: editor/kmcomposerwin.cpp:3165
+#: editor/kmcomposerwin.cpp:3164
 #, kde-format
 msgctxt "@title:window"
 msgid "Too many recipients"
 msgstr "مستلمون كثر"
 
-#: editor/kmcomposerwin.cpp:3166
+#: editor/kmcomposerwin.cpp:3165
 #, kde-format
 msgctxt "@action:button"
 msgid "&Send as Is"
 msgstr "أ&رسلها هكذا"
 
-#: editor/kmcomposerwin.cpp:3167
+#: editor/kmcomposerwin.cpp:3166
 #, kde-format
 msgctxt "@action:button"
 msgid "&Edit Recipients"
 msgstr "&حرّر المستلمين"
 
-#: editor/kmcomposerwin.cpp:3204
+#: editor/kmcomposerwin.cpp:3203
 #, kde-format
 msgid ""
 "Turning HTML mode off will cause the text to lose the formatting. Are you "
 "sure?"
 msgstr "تعطيل وضع HTML سيتسبّب للنّصّ بخسارة تنسيقه. أأنت متأكّد؟"
 
-#: editor/kmcomposerwin.cpp:3206
+#: editor/kmcomposerwin.cpp:3205
 #, kde-format
 msgctxt "@title:window"
 msgid "Lose the formatting?"
 msgstr "أنخسر التّنسيق؟"
 
-#: editor/kmcomposerwin.cpp:3207
+#: editor/kmcomposerwin.cpp:3206
 #, kde-format
 msgctxt "@action:button"
 msgid "Lose Formatting"
 msgstr "اخسر التّنسيق"
 
-#: editor/kmcomposerwin.cpp:3208
+#: editor/kmcomposerwin.cpp:3207
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Markup Plain Text"
 msgstr "أضف توصيف نص صرف"
 
-#: editor/kmcomposerwin.cpp:3415
+#: editor/kmcomposerwin.cpp:3414
 #, kde-format
 msgctxt "The argument is as PGP fingerprint"
 msgid ""
@@ -2443,7 +2443,7 @@ msgid ""
 "for encryption."
 msgstr "مفتاح PGP المحدد (%1) غير موجود في حلقة المفاتيح أو غير مناسب للتعمية."
 
-#: editor/kmcomposerwin.cpp:3427
+#: editor/kmcomposerwin.cpp:3426
 #, kde-format
 msgctxt "The argument is as PGP fingerprint"
 msgid ""
@@ -2453,7 +2453,7 @@ msgstr ""
 "مفتاح توقيع PGP المحدد (%1) غير موجود في حلقة المفاتيح الخاصة بك أو غير "
 "مناسب للتوقيع."
 
-#: editor/kmcomposerwin.cpp:3442
+#: editor/kmcomposerwin.cpp:3441
 #, kde-format
 msgctxt "The argument is as SMIME fingerprint"
 msgid ""
@@ -2462,7 +2462,7 @@ msgid ""
 msgstr ""
 "مفتاح SMIME المحدد (%1) غير موجود في حلقة المفاتيح أو غير مناسب للتعمية."
 
-#: editor/kmcomposerwin.cpp:3454
+#: editor/kmcomposerwin.cpp:3453
 #, kde-format
 msgctxt "The argument is as SMIME fingerprint"
 msgid ""
@@ -2472,25 +2472,25 @@ msgstr ""
 "مفتاح توقيع SMIME المحدد (%1) غير موجود في حلقة المفاتيح أو غير مناسب "
 "للتوقيع."
 
-#: editor/kmcomposerwin.cpp:3623
+#: editor/kmcomposerwin.cpp:3622
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Encrypt"
 msgstr "عمّ"
 
-#: editor/kmcomposerwin.cpp:3625
+#: editor/kmcomposerwin.cpp:3624
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Not Encrypt"
 msgstr "لا تعمِّ"
 
-#: editor/kmcomposerwin.cpp:3765
+#: editor/kmcomposerwin.cpp:3764
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "No key found for the recipient."
 msgstr "لم يعثر على مفتاح للمستلِم."
 
-#: editor/kmcomposerwin.cpp:3787
+#: editor/kmcomposerwin.cpp:3786
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2500,7 +2500,7 @@ msgstr ""
 "يستخدم مفتاح الثرثرة الآليّ لهذا المُستقبِل. حصلنا عليه من مستقبلين من أطراف "
 "ثالثة. هذا المفتاح غير موثَّق."
 
-#: editor/kmcomposerwin.cpp:3791
+#: editor/kmcomposerwin.cpp:3790
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2510,7 +2510,7 @@ msgstr ""
 "يستخدم المفتاح المعمَّى بشكل آليٍّ لهذا المستخدم، هذا المفتاح غير موثَّق، يُفضِّل "
 "المستقبل ردود  مُعمَّاة."
 
-#: editor/kmcomposerwin.cpp:3795
+#: editor/kmcomposerwin.cpp:3794
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2520,7 +2520,7 @@ msgstr ""
 "يستخدم المفتاح المعمَّى بشكل آليٍّ لهذا المستخدم، هذا المفتاح غير موثَّق، لا يُفضِّل "
 "المستقبل ردود  مُعمَّاة."
 
-#: editor/kmcomposerwin.cpp:3821
+#: editor/kmcomposerwin.cpp:3820
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2531,7 +2531,7 @@ msgstr ""
 "مفتاح التعمية غير موثوق به. ليس لديه صلاحية كافية. يمكنك توقيع المفتاح، إذا "
 "أوصلتَ بصمة الإصبع عن طريق قناة أخرى. انقر فوق الأيقونة للحصول على التفاصيل."
 
-#: editor/kmcomposerwin.cpp:3829
+#: editor/kmcomposerwin.cpp:3828
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2544,7 +2544,7 @@ msgstr ""
 "المذكور. باستخدام المفتاح سيوثق به أكثر. أو يمكنك التوقيع على المفتاح، إذا "
 "أوصلتَ البصمة من قبل قناة أخرى. انقر فوق الأيقونة للتفاصيل."
 
-#: editor/kmcomposerwin.cpp:3837
+#: editor/kmcomposerwin.cpp:3836
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2554,7 +2554,7 @@ msgstr ""
 "مفتاح التعمية غير موثوق به. لديه بيانات TOFU متضاربة. اِضغط على الأيقونة "
 "للتَّفاصيل."
 
-#: editor/kmcomposerwin.cpp:3843
+#: editor/kmcomposerwin.cpp:3842
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2564,7 +2564,7 @@ msgstr ""
 "مفتاح التعمية غير موثوق به. له صلاحية غير معروفة في بيانات التوفو. انقر فوق "
 "الأيقونة للحصول على التفاصيل."
 
-#: editor/kmcomposerwin.cpp:3849
+#: editor/kmcomposerwin.cpp:3848
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2574,7 +2574,7 @@ msgstr ""
 "مفتاح التعمية غير موثوق به. وُضعتْ علامة على المفتاح على أنه سيء. اِضغط على "
 "الأيقونة للتَّفاصيل."
 
-#: editor/kmcomposerwin.cpp:3857
+#: editor/kmcomposerwin.cpp:3856
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2588,7 +2588,7 @@ msgstr ""
 "التوقيع على المفتاح، إذا أوصلتَ بصمة الإصبع بواسطة قناة أخرى. انقر فوق "
 "الأيقونة للتفاصيل."
 
-#: editor/kmcomposerwin.cpp:3865
+#: editor/kmcomposerwin.cpp:3864
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2598,7 +2598,7 @@ msgstr ""
 "مفتاح التعمية موثوق به بشكل هامشي فقط. يمكنك التوقيع على المفتاح، إذا أوصلتَ "
 "بصمة الإصبع عن طريق قناة أخرى. انقر فوق الأيقونة للتفاصيل."
 
-#: editor/kmcomposerwin.cpp:3871
+#: editor/kmcomposerwin.cpp:3870
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2612,7 +2612,7 @@ msgstr ""
 "التوقيع على المفتاح، إذا أوصلتَ البصمة بواسطة قناة أخرى. انقر فوق الأيقونة "
 "للتفاصيل."
 
-#: editor/kmcomposerwin.cpp:3879
+#: editor/kmcomposerwin.cpp:3878
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2622,7 +2622,7 @@ msgstr ""
 "مفتاح التعمية موثوق به تماما. يمكنك رفع مستوى الأمان، عن طريق توقيع المفتاح. "
 "اِضْغط على الأيقونة للتَّفاصيل."
 
-#: editor/kmcomposerwin.cpp:3884
+#: editor/kmcomposerwin.cpp:3883
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2632,12 +2632,12 @@ msgstr ""
 "مفتاح التعمية في نهاية المطاف موثوق به أو موقع من قبل مفتاح آخر موثوق به. "
 "اِضْغط على الأيقونة للتَّفاصيل."
 
-#: editor/kmcomposerwin.cpp:4001
+#: editor/kmcomposerwin.cpp:4000
 #, kde-format
 msgid " Column: %1 "
 msgstr " العمود: %1 "
 
-#: editor/kmcomposerwin.cpp:4216
+#: editor/kmcomposerwin.cpp:4215
 #, kde-format
 msgctxt ""
 "if in your language something like 'certificate(s)' is not possible please "
@@ -2654,12 +2654,12 @@ msgstr ""
 "القائمة يمكنك أيضا البحث عن الشهادات الخارجية بالنقر فوق الزر: البحث عن "
 "الشهادات الخارجيّة.</qt>"
 
-#: editor/kmcomposerwin.cpp:4228
+#: editor/kmcomposerwin.cpp:4227
 #, kde-format
 msgid "Encryption Key Selection"
 msgstr "اختيار مفتاح التعمية"
 
-#: editor/kmcomposerwin.cpp:4312
+#: editor/kmcomposerwin.cpp:4311
 #, kde-format
 msgctxt "@title:window"
 msgid "Plugin Editor Information"
@@ -3956,17 +3956,17 @@ msgctxt "@title:window"
 msgid "Add to Address Book"
 msgstr "أضف إلى دفتر العناوين"
 
-#: job/createnewcontactjob.cpp:132
+#: job/createnewcontactjob.cpp:133
 #, kde-format
 msgid "Contact created successfully"
 msgstr "أُنشئ المتراسل بنجاح"
 
-#: job/createnewcontactjob.cpp:137 kmreaderwin.cpp:845
+#: job/createnewcontactjob.cpp:138 kmreaderwin.cpp:845
 #, kde-format
 msgid "Contact cannot be stored: %1"
 msgstr "تعذّر تخزين المتراسل: %1"
 
-#: job/createnewcontactjob.cpp:137 kmreaderwin.cpp:845
+#: job/createnewcontactjob.cpp:138 kmreaderwin.cpp:845
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to store contact"
@@ -4566,7 +4566,7 @@ msgstr ""
 "المورد %1 معطوب.\n"
 "%2"
 
-#: kmkernel.cpp:1820 kmkernel.cpp:1826
+#: kmkernel.cpp:1821 kmkernel.cpp:1827
 #, kde-format
 msgctxt "<source>: <error message>"
 msgid "%1: %2"
@@ -6333,68 +6333,68 @@ msgctxt "@action"
 msgid "Followup Reminder Messages…"
 msgstr "رسائل تذكير بالمتابعة …"
 
-#: messageactions.cpp:499
+#: messageactions.cpp:503
 #, kde-format
 msgid "Filter on Mailing-List…"
 msgstr "رشّح القائمة البريديّة…"
 
-#: messageactions.cpp:538
+#: messageactions.cpp:542
 #, kde-format
 msgid "<unknown>"
 msgstr "< مجهول >"
 
-#: messageactions.cpp:538
+#: messageactions.cpp:542
 #, kde-format
 msgid "Mailing List Name: %1"
 msgstr "اسم القائمة البريديّة: %1"
 
-#: messageactions.cpp:541
+#: messageactions.cpp:545
 #, kde-format
 msgid "Open Message in List Archive"
 msgstr "افتح الرّسالة في قائمة الأرشيف"
 
-#: messageactions.cpp:544
+#: messageactions.cpp:548
 #, kde-format
 msgid "Post New Message"
 msgstr "أرسل رسالة جديدة"
 
-#: messageactions.cpp:547
+#: messageactions.cpp:551
 #, kde-format
 msgid "Go to Archive"
 msgstr "تنقّل إلى الأرشيف"
 
-#: messageactions.cpp:550
+#: messageactions.cpp:554
 #, kde-format
 msgid "Request Help"
 msgstr "اطلب المساعدة"
 
-#: messageactions.cpp:553
+#: messageactions.cpp:557
 #, kde-format
 msgctxt "Contact the owner of the mailing list"
 msgid "Contact Owner"
 msgstr "راسل المؤلّف"
 
-#: messageactions.cpp:559
+#: messageactions.cpp:563
 #, kde-format
 msgid "Unsubscribe from List"
 msgstr "ألغ الاشتراك بالقائمة"
 
-#: messageactions.cpp:571
+#: messageactions.cpp:575
 #, kde-format
 msgid "Filter on Mailing-List %1…"
 msgstr "رشّح القائمة البريديّة %1…"
 
-#: messageactions.cpp:741
+#: messageactions.cpp:745
 #, kde-format
 msgid "email"
 msgstr "البريد الإلكتروني"
 
-#: messageactions.cpp:744
+#: messageactions.cpp:748
 #, kde-format
 msgid "web"
 msgstr "الوبّ"
 
-#: messageactions.cpp:749
+#: messageactions.cpp:753
 #, kde-format
 msgctxt ""
 "%1 is a 'Contact Owner' or similar action. %2 is a protocol normally web or "
@@ -6402,13 +6402,13 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: messageactions.cpp:854
+#: messageactions.cpp:858
 #, kde-format
 msgctxt "@title:window"
 msgid "Export to PDF"
 msgstr "صدر إلى بي دي اف"
 
-#: messageactions.cpp:854
+#: messageactions.cpp:858
 #, kde-format
 msgid "PDF document (*.pdf)"
 msgstr "وثيقة بي دي اف (pdf.*)"

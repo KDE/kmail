@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:07+0000\n"
+"POT-Creation-Date: 2026-12-10 01:03+0000\n"
 "PO-Revision-Date: 2026-11-21 20:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -382,7 +382,7 @@ msgctxt "@label:textbox"
 msgid "URL for mailing list posting:"
 msgstr "Tarqatiş röyxatiga yuboriş URL manzili:"
 
-#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:556
+#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:560
 #, kde-format
 msgid "Subscribe to List"
 msgstr "Röyxatga obuna böliş"
@@ -2110,7 +2110,7 @@ msgctxt "@title:window"
 msgid "Hide menu bar"
 msgstr "Menyu panelini yaşiriş"
 
-#: editor/kmcomposerwin.cpp:1679 editor/kmcomposerwin.cpp:3999
+#: editor/kmcomposerwin.cpp:1679 editor/kmcomposerwin.cpp:3998
 #, kde-format
 msgctxt "Shows the linenumber of the cursor position."
 msgid " Line: %1 "
@@ -2356,30 +2356,30 @@ msgid ""
 msgstr ""
 "Qoralamani şifrlaş uçun kamida bitta qabul qiluvçini belgilaşingiz kerak."
 
-#: editor/kmcomposerwin.cpp:3082
+#: editor/kmcomposerwin.cpp:3081
 #, kde-format
 msgid "About to send email…"
 msgstr "Elektron xat yuboriş arafasida…"
 
-#: editor/kmcomposerwin.cpp:3083
+#: editor/kmcomposerwin.cpp:3082
 #, kde-format
 msgctxt "@title:window"
 msgid "Send Confirmation"
 msgstr "Yuborişni tasdiqlaş"
 
-#: editor/kmcomposerwin.cpp:3084
+#: editor/kmcomposerwin.cpp:3083
 #, kde-format
 msgctxt "@action:button"
 msgid "&Send Now"
 msgstr "&Hozir yuboriş"
 
-#: editor/kmcomposerwin.cpp:3085
+#: editor/kmcomposerwin.cpp:3084
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Later"
 msgstr "&Keyinroq yuboriş"
 
-#: editor/kmcomposerwin.cpp:3162
+#: editor/kmcomposerwin.cpp:3161
 #, kde-format
 msgid ""
 "You are trying to send the mail to more than %1 recipient. Send message "
@@ -2394,25 +2394,25 @@ msgstr[1] ""
 "Siz xatni %1 dan ortiq qabul qiluvçiga yuborişga harakat qilyapsiz. Xabar "
 "baribir yuborilsinmi?"
 
-#: editor/kmcomposerwin.cpp:3165
+#: editor/kmcomposerwin.cpp:3164
 #, kde-format
 msgctxt "@title:window"
 msgid "Too many recipients"
 msgstr "Qabul qiluvçilar juda köp"
 
-#: editor/kmcomposerwin.cpp:3166
+#: editor/kmcomposerwin.cpp:3165
 #, kde-format
 msgctxt "@action:button"
 msgid "&Send as Is"
 msgstr "&Şundayiça yuboriş"
 
-#: editor/kmcomposerwin.cpp:3167
+#: editor/kmcomposerwin.cpp:3166
 #, kde-format
 msgctxt "@action:button"
 msgid "&Edit Recipients"
 msgstr "Qabul qiluvçilarni &tahrirlaş"
 
-#: editor/kmcomposerwin.cpp:3204
+#: editor/kmcomposerwin.cpp:3203
 #, kde-format
 msgid ""
 "Turning HTML mode off will cause the text to lose the formatting. Are you "
@@ -2421,25 +2421,25 @@ msgstr ""
 "HTML rejimini öçiriş matnning formatlanişini yöqotişiga olib keladi. "
 "Işonçingiz komilmi?"
 
-#: editor/kmcomposerwin.cpp:3206
+#: editor/kmcomposerwin.cpp:3205
 #, kde-format
 msgctxt "@title:window"
 msgid "Lose the formatting?"
 msgstr "Formatlaş yöqotilsinmi?"
 
-#: editor/kmcomposerwin.cpp:3207
+#: editor/kmcomposerwin.cpp:3206
 #, kde-format
 msgctxt "@action:button"
 msgid "Lose Formatting"
 msgstr "Formatlaşni yöqotiş"
 
-#: editor/kmcomposerwin.cpp:3208
+#: editor/kmcomposerwin.cpp:3207
 #, kde-format
 msgctxt "@action:button"
 msgid "Add Markup Plain Text"
 msgstr "Belgilaşli oddiy matn qöşiş"
 
-#: editor/kmcomposerwin.cpp:3415
+#: editor/kmcomposerwin.cpp:3414
 #, kde-format
 msgctxt "The argument is as PGP fingerprint"
 msgid ""
@@ -2449,7 +2449,7 @@ msgstr ""
 "Tanlangan PGP kalitingiz (%1) kalitlar töplamingizda mavjud emas yoki "
 "şifrlaş uçun mos emas."
 
-#: editor/kmcomposerwin.cpp:3427
+#: editor/kmcomposerwin.cpp:3426
 #, kde-format
 msgctxt "The argument is as PGP fingerprint"
 msgid ""
@@ -2459,7 +2459,7 @@ msgstr ""
 "Tanlangan PGP imzo kalitingiz (%1) kalitlar töplamingizda mavjud emas yoki "
 "imzolaş uçun mos emas."
 
-#: editor/kmcomposerwin.cpp:3442
+#: editor/kmcomposerwin.cpp:3441
 #, kde-format
 msgctxt "The argument is as SMIME fingerprint"
 msgid ""
@@ -2469,7 +2469,7 @@ msgstr ""
 "Tanlangan SMIME kalitingiz (%1) kalitlar töplamingizda mavjud emas yoki "
 "şifrlaş uçun mos emas."
 
-#: editor/kmcomposerwin.cpp:3454
+#: editor/kmcomposerwin.cpp:3453
 #, kde-format
 msgctxt "The argument is as SMIME fingerprint"
 msgid ""
@@ -2479,25 +2479,25 @@ msgstr ""
 "Tanlangan SMIME imzo kalitingiz (%1) kalitlar töplamingizda mavjud emas yoki "
 "imzolaş uçun mos emas."
 
-#: editor/kmcomposerwin.cpp:3623
+#: editor/kmcomposerwin.cpp:3622
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Encrypt"
 msgstr "Şifrlaş"
 
-#: editor/kmcomposerwin.cpp:3625
+#: editor/kmcomposerwin.cpp:3624
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Not Encrypt"
 msgstr "Şifrlamaslik"
 
-#: editor/kmcomposerwin.cpp:3765
+#: editor/kmcomposerwin.cpp:3764
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "No key found for the recipient."
 msgstr "Qabul qiluvçi uçun kalit topilmadi."
 
-#: editor/kmcomposerwin.cpp:3787
+#: editor/kmcomposerwin.cpp:3786
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2507,7 +2507,7 @@ msgstr ""
 "Uşbu qabul qiluvçi uçun Autocrypt gossip kaliti işlatilmoqda. Biz bu kalitni "
 "uçinçi tomon qabul qiluvçilaridan oldik. Uşbu kalit tekşirilmagan."
 
-#: editor/kmcomposerwin.cpp:3791
+#: editor/kmcomposerwin.cpp:3790
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2517,7 +2517,7 @@ msgstr ""
 "Uşbu qabul qiluvçi uçun Autocrypt kaliti işlatilmoqda. Uşbu kalit "
 "tekşirilmagan. Qabul qiluvçi şifrlangan javoblarni afzal köradi."
 
-#: editor/kmcomposerwin.cpp:3795
+#: editor/kmcomposerwin.cpp:3794
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2527,7 +2527,7 @@ msgstr ""
 "Uşbu qabul qiluvçi uçun Autocrypt kaliti işlatilmoqda. Uşbu kalit "
 "tekşirilmagan. Qabul qiluvçi şifrlangan javoblarni afzal körmaydi."
 
-#: editor/kmcomposerwin.cpp:3821
+#: editor/kmcomposerwin.cpp:3820
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2539,7 +2539,7 @@ msgstr ""
 "izini boşqa kanal orqali tekşirgan bölsangiz, kalitni imzolaşingiz mumkin. "
 "Tafsilotlar uçun belgini bosing."
 
-#: editor/kmcomposerwin.cpp:3829
+#: editor/kmcomposerwin.cpp:3828
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2554,7 +2554,7 @@ msgstr ""
 "tekşirgan bölsangiz, kalitni imzolaşingiz mumkin. Tafsilotlar uçun belgini "
 "bosing."
 
-#: editor/kmcomposerwin.cpp:3837
+#: editor/kmcomposerwin.cpp:3836
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2564,7 +2564,7 @@ msgstr ""
 "Şifrlaş kaliti işonçli emas. Unda ziddiyatli TOFU maʼlumotlari mavjud. "
 "Tafsilotlar uçun belgini bosing."
 
-#: editor/kmcomposerwin.cpp:3843
+#: editor/kmcomposerwin.cpp:3842
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2574,7 +2574,7 @@ msgstr ""
 "Şifrlaş kaliti işonçli emas. Unda TOFU maʼlumotlarida nomaʼlum haqiqiylik "
 "mavjud. Tafsilotlar uçun belgini bosing."
 
-#: editor/kmcomposerwin.cpp:3849
+#: editor/kmcomposerwin.cpp:3848
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2584,7 +2584,7 @@ msgstr ""
 "Şifrlaş kaliti işonçli emas. Kalit yomon deb belgilangan. Tafsilotlar uçun "
 "belgini bosing."
 
-#: editor/kmcomposerwin.cpp:3857
+#: editor/kmcomposerwin.cpp:3856
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2599,7 +2599,7 @@ msgstr ""
 "tekşirgan bölsangiz, kalitni imzolaşingiz mumkin. Tafsilotlar uçun belgini "
 "bosing."
 
-#: editor/kmcomposerwin.cpp:3865
+#: editor/kmcomposerwin.cpp:3864
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2610,7 +2610,7 @@ msgstr ""
 "tekşirgan bölsangiz, kalitni imzolaşingiz mumkin. Tafsilotlar uçun belgini "
 "bosing."
 
-#: editor/kmcomposerwin.cpp:3871
+#: editor/kmcomposerwin.cpp:3870
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2625,7 +2625,7 @@ msgstr ""
 "barmoq izini boşqa kanal orqali tekşirgan bölsangiz, kalitni imzolaşingiz "
 "mumkin. Tafsilotlar uçun belgini bosing."
 
-#: editor/kmcomposerwin.cpp:3879
+#: editor/kmcomposerwin.cpp:3878
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2635,7 +2635,7 @@ msgstr ""
 "Şifrlaş kaliti töliq işonçli. Kalitni imzolaş orqali xavfsizlik darajasini "
 "oşirişingiz mumkin. Tafsilotlar uçun belgini bosing."
 
-#: editor/kmcomposerwin.cpp:3884
+#: editor/kmcomposerwin.cpp:3883
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2645,12 +2645,12 @@ msgstr ""
 "Şifrlaş kaliti mutlaq işonçli yoki boşqa mutlaq işonçli kalit tomonidan "
 "imzolangan. Tafsilotlar uçun belgini bosing."
 
-#: editor/kmcomposerwin.cpp:4001
+#: editor/kmcomposerwin.cpp:4000
 #, kde-format
 msgid " Column: %1 "
 msgstr " Ustun: %1 "
 
-#: editor/kmcomposerwin.cpp:4216
+#: editor/kmcomposerwin.cpp:4215
 #, kde-format
 msgctxt ""
 "if in your language something like 'certificate(s)' is not possible please "
@@ -2667,12 +2667,12 @@ msgstr ""
 "Agar röyxatda mos sertifikat bölmasa, taşqi sertifikatlarni qidiriş "
 "tugmasini bosiş orqali taşqi sertifikatlarni ham qidirişingiz mumkin.</qt>"
 
-#: editor/kmcomposerwin.cpp:4228
+#: editor/kmcomposerwin.cpp:4227
 #, kde-format
 msgid "Encryption Key Selection"
 msgstr "Şifrlaş kalitini tanlaş"
 
-#: editor/kmcomposerwin.cpp:4312
+#: editor/kmcomposerwin.cpp:4311
 #, kde-format
 msgctxt "@title:window"
 msgid "Plugin Editor Information"
@@ -3985,17 +3985,17 @@ msgctxt "@title:window"
 msgid "Add to Address Book"
 msgstr "Manzillar kitobiga qöşiş"
 
-#: job/createnewcontactjob.cpp:132
+#: job/createnewcontactjob.cpp:133
 #, kde-format
 msgid "Contact created successfully"
 msgstr "Kontakt muvaffaqiyatli yaratildi"
 
-#: job/createnewcontactjob.cpp:137 kmreaderwin.cpp:845
+#: job/createnewcontactjob.cpp:138 kmreaderwin.cpp:845
 #, kde-format
 msgid "Contact cannot be stored: %1"
 msgstr "Kontaktni saqlab bölmadi: %1"
 
-#: job/createnewcontactjob.cpp:137 kmreaderwin.cpp:845
+#: job/createnewcontactjob.cpp:138 kmreaderwin.cpp:845
 #, kde-format
 msgctxt "@title:window"
 msgid "Failed to store contact"
@@ -4589,7 +4589,7 @@ msgstr ""
 "%1 resursi buzilgan.\n"
 "%2"
 
-#: kmkernel.cpp:1820 kmkernel.cpp:1826
+#: kmkernel.cpp:1821 kmkernel.cpp:1827
 #, kde-format
 msgctxt "<source>: <error message>"
 msgid "%1: %2"
@@ -6342,68 +6342,68 @@ msgctxt "@action"
 msgid "Followup Reminder Messages…"
 msgstr "Kuzatuv eslatmasi xabarlari…"
 
-#: messageactions.cpp:499
+#: messageactions.cpp:503
 #, kde-format
 msgid "Filter on Mailing-List…"
 msgstr "Tarqatiş röyxati böyiça filtrlaş…"
 
-#: messageactions.cpp:538
+#: messageactions.cpp:542
 #, kde-format
 msgid "<unknown>"
 msgstr "<nomaʼlum>"
 
-#: messageactions.cpp:538
+#: messageactions.cpp:542
 #, kde-format
 msgid "Mailing List Name: %1"
 msgstr "Tarqatiş röyxati nomi: %1"
 
-#: messageactions.cpp:541
+#: messageactions.cpp:545
 #, kde-format
 msgid "Open Message in List Archive"
 msgstr "Xabarni röyxat arxivida oçiş"
 
-#: messageactions.cpp:544
+#: messageactions.cpp:548
 #, kde-format
 msgid "Post New Message"
 msgstr "Yangi xabar yuboriş"
 
-#: messageactions.cpp:547
+#: messageactions.cpp:551
 #, kde-format
 msgid "Go to Archive"
 msgstr "Arxivga ötiş"
 
-#: messageactions.cpp:550
+#: messageactions.cpp:554
 #, kde-format
 msgid "Request Help"
 msgstr "Yordam söraş"
 
-#: messageactions.cpp:553
+#: messageactions.cpp:557
 #, kde-format
 msgctxt "Contact the owner of the mailing list"
 msgid "Contact Owner"
 msgstr "Egasi bilan boğlaniş"
 
-#: messageactions.cpp:559
+#: messageactions.cpp:563
 #, kde-format
 msgid "Unsubscribe from List"
 msgstr "Röyxatdan obunani bekor qiliş"
 
-#: messageactions.cpp:571
+#: messageactions.cpp:575
 #, kde-format
 msgid "Filter on Mailing-List %1…"
 msgstr "%1 tarqatiş röyxati böyiça filtrlaş…"
 
-#: messageactions.cpp:741
+#: messageactions.cpp:745
 #, kde-format
 msgid "email"
 msgstr "elektron poçta"
 
-#: messageactions.cpp:744
+#: messageactions.cpp:748
 #, kde-format
 msgid "web"
 msgstr "veb"
 
-#: messageactions.cpp:749
+#: messageactions.cpp:753
 #, kde-format
 msgctxt ""
 "%1 is a 'Contact Owner' or similar action. %2 is a protocol normally web or "
@@ -6411,13 +6411,13 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: messageactions.cpp:854
+#: messageactions.cpp:858
 #, kde-format
 msgctxt "@title:window"
 msgid "Export to PDF"
 msgstr "PDF ga eksport qiliş"
 
-#: messageactions.cpp:854
+#: messageactions.cpp:858
 #, kde-format
 msgid "PDF document (*.pdf)"
 msgstr "PDF hujjati (*.pdf)"

@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi_archivemail_agent\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-10 01:03+0000\n"
 "PO-Revision-Date: 2018-01-06 09:21+0100\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -142,6 +142,11 @@ msgstr "Обриши"
 #, kde-format
 msgid "Folder: %1"
 msgstr "Фасцикла: %1"
+
+#: archivemailwidget.cpp:188
+#, kde-format
+msgid "Overdue"
+msgstr ""
 
 #: archivemailwidget.cpp:188
 #, kde-format

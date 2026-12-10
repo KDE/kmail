@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-10 01:03+0000\n"
 "PO-Revision-Date: 2023-11-07 21:27+0100\n"
 "Last-Translator: Enol P. <enolp@softastur.org>\n"
 "Language-Team: \n"
@@ -123,6 +123,11 @@ msgstr ""
 #: archivemailwidget.cpp:166
 #, kde-format
 msgid "Folder: %1"
+msgstr ""
+
+#: archivemailwidget.cpp:188
+#, kde-format
+msgid "Overdue"
 msgstr ""
 
 #: archivemailwidget.cpp:188

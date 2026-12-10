@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 01:07+0000\n"
+"POT-Creation-Date: 2026-12-10 01:03+0000\n"
 "PO-Revision-Date: 2024-08-01 21:54+0700\n"
 "Last-Translator: OIS <mistresssilvara@hotmail.com>\n"
 "Language-Team: Interlingue <>\n"
@@ -442,7 +442,7 @@ msgctxt "@label:textbox"
 msgid "URL for mailing list posting:"
 msgstr "Liste de fólderes:"
 
-#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:556
+#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:560
 #, fuzzy, kde-format
 msgid "Subscribe to List"
 msgstr "A"
@@ -2147,7 +2147,7 @@ msgctxt "@title:window"
 msgid "Hide menu bar"
 msgstr "Menú de servicie «Compresser»"
 
-#: editor/kmcomposerwin.cpp:1679 editor/kmcomposerwin.cpp:3999
+#: editor/kmcomposerwin.cpp:1679 editor/kmcomposerwin.cpp:3998
 #, kde-format
 msgctxt "Shows the linenumber of the cursor position."
 msgid " Line: %1 "
@@ -2381,30 +2381,30 @@ msgid ""
 "draft."
 msgstr "Ciffrar"
 
-#: editor/kmcomposerwin.cpp:3082
+#: editor/kmcomposerwin.cpp:3081
 #, fuzzy, kde-format
 msgid "About to send email…"
 msgstr "A"
 
-#: editor/kmcomposerwin.cpp:3083
+#: editor/kmcomposerwin.cpp:3082
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Send Confirmation"
 msgstr "Inviar nu"
 
-#: editor/kmcomposerwin.cpp:3084
+#: editor/kmcomposerwin.cpp:3083
 #, kde-format
 msgctxt "@action:button"
 msgid "&Send Now"
 msgstr "&Inviar nu"
 
-#: editor/kmcomposerwin.cpp:3085
+#: editor/kmcomposerwin.cpp:3084
 #, kde-format
 msgctxt "@action:button"
 msgid "Send &Later"
 msgstr "Inviar p&lu tard"
 
-#: editor/kmcomposerwin.cpp:3162
+#: editor/kmcomposerwin.cpp:3161
 #, fuzzy, kde-format
 msgid ""
 "You are trying to send the mail to more than %1 recipient. Send message "
@@ -2415,25 +2415,25 @@ msgid_plural ""
 msgstr[0] "Plu…"
 msgstr[1] "Plu…"
 
-#: editor/kmcomposerwin.cpp:3165
+#: editor/kmcomposerwin.cpp:3164
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Too many recipients"
 msgstr "Recipientes de missage"
 
-#: editor/kmcomposerwin.cpp:3166
+#: editor/kmcomposerwin.cpp:3165
 #, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "&Send as Is"
 msgstr "&Inviar nu"
 
-#: editor/kmcomposerwin.cpp:3167
+#: editor/kmcomposerwin.cpp:3166
 #, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "&Edit Recipients"
 msgstr "Redacter"
 
-#: editor/kmcomposerwin.cpp:3204
+#: editor/kmcomposerwin.cpp:3203
 #, fuzzy, kde-format
 msgid ""
 "Turning HTML mode off will cause the text to lose the formatting. Are you "
@@ -2442,25 +2442,25 @@ msgstr ""
 "Li archive <filename>%1</filename> va esser creat quande vu va adjunter un "
 "file."
 
-#: editor/kmcomposerwin.cpp:3206
+#: editor/kmcomposerwin.cpp:3205
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Lose the formatting?"
 msgstr "Plugin de Unarchiver"
 
-#: editor/kmcomposerwin.cpp:3207
+#: editor/kmcomposerwin.cpp:3206
 #, kde-format
 msgctxt "@action:button"
 msgid "Lose Formatting"
 msgstr ""
 
-#: editor/kmcomposerwin.cpp:3208
+#: editor/kmcomposerwin.cpp:3207
 #, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Add Markup Plain Text"
 msgstr "Adjunter"
 
-#: editor/kmcomposerwin.cpp:3415
+#: editor/kmcomposerwin.cpp:3414
 #, fuzzy, kde-format
 msgctxt "The argument is as PGP fingerprint"
 msgid ""
@@ -2468,7 +2468,7 @@ msgid ""
 "for encryption."
 msgstr "mistresssilvara@hotmail.com"
 
-#: editor/kmcomposerwin.cpp:3427
+#: editor/kmcomposerwin.cpp:3426
 #, fuzzy, kde-format
 msgctxt "The argument is as PGP fingerprint"
 msgid ""
@@ -2476,7 +2476,7 @@ msgid ""
 "suitable for signing."
 msgstr "mistresssilvara@hotmail.com"
 
-#: editor/kmcomposerwin.cpp:3442
+#: editor/kmcomposerwin.cpp:3441
 #, fuzzy, kde-format
 msgctxt "The argument is as SMIME fingerprint"
 msgid ""
@@ -2484,7 +2484,7 @@ msgid ""
 "suitable for encryption."
 msgstr "mistresssilvara@hotmail.com"
 
-#: editor/kmcomposerwin.cpp:3454
+#: editor/kmcomposerwin.cpp:3453
 #, fuzzy, kde-format
 msgctxt "The argument is as SMIME fingerprint"
 msgid ""
@@ -2492,25 +2492,25 @@ msgid ""
 "suitable for signing."
 msgstr "mistresssilvara@hotmail.com"
 
-#: editor/kmcomposerwin.cpp:3623
+#: editor/kmcomposerwin.cpp:3622
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Encrypt"
 msgstr "Ciffrar"
 
-#: editor/kmcomposerwin.cpp:3625
+#: editor/kmcomposerwin.cpp:3624
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Not Encrypt"
 msgstr "Ne ciffrar"
 
-#: editor/kmcomposerwin.cpp:3765
+#: editor/kmcomposerwin.cpp:3764
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid "No key found for the recipient."
 msgstr "Null apt plugin trovat. Ark ne supporta ti tip de file."
 
-#: editor/kmcomposerwin.cpp:3787
+#: editor/kmcomposerwin.cpp:3786
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2518,7 +2518,7 @@ msgid ""
 "party recipients. This key is not verified."
 msgstr "De"
 
-#: editor/kmcomposerwin.cpp:3791
+#: editor/kmcomposerwin.cpp:3790
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2526,7 +2526,7 @@ msgid ""
 "recipient prefers encrypted replies."
 msgstr "Ciffrat missages"
 
-#: editor/kmcomposerwin.cpp:3795
+#: editor/kmcomposerwin.cpp:3794
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2534,7 +2534,7 @@ msgid ""
 "recipient does not prefer encrypted replies."
 msgstr "Ciffrat missages"
 
-#: editor/kmcomposerwin.cpp:3821
+#: editor/kmcomposerwin.cpp:3820
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2543,7 +2543,7 @@ msgid ""
 "icon for details."
 msgstr "Previder li selectet file"
 
-#: editor/kmcomposerwin.cpp:3829
+#: editor/kmcomposerwin.cpp:3828
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2553,7 +2553,7 @@ msgid ""
 "channel. Click the icon for details."
 msgstr "Signar"
 
-#: editor/kmcomposerwin.cpp:3837
+#: editor/kmcomposerwin.cpp:3836
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2561,7 +2561,7 @@ msgid ""
 "icon for details."
 msgstr "Ciffration"
 
-#: editor/kmcomposerwin.cpp:3843
+#: editor/kmcomposerwin.cpp:3842
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2569,7 +2569,7 @@ msgid ""
 "Click the icon for details."
 msgstr "Ciffration"
 
-#: editor/kmcomposerwin.cpp:3849
+#: editor/kmcomposerwin.cpp:3848
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2577,7 +2577,7 @@ msgid ""
 "for details."
 msgstr "Aperter li selectet file con un programma extern"
 
-#: editor/kmcomposerwin.cpp:3857
+#: editor/kmcomposerwin.cpp:3856
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2587,7 +2587,7 @@ msgid ""
 "by another channel. Click the icon for details."
 msgstr "Signar"
 
-#: editor/kmcomposerwin.cpp:3865
+#: editor/kmcomposerwin.cpp:3864
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2595,7 +2595,7 @@ msgid ""
 "communicated the fingerprint by another channel. Click the icon for details."
 msgstr "Signar"
 
-#: editor/kmcomposerwin.cpp:3871
+#: editor/kmcomposerwin.cpp:3870
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2605,7 +2605,7 @@ msgid ""
 "fingerprint by another channel. Click the icon for details."
 msgstr "Signar"
 
-#: editor/kmcomposerwin.cpp:3879
+#: editor/kmcomposerwin.cpp:3878
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2613,7 +2613,7 @@ msgid ""
 "signing the key. Click the icon for details."
 msgstr "Ciffration"
 
-#: editor/kmcomposerwin.cpp:3884
+#: editor/kmcomposerwin.cpp:3883
 #, fuzzy, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -2621,12 +2621,12 @@ msgid ""
 "trusted key. Click the icon for details."
 msgstr "Aperter li selectet file con un programma extern"
 
-#: editor/kmcomposerwin.cpp:4001
+#: editor/kmcomposerwin.cpp:4000
 #, fuzzy, kde-format
 msgid " Column: %1 "
 msgstr "Serchabil columne"
 
-#: editor/kmcomposerwin.cpp:4216
+#: editor/kmcomposerwin.cpp:4215
 #, fuzzy, kde-format
 msgctxt ""
 "if in your language something like 'certificate(s)' is not possible please "
@@ -2639,12 +2639,12 @@ msgid ""
 "certificates.</qt>"
 msgstr "Selecter"
 
-#: editor/kmcomposerwin.cpp:4228
+#: editor/kmcomposerwin.cpp:4227
 #, fuzzy, kde-format
 msgid "Encryption Key Selection"
 msgstr "Ciffration"
 
-#: editor/kmcomposerwin.cpp:4312
+#: editor/kmcomposerwin.cpp:4311
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Plugin Editor Information"
@@ -3850,17 +3850,17 @@ msgctxt "@title:window"
 msgid "Add to Address Book"
 msgstr "Adjunter"
 
-#: job/createnewcontactjob.cpp:132
+#: job/createnewcontactjob.cpp:133
 #, fuzzy, kde-format
 msgid "Contact created successfully"
 msgstr "Li fólder <filename>%1</filename> ne posset esser creat."
 
-#: job/createnewcontactjob.cpp:137 kmreaderwin.cpp:845
+#: job/createnewcontactjob.cpp:138 kmreaderwin.cpp:845
 #, fuzzy, kde-format
 msgid "Contact cannot be stored: %1"
 msgstr "Li intern visor ne posse previder ti file."
 
-#: job/createnewcontactjob.cpp:137 kmreaderwin.cpp:845
+#: job/createnewcontactjob.cpp:138 kmreaderwin.cpp:845
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Failed to store contact"
@@ -4439,7 +4439,7 @@ msgid ""
 "%2"
 msgstr "<filename>%1</filename> es un folder."
 
-#: kmkernel.cpp:1820 kmkernel.cpp:1826
+#: kmkernel.cpp:1821 kmkernel.cpp:1827
 #, kde-format
 msgctxt "<source>: <error message>"
 msgid "%1: %2"
@@ -6143,68 +6143,68 @@ msgctxt "@action"
 msgid "Followup Reminder Messages…"
 msgstr "Ciffrat missages"
 
-#: messageactions.cpp:499
+#: messageactions.cpp:503
 #, fuzzy, kde-format
 msgid "Filter on Mailing-List…"
 msgstr "Liste de fólderes:"
 
-#: messageactions.cpp:538
+#: messageactions.cpp:542
 #, kde-format
 msgid "<unknown>"
 msgstr ""
 
-#: messageactions.cpp:538
+#: messageactions.cpp:542
 #, fuzzy, kde-format
 msgid "Mailing List Name: %1"
 msgstr "Liste de fólderes:"
 
-#: messageactions.cpp:541
+#: messageactions.cpp:545
 #, fuzzy, kde-format
 msgid "Open Message in List Archive"
 msgstr "Archive"
 
-#: messageactions.cpp:544
+#: messageactions.cpp:548
 #, fuzzy, kde-format
 msgid "Post New Message"
 msgstr "Proprietás de missage"
 
-#: messageactions.cpp:547
+#: messageactions.cpp:551
 #, fuzzy, kde-format
 msgid "Go to Archive"
 msgstr "Archive"
 
-#: messageactions.cpp:550
+#: messageactions.cpp:554
 #, fuzzy, kde-format
 msgid "Request Help"
 msgstr "Auxilie"
 
-#: messageactions.cpp:553
+#: messageactions.cpp:557
 #, fuzzy, kde-format
 msgctxt "Contact the owner of the mailing list"
 msgid "Contact Owner"
 msgstr "Possessor"
 
-#: messageactions.cpp:559
+#: messageactions.cpp:563
 #, fuzzy, kde-format
 msgid "Unsubscribe from List"
 msgstr "De"
 
-#: messageactions.cpp:571
+#: messageactions.cpp:575
 #, fuzzy, kde-format
 msgid "Filter on Mailing-List %1…"
 msgstr "Liste de fólderes:"
 
-#: messageactions.cpp:741
+#: messageactions.cpp:745
 #, fuzzy, kde-format
 msgid "email"
 msgstr "Cliente de postage de KDE"
 
-#: messageactions.cpp:744
+#: messageactions.cpp:748
 #, kde-format
 msgid "web"
 msgstr ""
 
-#: messageactions.cpp:749
+#: messageactions.cpp:753
 #, kde-format
 msgctxt ""
 "%1 is a 'Contact Owner' or similar action. %2 is a protocol normally web or "
@@ -6212,13 +6212,13 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: messageactions.cpp:854
+#: messageactions.cpp:858
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Export to PDF"
 msgstr "A"
 
-#: messageactions.cpp:854
+#: messageactions.cpp:858
 #, kde-format
 msgid "PDF document (*.pdf)"
 msgstr "Document PDF (*.pdf)"
