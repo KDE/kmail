@@ -26,15 +26,9 @@ bool SnoozeFilterProxyModel::showSnoozed() const
 void SnoozeFilterProxyModel::setShowSnoozed(bool newShowSnoozed)
 {
     if (mShowSnoozed != newShowSnoozed) {
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
         beginFilterChange();
-#endif
         mShowSnoozed = newShowSnoozed;
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
         endFilterChange(QSortFilterProxyModel::Direction::Rows);
-#else
-        invalidateFilter();
-#endif
     }
 }
 
