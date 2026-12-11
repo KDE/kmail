@@ -3861,7 +3861,9 @@ msgid "Click on the widgets below to obtain help on the input methods."
 msgstr ""
 
 #: identity/signatureconfigurator.cpp:120
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "continuation of \"obtain signature text from\""
+#| msgid "Input Field Below"
 msgctxt "continuation of \"obtain signature text from\""
 msgid "Input Field Below"
 msgstr "donjeg polja sa unos"
@@ -3873,7 +3875,9 @@ msgid "File"
 msgstr "datoteke"
 
 #: identity/signatureconfigurator.cpp:122
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "continuation of \"obtain signature text from\""
+#| msgid "Output of Command"
 msgctxt "continuation of \"obtain signature text from\""
 msgid "Output of Command"
 msgstr "izlaza naredbe"

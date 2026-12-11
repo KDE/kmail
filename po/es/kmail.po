@@ -3627,8 +3627,8 @@ msgid ""
 "Some custom folder for identity does not exist (anymore); therefore, default "
 "folders will be used."
 msgstr ""
-"Alguna carpeta personalizada para la identidad no existe (nuca más); por lo "
-"tanto, se usarán las carpetas predeterminadas."
+"Alguna carpeta personalizada para la identidad ya no existe, por lo que se "
+"usarán las carpetas predeterminadas."
 
 #: identity/identitydialog.cpp:1324
 #, kde-format

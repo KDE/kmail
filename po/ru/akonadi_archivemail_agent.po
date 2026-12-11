@@ -12,8 +12,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 01:03+0000\n"
-"PO-Revision-Date: 2026-01-28 19:17+0200\n"
-"Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
+"PO-Revision-Date: 2026-12-10 07:48+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -137,7 +137,7 @@ msgstr "Папка: %1"
 #: archivemailwidget.cpp:188
 #, kde-format
 msgid "Overdue"
-msgstr ""
+msgstr "Просрочено"
 
 #: archivemailwidget.cpp:188
 #, kde-format

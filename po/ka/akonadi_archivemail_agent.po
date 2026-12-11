@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 01:03+0000\n"
-"PO-Revision-Date: 2025-08-20 08:05+0200\n"
+"PO-Revision-Date: 2026-12-10 05:46+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.10\n"
 
 #: addarchivemaildialog.cpp:22
 #, kde-format
@@ -129,7 +129,7 @@ msgstr "საქაღალდე: %1"
 #: archivemailwidget.cpp:188
 #, kde-format
 msgid "Overdue"
-msgstr ""
+msgstr "ვადაგადაცილებული"
 
 #: archivemailwidget.cpp:188
 #, kde-format
