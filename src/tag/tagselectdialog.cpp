@@ -27,7 +27,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myTagSelectDialogGroupName[] = "TagSelectDialog";
+constexpr auto myTagSelectDialogGroupName = "TagSelectDialog"_L1;
 }
 
 TagSelectDialog::TagSelectDialog(QWidget *parent, int numberOfSelectedMessages, const Akonadi::Item &selectedItem)
@@ -77,7 +77,7 @@ TagSelectDialog::~TagSelectDialog() = default;
 
 void TagSelectDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myTagSelectDialogGroupName), QSize(500, 300));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myTagSelectDialogGroupName, QSize(500, 300));
 }
 
 void TagSelectDialog::slotAddNewTag()

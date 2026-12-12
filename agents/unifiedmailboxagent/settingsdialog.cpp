@@ -30,7 +30,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-constexpr const char *DialogGroup = "UnifiedMailboxSettingsDialog";
+constexpr auto DialogGroup = "UnifiedMailboxSettingsDialog"_L1;
 }
 
 SettingsDialog::SettingsDialog(const KSharedConfigPtr &config, UnifiedMailboxManager &boxManager, WId, QWidget *parent)
@@ -153,7 +153,7 @@ SettingsDialog::~SettingsDialog() = default;
 
 void SettingsDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(DialogGroup), QSize(500, 500));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, DialogGroup, QSize(500, 500));
 }
 
 void SettingsDialog::loadBoxes()

@@ -25,9 +25,9 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-constexpr const char s_fdo_notifications_service[] = "org.freedesktop.Notifications";
-constexpr const char s_fdo_notifications_path[] = "/org/freedesktop/Notifications";
-constexpr const char DialogGroup[] = "FollowUpReminderNoAnswerDialog";
+constexpr auto s_fdo_notifications_service = "org.freedesktop.Notifications"_L1;
+constexpr auto s_fdo_notifications_path = "/org/freedesktop/Notifications"_L1;
+constexpr auto DialogGroup = "FollowUpReminderNoAnswerDialog"_L1;
 }
 
 FollowUpReminderNoAnswerDialog::FollowUpReminderNoAnswerDialog(QWidget *parent)
@@ -54,11 +54,8 @@ FollowUpReminderNoAnswerDialog::FollowUpReminderNoAnswerDialog(QWidget *parent)
     mainLayout->addWidget(buttonBox);
 
     readConfig();
-    if (QDBusConnection dbusConn = QDBusConnection::sessionBus(); dbusConn.interface()->isServiceRegistered(QString::fromLatin1(s_fdo_notifications_service))) {
-        auto propsIface = new OrgFreedesktopDBusPropertiesInterface(QString::fromLatin1(s_fdo_notifications_service),
-                                                                    QString::fromLatin1(s_fdo_notifications_path),
-                                                                    dbusConn,
-                                                                    this);
+    if (QDBusConnection dbusConn = QDBusConnection::sessionBus(); dbusConn.interface()->isServiceRegistered(s_fdo_notifications_service)) {
+        auto propsIface = new OrgFreedesktopDBusPropertiesInterface(s_fdo_notifications_service, s_fdo_notifications_path, dbusConn, this);
         connect(propsIface,
                 &OrgFreedesktopDBusPropertiesInterface::PropertiesChanged,
                 this,
@@ -75,11 +72,8 @@ void FollowUpReminderNoAnswerDialog::wakeUp()
 {
     // Check if notifications are inhibited (e.x. plasma "do not disturb" mode.
     // In that case, we'll wait until they are allowed again (see slotDBusNotificationsPropertiesChanged)
-    if (QDBusConnection dbusConn = QDBusConnection::sessionBus(); dbusConn.interface()->isServiceRegistered(QString::fromLatin1(s_fdo_notifications_service))) {
-        if (OrgFreedesktopNotificationsInterface iface(QString::fromLatin1(s_fdo_notifications_service),
-                                                       QString::fromLatin1(s_fdo_notifications_path),
-                                                       dbusConn);
-            iface.inhibited()) {
+    if (QDBusConnection dbusConn = QDBusConnection::sessionBus(); dbusConn.interface()->isServiceRegistered(s_fdo_notifications_service)) {
+        if (OrgFreedesktopNotificationsInterface iface(s_fdo_notifications_service, s_fdo_notifications_path, dbusConn); iface.inhibited()) {
             return;
         }
     }
@@ -106,14 +100,14 @@ void FollowUpReminderNoAnswerDialog::setInfo(const QList<FollowUpReminder::Follo
 
 void FollowUpReminderNoAnswerDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(DialogGroup), QSize(800, 600));
-    const KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(DialogGroup));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, DialogGroup, QSize(800, 600));
+    const KConfigGroup group(KSharedConfig::openStateConfig(), DialogGroup);
     mWidget->restoreTreeWidgetHeader(group.readEntry("HeaderState", QByteArray()));
 }
 
 void FollowUpReminderNoAnswerDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(DialogGroup));
+    KConfigGroup group(KSharedConfig::openStateConfig(), DialogGroup);
     mWidget->saveTreeWidgetHeader(group);
 }
 

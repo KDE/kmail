@@ -40,7 +40,7 @@ using namespace Qt::Literals::StringLiterals;
 using namespace KTnef;
 namespace
 {
-const char myAttachPropertyDialogGroupName[] = "AttachPropertyDialog";
+constexpr auto myAttachPropertyDialogGroupName = "AttachPropertyDialog"_L1;
 }
 
 AttachPropertyDialog::AttachPropertyDialog(QWidget *parent)
@@ -71,7 +71,7 @@ AttachPropertyDialog::~AttachPropertyDialog() = default;
 
 void AttachPropertyDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myAttachPropertyDialogGroupName), QSize(600, 700));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myAttachPropertyDialogGroupName, QSize(600, 700));
 }
 
 void AttachPropertyDialog::setAttachment(KTNEFAttach *attach)

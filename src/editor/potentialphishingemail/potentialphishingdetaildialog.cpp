@@ -16,7 +16,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myPotentialPhishingDetailDialogGroupName[] = "PotentialPhishingDetailDialog";
+constexpr auto myPotentialPhishingDetailDialogGroupName = "PotentialPhishingDetailDialog"_L1;
 }
 PotentialPhishingDetailDialog::PotentialPhishingDetailDialog(QWidget *parent)
     : QDialog(parent)
@@ -49,7 +49,7 @@ void PotentialPhishingDetailDialog::fillList(const QStringList &lst)
 
 void PotentialPhishingDetailDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myPotentialPhishingDetailDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myPotentialPhishingDetailDialogGroupName, QSize(800, 600));
 }
 
 void PotentialPhishingDetailDialog::slotSave()

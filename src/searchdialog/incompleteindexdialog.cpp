@@ -101,7 +101,7 @@ private:
 
 namespace
 {
-const char myIncompleteIndexDialogGroupName[] = "IncompleteIndexDialog";
+constexpr auto myIncompleteIndexDialogGroupName = "IncompleteIndexDialog"_L1;
 }
 
 IncompleteIndexDialog::IncompleteIndexDialog(const QList<qint64> &unindexedCollections, QWidget *parent)
@@ -144,7 +144,7 @@ IncompleteIndexDialog::~IncompleteIndexDialog() = default;
 
 void IncompleteIndexDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myIncompleteIndexDialogGroupName), QSize(500, 400));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myIncompleteIndexDialogGroupName, QSize(500, 400));
 }
 
 void IncompleteIndexDialog::selectAll()

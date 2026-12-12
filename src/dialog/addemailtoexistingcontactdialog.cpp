@@ -26,7 +26,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-const char myAddEmailToExistingContactDialogGroupName[] = "AddEmailToExistingContactDialog";
+constexpr auto myAddEmailToExistingContactDialogGroupName = "AddEmailToExistingContactDialog"_L1;
 }
 AddEmailToExistingContactDialog::AddEmailToExistingContactDialog(QWidget *parent)
     : QDialog(parent)
@@ -87,7 +87,7 @@ void AddEmailToExistingContactDialog::slotSelectionChanged()
 
 void AddEmailToExistingContactDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myAddEmailToExistingContactDialogGroupName), QSize(600, 400));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myAddEmailToExistingContactDialogGroupName, QSize(600, 400));
 }
 
 Akonadi::Item AddEmailToExistingContactDialog::selectedContact() const

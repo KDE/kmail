@@ -29,7 +29,7 @@ using namespace Qt::Literals::StringLiterals;
 
 namespace
 {
-constexpr const char *EditorGroup = "UnifiedMailboxEditorDialog";
+constexpr auto EditorGroup = "UnifiedMailboxEditorDialog"_L1;
 
 class SelfFilterProxyModel : public QSortFilterProxyModel
 {
@@ -164,7 +164,7 @@ UnifiedMailboxEditor::~UnifiedMailboxEditor() = default;
 
 void UnifiedMailboxEditor::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(EditorGroup), QSize(600, 700));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, EditorGroup, QSize(600, 700));
 }
 
 #include "unifiedmailboxeditor.moc"

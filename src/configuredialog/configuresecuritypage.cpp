@@ -626,7 +626,7 @@ QGpgME::CryptoConfigEntry *SMIMECryptoConfigEntries::configEntry(const QString &
 
 namespace
 {
-const char myGpgSettingsDialogGroupName[] = "GpgSettingsDialog";
+constexpr auto myGpgSettingsDialogGroupName = "GpgSettingsDialog"_L1;
 }
 
 GpgSettingsDialog::GpgSettingsDialog(QWidget *parent)
@@ -639,7 +639,7 @@ GpgSettingsDialog::~GpgSettingsDialog() = default;
 
 void GpgSettingsDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myGpgSettingsDialogGroupName), QSize(600, 400));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myGpgSettingsDialogGroupName, QSize(600, 400));
 }
 
 #include "moc_configuresecuritypage.cpp"

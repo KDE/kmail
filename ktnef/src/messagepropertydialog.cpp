@@ -29,9 +29,10 @@
 #include <QTreeWidget>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myMessagePropertyDialogGroupName[] = "MessagePropertyDialog";
+constexpr auto myMessagePropertyDialogGroupName = "MessagePropertyDialog"_L1;
 }
 
 MessagePropertyDialog::MessagePropertyDialog(QWidget *parent, KTNEFMessage *msg)
@@ -77,9 +78,9 @@ void MessagePropertyDialog::slotSaveProperty()
 
 void MessagePropertyDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myMessagePropertyDialogGroupName), QSize(600, 400));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myMessagePropertyDialogGroupName, QSize(600, 400));
 
-    const KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myMessagePropertyDialogGroupName));
+    const KConfigGroup group(KSharedConfig::openStateConfig(), myMessagePropertyDialogGroupName);
     if (const QByteArray headerState = group.readEntry("HeaderState", QByteArray()); !headerState.isEmpty()) {
         mListView->header()->restoreState(headerState);
     }
@@ -87,7 +88,7 @@ void MessagePropertyDialog::readConfig()
 
 void MessagePropertyDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myMessagePropertyDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myMessagePropertyDialogGroupName);
     group.writeEntry("HeaderState", mListView->header()->saveState());
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();

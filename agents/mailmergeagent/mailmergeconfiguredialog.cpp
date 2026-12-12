@@ -22,7 +22,7 @@
 using namespace Qt::Literals::StringLiterals;
 namespace
 {
-const char myConfigureMailMergeConfigureDialogGroupName[] = "MailMergeConfigureDialog";
+constexpr auto myConfigureMailMergeConfigureDialogGroupName = "MailMergeConfigureDialog"_L1;
 }
 
 MailMergeConfigureDialog::MailMergeConfigureDialog(QWidget *parent)
@@ -74,7 +74,7 @@ void MailMergeConfigureDialog::slotSave()
 
 void MailMergeConfigureDialog::readConfig()
 {
-    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, QLatin1StringView(myConfigureMailMergeConfigureDialogGroupName), QSize(800, 600));
+    TextAddonsWidgets::LoadDialogSizeUtils::manageDialogSize(this, myConfigureMailMergeConfigureDialogGroupName, QSize(800, 600));
 }
 
 #include "moc_mailmergeconfiguredialog.cpp"

@@ -38,7 +38,7 @@ inline QString archiveMailCollectionPattern()
     return u"ArchiveMailCollection \\d+"_s;
 }
 
-const char myConfigGroupName[] = "ArchiveMailDialog";
+constexpr auto myConfigGroupName = "ArchiveMailDialog"_L1;
 }
 
 ArchiveMailItem::ArchiveMailItem(QTreeWidget *parent)
@@ -135,9 +135,9 @@ void ArchiveMailWidget::needReloadConfig()
 void ArchiveMailWidget::load()
 {
     auto stateConfig = KSharedConfig::openStateConfig();
-    KConfigGroup stateGroup(stateConfig.get(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup stateGroup(stateConfig.get(), myConfigGroupName);
 
-    auto group = config()->group(QLatin1StringView(myConfigGroupName));
+    auto group = config()->group(myConfigGroupName);
     group.moveValuesTo({"HeaderState"}, stateGroup);
 
     mWidget.treeWidget->header()->restoreState(stateGroup.readEntry("HeaderState", QByteArray()));
@@ -155,7 +155,7 @@ void ArchiveMailWidget::load()
     }
 
     // clean up old config data
-    config()->group(QLatin1StringView(myConfigGroupName)).deleteEntry("Size");
+    config()->group(myConfigGroupName).deleteEntry("Size");
 }
 
 void ArchiveMailWidget::createOrUpdateItem(ArchiveMailInfo *info, ArchiveMailItem *item)
@@ -220,7 +220,7 @@ bool ArchiveMailWidget::save() const
     }
 
     auto stateConfig = KSharedConfig::openStateConfig();
-    KConfigGroup stateGroup(stateConfig.get(), QLatin1StringView(myConfigGroupName));
+    KConfigGroup stateGroup(stateConfig.get(), myConfigGroupName);
     stateGroup.writeEntry("HeaderState", mWidget.treeWidget->header()->saveState());
 
     return true;
