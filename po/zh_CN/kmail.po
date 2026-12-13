@@ -6489,6 +6489,9 @@ msgid ""
 "a per-message basis in the composer, menu item <em>Options</em>→<em>Request "
 "Disposition Notification</em>.</p></qt>"
 msgstr ""
+"<qt><p>如果您希望 KMail 为每封发出的邮件请求消息处理回执 (MDN)，请启用此选"
+"项。</p><p>此选项仅影响默认设置；您仍然可以在撰写邮件时通过菜单项 <em>选项</"
+"em>→<em>请求处理回执</em> 单独启用或禁用 MDN 请求。</p></qt>"
 
 #. i18n: ectx: label, entry (AutosaveInterval), group (Composer)
 #: settings/kmail.kcfg:234
@@ -7620,6 +7623,8 @@ msgid ""
 "Enter here the address of the server for online validation of certificates "
 "(OCSP responder). The URL is usually starting with https://."
 msgstr ""
+"在此输入用于在线验证证书的服务器地址（OCSP 响应器）。该 URL 通常以 https:// "
+"开头。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ignoreServiceURLCB)
 #: ui/smimeconfiguration.ui:91
@@ -7906,25 +7911,25 @@ msgctxt "@info"
 msgid ""
 "It appears that this email address from %1 is not being monitored. Do you "
 "wish to reply to this email?"
-msgstr ""
+msgstr "来自 %1 的这个电子邮箱地址似乎未受到监控。您要回复此邮件吗？"
 
 #: util.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Email Address not Monitored"
-msgstr ""
+msgstr "无效的电子邮件地址"
 
 #: util.cpp:42
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Send"
-msgstr ""
+msgstr "不发送"
 
 #: util.cpp:43
 #, kde-format
 msgctxt "@action:button"
 msgid "Send EMail"
-msgstr ""
+msgstr "发送邮件"
 
 #: util.cpp:192
 #, kde-format
