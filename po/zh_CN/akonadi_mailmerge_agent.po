@@ -71,4 +71,4 @@ msgstr ""
 #: ui/mailmergeconfigurewidget.ui:38
 #, kde-format
 msgid "Remove"
-msgstr ""
+msgstr "移除"

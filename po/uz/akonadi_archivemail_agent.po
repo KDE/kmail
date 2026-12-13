@@ -127,7 +127,7 @@ msgstr "Jild: %1"
 #: archivemailwidget.cpp:188
 #, kde-format
 msgid "Overdue"
-msgstr ""
+msgstr "Muddati ötgan"
 
 #: archivemailwidget.cpp:188
 #, kde-format

@@ -127,7 +127,7 @@ msgstr "Priečinok: %1"
 #: archivemailwidget.cpp:188
 #, kde-format
 msgid "Overdue"
-msgstr ""
+msgstr "Po termíne"
 
 #: archivemailwidget.cpp:188
 #, kde-format

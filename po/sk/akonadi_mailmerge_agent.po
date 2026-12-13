@@ -63,10 +63,10 @@ msgstr "wizzardsk@gmail.com"
 #: ui/mailmergeconfigurewidget.ui:31
 #, kde-format
 msgid "Modify…"
-msgstr ""
+msgstr "Upraviť…"
 
 #. i18n: ectx: property (text), widget (QPushButton, removeItem)
 #: ui/mailmergeconfigurewidget.ui:38
 #, kde-format
 msgid "Remove"
-msgstr ""
+msgstr "Odstrániť"
