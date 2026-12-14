@@ -129,7 +129,7 @@ msgstr "Složka: %1"
 #: archivemailwidget.cpp:188
 #, kde-format
 msgid "Overdue"
-msgstr ""
+msgstr "Ve zpoždění"
 
 #: archivemailwidget.cpp:188
 #, kde-format

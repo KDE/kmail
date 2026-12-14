@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktnef\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-14 01:08+0000\n"
 "PO-Revision-Date: 2026-11-21 20:08+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -304,19 +304,19 @@ msgstr "Muallif, Qt4/KDE4 ga ötkazuvçi"
 msgid "An optional argument 'file' "
 msgstr "Ixtiyoriy 'file' argumenti "
 
-#: messagepropertydialog.cpp:43
+#: messagepropertydialog.cpp:44
 #, kde-format
 msgctxt "@title:window"
 msgid "Message Properties"
 msgstr "Xabar xususiyatlari"
 
-#: messagepropertydialog.cpp:56
+#: messagepropertydialog.cpp:57
 #, kde-format
 msgctxt "@title:column property name"
 msgid "Name"
 msgstr "Nomi"
 
-#: messagepropertydialog.cpp:56
+#: messagepropertydialog.cpp:57
 #, kde-format
 msgctxt "@title:column property value"
 msgid "Value"
