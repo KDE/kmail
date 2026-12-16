@@ -196,6 +196,7 @@
 
 #include <KDialogJobUiDelegate>
 #include <KIO/CommandLauncherJob>
+#include <KIO/Job>
 #include <chrono>
 
 using namespace std::chrono_literals;
