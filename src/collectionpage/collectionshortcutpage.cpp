@@ -47,6 +47,7 @@ void CollectionShortcutPage::init(const Akonadi::Collection &col)
                                   "click the button below and then press the key(s) "
                                   "you wish to associate with this folder.</qt>"),
                             this);
+    label->setTextFormat(Qt::RichText);
     label->setWordWrap(true);
     topLayout->addWidget(label);
 

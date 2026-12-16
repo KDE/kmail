@@ -106,7 +106,7 @@ void SummaryViewPart::updateWidgets()
 
     const KIdentityManagementCore::Identity &id = KIdentityManagementCore::IdentityManager::self()->defaultIdentity();
 
-    const QString currentUser = i18n("Summary for %1", id.fullName());
+    const QString currentUser = i18n("Summary for %1", id.fullName().toHtmlEscaped());
     mUsernameLabel->setText(u"<b>%1</b>"_s.arg(currentUser));
 
     mSummaries.clear();
@@ -435,6 +435,7 @@ void SummaryViewPart::initGUI(KontactInterface::Core *core)
     auto hbl = new QHBoxLayout();
     mMainLayout->addItem(hbl);
     mUsernameLabel = new QLabel(mMainWidget);
+    mUsernameLabel->setTextFormat(Qt::RichText);
     mDateLabel = new QLabel(mMainWidget);
     if (!QApplication::isRightToLeft()) {
         mUsernameLabel->setAlignment(Qt::AlignLeft);
