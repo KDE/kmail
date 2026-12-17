@@ -522,6 +522,9 @@ target_link_libraries(
         KF6::IconWidgets
         KF6::XmlGui
         KF6::Completion
+        KF6::Bookmarks
+        KF6::ItemViews
+        KF6::JobWidgets
         KPim6::LdapWidgets
         KPim6::WebEngineViewer
         KF6::GuiAddons
