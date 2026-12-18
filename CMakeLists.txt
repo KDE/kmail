@@ -18,11 +18,17 @@ include(CheckIncludeFiles)
 set(KF_MIN_VERSION "6.31.0")
 set(QT_REQUIRED_VERSION "6.10.0")
 find_package(ECM ${KF_MIN_VERSION} CONFIG REQUIRED)
-set(CMAKE_MODULE_PATH ${ECM_MODULE_PATH})
+set(CMAKE_MODULE_PATH
+    ${ECM_MODULE_PATH}
+    ${CMAKE_SOURCE_DIR}/cmake
+)
 
 include(ECMInstallIcons)
 include(ECMSetupVersion)
 include(ECMAddTests)
+if(APPLE)
+    include(MacOSSupport)
+endif()
 
 include(GenerateExportHeader)
 include(ECMGenerateHeaders)

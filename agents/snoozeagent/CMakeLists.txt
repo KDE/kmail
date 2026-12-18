@@ -98,17 +98,10 @@ target_link_libraries(
 )
 
 if(APPLE)
-    set_target_properties(
+    embed_info_plist(
         akonadi_snooze_agent
-        PROPERTIES
-            MACOSX_BUNDLE_INFO_PLIST
-                ${kmail_SOURCE_DIR}/agents/Info.plist.template
-    )
-    set_target_properties(
-        akonadi_snooze_agent
-        PROPERTIES
-            MACOSX_BUNDLE_BUNDLE_NAME
-                "KDE Akonadi Snooze"
+        "org.kde.Akonadi.snooze"
+        "KDE Akonadi Snooze"
     )
 endif()
 

@@ -82,17 +82,10 @@ add_executable(akonadi_mailmerge_agent)
 target_link_libraries(akonadi_mailmerge_agent mailmergeagent)
 
 if(APPLE)
-    set_target_properties(
+    embed_info_plist(
         akonadi_mailmerge_agent
-        PROPERTIES
-            MACOSX_BUNDLE_INFO_PLIST
-                ${kmail_SOURCE_DIR}/agents/Info.plist.template
-    )
-    set_target_properties(
-        akonadi_mailmerge_agent
-        PROPERTIES
-            MACOSX_BUNDLE_BUNDLE_NAME
-                "KDE Akonadi Mail Merge"
+        "org.kde.Akonadi.mailmerge"
+        "KDE Akonadi Mail Merge"
     )
 endif()
 
