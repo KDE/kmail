@@ -111,23 +111,10 @@ target_link_libraries(
 )
 
 if(APPLE)
-    set_target_properties(
+    embed_info_plist(
         akonadi_followupreminder_agent
-        PROPERTIES
-            MACOSX_BUNDLE_INFO_PLIST
-                ${kmail_SOURCE_DIR}/agents/Info.plist.template
-    )
-    set_target_properties(
-        akonadi_followupreminder_agent
-        PROPERTIES
-            MACOSX_BUNDLE_GUI_IDENTIFIER
-                "org.akonadi_followupreminder_agent"
-    )
-    set_target_properties(
-        akonadi_followupreminder_agent
-        PROPERTIES
-            MACOSX_BUNDLE_BUNDLE_NAME
-                "KDE Akonadi Followup Reminder Agent"
+        "org.kde.Akonadi.followupreminder"
+        "KDE Akonadi Followup Reminder Agent"
     )
 endif()
 
