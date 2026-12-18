@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kmail package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-05 18:52+0000\n"
-"PO-Revision-Date: 2025-08-21 12:56+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -44,7 +45,7 @@ msgstr "Vai tiešām vēlaties noņemt apvienoto e-pasta kastīti <b>%1</b>?"
 #, kde-format
 msgctxt "@title:window"
 msgid "Really Remove?"
-msgstr "Tiešām noņemt?"
+msgstr "Vai tiešām noņemt?"
 
 #: settingsdialog.cpp:128
 #, kde-format
@@ -89,7 +90,7 @@ msgstr "Nosaukums:"
 #, kde-format
 msgctxt "@action:button"
 msgid "Pick icon…"
-msgstr "Izvēlieties ikonu…"
+msgstr "Izvēlēties ikonu…"
 
 #: unifiedmailboxeditor.cpp:105
 #, kde-format

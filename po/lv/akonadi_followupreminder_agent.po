@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kmail package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-05 18:52+0000\n"
-"PO-Revision-Date: 2025-08-21 12:52+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -89,13 +90,13 @@ msgstr "Saņemta atbilde no „%1“"
 #, kde-format
 msgctxt "@title:window"
 msgid "Follow Up Reminder"
-msgstr "Atgādinājums"
+msgstr "Atgādinājums par atbildi"
 
 #: followupremindernoanswerdialog.cpp:43
 #, kde-format
 msgctxt "@label:textbox"
 msgid "You are still waiting for answers to these mails:"
-msgstr "Joprojām gaidāt atbildi uz šo e-pastu:"
+msgstr "Joprojām gaidāt atbildes uz šīm vēstulēm:"
 
 #~ msgctxt "NAME OF TRANSLATORS"
 #~ msgid "Your names"

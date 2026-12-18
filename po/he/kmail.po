@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:01+0000\n"
-"PO-Revision-Date: 2026-11-13 11:43+0200\n"
+"PO-Revision-Date: 2026-12-17 09:14+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -3712,12 +3712,10 @@ msgid "&Duplicate existing identity"
 msgstr "&שכפול זהות קיימת"
 
 #: identity/signatureconfigurator.cpp:107
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Pr&epend Signature"
+#, kde-format
 msgctxt "@option:check"
 msgid "&Enable signature"
-msgstr "הוספת חתימה &בסוף"
+msgstr "הפעלת &חתימה"
 
 #: identity/signatureconfigurator.cpp:109
 #, kde-format
@@ -3725,6 +3723,8 @@ msgid ""
 "Check this box if you want KMail to append a signature to mails written with "
 "this identity."
 msgstr ""
+"יש לסמן את התיבה הזאת כדי ש־KMail יוסיף חתימה בסופן של הודעות שנכתבות עם "
+"הזהות הזאת."
 
 #: identity/signatureconfigurator.cpp:118
 #, kde-format
@@ -3732,16 +3732,13 @@ msgid "Click on the widgets below to obtain help on the input methods."
 msgstr ""
 
 #: identity/signatureconfigurator.cpp:120
-#, fuzzy, kde-format
-#| msgctxt "continuation of \"obtain picture from\""
-#| msgid "Input Field Below"
+#, kde-format
 msgctxt "continuation of \"obtain signature text from\""
 msgid "Input Field Below"
 msgstr "שדה הקלט שלהלן"
 
 #: identity/signatureconfigurator.cpp:121
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgctxt "continuation of \"obtain signature text from\""
 msgid "File"
 msgstr "קובץ"
@@ -3750,32 +3747,29 @@ msgstr "קובץ"
 #, kde-format
 msgctxt "continuation of \"obtain signature text from\""
 msgid "Output of Command"
-msgstr ""
+msgstr "פלט מפקודה"
 
 #: identity/signatureconfigurator.cpp:123
-#, fuzzy, kde-format
-#| msgid "Obtain pic&ture from:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Obtain signature &text from:"
-msgstr "ה&שג את תמונה מ:"
+msgstr "מ&שיכת טקסט חתימה מתוך:"
 
 #: identity/signatureconfigurator.cpp:163
 #, kde-format
 msgid "Use this field to enter an arbitrary static signature."
-msgstr ""
+msgstr "יש להשתמש בשדה הזה כדי למלא חתימה קבועה שרירותית."
 
 #: identity/signatureconfigurator.cpp:203
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Use HTML"
+#, kde-format
 msgctxt "@option:check"
 msgid "&Use HTML"
-msgstr "להשתמש ב־HTML"
+msgstr "להש&תמש ב־HTML"
 
 #: identity/signatureconfigurator.cpp:219
 #, kde-format
 msgid "Text File (*.txt)"
-msgstr ""
+msgstr "קובץ טקסט (‎*.txt)"
 
 #: identity/signatureconfigurator.cpp:221
 #, kde-format
@@ -3785,23 +3779,21 @@ msgid ""
 msgstr ""
 
 #: identity/signatureconfigurator.cpp:224
-#, fuzzy, kde-format
-#| msgid "Specify e&ditor:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "S&pecify file:"
-msgstr "צ&יין עורך:"
+msgstr "&ציון עורך:"
 
 #: identity/signatureconfigurator.cpp:231
-#, fuzzy, kde-format
-#| msgid "&File"
+#, kde-format
 msgctxt "@action:button"
 msgid "Edit &File"
-msgstr "&קובץ"
+msgstr "&עריכת קובץ"
 
 #: identity/signatureconfigurator.cpp:232
 #, kde-format
 msgid "Opens the specified file in a text editor."
-msgstr ""
+msgstr "פתיחת הקובץ הנבחר בעורך טקסט."
 
 #: identity/signatureconfigurator.cpp:252
 #, kde-format
@@ -3814,34 +3806,31 @@ msgid ""
 msgstr ""
 
 #: identity/signatureconfigurator.cpp:258
-#, fuzzy, kde-format
-#| msgid "Specify e&ditor:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "S&pecify command:"
-msgstr "צ&יין עורך:"
+msgstr "&ציון פקודה:"
 
 #: identity/signatureconfigurator.cpp:418
 #, kde-format
 msgid "This text file size exceeds 1kb."
-msgstr ""
+msgstr "גודל הקובץ הזה חורג מקילוסיבית."
 
 #: identity/signatureconfigurator.cpp:418
 #, kde-format
 msgctxt "@title:window"
 msgid "Text File Size"
-msgstr ""
+msgstr "גודל קובץ טקסט"
 
 #: identity/signatureconfigurator.cpp:438
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Use HTML"
+#, kde-format
 msgid "&Use HTML"
-msgstr "להשתמש ב־HTML"
+msgstr "להש&תמש ב־HTML"
 
 #: identity/signatureconfigurator.cpp:448
 #, kde-format
 msgid "&Use HTML (disabling removes formatting)"
-msgstr ""
+msgstr "להש&תמש ב־HTML (השבתה מסירה את העיצוב)"
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format

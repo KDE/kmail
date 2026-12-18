@@ -4,13 +4,14 @@
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 01:03+0000\n"
-"PO-Revision-Date: 2025-08-21 12:52+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -24,13 +25,13 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Modify Archive Mail"
-msgstr "Rediģēt arhivēto pastu"
+msgstr "Rediģēt pasta arhivēšanu"
 
 #: addarchivemaildialog.cpp:24 archivemailwidget.cpp:274
 #, kde-format
 msgctxt "@title:window"
 msgid "Add Archive Mail"
-msgstr "Pievienot arhivēto pastu"
+msgstr "Pievienot pasta arhivēšanu"
 
 #: addarchivemailwidget.cpp:29
 #, kde-format
@@ -60,7 +61,7 @@ msgstr "Ceļš:"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Backup each:"
-msgstr "Dublējumkopija ik pēc:"
+msgstr "Arhivēt ik pēc:"
 
 #: addarchivemailwidget.cpp:76
 #, kde-format
@@ -98,7 +99,7 @@ msgstr "Pēdējais arhīvs"
 #: archivemailwidget.cpp:75
 #, kde-format
 msgid "Next archive in"
-msgstr "Nākamais arhīvs"
+msgstr "Nākamais arhīvs pēc"
 
 #: archivemailwidget.cpp:75
 #, kde-format
@@ -131,7 +132,7 @@ msgstr "Mape: %1"
 #: archivemailwidget.cpp:188
 #, kde-format
 msgid "Overdue"
-msgstr ""
+msgstr "Nokavēts"
 
 #: archivemailwidget.cpp:188
 #, kde-format
@@ -144,7 +145,7 @@ msgstr[2] "%1 dienu"
 #: archivemailwidget.cpp:197
 #, kde-format
 msgid "Archive will be done %1"
-msgstr "Arhīvs būs gatavs %1"
+msgstr "Arhivēšana notiks %1"
 
 #: archivemailwidget.cpp:233
 #, kde-format
@@ -166,12 +167,12 @@ msgstr "Šai mapei nevar pievienot otru arhīvu. Rediģējiet jau esošo."
 #: job/archivejob.cpp:59
 #, kde-format
 msgid "Directory does not exist. Please verify settings. Archive postponed."
-msgstr "Mape neeksistē. Pārbaudiet iestatījumus. Arhivēšana ir atlikta."
+msgstr "Mape nepastāv. Pārbaudiet iestatījumus. Arhivēšana ir atlikta."
 
 #: job/archivejob.cpp:76
 #, kde-format
 msgid "Start to archive %1"
-msgstr "Sākt arhivēt „%1“"
+msgstr "Sāk arhivēt „%1“"
 
 #. i18n: ectx: property (text), widget (QPushButton, addItem)
 #: ui/archivemailwidget.ui:31
