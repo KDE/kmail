@@ -18,7 +18,7 @@
 #include <TextAddonsWidgets/ExecutableUtils>
 
 #include <KEmailAddress>
-#ifndef Q_OS_WIN
+#if !defined(Q_OS_WIN) && !defined(Q_OS_MACOS)
 #include <KWaylandExtras>
 #endif
 #include <KWindowSystem>
@@ -209,7 +209,7 @@ void KMail::Util::setWindowTag(QWidget *window, const QString &tag)
         return;
     }
     window->winId();
-#ifndef Q_OS_WIN
+#if !defined(Q_OS_WIN) && !defined(Q_OS_MACOS)
     KWaylandExtras::setXdgToplevelTag(window->windowHandle(), tag);
 #endif
 }
