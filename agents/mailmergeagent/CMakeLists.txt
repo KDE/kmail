@@ -63,7 +63,7 @@ target_sources(
 
 kconfig_add_kcfg_files(mailmergeagent mailmergeagentsettings.kcfgc)
 #if(COMPILE_WITH_UNITY_CMAKE_SUPPORT)
-#    set_target_properties(sendlateragent PROPERTIES UNITY_BUILD ON)
+#    set_target_properties(mailmergeagent PROPERTIES UNITY_BUILD ON)
 #endif()
 
 target_link_libraries(
