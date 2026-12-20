@@ -1040,6 +1040,12 @@ void KMMainWidget::deleteWidgets()
     // of the layout. This deletes all children.
     // akonadi action manager is created in createWidgets(), parented to this
     //  so not autocleaned up.
+    // The action is parented to the widget and can outlive its manager.
+    if (mAkonadiStandardActionManager) {
+        auto *deleteAction = mAkonadiStandardActionManager->action(Akonadi::StandardActionManager::DeleteCollections);
+        deleteAction->setEnabled(false);
+        disconnect(deleteAction, &QAction::triggered, this, &KMMainWidget::slotRemoveFolder);
+    }
     delete mAkonadiStandardActionManager;
     mAkonadiStandardActionManager = nullptr;
     auto splitter = mSplitter1;
@@ -1227,6 +1233,12 @@ void KMMainWidget::createWidgets()
     for (StandardMailActionManager::Type mailAction : mailActions) {
         mAkonadiStandardActionManager->createAction(mailAction);
     }
+
+    mAkonadiStandardActionManager->interceptAction(Akonadi::StandardActionManager::DeleteCollections);
+    auto *deleteAction = mAkonadiStandardActionManager->action(Akonadi::StandardActionManager::DeleteCollections);
+    connect(deleteAction, &QAction::triggered, this, &KMMainWidget::slotRemoveFolder);
+
+    connect(mFolderTreeWidget->folderTreeView()->selectionModel(), &QItemSelectionModel::selectionChanged, this, &KMMainWidget::updateFolderMenu);
 
     mAkonadiStandardActionManager->interceptAction(Akonadi::StandardActionManager::CollectionProperties);
     connect(mAkonadiStandardActionManager->action(Akonadi::StandardActionManager::CollectionProperties),
@@ -3184,12 +3196,6 @@ void KMMainWidget::setupActions()
             &QAction::triggered,
             this,
             &KMMainWidget::slotEmptyFolder);
-
-    mAkonadiStandardActionManager->interceptAction(Akonadi::StandardActionManager::DeleteCollections);
-    connect(mAkonadiStandardActionManager->action(Akonadi::StandardActionManager::DeleteCollections),
-            &QAction::triggered,
-            this,
-            &KMMainWidget::slotRemoveFolder);
 
     // ### PORT ME: Add this to the context menu. Not possible right now because
     //              the context menu uses XMLGUI, and that would add the entry to
