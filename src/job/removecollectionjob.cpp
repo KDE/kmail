@@ -11,6 +11,7 @@
 #include <Akonadi/CollectionDeleteJob>
 #include <Akonadi/CollectionFetchJob>
 #include <Akonadi/CollectionFetchScope>
+#include <KDialogJobUiDelegate>
 #include <KGuiItem>
 #include <KLocalizedString>
 #include <KMessageBox>
@@ -39,19 +40,26 @@ void RemoveCollectionJob::setCurrentFolder(const Akonadi::Collection &currentFol
 void RemoveCollectionJob::start()
 {
     auto job = new Akonadi::CollectionFetchJob(mCurrentCollection, Akonadi::CollectionFetchJob::FirstLevel, this);
+    // MailCommon displays the error through the delegate in the result handler.
+    job->setUiDelegate(new KDialogJobUiDelegate(KJobUiDelegate::AutoHandlingDisabled, mMainWidget));
     job->fetchScope().setContentMimeTypes(QStringList() << KMime::Message::mimeType());
-    job->setProperty("collectionId", mCurrentCollection.id());
     connect(job, &KJob::result, this, &RemoveCollectionJob::slotDelayedRemoveFolder);
 }
 
 void RemoveCollectionJob::slotDelayedRemoveFolder(KJob *job)
 {
-    const Akonadi::CollectionFetchJob *fetchJob = qobject_cast<Akonadi::CollectionFetchJob *>(job);
-    Akonadi::Collection::List listOfCollection = fetchJob->collections();
-    const bool hasNotSubDirectory = listOfCollection.isEmpty();
+    const auto *fetchJob = qobject_cast<Akonadi::CollectionFetchJob *>(job);
+    if (!fetchJob || fetchJob->error()) {
+        if (fetchJob) {
+            MailCommon::Util::showJobErrorMessage(job);
+        }
+        deleteLater();
+        return;
+    }
 
-    const Akonadi::Collection::Id id = fetchJob->property("collectionId").toLongLong();
-    const auto col = CommonKernel->collectionFromId(id);
+    const auto col = CommonKernel->collectionFromId(mCurrentCollection.id());
+    auto listOfCollection = fetchJob->collections();
+    const bool hasNotSubDirectory = listOfCollection.isEmpty();
     QString str;
     QString title;
     QString buttonLabel;
