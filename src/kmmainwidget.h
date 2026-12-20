@@ -130,6 +130,7 @@ public:
     CollectionPane *messageListPane() const;
 
     [[nodiscard]] Akonadi::Collection currentCollection() const;
+    [[nodiscard]] bool canRemoveFolder(const Akonadi::Collection &collection) const;
     [[nodiscard]] QSharedPointer<MailCommon::FolderSettings> currentFolder() const;
 
     QAction *action(const QString &name);
@@ -435,6 +436,7 @@ private Q_SLOTS:
     KMAIL_NO_EXPORT void slotUpdateRedoText(const QString &text);
 
     /** Update html and threaded messages preferences in Folder menu. */
+    KMAIL_NO_EXPORT void updateDeleteFolderAction();
     KMAIL_NO_EXPORT void updateFolderMenu();
 
     /** Settings menu */

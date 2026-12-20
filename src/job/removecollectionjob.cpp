@@ -58,6 +58,11 @@ void RemoveCollectionJob::slotDelayedRemoveFolder(KJob *job)
     }
 
     const auto col = CommonKernel->collectionFromId(mCurrentCollection.id());
+    if (!mMainWidget->canRemoveFolder(col)) {
+        deleteLater();
+        return;
+    }
+
     auto listOfCollection = fetchJob->collections();
     const bool hasNotSubDirectory = listOfCollection.isEmpty();
     QString str;
@@ -117,13 +122,17 @@ void RemoveCollectionJob::slotDelayedRemoveFolder(KJob *job)
                                            QString(),
                                            KMessageBox::Notify | KMessageBox::Dangerous)
         == KMessageBox::Continue) {
-        kmkernel->checkFolderFromResources(listOfCollection << col);
-
-        if (col.id() == mMainWidget->currentCollection().id()) {
-            Q_EMIT clearCurrentFolder();
+        // The confirmation dialog runs a nested event loop. Recheck the original target.
+        const auto current = CommonKernel->collectionFromId(col.id());
+        if (!mMainWidget->canRemoveFolder(current) || current.parentCollection() != col.parentCollection() || current.name() != col.name()) {
+            deleteLater();
+            return;
         }
 
-        auto collectionDeletejob = new Akonadi::CollectionDeleteJob(col);
+        kmkernel->checkFolderFromResources(listOfCollection << current);
+        Q_EMIT clearCurrentFolder();
+
+        auto collectionDeletejob = new Akonadi::CollectionDeleteJob(current);
         connect(collectionDeletejob, &KJob::result, this, &RemoveCollectionJob::slotDeletionCollectionResult);
     } else {
         deleteLater();

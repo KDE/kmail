@@ -1237,8 +1237,12 @@ void KMMainWidget::createWidgets()
     mAkonadiStandardActionManager->interceptAction(Akonadi::StandardActionManager::DeleteCollections);
     auto *deleteAction = mAkonadiStandardActionManager->action(Akonadi::StandardActionManager::DeleteCollections);
     connect(deleteAction, &QAction::triggered, this, &KMMainWidget::slotRemoveFolder);
+    updateDeleteFolderAction();
 
     connect(mFolderTreeWidget->folderTreeView()->selectionModel(), &QItemSelectionModel::selectionChanged, this, &KMMainWidget::updateFolderMenu);
+    if (mFavoriteCollectionsView) {
+        connect(mFavoriteCollectionsView->selectionModel(), &QItemSelectionModel::selectionChanged, this, &KMMainWidget::updateDeleteFolderAction);
+    }
 
     mAkonadiStandardActionManager->interceptAction(Akonadi::StandardActionManager::CollectionProperties);
     connect(mAkonadiStandardActionManager->action(Akonadi::StandardActionManager::CollectionProperties),
@@ -1590,18 +1594,41 @@ void KMMainWidget::slotArchiveFolder()
 }
 
 //-----------------------------------------------------------------------------
+bool KMMainWidget::canRemoveFolder(const Akonadi::Collection &collection) const
+{
+    if (!mFolderTreeWidget || !collection.isValid() || collection != mCurrentCollection || !mCurrentFolderSettings || !mCurrentFolderSettings->isValid()
+        || mCurrentFolderSettings->isSystemFolder() || mCurrentFolderSettings->isStructural() || mCurrentFolderSettings->isReadOnly()) {
+        return false;
+    }
+
+    // Resource roots can advertise CanDeleteCollection. A missing parent is unsafe too.
+    const auto parent = collection.parentCollection();
+    if (collection == Collection::root() || !parent.isValid() || parent == Collection::root()
+        || !collection.rights().testFlag(Collection::CanDeleteCollection)) {
+        return false;
+    }
+
+    // A favorite can be visible while the folder tree filters it out.
+    // When both views have a selection, they must agree on a single target.
+    const auto matches = [&collection](const QItemSelectionModel *model) {
+        // The favorites list selects one cell of a multi-column model.
+        const auto selection = model->selection();
+        if (selection.size() != 1 || selection.constFirst().height() != 1) {
+            return false;
+        }
+        return selection.constFirst().topLeft().data(Akonadi::EntityTreeModel::CollectionRole).value<Akonadi::Collection>() == collection;
+    };
+    const auto *tree = mFolderTreeWidget->folderTreeView()->selectionModel();
+    const auto *favorites = mFavoriteCollectionsView ? mFavoriteCollectionsView->selectionModel() : nullptr;
+    if (favorites && favorites->hasSelection()) {
+        return matches(favorites) && (!tree->hasSelection() || matches(tree));
+    }
+    return matches(tree);
+}
+
 void KMMainWidget::slotRemoveFolder()
 {
-    if (!mCurrentFolderSettings) {
-        return;
-    }
-    if (!mCurrentFolderSettings->isValid()) {
-        return;
-    }
-    if (mCurrentFolderSettings->isSystemFolder()) {
-        return;
-    }
-    if (mCurrentFolderSettings->isReadOnly()) {
+    if (!canRemoveFolder(mCurrentCollection)) {
         return;
     }
 
@@ -4064,12 +4091,7 @@ void KMMainWidget::slotAkonadiStandardActionUpdated()
         mGUIClient->plugActionList(u"akonadi_collection_collectionproperties_actionlist"_s, collectionProperties);
     }
 
-    if (QAction *act = mAkonadiStandardActionManager->action(Akonadi::StandardActionManager::DeleteCollections)) {
-        const bool folderWithContent = mCurrentFolderSettings && !mCurrentFolderSettings->isStructural();
-        act->setEnabled(mCurrentFolderSettings && (mCurrentCollection.rights() & Collection::CanDeleteCollection) && !mCurrentFolderSettings->isSystemFolder()
-                        && folderWithContent);
-    }
-
+    updateDeleteFolderAction();
     updateMoveAllToTrash();
 
     QList<QAction *> addToFavorite;
@@ -4136,11 +4158,21 @@ void KMMainWidget::updateHtmlMenuEntry()
 }
 
 //-----------------------------------------------------------------------------
+void KMMainWidget::updateDeleteFolderAction()
+{
+    if (mAkonadiStandardActionManager) {
+        if (auto *act = mAkonadiStandardActionManager->action(Akonadi::StandardActionManager::DeleteCollections)) {
+            act->setEnabled(canRemoveFolder(mCurrentCollection));
+        }
+    }
+}
+
 void KMMainWidget::updateFolderMenu()
 {
     if (!mFolderMailingListPropertiesAction) {
         return;
     }
+    updateDeleteFolderAction();
     if (!CommonKernel->outboxCollectionFolder().isValid()) {
         QTimer::singleShot(1s, this, &KMMainWidget::updateFolderMenu);
         return;
