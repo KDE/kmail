@@ -28,6 +28,7 @@
 #include <KMessageBox>
 #include <QMenu>
 #include <QPointer>
+#include <utility>
 
 #if KMAIL_HAVE_ACTIVITY_SUPPORT
 #include "activities/activitiesmanager.h"
@@ -184,18 +185,20 @@ void IdentityNgPage::slotRemoveIdentity()
 {
     Q_ASSERT(!mIdentityDialog);
 
-    if (mIdentityManager->shadowIdentities().count() < 2) {
-        qCritical() << "Attempted to remove the last identity!";
-    }
-    const int numberOfIdentity = mIPage.mIdentityList->selectionModel()->selectedRows().count();
-    QString identityName;
-    if (numberOfIdentity == 1) {
-        const QModelIndex index = mIPage.mIdentityList->selectionModel()->selectedRows().constFirst();
-        const QModelIndex newModelIndex = mIPage.mIdentityList->identityProxyModel()->mapToSource(
-            mIPage.mIdentityList->identityProxyModel()->index(index.row(), KIdentityManagementCore::IdentityTreeModel::IdentityNameRole));
-        identityName = newModelIndex.data().toString();
+    using KIdentityManagementCore::IdentityTreeModel;
+    const auto rows = mIPage.mIdentityList->selectionModel()->selectedRows();
+    const int numberOfIdentity = rows.size();
+    if (rows.isEmpty() || numberOfIdentity >= mIdentityManager->shadowIdentities().size()) {
+        return;
     }
 
+    // Names need not be unique, and the selection can change while the dialog is open.
+    QList<uint> uoids;
+    uoids.reserve(numberOfIdentity);
+    for (const auto &row : rows) {
+        uoids.append(row.siblingAtColumn(IdentityTreeModel::UoidRole).data().toUInt());
+    }
+    const QString identityName = rows.constFirst().siblingAtColumn(IdentityTreeModel::IdentityNameRole).data().toString();
     const QString msg = numberOfIdentity == 1
         ? i18n(
               "<qt>Do you really want to remove the identity named "
@@ -207,13 +210,12 @@ void IdentityNgPage::slotRemoveIdentity()
                                            i18np("Remove Identity", "Remove Identities", numberOfIdentity),
                                            KGuiItem(i18nc("@action:button", "&Remove"), u"edit-delete"_s))
         == KMessageBox::Continue) {
-        QStringList listIdentityNames;
-        for (const auto &index : mIPage.mIdentityList->selectionModel()->selectedRows()) {
-            const QModelIndex newModelIndex = mIPage.mIdentityList->identityProxyModel()->mapToSource(
-                mIPage.mIdentityList->identityProxyModel()->index(index.row(), KIdentityManagementCore::IdentityTreeModel::IdentityNameRole));
-            listIdentityNames.append(newModelIndex.data().toString());
+        if (uoids.size() >= mIdentityManager->shadowIdentities().size()) {
+            return;
         }
-        mIPage.mIdentityList->identityTreeModel()->removeIdentities(listIdentityNames);
+        for (const uint uoid : std::as_const(uoids)) {
+            mIdentityManager->removeIdentityForUoid(uoid);
+        }
         save();
         updateButtons();
     }
@@ -240,7 +242,7 @@ void IdentityNgPage::slotContextMenu(const QPoint &pos)
     if (const QModelIndex index = mIPage.mIdentityList->indexAt(pos); index.isValid()) {
         menu.addAction(QIcon::fromTheme(u"document-edit"_s), i18nc("@action", "Modify…"), this, &IdentityNgPage::slotModifyIdentity);
         menu.addAction(QIcon::fromTheme(u"edit-rename"_s), i18nc("@action", "Rename"), this, &IdentityNgPage::slotRenameIdentity);
-        if (mIPage.mIdentityList->model()->rowCount() > 1) {
+        if (mIPage.mRemoveButton->isEnabled()) {
             menu.addSeparator();
             menu.addAction(QIcon::fromTheme(u"list-remove"_s), i18nc("@action", "Remove"), this, &IdentityNgPage::slotRemoveIdentity);
         }
@@ -274,7 +276,7 @@ void IdentityNgPage::slotSetAsDefault()
 void IdentityNgPage::updateButtons()
 {
     const int numSelectedItems = mIPage.mIdentityList->selectionModel()->selectedRows().count();
-    mIPage.mRemoveButton->setEnabled(numSelectedItems >= 1);
+    mIPage.mRemoveButton->setEnabled(numSelectedItems > 0 && numSelectedItems < mIdentityManager->shadowIdentities().size());
     mIPage.mModifyButton->setEnabled(numSelectedItems == 1);
     mIPage.mRenameButton->setEnabled(numSelectedItems == 1);
     bool enableDefaultButton = false;
