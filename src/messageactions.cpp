@@ -467,6 +467,8 @@ void MessageActions::updateActions()
             job->fetchScope().fetchAllAttributes();
             job->fetchScope().fetchFullPayload(true);
             job->fetchScope().fetchPayloadPart(Akonadi::MessagePart::Header);
+            // mCurrentItem is replaced in slotUpdateActionsFetchDone method => we need to load parent too !
+            job->fetchScope().setAncestorRetrieval(Akonadi::ItemFetchScope::Parent);
             connect(job, &Akonadi::ItemFetchJob::result, this, &MessageActions::slotUpdateActionsFetchDone);
         }
     }
