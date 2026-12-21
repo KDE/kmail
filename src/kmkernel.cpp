@@ -1248,6 +1248,7 @@ void KMKernel::slotShowConfigurationDialog()
     if (!mConfigureDialog) {
         mConfigureDialog = new ConfigureDialog(getKMMainWidget(), false);
         mConfigureDialog->setObjectName("configure"_L1);
+        mConfigureDialog->setAttribute(Qt::WA_DeleteOnClose);
         connect(mConfigureDialog, &ConfigureDialog::configChanged, this, &KMKernel::slotConfigChanged);
     }
 
