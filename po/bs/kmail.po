@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 03:08+0000\n"
+"POT-Creation-Date: 2026-12-22 03:02+0000\n"
 "PO-Revision-Date: 2014-02-08 00:17+0100\n"
 "Last-Translator: Samir Ribić <megaribi@epn.ba>\n"
 "Language-Team: Bosanski <bs@li.org>\n"
@@ -409,7 +409,7 @@ msgctxt "@label:textbox"
 msgid "URL for mailing list posting:"
 msgstr "Opis diskusione liste:"
 
-#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:556
+#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:558
 #, kde-format
 msgid "Subscribe to List"
 msgstr "Prijavi se na listu"
@@ -4768,7 +4768,7 @@ msgctxt "@title:window"
 msgid "Opening Autosave File Failed"
 msgstr "Neuspjelo otvaranje datoteke automatskog snimanja"
 
-#: kmkernel.cpp:1530
+#: kmkernel.cpp:1531
 #, kde-format
 msgid "This identity has been changed to use the default transport:"
 msgid_plural ""
@@ -4780,7 +4780,7 @@ msgstr[1] ""
 msgstr[2] ""
 "Ovih %1 identiteta je izmijenjeno da koriste podrazumijevani transport:"
 
-#: kmkernel.cpp:1552
+#: kmkernel.cpp:1553
 #, kde-format
 msgid "This identity has been changed to use the modified transport:"
 msgid_plural ""
@@ -4789,18 +4789,18 @@ msgstr[0] "Ovaj %1 identitet je izmijenjen da koristi izmijenjeni transport:"
 msgstr[1] "Ova %1 identiteta su izmijenjena da koriste izmijenjeni transport:"
 msgstr[2] "Ovih %1 identiteta je izmijenjeno da koriste izmijenjeni transport:"
 
-#: kmkernel.cpp:1567
+#: kmkernel.cpp:1568
 #, kde-format
 msgid "Sending messages"
 msgstr "na &dolazne poruke"
 
-#: kmkernel.cpp:1568
+#: kmkernel.cpp:1569
 #, fuzzy, kde-format
 #| msgid "Initiating sending process..."
 msgid "Initiating sending process…"
 msgstr "Iniciram proces slanja"
 
-#: kmkernel.cpp:1644
+#: kmkernel.cpp:1645
 #, fuzzy, kde-format
 #| msgid "Resource %1 is broken. This resource is now %2"
 msgid ""
@@ -4808,7 +4808,7 @@ msgid ""
 "%2"
 msgstr "Resurs %1 je oštećen. Taj resurs je sada %2"
 
-#: kmkernel.cpp:1815 kmkernel.cpp:1821
+#: kmkernel.cpp:1816 kmkernel.cpp:1822
 #, kde-format
 msgctxt "<source>: <error message>"
 msgid "%1: %2"
@@ -6738,72 +6738,72 @@ msgctxt "@action"
 msgid "Followup Reminder Messages…"
 msgstr "&Pronađi poruke..."
 
-#: messageactions.cpp:499
+#: messageactions.cpp:501
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List..."
 msgid "Filter on Mailing-List…"
 msgstr "Filter na mailing-listu..."
 
-#: messageactions.cpp:538
+#: messageactions.cpp:540
 #, kde-format
 msgid "<unknown>"
 msgstr ""
 
-#: messageactions.cpp:538
+#: messageactions.cpp:540
 #, fuzzy, kde-format
 #| msgctxt "@title:tab Mailing list settings for a folder."
 #| msgid "Mailing List"
 msgid "Mailing List Name: %1"
 msgstr "Poštanska lista"
 
-#: messageactions.cpp:541
+#: messageactions.cpp:543
 #, kde-format
 msgid "Open Message in List Archive"
 msgstr "Otvori poruku u  arhivi listi"
 
-#: messageactions.cpp:544
+#: messageactions.cpp:546
 #, kde-format
 msgid "Post New Message"
 msgstr "Postavi novu poruku"
 
-#: messageactions.cpp:547
+#: messageactions.cpp:549
 #, kde-format
 msgid "Go to Archive"
 msgstr "Idi u arhivu"
 
-#: messageactions.cpp:550
+#: messageactions.cpp:552
 #, kde-format
 msgid "Request Help"
 msgstr "Zahtjevaj pomoć"
 
-#: messageactions.cpp:553
+#: messageactions.cpp:555
 #, kde-format
 msgctxt "Contact the owner of the mailing list"
 msgid "Contact Owner"
 msgstr "Kontaktiraj vlasnika"
 
-#: messageactions.cpp:559
+#: messageactions.cpp:561
 #, kde-format
 msgid "Unsubscribe from List"
 msgstr "Odjavi se sa liste"
 
-#: messageactions.cpp:571
+#: messageactions.cpp:573
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List %1..."
 msgid "Filter on Mailing-List %1…"
 msgstr "Filter na mailing-listu %1..."
 
-#: messageactions.cpp:741
+#: messageactions.cpp:743
 #, kde-format
 msgid "email"
 msgstr "e-mail"
 
-#: messageactions.cpp:744
+#: messageactions.cpp:746
 #, kde-format
 msgid "web"
 msgstr "web"
 
-#: messageactions.cpp:749
+#: messageactions.cpp:751
 #, kde-format
 msgctxt ""
 "%1 is a 'Contact Owner' or similar action. %2 is a protocol normally web or "
@@ -6811,13 +6811,13 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: messageactions.cpp:854
+#: messageactions.cpp:856
 #, kde-format
 msgctxt "@title:window"
 msgid "Export to PDF"
 msgstr ""
 
-#: messageactions.cpp:854
+#: messageactions.cpp:856
 #, kde-format
 msgid "PDF document (*.pdf)"
 msgstr ""

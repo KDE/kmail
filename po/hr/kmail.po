@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail 0\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 03:08+0000\n"
+"POT-Creation-Date: 2026-12-22 03:02+0000\n"
 "PO-Revision-Date: 2011-03-28 17:53+0200\n"
 "Last-Translator: Marko Dimjašević <marko@dimjasevic.net>\n"
 "Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>\n"
@@ -437,7 +437,7 @@ msgctxt "@label:textbox"
 msgid "URL for mailing list posting:"
 msgstr "Opis poštanske liste:"
 
-#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:556
+#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:558
 #, kde-format
 msgid "Subscribe to List"
 msgstr "Pretplati se na listu"
@@ -4539,7 +4539,7 @@ msgctxt "@title:window"
 msgid "Opening Autosave File Failed"
 msgstr "Premještanje poruka nije uspjelo."
 
-#: kmkernel.cpp:1530
+#: kmkernel.cpp:1531
 #, kde-format
 msgid "This identity has been changed to use the default transport:"
 msgid_plural ""
@@ -4548,7 +4548,7 @@ msgstr[0] "Promijenjen je %1 identitet tako da koristi zadani prijenos:"
 msgstr[1] "Promijenjena su %1 identiteta tako da koriste zadani prijenos:"
 msgstr[2] "Promijenjeno je %1 identiteta tako da koriste zadani prijenos:"
 
-#: kmkernel.cpp:1552
+#: kmkernel.cpp:1553
 #, kde-format
 msgid "This identity has been changed to use the modified transport:"
 msgid_plural ""
@@ -4559,25 +4559,25 @@ msgstr[1] ""
 msgstr[2] ""
 "Promijenjeno je %1 identiteta tako da koriste promijenjeni prijenos:"
 
-#: kmkernel.cpp:1567
+#: kmkernel.cpp:1568
 #, kde-format
 msgid "Sending messages"
 msgstr "Šaljem poruke"
 
-#: kmkernel.cpp:1568
+#: kmkernel.cpp:1569
 #, fuzzy, kde-format
 #| msgid "Initiating sending process..."
 msgid "Initiating sending process…"
 msgstr "Započinjem proces slanja…"
 
-#: kmkernel.cpp:1644
+#: kmkernel.cpp:1645
 #, kde-format
 msgid ""
 "Resource %1 is broken.\n"
 "%2"
 msgstr ""
 
-#: kmkernel.cpp:1815 kmkernel.cpp:1821
+#: kmkernel.cpp:1816 kmkernel.cpp:1822
 #, kde-format
 msgctxt "<source>: <error message>"
 msgid "%1: %2"
@@ -6427,72 +6427,72 @@ msgctxt "@action"
 msgid "Followup Reminder Messages…"
 msgstr "&Nađi poruke…"
 
-#: messageactions.cpp:499
+#: messageactions.cpp:501
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List..."
 msgid "Filter on Mailing-List…"
 msgstr "Filtriraj po listi za raspravu …"
 
-#: messageactions.cpp:538
+#: messageactions.cpp:540
 #, fuzzy, kde-format
 msgid "<unknown>"
 msgstr "nepoznato"
 
-#: messageactions.cpp:538
+#: messageactions.cpp:540
 #, fuzzy, kde-format
 #| msgctxt "Message->"
 #| msgid "Mailing-&List"
 msgid "Mailing List Name: %1"
 msgstr "Poštanska &lista"
 
-#: messageactions.cpp:541
+#: messageactions.cpp:543
 #, kde-format
 msgid "Open Message in List Archive"
 msgstr "Otvori poruku u arhivi lista"
 
-#: messageactions.cpp:544
+#: messageactions.cpp:546
 #, kde-format
 msgid "Post New Message"
 msgstr "Pošalji novu poruku"
 
-#: messageactions.cpp:547
+#: messageactions.cpp:549
 #, kde-format
 msgid "Go to Archive"
 msgstr "Idi u arhivu"
 
-#: messageactions.cpp:550
+#: messageactions.cpp:552
 #, kde-format
 msgid "Request Help"
 msgstr "Zatraži pomoć"
 
-#: messageactions.cpp:553
+#: messageactions.cpp:555
 #, fuzzy, kde-format
 msgctxt "Contact the owner of the mailing list"
 msgid "Contact Owner"
 msgstr "&Zbijeno"
 
-#: messageactions.cpp:559
+#: messageactions.cpp:561
 #, kde-format
 msgid "Unsubscribe from List"
 msgstr "Otkaži pretplatu na listu"
 
-#: messageactions.cpp:571
+#: messageactions.cpp:573
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List %1..."
 msgid "Filter on Mailing-List %1…"
 msgstr "Filtriraj po listi za raspravu %1 …"
 
-#: messageactions.cpp:741
+#: messageactions.cpp:743
 #, kde-format
 msgid "email"
 msgstr "e-pošta"
 
-#: messageactions.cpp:744
+#: messageactions.cpp:746
 #, kde-format
 msgid "web"
 msgstr "web"
 
-#: messageactions.cpp:749
+#: messageactions.cpp:751
 #, kde-format
 msgctxt ""
 "%1 is a 'Contact Owner' or similar action. %2 is a protocol normally web or "
@@ -6500,14 +6500,14 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: messageactions.cpp:854
+#: messageactions.cpp:856
 #, fuzzy, kde-format
 #| msgid "Expire"
 msgctxt "@title:window"
 msgid "Export to PDF"
 msgstr "Izbaci stare poruke"
 
-#: messageactions.cpp:854
+#: messageactions.cpp:856
 #, kde-format
 msgid "PDF document (*.pdf)"
 msgstr ""

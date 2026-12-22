@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 03:08+0000\n"
+"POT-Creation-Date: 2026-12-22 03:02+0000\n"
 "PO-Revision-Date: 2013-04-15 11:18+0530\n"
 "Last-Translator: Chetan Khona <chetan@kompkin.com>\n"
 "Language-Team: Marathi <kde-i18n-doc@kde.org>\n"
@@ -407,7 +407,7 @@ msgctxt "@label:textbox"
 msgid "URL for mailing list posting:"
 msgstr "मेलिंग यादी वर्णन :"
 
-#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:556
+#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:558
 #, kde-format
 msgid "Subscribe to List"
 msgstr "यादीत सबस्क्राइब करा"
@@ -4702,7 +4702,7 @@ msgctxt "@title:window"
 msgid "Opening Autosave File Failed"
 msgstr " स्वयंचलित संग्रह करणारी फाईल उघडण्याची क्रिया यशस्वी झाली नाही"
 
-#: kmkernel.cpp:1530
+#: kmkernel.cpp:1531
 #, kde-format
 msgid "This identity has been changed to use the default transport:"
 msgid_plural ""
@@ -4710,7 +4710,7 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: kmkernel.cpp:1552
+#: kmkernel.cpp:1553
 #, kde-format
 msgid "This identity has been changed to use the modified transport:"
 msgid_plural ""
@@ -4718,18 +4718,18 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: kmkernel.cpp:1567
+#: kmkernel.cpp:1568
 #, kde-format
 msgid "Sending messages"
 msgstr "संदेश पाठवित आहे"
 
-#: kmkernel.cpp:1568
+#: kmkernel.cpp:1569
 #, fuzzy, kde-format
 #| msgid "Initiating sending process..."
 msgid "Initiating sending process…"
 msgstr "पाठविण्याची प्रक्रिया सुरु करीत आहे..."
 
-#: kmkernel.cpp:1644
+#: kmkernel.cpp:1645
 #, fuzzy, kde-format
 #| msgid "Resource %1 is broken. This resource is now %2"
 msgid ""
@@ -4737,7 +4737,7 @@ msgid ""
 "%2"
 msgstr "संसाधन %1 निकामी झाले आहे.हे संसाधन आता %2 आहे"
 
-#: kmkernel.cpp:1815 kmkernel.cpp:1821
+#: kmkernel.cpp:1816 kmkernel.cpp:1822
 #, kde-format
 msgctxt "<source>: <error message>"
 msgid "%1: %2"
@@ -6636,72 +6636,72 @@ msgctxt "@action"
 msgid "Followup Reminder Messages…"
 msgstr "संदेश शोधा (&F)..."
 
-#: messageactions.cpp:499
+#: messageactions.cpp:501
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List..."
 msgid "Filter on Mailing-List…"
 msgstr "मेलिंग यादीसाठी गाळणी..."
 
-#: messageactions.cpp:538
+#: messageactions.cpp:540
 #, kde-format
 msgid "<unknown>"
 msgstr ""
 
-#: messageactions.cpp:538
+#: messageactions.cpp:540
 #, fuzzy, kde-format
 #| msgctxt "@title:tab Mailing list settings for a folder."
 #| msgid "Mailing List"
 msgid "Mailing List Name: %1"
 msgstr "मेलिंग यादी"
 
-#: messageactions.cpp:541
+#: messageactions.cpp:543
 #, kde-format
 msgid "Open Message in List Archive"
 msgstr "संग्रहित जुन्या माहितीच्या यादीतून संदेश उघडा"
 
-#: messageactions.cpp:544
+#: messageactions.cpp:546
 #, kde-format
 msgid "Post New Message"
 msgstr "नवीन संदेश पाठवा"
 
-#: messageactions.cpp:547
+#: messageactions.cpp:549
 #, kde-format
 msgid "Go to Archive"
 msgstr "जुन्या माहितीच्या संग्रहित साठ्याकडे जा"
 
-#: messageactions.cpp:550
+#: messageactions.cpp:552
 #, kde-format
 msgid "Request Help"
 msgstr "मदतीसाठी विनंती करा"
 
-#: messageactions.cpp:553
+#: messageactions.cpp:555
 #, kde-format
 msgctxt "Contact the owner of the mailing list"
 msgid "Contact Owner"
 msgstr "मालकाशी संपर्क साधा"
 
-#: messageactions.cpp:559
+#: messageactions.cpp:561
 #, kde-format
 msgid "Unsubscribe from List"
 msgstr "यादीमधून काढून टाका"
 
-#: messageactions.cpp:571
+#: messageactions.cpp:573
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List %1..."
 msgid "Filter on Mailing-List %1…"
 msgstr "मेलिंग याडी %1ला गाळणी..."
 
-#: messageactions.cpp:741
+#: messageactions.cpp:743
 #, kde-format
 msgid "email"
 msgstr "इमेल"
 
-#: messageactions.cpp:744
+#: messageactions.cpp:746
 #, kde-format
 msgid "web"
 msgstr "वेब"
 
-#: messageactions.cpp:749
+#: messageactions.cpp:751
 #, kde-format
 msgctxt ""
 "%1 is a 'Contact Owner' or similar action. %2 is a protocol normally web or "
@@ -6709,13 +6709,13 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: messageactions.cpp:854
+#: messageactions.cpp:856
 #, kde-format
 msgctxt "@title:window"
 msgid "Export to PDF"
 msgstr ""
 
-#: messageactions.cpp:854
+#: messageactions.cpp:856
 #, kde-format
 msgid "PDF document (*.pdf)"
 msgstr ""

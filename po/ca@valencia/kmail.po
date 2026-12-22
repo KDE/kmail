@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 03:08+0000\n"
+"POT-Creation-Date: 2026-12-22 03:02+0000\n"
 "PO-Revision-Date: 2026-10-30 09:37+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -391,7 +391,7 @@ msgctxt "@label:textbox"
 msgid "URL for mailing list posting:"
 msgstr "URL per a enviar a la llista de correu:"
 
-#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:556
+#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:558
 #, kde-format
 msgid "Subscribe to List"
 msgstr "Subscriu a la llista"
@@ -4463,7 +4463,7 @@ msgctxt "@title:window"
 msgid "Opening Autosave File Failed"
 msgstr "No s'ha pogut obrir el fitxer de guardada automàtica"
 
-#: kmkernel.cpp:1530
+#: kmkernel.cpp:1531
 #, kde-format
 msgid "This identity has been changed to use the default transport:"
 msgid_plural ""
@@ -4473,7 +4473,7 @@ msgstr[0] ""
 msgstr[1] ""
 "Estes %1 identitats s'han canviat per a utilitzar el transport predeterminat:"
 
-#: kmkernel.cpp:1552
+#: kmkernel.cpp:1553
 #, kde-format
 msgid "This identity has been changed to use the modified transport:"
 msgid_plural ""
@@ -4482,17 +4482,17 @@ msgstr[0] "Esta identitat s'ha canviat per a utilitzar el transport modificat:"
 msgstr[1] ""
 "Estes %1 identitats s'han canviat per a utilitzar el transport modificat:"
 
-#: kmkernel.cpp:1567
+#: kmkernel.cpp:1568
 #, kde-format
 msgid "Sending messages"
 msgstr "S'estan enviant els missatges"
 
-#: kmkernel.cpp:1568
+#: kmkernel.cpp:1569
 #, kde-format
 msgid "Initiating sending process…"
 msgstr "S'està iniciant el procés d'enviament…"
 
-#: kmkernel.cpp:1644
+#: kmkernel.cpp:1645
 #, kde-format
 msgid ""
 "Resource %1 is broken.\n"
@@ -4501,7 +4501,7 @@ msgstr ""
 "El recurs %1 està trencat.\n"
 "%2"
 
-#: kmkernel.cpp:1815 kmkernel.cpp:1821
+#: kmkernel.cpp:1816 kmkernel.cpp:1822
 #, kde-format
 msgctxt "<source>: <error message>"
 msgid "%1: %2"
@@ -6265,68 +6265,68 @@ msgctxt "@action"
 msgid "Followup Reminder Messages…"
 msgstr "Missatges de recordatori de seguiment…"
 
-#: messageactions.cpp:499
+#: messageactions.cpp:501
 #, kde-format
 msgid "Filter on Mailing-List…"
 msgstr "Filtra per la Llista de correu…"
 
-#: messageactions.cpp:538
+#: messageactions.cpp:540
 #, kde-format
 msgid "<unknown>"
 msgstr "<desconeguda>"
 
-#: messageactions.cpp:538
+#: messageactions.cpp:540
 #, kde-format
 msgid "Mailing List Name: %1"
 msgstr "Nom de la llista de correu: %1"
 
-#: messageactions.cpp:541
+#: messageactions.cpp:543
 #, kde-format
 msgid "Open Message in List Archive"
 msgstr "Obri el missatge en l'arxiu de llista"
 
-#: messageactions.cpp:544
+#: messageactions.cpp:546
 #, kde-format
 msgid "Post New Message"
 msgstr "Envia un missatge nou"
 
-#: messageactions.cpp:547
+#: messageactions.cpp:549
 #, kde-format
 msgid "Go to Archive"
 msgstr "Ves fins a l'arxiu"
 
-#: messageactions.cpp:550
+#: messageactions.cpp:552
 #, kde-format
 msgid "Request Help"
 msgstr "Sol·licita ajuda"
 
-#: messageactions.cpp:553
+#: messageactions.cpp:555
 #, kde-format
 msgctxt "Contact the owner of the mailing list"
 msgid "Contact Owner"
 msgstr "Propietari del contacte"
 
-#: messageactions.cpp:559
+#: messageactions.cpp:561
 #, kde-format
 msgid "Unsubscribe from List"
 msgstr "Cancel·la la subscripció de la llista"
 
-#: messageactions.cpp:571
+#: messageactions.cpp:573
 #, kde-format
 msgid "Filter on Mailing-List %1…"
 msgstr "Filtra per la Llista de correu %1…"
 
-#: messageactions.cpp:741
+#: messageactions.cpp:743
 #, kde-format
 msgid "email"
 msgstr "correu electrònic"
 
-#: messageactions.cpp:744
+#: messageactions.cpp:746
 #, kde-format
 msgid "web"
 msgstr "web"
 
-#: messageactions.cpp:749
+#: messageactions.cpp:751
 #, kde-format
 msgctxt ""
 "%1 is a 'Contact Owner' or similar action. %2 is a protocol normally web or "
@@ -6334,13 +6334,13 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: messageactions.cpp:854
+#: messageactions.cpp:856
 #, kde-format
 msgctxt "@title:window"
 msgid "Export to PDF"
 msgstr "Exporta cap a PDF"
 
-#: messageactions.cpp:854
+#: messageactions.cpp:856
 #, kde-format
 msgid "PDF document (*.pdf)"
 msgstr "Document PDF (*.pdf)"
