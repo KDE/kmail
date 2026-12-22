@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2007-04-27 11:01+0100\n"
 "Last-Translator: Berend Ytsma <berendy@gmail.com>\n"
 "Language-Team: Frysk <kde-i18n-fry@kde.org>\n"
@@ -444,7 +444,7 @@ msgctxt "@label:textbox"
 msgid "URL for mailing list posting:"
 msgstr "Omskriuwing fan ferstjoerlist:"
 
-#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:560
+#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:562
 #, kde-format
 msgid "Subscribe to List"
 msgstr "Foar list ynskriuwe"
@@ -5042,7 +5042,7 @@ msgctxt "@title:window"
 msgid "Opening Autosave File Failed"
 msgstr "It automatysk bewarjen is mislearre"
 
-#: kmkernel.cpp:1531
+#: kmkernel.cpp:1532
 #, fuzzy, kde-format
 #| msgid "This identity has been changed to use the default transport:"
 #| msgid_plural ""
@@ -5054,7 +5054,7 @@ msgstr[0] "Dizze identiteit is feroare om it standert transport te brûken:"
 msgstr[1] ""
 "Dizze %1 identiteiten binne feroare om it standert transport te brûken:"
 
-#: kmkernel.cpp:1553
+#: kmkernel.cpp:1554
 #, fuzzy, kde-format
 #| msgid "This identity has been changed to use the modified transport:"
 #| msgid_plural ""
@@ -5066,25 +5066,25 @@ msgstr[0] " Dizze identiteit is feroare om it oanpaste transport te brûken:"
 msgstr[1] ""
 "Dizze %1 identiteiten binne feroare om it oanpaste transport te brûken:"
 
-#: kmkernel.cpp:1568
+#: kmkernel.cpp:1569
 #, kde-format
 msgid "Sending messages"
 msgstr "Berjjochten wurde ferstjoerd"
 
-#: kmkernel.cpp:1569
+#: kmkernel.cpp:1570
 #, fuzzy, kde-format
 #| msgid "Initiating sender process..."
 msgid "Initiating sending process…"
 msgstr "Ferstjoerdproses wurdt ïnitsjonalisearre..."
 
-#: kmkernel.cpp:1645
+#: kmkernel.cpp:1646
 #, kde-format
 msgid ""
 "Resource %1 is broken.\n"
 "%2"
 msgstr ""
 
-#: kmkernel.cpp:1821 kmkernel.cpp:1827
+#: kmkernel.cpp:1822 kmkernel.cpp:1828
 #, kde-format
 msgctxt "<source>: <error message>"
 msgid "%1: %2"
@@ -7040,78 +7040,78 @@ msgctxt "@action"
 msgid "Followup Reminder Messages…"
 msgstr "Sy&kje..."
 
-#: messageactions.cpp:503
+#: messageactions.cpp:505
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List..."
 msgid "Filter on Mailing-List…"
 msgstr "Filterje op diskusjegroep..."
 
-#: messageactions.cpp:542
+#: messageactions.cpp:544
 #, kde-format
 msgid "<unknown>"
 msgstr "<ûnbekend>"
 
-#: messageactions.cpp:542
+#: messageactions.cpp:544
 #, fuzzy, kde-format
 #| msgid "Reply to Mailing-&List..."
 msgid "Mailing List Name: %1"
 msgstr "Beäntwurdzje oa&n diskusjegroep..."
 
-#: messageactions.cpp:545
+#: messageactions.cpp:547
 #, fuzzy, kde-format
 #| msgid "OpenPGP Message - Bad Signature"
 msgid "Open Message in List Archive"
 msgstr "OpenPGP-berjocht - Unjildige ûndertekening"
 
-#: messageactions.cpp:548
+#: messageactions.cpp:550
 #, fuzzy, kde-format
 #| msgid "New Message"
 msgid "Post New Message"
 msgstr "Nij berjocht"
 
-#: messageactions.cpp:551
+#: messageactions.cpp:553
 #, fuzzy, kde-format
 #| msgid "Post to List"
 msgid "Go to Archive"
 msgstr "Stjoer nei list"
 
-#: messageactions.cpp:554
+#: messageactions.cpp:556
 #, fuzzy, kde-format
 #| msgid "List Help"
 msgid "Request Help"
 msgstr "Listhelp"
 
-#: messageactions.cpp:557
+#: messageactions.cpp:559
 #, fuzzy, kde-format
 #| msgid "Contacts"
 msgctxt "Contact the owner of the mailing list"
 msgid "Contact Owner"
 msgstr "Kontaktpersoanen"
 
-#: messageactions.cpp:563
+#: messageactions.cpp:565
 #, fuzzy, kde-format
 #| msgid "Unsubscribe from List"
 msgid "Unsubscribe from List"
 msgstr "Fan list útskriuwe"
 
-#: messageactions.cpp:575
+#: messageactions.cpp:577
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List %1..."
 msgid "Filter on Mailing-List %1…"
 msgstr "Filterje op diskusjegroep %1..."
 
-#: messageactions.cpp:745
+#: messageactions.cpp:747
 #, fuzzy, kde-format
 #| msgid "Email"
 msgid "email"
 msgstr "E-post"
 
-#: messageactions.cpp:748
+#: messageactions.cpp:750
 #, kde-format
 msgid "web"
 msgstr ""
 
-#: messageactions.cpp:753
+#: messageactions.cpp:755
 #, fuzzy, kde-format
 #| msgid "X-Mailer: "
 msgctxt ""
@@ -7120,14 +7120,14 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "X-Mailer: "
 
-#: messageactions.cpp:858
+#: messageactions.cpp:860
 #, fuzzy, kde-format
 #| msgid "Expire"
 msgctxt "@title:window"
 msgid "Export to PDF"
 msgstr "Ferrine litte"
 
-#: messageactions.cpp:858
+#: messageactions.cpp:860
 #, kde-format
 msgid "PDF document (*.pdf)"
 msgstr ""

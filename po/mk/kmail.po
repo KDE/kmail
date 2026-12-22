@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2007-02-28 14:08+0100\n"
 "Last-Translator: Bozidar Proevski <bobibobi@freemail.com.mk>\n"
 "Language-Team: Macedonian <mkde-l10n@lists.sourceforge.net>\n"
@@ -435,7 +435,7 @@ msgctxt "@label:textbox"
 msgid "URL for mailing list posting:"
 msgstr "Опис на пошт. листа:"
 
-#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:560
+#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:562
 #, kde-format
 msgid "Subscribe to List"
 msgstr "Запиши се на листа"
@@ -4992,7 +4992,7 @@ msgctxt "@title:window"
 msgid "Opening Autosave File Failed"
 msgstr "Автом. зачувување не успеа"
 
-#: kmkernel.cpp:1531
+#: kmkernel.cpp:1532
 #, kde-format
 msgid "This identity has been changed to use the default transport:"
 msgid_plural ""
@@ -5004,7 +5004,7 @@ msgstr[1] ""
 msgstr[2] ""
 "Овие %1 идентитети беа изменети за да го користат стандардниот транспорт:"
 
-#: kmkernel.cpp:1553
+#: kmkernel.cpp:1554
 #, kde-format
 msgid "This identity has been changed to use the modified transport:"
 msgid_plural ""
@@ -5016,25 +5016,25 @@ msgstr[1] ""
 msgstr[2] ""
 "Овие %1 идентитети беа изменети за да го користат изменетиот транспорт:"
 
-#: kmkernel.cpp:1568
+#: kmkernel.cpp:1569
 #, kde-format
 msgid "Sending messages"
 msgstr "Испраќам пораки"
 
-#: kmkernel.cpp:1569
+#: kmkernel.cpp:1570
 #, fuzzy, kde-format
 #| msgid "Initiating sender process..."
 msgid "Initiating sending process…"
 msgstr "Го подготвувам процесот за испраќање..."
 
-#: kmkernel.cpp:1645
+#: kmkernel.cpp:1646
 #, kde-format
 msgid ""
 "Resource %1 is broken.\n"
 "%2"
 msgstr ""
 
-#: kmkernel.cpp:1821 kmkernel.cpp:1827
+#: kmkernel.cpp:1822 kmkernel.cpp:1828
 #, kde-format
 msgctxt "<source>: <error message>"
 msgid "%1: %2"
@@ -6966,77 +6966,77 @@ msgctxt "@action"
 msgid "Followup Reminder Messages…"
 msgstr "&Пронајди пораки..."
 
-#: messageactions.cpp:503
+#: messageactions.cpp:505
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List..."
 msgid "Filter on Mailing-List…"
 msgstr "Филтер за поштенска листа..."
 
-#: messageactions.cpp:542
+#: messageactions.cpp:544
 #, kde-format
 msgid "<unknown>"
 msgstr "<непознато>"
 
-#: messageactions.cpp:542
+#: messageactions.cpp:544
 #, fuzzy, kde-format
 #| msgid "Reply to Mailing-&List..."
 msgid "Mailing List Name: %1"
 msgstr "Одговори на поштенската &листа..."
 
-#: messageactions.cpp:545
+#: messageactions.cpp:547
 #, fuzzy, kde-format
 #| msgid "OpenPGP Message - Bad Signature"
 msgid "Open Message in List Archive"
 msgstr "OpenPGP-порака - лош потпис"
 
-#: messageactions.cpp:548
+#: messageactions.cpp:550
 #, fuzzy, kde-format
 #| msgid "New Message"
 msgid "Post New Message"
 msgstr "Нова порака"
 
-#: messageactions.cpp:551
+#: messageactions.cpp:553
 #, fuzzy, kde-format
 msgid "Go to Archive"
 msgstr "Испрати на листа"
 
-#: messageactions.cpp:554
+#: messageactions.cpp:556
 #, fuzzy, kde-format
 #| msgid "List Help"
 msgid "Request Help"
 msgstr "Прелистај ја помошта"
 
-#: messageactions.cpp:557
+#: messageactions.cpp:559
 #, fuzzy, kde-format
 #| msgid "Contacts"
 msgctxt "Contact the owner of the mailing list"
 msgid "Contact Owner"
 msgstr "Контакти"
 
-#: messageactions.cpp:563
+#: messageactions.cpp:565
 #, fuzzy, kde-format
 #| msgid "Unsubscribe from List"
 msgid "Unsubscribe from List"
 msgstr "Отпиши се од листата"
 
-#: messageactions.cpp:575
+#: messageactions.cpp:577
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List %1..."
 msgid "Filter on Mailing-List %1…"
 msgstr "Филтер за поштенската листа %1..."
 
-#: messageactions.cpp:745
+#: messageactions.cpp:747
 #, fuzzy, kde-format
 #| msgid "Email"
 msgid "email"
 msgstr "Е-пошта"
 
-#: messageactions.cpp:748
+#: messageactions.cpp:750
 #, kde-format
 msgid "web"
 msgstr ""
 
-#: messageactions.cpp:753
+#: messageactions.cpp:755
 #, fuzzy, kde-format
 #| msgid "Mail"
 msgctxt ""
@@ -7045,14 +7045,14 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "Пошта"
 
-#: messageactions.cpp:858
+#: messageactions.cpp:860
 #, fuzzy, kde-format
 #| msgid "&Import"
 msgctxt "@title:window"
 msgid "Export to PDF"
 msgstr "Внес&и"
 
-#: messageactions.cpp:858
+#: messageactions.cpp:860
 #, kde-format
 msgid "PDF document (*.pdf)"
 msgstr ""

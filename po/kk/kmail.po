@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2013-11-01 04:27+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -418,7 +418,7 @@ msgctxt "@label:textbox"
 msgid "URL for mailing list posting:"
 msgstr "Хабарлау тізімінің сипаттамасы:"
 
-#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:560
+#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:562
 #, kde-format
 msgid "Subscribe to List"
 msgstr "Жазылу"
@@ -4918,32 +4918,32 @@ msgctxt "@title:window"
 msgid "Opening Autosave File Failed"
 msgstr "Автосақтау файлды ашу жаңылысы"
 
-#: kmkernel.cpp:1531
+#: kmkernel.cpp:1532
 #, kde-format
 msgid "This identity has been changed to use the default transport:"
 msgid_plural ""
 "These %1 identities have been changed to use the default transport:"
 msgstr[0] "Мынау %1 іс-әлпеті әдетті жіберу әдісіне ауыстырылған:"
 
-#: kmkernel.cpp:1553
+#: kmkernel.cpp:1554
 #, kde-format
 msgid "This identity has been changed to use the modified transport:"
 msgid_plural ""
 "These %1 identities have been changed to use the modified transport:"
 msgstr[0] "Бұл %1 іс-әлпеті өзгертілген жіберу әдісіне ауыстырылған:"
 
-#: kmkernel.cpp:1568
+#: kmkernel.cpp:1569
 #, kde-format
 msgid "Sending messages"
 msgstr "Хаттары жіберу"
 
-#: kmkernel.cpp:1569
+#: kmkernel.cpp:1570
 #, fuzzy, kde-format
 #| msgid "Initiating sending process..."
 msgid "Initiating sending process…"
 msgstr "Жіберу әрекетін бастау..."
 
-#: kmkernel.cpp:1645
+#: kmkernel.cpp:1646
 #, fuzzy, kde-format
 #| msgid "Resource %1 is broken. This resource is now %2"
 msgid ""
@@ -4951,7 +4951,7 @@ msgid ""
 "%2"
 msgstr "%1 деректер көзі істемейді. Бұл ресурс енді %2"
 
-#: kmkernel.cpp:1821 kmkernel.cpp:1827
+#: kmkernel.cpp:1822 kmkernel.cpp:1828
 #, kde-format
 msgctxt "<source>: <error message>"
 msgid "%1: %2"
@@ -6853,72 +6853,72 @@ msgctxt "@action"
 msgid "Followup Reminder Messages…"
 msgstr "&Хаттарды іздеу..."
 
-#: messageactions.cpp:503
+#: messageactions.cpp:505
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List..."
 msgid "Filter on Mailing-List…"
 msgstr "Пошта тізімін сүзгілеу..."
 
-#: messageactions.cpp:542
+#: messageactions.cpp:544
 #, kde-format
 msgid "<unknown>"
 msgstr "<беймәлім>"
 
-#: messageactions.cpp:542
+#: messageactions.cpp:544
 #, fuzzy, kde-format
 #| msgctxt "@title:tab Mailing list settings for a folder."
 #| msgid "Mailing List"
 msgid "Mailing List Name: %1"
 msgstr "Хабарлау тізімі"
 
-#: messageactions.cpp:545
+#: messageactions.cpp:547
 #, kde-format
 msgid "Open Message in List Archive"
 msgstr "Архив тізімдегі хатты ашу"
 
-#: messageactions.cpp:548
+#: messageactions.cpp:550
 #, kde-format
 msgid "Post New Message"
 msgstr "Жаңа хатты жолдау"
 
-#: messageactions.cpp:551
+#: messageactions.cpp:553
 #, kde-format
 msgid "Go to Archive"
 msgstr "Архивке өту"
 
-#: messageactions.cpp:554
+#: messageactions.cpp:556
 #, kde-format
 msgid "Request Help"
 msgstr "Көмек сұрау"
 
-#: messageactions.cpp:557
+#: messageactions.cpp:559
 #, kde-format
 msgctxt "Contact the owner of the mailing list"
 msgid "Contact Owner"
 msgstr "Контакт иесі"
 
-#: messageactions.cpp:563
+#: messageactions.cpp:565
 #, kde-format
 msgid "Unsubscribe from List"
 msgstr "Жазылудан айну"
 
-#: messageactions.cpp:575
+#: messageactions.cpp:577
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List %1..."
 msgid "Filter on Mailing-List %1…"
 msgstr "%1 пошта тізімін сүзгілеу..."
 
-#: messageactions.cpp:745
+#: messageactions.cpp:747
 #, kde-format
 msgid "email"
 msgstr "эл.пошта"
 
-#: messageactions.cpp:748
+#: messageactions.cpp:750
 #, kde-format
 msgid "web"
 msgstr "веб"
 
-#: messageactions.cpp:753
+#: messageactions.cpp:755
 #, kde-format
 msgctxt ""
 "%1 is a 'Contact Owner' or similar action. %2 is a protocol normally web or "
@@ -6926,14 +6926,14 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: messageactions.cpp:858
+#: messageactions.cpp:860
 #, fuzzy, kde-format
 #| msgid "Expire"
 msgctxt "@title:window"
 msgid "Export to PDF"
 msgstr "Ескілерден тазалау"
 
-#: messageactions.cpp:858
+#: messageactions.cpp:860
 #, kde-format
 msgid "PDF document (*.pdf)"
 msgstr ""

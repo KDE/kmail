@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2002-11-04 10:19SAST\n"
 "Last-Translator: Lwandle Mgidlana <lwandle@translate.org.za>\n"
 "Language-Team: Xhosa <xhosa@translate.org.za>\n"
@@ -420,7 +420,7 @@ msgctxt "@label:textbox"
 msgid "URL for mailing list posting:"
 msgstr "Iintshukumo Zecebo lokucoca ulwelo"
 
-#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:560
+#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:562
 #, fuzzy, kde-format
 msgid "Subscribe to List"
 msgstr "Inkcazelo"
@@ -4617,7 +4617,7 @@ msgctxt "@title:window"
 msgid "Opening Autosave File Failed"
 msgstr "Ukuhambisa umyalezo %3 we %2 kwi %1."
 
-#: kmkernel.cpp:1531
+#: kmkernel.cpp:1532
 #, kde-format
 msgid "This identity has been changed to use the default transport:"
 msgid_plural ""
@@ -4625,7 +4625,7 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: kmkernel.cpp:1553
+#: kmkernel.cpp:1554
 #, kde-format
 msgid "This identity has been changed to use the modified transport:"
 msgid_plural ""
@@ -4633,25 +4633,25 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: kmkernel.cpp:1568
+#: kmkernel.cpp:1569
 #, fuzzy, kde-format
 msgid "Sending messages"
 msgstr "Tyikitya Imiyalezo"
 
-#: kmkernel.cpp:1569
+#: kmkernel.cpp:1570
 #, fuzzy, kde-format
 #| msgid "Initiating sender process..."
 msgid "Initiating sending process…"
 msgstr "Yazisa uqhubekeko lomthumeli..."
 
-#: kmkernel.cpp:1645
+#: kmkernel.cpp:1646
 #, kde-format
 msgid ""
 "Resource %1 is broken.\n"
 "%2"
 msgstr ""
 
-#: kmkernel.cpp:1821 kmkernel.cpp:1827
+#: kmkernel.cpp:1822 kmkernel.cpp:1828
 #, kde-format
 msgctxt "<source>: <error message>"
 msgid "%1: %2"
@@ -6463,71 +6463,71 @@ msgctxt "@action"
 msgid "Followup Reminder Messages…"
 msgstr "&Fumana Imiyalezo..."
 
-#: messageactions.cpp:503
+#: messageactions.cpp:505
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List..."
 msgid "Filter on Mailing-List…"
 msgstr "Icebo lokucoca ulwelo Kuluhlu-Lokuposa..."
 
-#: messageactions.cpp:542
+#: messageactions.cpp:544
 #, fuzzy, kde-format
 msgid "<unknown>"
 msgstr "ayaziwa"
 
-#: messageactions.cpp:542
+#: messageactions.cpp:544
 #, fuzzy, kde-format
 #| msgid "Reply to Mailing-&List..."
 msgid "Mailing List Name: %1"
 msgstr "Phendula ku Luhlu-&Lokuposa..."
 
-#: messageactions.cpp:545
+#: messageactions.cpp:547
 #, fuzzy, kde-format
 msgid "Open Message in List Archive"
 msgstr "Umyalezo we OpenPGP - utyikityo olubi"
 
-#: messageactions.cpp:548
+#: messageactions.cpp:550
 #, fuzzy, kde-format
 msgid "Post New Message"
 msgstr "Umyalezo omtsha"
 
-#: messageactions.cpp:551
+#: messageactions.cpp:553
 #, fuzzy, kde-format
 msgid "Go to Archive"
 msgstr "&Posela Kuluhlu-Loposo"
 
-#: messageactions.cpp:554
+#: messageactions.cpp:556
 #, kde-format
 msgid "Request Help"
 msgstr ""
 
-#: messageactions.cpp:557
+#: messageactions.cpp:559
 #, fuzzy, kde-format
 msgctxt "Contact the owner of the mailing list"
 msgid "Contact Owner"
 msgstr "Umxholo"
 
-#: messageactions.cpp:563
+#: messageactions.cpp:565
 #, fuzzy, kde-format
 msgid "Unsubscribe from List"
 msgstr "Inkcazelo"
 
-#: messageactions.cpp:575
+#: messageactions.cpp:577
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List %1..."
 msgid "Filter on Mailing-List %1…"
 msgstr "Icebo lokucoca ulwelo Kuluhlu-Lokuposa %1..."
 
-#: messageactions.cpp:745
+#: messageactions.cpp:747
 #, fuzzy, kde-format
 msgid "email"
 msgstr "Email:"
 
-#: messageactions.cpp:748
+#: messageactions.cpp:750
 #, kde-format
 msgid "web"
 msgstr ""
 
-#: messageactions.cpp:753
+#: messageactions.cpp:755
 #, fuzzy, kde-format
 #| msgid "Mail"
 msgctxt ""
@@ -6536,14 +6536,14 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "Iposi"
 
-#: messageactions.cpp:858
+#: messageactions.cpp:860
 #, fuzzy, kde-format
 #| msgid "Expire"
 msgctxt "@title:window"
 msgid "Export to PDF"
 msgstr "Phelisa"
 
-#: messageactions.cpp:858
+#: messageactions.cpp:860
 #, kde-format
 msgid "PDF document (*.pdf)"
 msgstr ""

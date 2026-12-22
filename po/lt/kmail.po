@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2026-10-31 01:41+0200\n"
 "Last-Translator: Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -399,7 +399,7 @@ msgctxt "@label:textbox"
 msgid "URL for mailing list posting:"
 msgstr "Pašto sąrašo aprašymas:"
 
-#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:560
+#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:562
 #, fuzzy, kde-format
 msgid "Subscribe to List"
 msgstr "Prenumeruoti sąrašą"
@@ -4604,7 +4604,7 @@ msgctxt "@title:window"
 msgid "Opening Autosave File Failed"
 msgstr "Nepavyko atidaryti automatinio saugojimo failo"
 
-#: kmkernel.cpp:1531
+#: kmkernel.cpp:1532
 #, kde-format
 msgid "This identity has been changed to use the default transport:"
 msgid_plural ""
@@ -4614,7 +4614,7 @@ msgstr[1] "Šios %1 tapatybės buvo pakeistos, kad naudotų numatytąjį perdavi
 msgstr[2] "Šios %1 tapatybių buvo pakeistos, kad naudotų numatytąjį perdavimą:"
 msgstr[3] "Ši %1 tapatybė buvo pakeista, kad naudotų numatytąjį perdavimą:"
 
-#: kmkernel.cpp:1553
+#: kmkernel.cpp:1554
 #, kde-format
 msgid "This identity has been changed to use the modified transport:"
 msgid_plural ""
@@ -4626,17 +4626,17 @@ msgstr[2] ""
 "Šios %1 tapatybių buvo pakeistos, kad naudotų modifikuotą perdavimą:"
 msgstr[3] "Ši %1 tapatybė buvo pakeista, kad naudotų modifikuotą perdavimą:"
 
-#: kmkernel.cpp:1568
+#: kmkernel.cpp:1569
 #, fuzzy, kde-format
 msgid "Sending messages"
 msgstr "Siunčiami laiškai"
 
-#: kmkernel.cpp:1569
+#: kmkernel.cpp:1570
 #, kde-format
 msgid "Initiating sending process…"
 msgstr "Inicijuojamas siuntimo procesas…"
 
-#: kmkernel.cpp:1645
+#: kmkernel.cpp:1646
 #, kde-format
 msgid ""
 "Resource %1 is broken.\n"
@@ -4645,7 +4645,7 @@ msgstr ""
 "Išteklius %1 yra sugadintas.\n"
 "%2"
 
-#: kmkernel.cpp:1821 kmkernel.cpp:1827
+#: kmkernel.cpp:1822 kmkernel.cpp:1828
 #, kde-format
 msgctxt "<source>: <error message>"
 msgid "%1: %2"
@@ -6460,72 +6460,72 @@ msgctxt "@action"
 msgid "Followup Reminder Messages…"
 msgstr "&Ieškoti laiškų..."
 
-#: messageactions.cpp:503
+#: messageactions.cpp:505
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List..."
 msgid "Filter on Mailing-List…"
 msgstr "Filtruoti pagal pašto sąrašą..."
 
-#: messageactions.cpp:542
+#: messageactions.cpp:544
 #, kde-format
 msgid "<unknown>"
 msgstr ""
 
-#: messageactions.cpp:542
+#: messageactions.cpp:544
 #, fuzzy, kde-format
 #| msgctxt "@title:tab Mailing list settings for a folder."
 #| msgid "Mailing List"
 msgid "Mailing List Name: %1"
 msgstr "El. pašto grupė"
 
-#: messageactions.cpp:545
+#: messageactions.cpp:547
 #, fuzzy, kde-format
 msgid "Open Message in List Archive"
 msgstr "Atverti laišką laiškų archyve"
 
-#: messageactions.cpp:548
+#: messageactions.cpp:550
 #, fuzzy, kde-format
 msgid "Post New Message"
 msgstr "Siųsti naują laišką"
 
-#: messageactions.cpp:551
+#: messageactions.cpp:553
 #, kde-format
 msgid "Go to Archive"
 msgstr "Eiti į archyvą"
 
-#: messageactions.cpp:554
+#: messageactions.cpp:556
 #, fuzzy, kde-format
 msgid "Request Help"
 msgstr "Paprašyti pagalbos"
 
-#: messageactions.cpp:557
+#: messageactions.cpp:559
 #, kde-format
 msgctxt "Contact the owner of the mailing list"
 msgid "Contact Owner"
 msgstr "Susisiekti su savininku"
 
-#: messageactions.cpp:563
+#: messageactions.cpp:565
 #, fuzzy, kde-format
 msgid "Unsubscribe from List"
 msgstr "Atsisakyti sąrašo prenumeratos"
 
-#: messageactions.cpp:575
+#: messageactions.cpp:577
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List %1..."
 msgid "Filter on Mailing-List %1…"
 msgstr "Filtruoti pagal pašto sąrašą %1..."
 
-#: messageactions.cpp:745
+#: messageactions.cpp:747
 #, fuzzy, kde-format
 msgid "email"
 msgstr "el. paštas"
 
-#: messageactions.cpp:748
+#: messageactions.cpp:750
 #, fuzzy, kde-format
 msgid "web"
 msgstr "žiniatinklis"
 
-#: messageactions.cpp:753
+#: messageactions.cpp:755
 #, kde-format
 msgctxt ""
 "%1 is a 'Contact Owner' or similar action. %2 is a protocol normally web or "
@@ -6533,13 +6533,13 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: messageactions.cpp:858
+#: messageactions.cpp:860
 #, kde-format
 msgctxt "@title:window"
 msgid "Export to PDF"
 msgstr "Eksportuoti į PDF"
 
-#: messageactions.cpp:858
+#: messageactions.cpp:860
 #, kde-format
 msgid "PDF document (*.pdf)"
 msgstr "PDF dokumentas (*.pdf)"

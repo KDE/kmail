@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -383,7 +383,7 @@ msgctxt "@label:textbox"
 msgid "URL for mailing list posting:"
 msgstr "用于向邮件列表发送邮件的 URL："
 
-#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:560
+#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:562
 #, kde-format
 msgid "Subscribe to List"
 msgstr "订阅邮件列表"
@@ -4408,31 +4408,31 @@ msgctxt "@title:window"
 msgid "Opening Autosave File Failed"
 msgstr "打开自动保存文件失败"
 
-#: kmkernel.cpp:1531
+#: kmkernel.cpp:1532
 #, kde-format
 msgid "This identity has been changed to use the default transport:"
 msgid_plural ""
 "These %1 identities have been changed to use the default transport:"
 msgstr[0] "这 %1 个身份已经更改为使用默认传送方式："
 
-#: kmkernel.cpp:1553
+#: kmkernel.cpp:1554
 #, kde-format
 msgid "This identity has been changed to use the modified transport:"
 msgid_plural ""
 "These %1 identities have been changed to use the modified transport:"
 msgstr[0] "这 %1 个身份已经更改为使用修改的传送方式："
 
-#: kmkernel.cpp:1568
+#: kmkernel.cpp:1569
 #, kde-format
 msgid "Sending messages"
 msgstr "发送消息中"
 
-#: kmkernel.cpp:1569
+#: kmkernel.cpp:1570
 #, kde-format
 msgid "Initiating sending process…"
 msgstr "正在初始化发送流程…"
 
-#: kmkernel.cpp:1645
+#: kmkernel.cpp:1646
 #, kde-format
 msgid ""
 "Resource %1 is broken.\n"
@@ -4441,7 +4441,7 @@ msgstr ""
 "资源 %1 已损坏。\n"
 "%2"
 
-#: kmkernel.cpp:1821 kmkernel.cpp:1827
+#: kmkernel.cpp:1822 kmkernel.cpp:1828
 #, kde-format
 msgctxt "<source>: <error message>"
 msgid "%1: %2"
@@ -6149,68 +6149,68 @@ msgctxt "@action"
 msgid "Followup Reminder Messages…"
 msgstr "提醒后续邮件"
 
-#: messageactions.cpp:503
+#: messageactions.cpp:505
 #, kde-format
 msgid "Filter on Mailing-List…"
 msgstr "按邮件列表过滤(&L)..."
 
-#: messageactions.cpp:542
+#: messageactions.cpp:544
 #, kde-format
 msgid "<unknown>"
 msgstr "<unknown>"
 
-#: messageactions.cpp:542
+#: messageactions.cpp:544
 #, kde-format
 msgid "Mailing List Name: %1"
 msgstr "邮件列表名称：%1"
 
-#: messageactions.cpp:545
+#: messageactions.cpp:547
 #, kde-format
 msgid "Open Message in List Archive"
 msgstr "打开列表归档中的消息"
 
-#: messageactions.cpp:548
+#: messageactions.cpp:550
 #, kde-format
 msgid "Post New Message"
 msgstr "发送新消息"
 
-#: messageactions.cpp:551
+#: messageactions.cpp:553
 #, kde-format
 msgid "Go to Archive"
 msgstr "转到归档"
 
-#: messageactions.cpp:554
+#: messageactions.cpp:556
 #, kde-format
 msgid "Request Help"
 msgstr "请求帮助"
 
-#: messageactions.cpp:557
+#: messageactions.cpp:559
 #, kde-format
 msgctxt "Contact the owner of the mailing list"
 msgid "Contact Owner"
 msgstr "联系属主"
 
-#: messageactions.cpp:563
+#: messageactions.cpp:565
 #, kde-format
 msgid "Unsubscribe from List"
 msgstr "从列表取消订阅"
 
-#: messageactions.cpp:575
+#: messageactions.cpp:577
 #, kde-format
 msgid "Filter on Mailing-List %1…"
 msgstr "按邮件列表 %1 过滤"
 
-#: messageactions.cpp:745
+#: messageactions.cpp:747
 #, kde-format
 msgid "email"
 msgstr "电子邮件"
 
-#: messageactions.cpp:748
+#: messageactions.cpp:750
 #, kde-format
 msgid "web"
 msgstr "网页"
 
-#: messageactions.cpp:753
+#: messageactions.cpp:755
 #, kde-format
 msgctxt ""
 "%1 is a 'Contact Owner' or similar action. %2 is a protocol normally web or "
@@ -6218,13 +6218,13 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "%1(%2)"
 
-#: messageactions.cpp:858
+#: messageactions.cpp:860
 #, kde-format
 msgctxt "@title:window"
 msgid "Export to PDF"
 msgstr "导出为 PDF"
 
-#: messageactions.cpp:858
+#: messageactions.cpp:860
 #, kde-format
 msgid "PDF document (*.pdf)"
 msgstr "PDF 文档 (*.pdf)"

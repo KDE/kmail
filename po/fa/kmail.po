@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:01+0000\n"
+"POT-Creation-Date: 2026-12-22 01:02+0000\n"
 "PO-Revision-Date: 2012-01-17 01:38+0330\n"
 "Last-Translator: Mohammad Reza Mirdamadi <mohi@ubuntu.ir>\n"
 "Language-Team: Farsi (Persian) <>\n"
@@ -443,7 +443,7 @@ msgctxt "@label:textbox"
 msgid "URL for mailing list posting:"
 msgstr "توصیف فهرست نامه:"
 
-#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:560
+#: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:562
 #, kde-format
 msgid "Subscribe to List"
 msgstr "اشتراک با فهرست"
@@ -4970,7 +4970,7 @@ msgctxt "@title:window"
 msgid "Opening Autosave File Failed"
 msgstr "خرابی در ذخیره خودکار"
 
-#: kmkernel.cpp:1531
+#: kmkernel.cpp:1532
 #, fuzzy, kde-format
 msgid "This identity has been changed to use the default transport:"
 msgid_plural ""
@@ -4978,7 +4978,7 @@ msgid_plural ""
 msgstr[0] "این %1 هویت برای استفاده از انتقال پیش‌فرض تغییر داده شده است:"
 msgstr[1] ""
 
-#: kmkernel.cpp:1553
+#: kmkernel.cpp:1554
 #, fuzzy, kde-format
 msgid "This identity has been changed to use the modified transport:"
 msgid_plural ""
@@ -4986,25 +4986,25 @@ msgid_plural ""
 msgstr[0] "این %1 هویت برای استفاده از انتقال پیش‌فرض تغییر داده شده است:"
 msgstr[1] ""
 
-#: kmkernel.cpp:1568
+#: kmkernel.cpp:1569
 #, kde-format
 msgid "Sending messages"
 msgstr "ارسال پیامها"
 
-#: kmkernel.cpp:1569
+#: kmkernel.cpp:1570
 #, fuzzy, kde-format
 #| msgid "Initiating sender process..."
 msgid "Initiating sending process…"
 msgstr "آغاز فرایند فرستنده..."
 
-#: kmkernel.cpp:1645
+#: kmkernel.cpp:1646
 #, kde-format
 msgid ""
 "Resource %1 is broken.\n"
 "%2"
 msgstr ""
 
-#: kmkernel.cpp:1821 kmkernel.cpp:1827
+#: kmkernel.cpp:1822 kmkernel.cpp:1828
 #, kde-format
 msgctxt "<source>: <error message>"
 msgid "%1: %2"
@@ -6928,78 +6928,78 @@ msgctxt "@action"
 msgid "Followup Reminder Messages…"
 msgstr "&یافتن پیامها...‌"
 
-#: messageactions.cpp:503
+#: messageactions.cpp:505
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List..."
 msgid "Filter on Mailing-List…"
 msgstr "پالایش در فهرست نامه..."
 
-#: messageactions.cpp:542
+#: messageactions.cpp:544
 #, fuzzy, kde-format
 #| msgid "unknown"
 msgid "<unknown>"
 msgstr "ناشناخته"
 
-#: messageactions.cpp:542
+#: messageactions.cpp:544
 #, fuzzy, kde-format
 #| msgid "Reply to Mailing-&List..."
 msgid "Mailing List Name: %1"
 msgstr "فهرست پستی"
 
-#: messageactions.cpp:545
+#: messageactions.cpp:547
 #, fuzzy, kde-format
 #| msgid "OpenPGP Message - Bad Signature"
 msgid "Open Message in List Archive"
 msgstr "پیام OpenPGP - امضای بد"
 
-#: messageactions.cpp:548
+#: messageactions.cpp:550
 #, fuzzy, kde-format
 #| msgid "New Message"
 msgid "Post New Message"
 msgstr "پیام جدید"
 
-#: messageactions.cpp:551
+#: messageactions.cpp:553
 #, fuzzy, kde-format
 #| msgid "Go to Line"
 msgid "Go to Archive"
 msgstr "برو به خط"
 
-#: messageactions.cpp:554
+#: messageactions.cpp:556
 #, fuzzy, kde-format
 #| msgid "List Help"
 msgid "Request Help"
 msgstr "فهرست کمک"
 
-#: messageactions.cpp:557
+#: messageactions.cpp:559
 #, fuzzy, kde-format
 #| msgid "Contacts"
 msgctxt "Contact the owner of the mailing list"
 msgid "Contact Owner"
 msgstr "تماسها"
 
-#: messageactions.cpp:563
+#: messageactions.cpp:565
 #, fuzzy, kde-format
 #| msgid "Unsubscribe from List"
 msgid "Unsubscribe from List"
 msgstr "عدم اشتراک از فهرست"
 
-#: messageactions.cpp:575
+#: messageactions.cpp:577
 #, fuzzy, kde-format
 #| msgid "Filter on Mailing-List %1..."
 msgid "Filter on Mailing-List %1…"
 msgstr "پالایش در فهرست نامه %1..."
 
-#: messageactions.cpp:745
+#: messageactions.cpp:747
 #, kde-format
 msgid "email"
 msgstr "رایانامه"
 
-#: messageactions.cpp:748
+#: messageactions.cpp:750
 #, fuzzy, kde-format
 msgid "web"
 msgstr "شبکه"
 
-#: messageactions.cpp:753
+#: messageactions.cpp:755
 #, fuzzy, kde-format
 #| msgid "Mail: %1"
 msgctxt ""
@@ -7008,14 +7008,14 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "نامه: %1"
 
-#: messageactions.cpp:858
+#: messageactions.cpp:860
 #, fuzzy, kde-format
 #| msgid "Expire"
 msgctxt "@title:window"
 msgid "Export to PDF"
 msgstr "انقضا"
 
-#: messageactions.cpp:858
+#: messageactions.cpp:860
 #, kde-format
 msgid "PDF document (*.pdf)"
 msgstr ""
