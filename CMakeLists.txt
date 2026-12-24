@@ -27,6 +27,7 @@ include(ECMInstallIcons)
 include(ECMSetupVersion)
 include(ECMAddTests)
 if(APPLE)
+    # TODO: frameworks 6.34: use the new ECMEmbedInfoPlist
     include(MacOSSupport)
 endif()
 
