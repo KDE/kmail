@@ -72,9 +72,6 @@ GpgME::Key createTestKey(QByteArray uid,
                          Kleo::KeyCache::KeyUsage usage = Kleo::KeyCache::KeyUsage::AnyUsage,
                          GpgME::UserID::Validity validity = GpgME::UserID::Full)
 {
-    static int count = 0;
-    count++;
-
     gpgme_key_t key;
     gpgme_key_from_uid(&key, uid.constData());
     Q_ASSERT(key);
