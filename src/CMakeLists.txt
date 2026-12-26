@@ -528,7 +528,6 @@ target_link_libraries(
         KPim6::LdapWidgets
         KPim6::WebEngineViewer
         KF6::GuiAddons
-        KF6::TextUtils
         KF6::TextAutoCorrectionWidgets
         KF6::StatusNotifierItem
         LibGpgError::LibGpgError

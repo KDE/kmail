@@ -27,7 +27,6 @@
 #include <MailCommon/SearchPatternEdit>
 #include <PimCommon/PimUtil>
 #include <PimCommonAkonadi/SelectMultiCollectionDialog>
-#include <TextUtils/ConvertText>
 
 #include "kmail_debug.h"
 #include <Akonadi/CachePolicy>
@@ -45,8 +44,6 @@
 #include <Akonadi/StandardActionManager>
 #include <Akonadi/StandardMailActionManager>
 #include <KActionMenu>
-#include <KConfig>
-#include <KConfigGroup>
 #include <KMessageBox>
 #include <KMime/Message>
 #include <KStandardGuiItem>
@@ -497,13 +494,9 @@ void SearchWindowDialog::doSearch()
         mFolder.addAttribute(attribute);
         mSearchJob = new Akonadi::CollectionModifyJob(mFolder, this);
     } else {
-        auto config = KConfig(u"akonadi_indexing_agent"_s);
-        KConfigGroup cfg = config.group(u"General"_s);
-        const bool respectDiacriticAndAccents = cfg.readEntry("respectDiacriticAndAccents", true);
-        const QString searchString =
-            respectDiacriticAndAccents ? mUi.mSearchFolderEdt->text() : TextUtils::ConvertText::normalize(mUi.mSearchFolderEdt->text());
-        qCDebug(KMAIL_LOG) << " create new folder " << searchString;
-        auto searchJob = new Akonadi::SearchCreateJob(searchString, mQuery, this);
+        const QString folderName = mUi.mSearchFolderEdt->text();
+        qCDebug(KMAIL_LOG) << " create new folder " << folderName;
+        auto searchJob = new Akonadi::SearchCreateJob(folderName, mQuery, this);
         searchJob->setSearchMimeTypes(QStringList() << u"message/rfc822"_s);
         searchJob->setSearchCollections(searchCollections);
         searchJob->setRecursive(recursive);
