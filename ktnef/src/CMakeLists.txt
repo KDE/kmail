@@ -5,6 +5,16 @@ configure_file(ktnef-version.h.in ${CMAKE_CURRENT_BINARY_DIR}/ktnef-version.h @O
 
 add_subdirectory(pics)
 add_executable(ktnef)
+if(APPLE)
+    set_target_properties(
+        ktnef
+        PROPERTIES
+            MACOSX_BUNDLE_BUNDLE_NAME
+                "KTnef"
+            MACOSX_BUNDLE_GUI_IDENTIFIER
+                "org.kde.ktnef"
+    )
+endif()
 
 # precompiled headers support
 if(ENABLE_PCH)

@@ -1,6 +1,16 @@
 # SPDX-FileCopyrightText: 2019-2026 Laurent Montel <montel@kde.org>
 # SPDX-License-Identifier: BSD-3-Clause
 add_executable(kmail-refresh-settings)
+if(APPLE)
+    set_target_properties(
+        kmail-refresh-settings
+        PROPERTIES
+            MACOSX_BUNDLE_BUNDLE_NAME
+                "KMail Refresh Settings"
+            MACOSX_BUNDLE_GUI_IDENTIFIER
+                "org.kde.kmail-refresh-settings"
+    )
+endif()
 
 # precompiled headers support
 if(ENABLE_PCH)
