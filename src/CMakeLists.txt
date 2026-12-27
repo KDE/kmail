@@ -695,6 +695,17 @@ set(kmail_SRCS
 file(GLOB ICONS_SRCS "${CMAKE_CURRENT_SOURCE_DIR}/icons/*-apps-kmail.png")
 ecm_add_app_icon(kmail_SRCS ICONS ${ICONS_SRCS})
 add_executable(kmail ${kmail_SRCS})
+if(APPLE)
+    # macOS doesn't open the native file dialogs if the identifier is empty
+    set_target_properties(
+        kmail
+        PROPERTIES
+            MACOSX_BUNDLE_BUNDLE_NAME
+                "KMail"
+            MACOSX_BUNDLE_GUI_IDENTIFIER
+                "org.kde.kmail2"
+    )
+endif()
 
 # precompiled headers support
 if(ENABLE_PCH)
