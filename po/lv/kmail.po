@@ -7,21 +7,22 @@
 # Viesturs Zariņš <viesturs.zarins@algorego.com>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 01:02+0000\n"
-"PO-Revision-Date: 2025-08-21 12:57+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.08.0\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -99,7 +100,7 @@ msgstr "PGP 6 atbalsts un citi šifrēšanas atbalsta uzlabojumi"
 
 #: aboutdata.cpp:64
 msgid "Original encryption support PGP 2 and PGP 5 support"
-msgstr "Sākotnējais šifrēšanas atbalsts, PGP 2 un PPGP 5 atbalsts"
+msgstr "Sākotnējais šifrēšanas atbalsts, PGP 2 un PGP 5 atbalsts"
 
 #: aboutdata.cpp:65
 msgid "GnuPG support"
@@ -119,7 +120,7 @@ msgstr "Uzlaboja asinhronos procesus"
 
 #: aboutdata.cpp:76
 msgid "Enhanced configuration dialogs"
-msgstr "Uzlaboja konfigurācijas lodziņus"
+msgstr "Uzlaboja konfigurācijas dialoglodziņus"
 
 #: aboutdata.cpp:77
 msgid "Notes/calendar integration"
@@ -155,11 +156,11 @@ msgstr "„Bugzilla“ uzturēšana"
 
 #: aboutdata.cpp:100
 msgid "Improved execution speed"
-msgstr "Uzlaboja izpildes ātrums"
+msgstr "Uzlaboja izpildes ātrumu"
 
 #: aboutdata.cpp:104
 msgid "Optionally compress attachments"
-msgstr "Ieviesa izvēli saspiest piesaistnes"
+msgstr "Ieviesa izvēli saspiest pielikumus"
 
 #: aboutdata.cpp:108
 msgid "Added spam status to fancy headers"
@@ -195,7 +196,7 @@ msgstr "Antivīrusu programmu atbalsts"
 
 #: aboutdata.cpp:124
 msgid "Fixed widget styles"
-msgstr "Fiksēta logdaļu stili"
+msgstr "Salaboja logrīku stilus"
 
 #: aboutdata.cpp:125 aboutdata.cpp:127 aboutdata.cpp:184
 msgid "Bug fixes"
@@ -223,7 +224,7 @@ msgstr "Novērsa „Solaris“ avāriju"
 
 #: aboutdata.cpp:136
 msgid "Choice of fonts for new/unread/important messages"
-msgstr "Fontu izvēla jaunām/nelasītām/svarīgām ziņām"
+msgstr "Fontu izvēle jaunām/nelasītām/svarīgām vēstulēm"
 
 #: aboutdata.cpp:140
 msgid "Fix Quick Search keyboard navigation"
@@ -239,7 +240,7 @@ msgstr "Nozīmīgs izstrādātājs"
 
 #: aboutdata.cpp:150
 msgid "Improve configuration dialog"
-msgstr "Uzlaboja konfigurācijas lodziņu"
+msgstr "Uzlaboja konfigurācijas dialoglodziņu"
 
 #: aboutdata.cpp:151
 msgid "Improved message importing"
@@ -271,7 +272,7 @@ msgstr "„Ägypten“ un „Kroupware“ projektu pārvaldība"
 
 #: aboutdata.cpp:173
 msgid "Improved HTML support"
-msgstr "Uzlaboja HTML atbalsts"
+msgstr "Uzlaboja HTML atbalstu"
 
 #: aboutdata.cpp:174
 msgid "X-Face support"
@@ -303,7 +304,7 @@ msgstr "Uzlaboja saņēmēju redaktora izkārtojumu"
 
 #: aboutdata.cpp:185
 msgid "Timestamp for 'Transmission completed' status messages"
-msgstr "Laika zīmogs „Sūtījums pabeigts“ statusa ziņojumiem"
+msgstr "Laikspiedols „Sūtījums pabeigts“ statusa ziņojumiem"
 
 #: aboutdata.cpp:187
 msgid "Multiple encryption keys per address"
@@ -338,7 +339,7 @@ msgstr "Autortiesības © %1, „KMail“ autori"
 #, kde-format
 msgctxt "@title:tab Mailing list settings for a folder."
 msgid "Mailing List"
-msgstr "&Vēstkopa"
+msgstr "Vēstkopa"
 
 #: collectionpage/collectionmailinglistpage.cpp:64
 #, kde-format
@@ -382,7 +383,7 @@ msgstr "Adreses tips:"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "URL for mailing list posting:"
-msgstr "Sūtīšanas vēstkopai URL:"
+msgstr "URL sūtīšanai uz vēstkopu:"
 
 #: collectionpage/collectionmailinglistpage.cpp:113 messageactions.cpp:562
 #, kde-format
@@ -431,7 +432,7 @@ msgid ""
 "KMail was unable to fully detect a mailing list in this folder. Please fill "
 "in the addresses by hand."
 msgstr ""
-"„KMail“ šajā mapē nespēja pilnībā noteikt vēstkopu. Ievadiet adresi manuāli."
+"„KMail“ šajā mapē nespēja pilnībā noteikt vēstkopu. Ievadiet adreses manuāli."
 
 #: collectionpage/collectionquotapage.cpp:23
 #, kde-format
@@ -501,7 +502,7 @@ msgstr "Izmantot pielāgotas &ikonas"
 #, kde-format
 msgctxt "Icon used for folders with no unread messages."
 msgid "&Normal:"
-msgstr "&Normāla:"
+msgstr "&Parasta:"
 
 #: collectionpage/collectionviewpage.cpp:69
 #, kde-format
@@ -522,19 +523,18 @@ msgstr "Izguves opcijas"
 #: configuredialog/configureaccessibilitypage.cpp:28
 #, kde-format
 msgid "Text to Speech"
-msgstr ""
+msgstr "Teksta izrunāšana"
 
 #: configuredialog/configureaccessibilitypage.cpp:32
-#, fuzzy, kde-format
-#| msgid "Rich Text"
+#, kde-format
 msgid "Speech to Text"
-msgstr "Formatēts teksts"
+msgstr "Runas pārvēršana tekstā"
 
 #: configuredialog/configureaccessibilitypage.cpp:82
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable Speech To Text"
-msgstr ""
+msgstr "Ieslēgt runas pārvēršanu tekstā"
 
 #: configuredialog/configureaccountpage.cpp:56
 #, kde-format
@@ -602,7 +602,7 @@ msgstr "Visās pasta pārbaudēs"
 #: configuredialog/configureaccountpage.cpp:113
 #, kde-format
 msgid "Send &messages in outbox folder:"
-msgstr "&Nosūtīt izsūtnē esošās vēstules."
+msgstr "&Nosūtīt izsūtnes mapē esošās vēstules:"
 
 #: configuredialog/configureaccountpage.cpp:119
 #, kde-format
@@ -617,7 +617,7 @@ msgstr "Nosūtīt vēlāk"
 #: configuredialog/configureaccountpage.cpp:120
 #, kde-format
 msgid "Defa&ult send method:"
-msgstr "&Noklusētā sūtīšanas metode:"
+msgstr "&Noklusējuma sūtīšanas metode:"
 
 #: configuredialog/configureaccountpage.cpp:124
 #, kde-format
@@ -645,7 +645,7 @@ msgstr "Iekļaut pašrocīgā pasta pārbaudē"
 #, kde-format
 msgctxt "Label to a checkbox, so is either checked/unchecked"
 msgid "Switch offline on KMail Shutdown"
-msgstr "Izejot no „KMail“, ieiet nesaistes režīmā"
+msgstr "Izejot no „KMail“, pāriet bezsaistes režīmā"
 
 #: configuredialog/configureaccountpage.cpp:275
 #, kde-format
@@ -663,7 +663,7 @@ msgstr ""
 #: configuredialog/configureappearancepage.cpp:84
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: configuredialog/configureappearancepage.cpp:91
 #, kde-format
@@ -729,7 +729,7 @@ msgstr "&Lietot pielāgotos fontus"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Apply &to:"
-msgstr "&Pielietot:"
+msgstr "&Lietot:"
 
 #: configuredialog/configureappearancepage.cpp:299
 msgid "Quoted Text - First Level"
@@ -845,7 +845,7 @@ msgstr "Vienmēr"
 #, kde-format
 msgctxt "@label"
 msgid "Folder tooltips:"
-msgstr "Mapju paskaidres:"
+msgstr "Mapju rīkpadomi:"
 
 #: configuredialog/configureappearancepage.cpp:582
 #, kde-format
@@ -869,12 +869,12 @@ msgstr "&Pielāgots formāts:"
 #: configuredialog/configureappearancepage.cpp:608
 #, kde-format
 msgid "Default aggregation:"
-msgstr "Noklusētais apkopojums:"
+msgstr "Noklusējuma apkopojums:"
 
 #: configuredialog/configureappearancepage.cpp:626
 #, kde-format
 msgid "Default theme:"
-msgstr "Noklusētais motīvs:"
+msgstr "Noklusējuma motīvs:"
 
 #: configuredialog/configureappearancepage.cpp:663
 #, kde-format
@@ -923,8 +923,8 @@ msgstr ""
 "li><li>s — sekundes bez nulles priekšā (0–59)</li><li>ss — sekundes ar nulli "
 "priekšā (00–59)</li><li>z — milisekundes bez nullēm priekšā (0–999)</"
 "li><li>zzz — milisekundes ar nullēm priekšā (000–999)</li><li>AP — AM/PM "
-"rādītājs, tas tiks aizvietots ar AM vai PM.</li><li>ap — AM/PM rādītājs, kas "
-"tiks aizvietots ar „am“ vai „pm“.</li><li>Z — laika zona skaitliskā formā "
+"rādītājs, tas tiks aizstāts ar AM vai PM.</li><li>ap — AM/PM rādītājs, kas "
+"tiks aizstāts ar „am“ vai „pm“.</li><li>Z — laika zona skaitliskā formā "
 "(+0200)</li></ul><p><strong>Visas pārējās rakstzīmes tiks ignorētas.</"
 "strong></p></qt>"
 
@@ -950,7 +950,8 @@ msgctxt "@info:tooltip"
 msgid ""
 "Close the standalone message window after replying or forwarding the message"
 msgstr ""
-"Aizvērt šo vēstules logu pēc atbildēšanas uz vēstuli vai tā pārsūtīšanas"
+"Aizvērt atsevišķo vēstules logu pēc atbildēšanas uz vēstuli vai tās "
+"pārsūtīšanas"
 
 #: configuredialog/configureappearancepage.cpp:836
 #, kde-format
@@ -1046,7 +1047,7 @@ msgstr "Neizdodas izveidot birku. Jau eksistē birka ar tādu pašu nosaukumu."
 #, kde-format
 msgctxt "General settings for the composer."
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: configuredialog/configurecomposerpage.cpp:66
 #, kde-format
@@ -1073,7 +1074,7 @@ msgstr "Galvenes"
 #, kde-format
 msgctxt "Config->Composer->Attachments"
 msgid "Attachments"
-msgstr "Piesaistnes"
+msgstr "Pielikumi"
 
 #: configuredialog/configurecomposerpage.cpp:97
 #, kde-format
@@ -1139,9 +1140,9 @@ msgid ""
 "even when the line was created by adding an additional line break while word-"
 "wrapping the text."
 msgstr ""
-"Atbildot, pievienot pēdiņas pirms visām citētā teksta rindiņām pat tad, ja "
-"rindiņa ir veidot ar papildu līnijas pārrāvumu, apgriežot garas teksta "
-"rindiņas."
+"Atbildot pievienot citāta zīmes visu citētā teksta rindiņu priekšā, pat ja "
+"rindiņa radusies, pievienojot papildu rindas pārnesumu teksta aplaušanas "
+"laikā."
 
 #: configuredialog/configurecomposerpage.cpp:200
 #, kde-format
@@ -1168,9 +1169,8 @@ msgid ""
 "Format the plain text part of a message from the HTML markup. Bold, italic "
 "and underlined text, lists, and external references are supported."
 msgstr ""
-"Formatēt vienkāršu tekstu, izmantojot HTML marķēšanu. Atbalstīts ir "
-"treknraksts, slīpraksts un pasvītrots teksts, kā arī paraksti un ārējas "
-"atsauces."
+"Formatēt vēstules vienkāršā teksta daļu no HTML marķējuma. Atbalstīts ir "
+"treknraksts, slīpraksts un pasvītrots teksts, saraksti un ārējas atsauces."
 
 #: configuredialog/configurecomposerpage.cpp:255
 #, kde-format
@@ -1191,7 +1191,7 @@ msgstr ""
 "uz „Atbildēt visiem“, ievadot saņēmējus manuāli vai izmantojot „Atlasīt…“ "
 "rīku. Šī limita noteikšana palīdz izvairīties no nejaušas vēstules "
 "nosūtīšanas pārāk daudziem cilvēkiem. Tomēr ievērojiet, ka šis iestatījums "
-"neņem vērā izplatīšanas sarakstus un vēstkopas."
+"neņem vērā adresātu sarakstus un vēstkopas."
 
 #: configuredialog/configurecomposerpage.cpp:315
 #, kde-format
@@ -1217,7 +1217,7 @@ msgid ""
 "The maximum number of recently entered addresses that will be remembered for "
 "completion"
 msgstr ""
-"Maksimālais nesen lietoto adrešu skaits, kuru programma atcerēsies, lai "
+"Maksimālais nesen lietoto adrešu skaits, kuru lietotne atcerēsies, lai "
 "turpmāk palīdzētu ievadīt"
 
 #: configuredialog/configurecomposerpage.cpp:347
@@ -1252,8 +1252,7 @@ msgid "Automatically save the message at this specified interval"
 msgstr "Automātiski saglabāt vēstuli ik pēc norādītā laika"
 
 #: configuredialog/configurecomposerpage.cpp:382
-#, fuzzy, kde-format
-#| msgid "Composer"
+#, kde-format
 msgctxt "@title:group"
 msgid "Composer"
 msgstr "Vēstuļu rakstītājs"
@@ -1261,7 +1260,7 @@ msgstr "Vēstuļu rakstītājs"
 #: configuredialog/configurecomposerpage.cpp:386
 #, kde-format
 msgid "Activate quick text format toolbar"
-msgstr ""
+msgstr "Aktivizēt ātrās teksta formatēšanas rīkjoslu"
 
 #: configuredialog/configurecomposerpage.cpp:580
 #, kde-format
@@ -1276,8 +1275,8 @@ msgid ""
 "Recognize any sequence of the following prefixes (entries are case-"
 "insensitive regular expressions):"
 msgstr ""
-"Atpazīt jebkādu sekojošo prefiksu virkni (ieraksti ir regulāras izteiksmes, "
-"kas ignorē lielos/mazos burtus):"
+"Atpazīt jebkādu šādu prefiksu virkni (ieraksti ir regulāras izteiksmes, kas "
+"ignorē lielos/mazos burtus):"
 
 #: configuredialog/configurecomposerpage.cpp:593
 #: configuredialog/configurecomposerpage.cpp:889
@@ -1394,9 +1393,7 @@ msgstr "&Vērtība:"
 #, kde-format
 msgid ""
 "'Content-Type' is not an authorized string. This header will be not saved."
-msgstr ""
-"„Satura tips“ („Content-Type“) nav pilntiesīga virkne. Šī galvene netiks "
-"saglabāta."
+msgstr "„Content-Type“ nav atļauta virkne. Šī galvene netiks saglabāta."
 
 #: configuredialog/configurecomposerpage.cpp:837
 #, kde-format
@@ -1408,7 +1405,7 @@ msgstr "Nederīga galvene"
 #, kde-format
 msgctxt "@option:check"
 msgid "E&nable detection of missing attachments"
-msgstr "Ieslēgt trūkstošu &piesaistņu noteikšanu"
+msgstr "Ieslēgt trūkstošu &pielikumu noteikšanu"
 
 #: configuredialog/configurecomposerpage.cpp:878
 #, kde-format
@@ -1424,18 +1421,18 @@ msgstr "Ievadiet jaunu atslēgas vārdu:"
 #: configuredialog/configurecomposerpage.cpp:891
 #, kde-format
 msgid "Do you want to remove this attachment word?"
-msgstr "Vai tiešām vēlaties noņemt šo piesaistnes atslēgas vārdu?"
+msgstr "Vai tiešām vēlaties noņemt šo pielikuma atslēgas vārdu?"
 
 #: configuredialog/configurecomposerpage.cpp:892
 #, kde-format
 msgid "Attachment Word:"
-msgstr "Piesaistnes atslēgas vārds:"
+msgstr "Pielikuma atslēgas vārds:"
 
 #: configuredialog/configurecomposerpage.cpp:899
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Maximum Attachment Size:"
-msgstr "Maksimālais piesaistnes izmērs:"
+msgstr "Maksimālais pielikuma izmērs:"
 
 #: configuredialog/configurecomposerpage.cpp:906
 #, kde-format
@@ -1494,7 +1491,7 @@ msgstr "Spraudņi vēstuļu redaktoram"
 #: configuredialog/configureplugins/configurepluginslistwidget.cpp:219
 #, kde-format
 msgid "Grammar Checker Plugins"
-msgstr "Spraudņi pareizrakstības pārbaudei"
+msgstr "Spraudņi gramatikas pārbaudei"
 
 #: configuredialog/configureplugins/configurepluginslistwidget.cpp:231
 #, kde-format
@@ -1576,7 +1573,7 @@ msgstr "Vai tiešām vēlaties noņemt šo e-pasta adresi?"
 msgid ""
 "Changing the global HTML setting will override all folder specific values."
 msgstr ""
-"Globālo HTML iestatījumu maiņa pārrakstīs visas mapes specifiskās vērtības."
+"Globālā HTML iestatījuma maiņa pārdefinēs visas mapēm specifiskās vērtības."
 
 #: configuredialog/configuresecuritypage.cpp:284
 #: configuredialog/configuresecuritypage.cpp:285
@@ -1596,17 +1593,13 @@ msgid "GnuPG Settings"
 msgstr "„GnuPG“ iestatījumi"
 
 #: configuredialog/configuresecuritypage.cpp:325
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid ""
-#| "The module is missing. Please verify your installation. This module is "
-#| "provided by Kleopatra."
+#, kde-format
 msgctxt "@label:textbox"
 msgid ""
 "The module is missing. Please verify your installation. This module is "
 "provided by kdepim-addons."
 msgstr ""
-"Trūkst moduļa. Pārbaudiet instalāciju. Šo modeli nodrošina „Kleopatra“."
+"Trūkst moduļa. Pārbaudiet instalāciju. Šo moduli nodrošina „kdepim-addons“."
 
 #: configuredialog/configuresecuritypage.cpp:330
 #, kde-format
@@ -1716,7 +1709,7 @@ msgstr "Arhivēt visas apakšmapes"
 #: dialog/archivefolderdialog.cpp:181
 #, kde-format
 msgid "Please select the folder that should be archived."
-msgstr "Atlasiet arhivējamo mapi"
+msgstr "Atlasiet arhivējamo mapi."
 
 #: dialog/archivefolderdialog.cpp:181
 #, kde-format
@@ -1728,27 +1721,27 @@ msgstr "Nav atlasīta mape"
 #, kde-format
 msgctxt "@title:window"
 msgid "Notification"
-msgstr "Paziņojumi"
+msgstr "Paziņojums"
 
 #: editor/attachment/attachmentview.cpp:174
 #, kde-format
 msgid "1 attachment (%2)"
 msgid_plural "%1 attachments (%2)"
-msgstr[0] "%1 piesaistne (%2)"
-msgstr[1] "%1 piesaistnes (%2)"
-msgstr[2] "%1 piesaistņu (%2)"
+msgstr[0] "%1 pielikums (%2)"
+msgstr[1] "%1 pielikumi (%2)"
+msgstr[2] "%1 pielikumu (%2)"
 
 #: editor/attachment/attachmentview.cpp:206
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide attachment list"
-msgstr "Slēpt piesaistņu sarakstu"
+msgstr "Slēpt pielikumu sarakstu"
 
 #: editor/attachment/attachmentview.cpp:208
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show attachment list"
-msgstr "Parādīt piesaistņu sarakstu"
+msgstr "Rādīt pielikumu sarakstu"
 
 #: editor/kmcomposerwin.cpp:328 kmail_part.cpp:36 kmmainwin.cpp:102
 #: kmreadermainwin.cpp:480 kontactplugin/kmail/kmail_plugin.cpp:38
@@ -1912,7 +1905,7 @@ msgstr "&Jauns redaktora logs"
 #, kde-format
 msgctxt "@action"
 msgid "Select &Recipients…"
-msgstr "Atlasiet &saņēmējus…"
+msgstr "Atlasīt &saņēmējus…"
 
 #: editor/kmcomposerwin.cpp:1346
 #, kde-format
@@ -1924,7 +1917,7 @@ msgstr "Saglabāt &adresātu sarakstu…"
 #, kde-format
 msgctxt "@action"
 msgid "Paste as Attac&hment"
-msgstr "Ielīmēt kā &piesaistni"
+msgstr "Ielīmēt kā &pielikumu"
 
 #: editor/kmcomposerwin.cpp:1374
 #, kde-format
@@ -1948,13 +1941,13 @@ msgstr "&Steidzama"
 #, kde-format
 msgctxt "@action"
 msgid "&Request Disposition Notification"
-msgstr "&Pieprasīt piegādes paziņojumu"
+msgstr "&Pieprasīt saņemšanas paziņojumu"
 
 #: editor/kmcomposerwin.cpp:1390
 #, kde-format
 msgctxt "@action"
 msgid "&Request Delivery Confirmation"
-msgstr "&Pieprasīt saņemšanas paziņojumu"
+msgstr "&Pieprasīt piegādes apstiprinājumu"
 
 #: editor/kmcomposerwin.cpp:1395
 #, kde-format
@@ -2054,7 +2047,7 @@ msgstr "Pievienot parakstu pie &kursora"
 #: editor/kmcomposerwin.cpp:1474
 #, kde-format
 msgid "&Spellchecker…"
-msgstr "&Pareizrakstības pārbaude..."
+msgstr "&Pareizrakstības pārbaude…"
 
 #: editor/kmcomposerwin.cpp:1475
 #, kde-format
@@ -2100,7 +2093,7 @@ msgstr "Izveidot atgādinājumu…"
 #: editor/kmcomposerwin.cpp:1551
 #, kde-format
 msgid "Configure KMail…"
-msgstr "Konfigurēt „KMail“..."
+msgstr "Konfigurēt „KMail“…"
 
 #: editor/kmcomposerwin.cpp:1582 kmmainwin.cpp:230 kmreadermainwin.cpp:541
 #, kde-format
@@ -2152,7 +2145,7 @@ msgstr "Pareizrakstība: izslēgta"
 #: editor/kmcomposerwin.cpp:2064
 #, kde-format
 msgid "Re&save as Template"
-msgstr "&Saglabāt kā veidni"
+msgstr "&Atkārtoti saglabāt kā veidni"
 
 #: editor/kmcomposerwin.cpp:2064
 #, kde-format
@@ -2204,13 +2197,13 @@ msgstr "Vēstuli neizdevās nosūtīt"
 #, kde-format
 msgid ""
 "Could not start \"KAddressbook\" program. Please check your installation."
-msgstr "Neizdevās palaist „KAddressbook“ programmu. Pārbaudiet instalāciju."
+msgstr "Neizdevās palaist „KAddressbook“ lietotni. Pārbaudiet instalāciju."
 
 #: editor/kmcomposerwin.cpp:2211 kmlaunchexternalcomponent.cpp:158
 #, kde-format
 msgctxt "@title:window"
 msgid "Unable to start \"KAddressbook\" program"
-msgstr "Neizdevās palaist „KAddressbook“ programmu."
+msgstr "Neizdevās palaist „KAddressbook“ lietotni"
 
 #: editor/kmcomposerwin.cpp:2331
 #, kde-format
@@ -2222,13 +2215,13 @@ msgstr "Ievietot datni"
 #, kde-format
 msgctxt "@action"
 msgid "Add as &Inline Image"
-msgstr "Pievienot attēlu vēstures &saturam"
+msgstr "Pievienot kā &iekļautu attēlu"
 
 #: editor/kmcomposerwin.cpp:2417
 #, kde-format
 msgctxt "@action"
 msgid "Add as &Attachment"
-msgstr "Pievienot kā &piesaistni"
+msgstr "Pievienot kā &pielikumu"
 
 #: editor/kmcomposerwin.cpp:2432
 #, kde-format
@@ -2239,18 +2232,18 @@ msgstr "KMail"
 #: editor/kmcomposerwin.cpp:2432 editor/kmcomposerwin.cpp:2534
 #, kde-format
 msgid "Name of the attachment:"
-msgstr "Piesaistnes nosaukums:"
+msgstr "Pielikuma nosaukums:"
 
 #: editor/kmcomposerwin.cpp:2438
 #, kde-format
 msgid "Attachment name can't be empty"
-msgstr "Piesaistnes nosaukums nevar būt tukšs"
+msgstr "Pielikuma nosaukums nevar būt tukšs"
 
 #: editor/kmcomposerwin.cpp:2438
 #, kde-format
 msgctxt "@title:window"
 msgid "Invalid Attachment Name"
-msgstr "Nederīgs piesaistnes nosaukums"
+msgstr "Nederīgs pielikuma nosaukums"
 
 #: editor/kmcomposerwin.cpp:2486
 #, kde-format
@@ -2264,15 +2257,15 @@ msgstr[2] "Vēstulē pievienot URL"
 #, kde-format
 msgid "Add File as &Attachment"
 msgid_plural "Add Files as &Attachment"
-msgstr[0] "&Pievienot datni kā piesaistni"
-msgstr[1] "&Pievienot datnes kā piesaistni"
-msgstr[2] "&Pievienot datnes kā piesaistni"
+msgstr[0] "&Pievienot datni kā pielikumu"
+msgstr[1] "&Pievienot datnes kā pielikumus"
+msgstr[2] "&Pievienot datnes kā pielikumus"
 
 #: editor/kmcomposerwin.cpp:2533
 #, kde-format
 msgctxt "@title:window"
 msgid "Insert clipboard text as attachment"
-msgstr "Ievietot starpliktuves tekstu kā piesaistni"
+msgstr "Ievietot starpliktuves tekstu kā pielikumu"
 
 #: editor/kmcomposerwin.cpp:2626
 #, kde-format
@@ -2311,13 +2304,12 @@ msgstr ""
 msgid ""
 "You must specify at least one receiver, either in the To: field or as CC or "
 "as BCC."
-msgstr ""
-"Jums ir jānorāda vismaz viens saņēmējs „Kam:“ vai „CC“, vai „BCC“ laukā"
+msgstr "Jānorāda vismaz viens saņēmējs laukā „Kam:“, „CC“ vai „BCC“."
 
 #: editor/kmcomposerwin.cpp:2838
 #, kde-format
 msgid "To: field is empty. Send message anyway?"
-msgstr "„Kam:“ lauks ir tukšs. Vai sūtīt šo vēstuli?"
+msgstr "„Kam:“ lauks ir tukšs. Vai tomēr sūtīt vēstuli?"
 
 #: editor/kmcomposerwin.cpp:2840
 #, kde-format
@@ -2335,12 +2327,12 @@ msgstr "&Sūtīt šādu"
 #, kde-format
 msgctxt "@action:button"
 msgid "&Specify the To field"
-msgstr "&Norādīt „Kam“ sūtāt"
+msgstr "&Norādīt lauku „Kam“"
 
 #: editor/kmcomposerwin.cpp:2852
 #, kde-format
 msgid "You did not specify a subject. Send message anyway?"
-msgstr "Jūs nenorādījāt tēmu. Vai sūtīt tāpat?"
+msgstr "Jūs nenorādījāt tematu. Vai tomēr sūtīt?"
 
 #: editor/kmcomposerwin.cpp:2854
 #, kde-format
@@ -2352,7 +2344,7 @@ msgstr "Nav norādīts temats"
 #, kde-format
 msgctxt "@action:button"
 msgid "&Specify the Subject"
-msgstr "&Norādīt tēmu"
+msgstr "&Norādīt tematu"
 
 #: editor/kmcomposerwin.cpp:2901
 #, kde-format
@@ -2364,7 +2356,7 @@ msgstr "Lai melnrakstu varētu šifrēt, ir jānorāda vismaz viens saņēmējs.
 #: editor/kmcomposerwin.cpp:3082
 #, kde-format
 msgid "About to send email…"
-msgstr "Gatavojas sūtīt vēstuli..."
+msgstr "Gatavojas sūtīt vēstuli…"
 
 #: editor/kmcomposerwin.cpp:3083
 #, kde-format
@@ -2385,10 +2377,7 @@ msgid "Send &Later"
 msgstr "Sūtīt vē&lāk"
 
 #: editor/kmcomposerwin.cpp:3162
-#, fuzzy, kde-format
-#| msgid ""
-#| "You are trying to send the mail to more than %1 recipients. Send message "
-#| "anyway?"
+#, kde-format
 msgid ""
 "You are trying to send the mail to more than %1 recipient. Send message "
 "anyway?"
@@ -2396,11 +2385,11 @@ msgid_plural ""
 "You are trying to send the mail to more than %1 recipients. Send message "
 "anyway?"
 msgstr[0] ""
-"Jūs mēģināt nosūtīt vēstuli vairāk nekā %1 saņēmējiem. Vai tiešām nosūtīt?"
+"Jūs mēģināt nosūtīt vēstuli vairāk nekā %1 saņēmējam. Vai tomēr sūtīt?"
 msgstr[1] ""
-"Jūs mēģināt nosūtīt vēstuli vairāk nekā %1 saņēmējiem. Vai tiešām nosūtīt?"
+"Jūs mēģināt nosūtīt vēstuli vairāk nekā %1 saņēmējiem. Vai tomēr sūtīt?"
 msgstr[2] ""
-"Jūs mēģināt nosūtīt vēstuli vairāk nekā %1 saņēmējiem. Vai tiešām nosūtīt?"
+"Jūs mēģināt nosūtīt vēstuli vairāk nekā %1 saņēmējiem. Vai tomēr sūtīt?"
 
 #: editor/kmcomposerwin.cpp:3165
 #, kde-format
@@ -2453,7 +2442,7 @@ msgid ""
 "for encryption."
 msgstr ""
 "Jūsu atlasītā PGP atslēga (%1) neeksistē jūsu atslēgu saišķī vai nav "
-"pieejama šifrēšanai."
+"piemērota šifrēšanai."
 
 #: editor/kmcomposerwin.cpp:3427
 #, kde-format
@@ -2473,7 +2462,7 @@ msgid ""
 "suitable for encryption."
 msgstr ""
 "Jūsu atlasītā SMIME atslēga (%1) neeksistē jūsu atslēgu saišķī vai nav "
-"piemērota šifrēšanai"
+"piemērota šifrēšanai."
 
 #: editor/kmcomposerwin.cpp:3454
 #, kde-format
@@ -2495,7 +2484,7 @@ msgstr "Šifrēt"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Not Encrypt"
-msgstr "&Nešifrēt"
+msgstr "Nešifrēt"
 
 #: editor/kmcomposerwin.cpp:3765
 #, kde-format
@@ -2542,8 +2531,8 @@ msgid ""
 "icon for details."
 msgstr ""
 "Šī šifrēšanas atslēga nav uzticama. Tai pietrūkst validācijas. Varat "
-"parakstīt atslēgu, ja nododat atšifrēšanas nospiedumu pa citu komunikācijas "
-"kanālu. Spiediet uz ikonas, lai uzzinātu vairāk."
+"parakstīt atslēgu, ja nododat nospiedumu pa citu komunikācijas kanālu. "
+"Spiediet uz ikonas, lai uzzinātu vairāk."
 
 #: editor/kmcomposerwin.cpp:3829
 #, kde-format
@@ -2556,9 +2545,8 @@ msgid ""
 msgstr ""
 "Šī šifrēšanas atslēga nav uzticama. Tā nav nekur izmantota, lai garantētu, "
 "ka tā tiešām pieder norādītajai personai. Atslēgas izmantošana palielinās "
-"tās uzticamību. Vai arī varat parakstīt atslēgu, ja atšifrēšanas nospiedumu "
-"nodevāt pa citu komunikācijas kanālu. Spiediet uz ikonas, lai uzzinātu "
-"vairāk."
+"tās uzticamību. Vai arī varat parakstīt atslēgu, ja nospiedumu nodevāt pa "
+"citu komunikācijas kanālu. Spiediet uz ikonas, lai uzzinātu vairāk."
 
 #: editor/kmcomposerwin.cpp:3837
 #, kde-format
@@ -2601,9 +2589,9 @@ msgid ""
 msgstr ""
 "Šifrēšanas atslēga ir tikai daļēji uzticama un nav izmantota pietiekami, lai "
 "garantētu, ka tiešām pieder norādītajai personai. Izmantojot šo atslēgu, tās "
-"uzticamība augs. Vai arī varat parakstīt atslēgu, ja atšifrēšanas nospiedumu "
-"nodevāt, izmantojot citu komunikācijas kanālu. Spiediet uz ikonas, lai "
-"uzzinātu vairāk."
+"uzticamība augs. Vai arī varat parakstīt atslēgu, ja nospiedumu nodevāt, "
+"izmantojot citu komunikācijas kanālu. Spiediet uz ikonas, lai uzzinātu "
+"vairāk."
 
 #: editor/kmcomposerwin.cpp:3865
 #, kde-format
@@ -2613,8 +2601,8 @@ msgid ""
 "communicated the fingerprint by another channel. Click the icon for details."
 msgstr ""
 "Šifrēšanas atslēga ir tikai daļēji uzticama. Varat parakstīt atslēgu, ja "
-"atšifrēšanas nospiedumu nodevāt, izmantojot citu komunikācijas kanālu. "
-"Spiediet uz ikonas, lai uzzinātu vairāk."
+"nospiedumu nodevāt, izmantojot citu komunikācijas kanālu. Spiediet uz "
+"ikonas, lai uzzinātu vairāk."
 
 #: editor/kmcomposerwin.cpp:3871
 #, kde-format
@@ -2628,8 +2616,8 @@ msgstr ""
 "Šifrēšanas atslēga ir tikai daļēji uzticama, bet ir izmantota pietiekami "
 "daudz reižu, lai sāktu uzskatīt, ka to tiešām kontrolē norādītā persona. "
 "Atslēgas izmantošana uzlabos tās uzticamību. Vai arī varat parakstīt "
-"atslēgu, ja atšifrēšanas nospiedumu nodevāt pa citu komunikācijas kanālu. "
-"Spiediet uz ikonas, lai uzzinātu vairāk."
+"atslēgu, ja nospiedumu nodevāt pa citu komunikācijas kanālu. Spiediet uz "
+"ikonas, lai uzzinātu vairāk."
 
 #: editor/kmcomposerwin.cpp:3879
 #, kde-format
@@ -2638,7 +2626,7 @@ msgid ""
 "The encryption key is fully trusted. You can raise the security level, by "
 "signing the key. Click the icon for details."
 msgstr ""
-"Atšifrēšanas atslēga ir pilnībā uzticama. Varat palielināt drošības līmeni, "
+"Šifrēšanas atslēga ir pilnībā uzticama. Varat palielināt drošības līmeni, "
 "parakstot šo atslēgu. Spiediet uz ikonas, lai uzzinātu vairāk."
 
 #: editor/kmcomposerwin.cpp:3884
@@ -2648,8 +2636,8 @@ msgid ""
 "The encryption key is ultimately trusted or is signed by another ultimately "
 "trusted key. Click the icon for details."
 msgstr ""
-"Šifrēšanas atslēga ir uzticama vai ir parakstīta ar citu uzticamu atslēgu. "
-"Spiediet uz ikonas, lai uzzinātu vairāk."
+"Šifrēšanas atslēga ir absolūti uzticama vai ir parakstīta ar citu absolūti "
+"uzticamu atslēgu. Spiediet uz ikonas, lai uzzinātu vairāk."
 
 #: editor/kmcomposerwin.cpp:4001
 #, kde-format
@@ -2688,7 +2676,7 @@ msgstr "Spraudņa redaktora informācija"
 #, kde-format
 msgctxt "@title:window"
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: editor/potentialphishingemail/potentialphishingdetailwidget.cpp:24
 #, kde-format
@@ -2702,8 +2690,8 @@ msgid ""
 "Found potential phishing email addresses <a href=\"phishingdetails"
 "\">(details…)</a>"
 msgstr ""
-"Atrasta potenciāla krāpnieciska e-pasta adrese <a href=\"phishingdetails"
-"\">(informācija...)</a>"
+"Atrastas potenciāli krāpnieciskas e-pasta adreses <a href=\"phishingdetails"
+"\">(sīkāka informācija…)</a>"
 
 #: editor/potentialphishingemail/potentialphishingemailwarning.cpp:27
 #, kde-format
@@ -2754,8 +2742,8 @@ msgid ""
 "This attachment: <ul><li>%1</li></ul> was added externally. Remove it if "
 "it's an error."
 msgstr ""
-"Šī piesaistne <ul><li>%1</li></ul> ir pievienota ārēji. Noņemiet to, ja tas "
-"ir noticis kļūdas dēļ."
+"Šis pielikums <ul><li>%1</li></ul> ir pievienots ārēji. Noņemiet to, ja tā "
+"ir kļūda."
 
 #: editor/warningwidgets/attachmentaddedfromexternalwarning.cpp:42
 #, kde-format
@@ -2763,8 +2751,8 @@ msgid ""
 "These attachments: <ul><li>%1</li></ul> were added externally. Remove them "
 "if it's an error."
 msgstr ""
-"Šīs piesaistnes <ul><li>%1</li></ul> ir pievienota ārēji. Noņemiet tās, ja "
-"tas ir noticis kļūdas dēļ."
+"Šie pielikumi <ul><li>%1</li></ul> ir pievienoti ārēji. Noņemiet tos, ja tā "
+"ir kļūda."
 
 #: editor/warningwidgets/attachmentmissingwarning.cpp:22
 #, kde-format
@@ -2772,8 +2760,8 @@ msgid ""
 "The message you have composed seems to refer to an attached file but you "
 "have not attached anything. Do you want to attach a file to your message?"
 msgstr ""
-"Izskatās, ka vēstulē atsaucaties uz piesaistni, bet tai nepievienojāt "
-"piesaistnes. Vai vēlaties pievienot piesaistni?"
+"Izskatās, ka vēstulē atsaucaties uz pievienotu datni, taču nekas nav "
+"pievienots. Vai vēlaties vēstulei pievienot datni?"
 
 #: editor/warningwidgets/attachmentmissingwarning.cpp:25
 #, kde-format
@@ -2808,14 +2796,14 @@ msgstr ""
 #, kde-format
 msgid ""
 "Identity was not found. Please verify that you will use a correct identity."
-msgstr "Identitāte nav atrast. Pārbaudiet, ka lietojat pareizu identitāti."
+msgstr "Identitāte nav atrasta. Pārbaudiet, ka lietojat pareizu identitāti."
 
 #: editor/warningwidgets/incorrectidentityfolderwarning.cpp:78
 #, kde-format
 msgid ""
 "Dictionary was not found. Please verify that you will use a correct "
 "dictionary."
-msgstr "Vārdnīca nav atrast. Pārbaudiet, ka lietojat pareizu vārdnīcu."
+msgstr "Vārdnīca nav atrasta. Pārbaudiet, ka lietojat pareizu vārdnīcu."
 
 #: editor/warningwidgets/toomanyrecipientswarning.cpp:19
 #, kde-format
@@ -2855,7 +2843,7 @@ msgstr "Neizdodas izgūt kolekciju. %1"
 #: folderarchive/folderarchiveagentcheckcollection.cpp:55
 #, kde-format
 msgid "Folder name not defined."
-msgstr "Mapes vieta nav definēta."
+msgstr "Mapes nosaukums nav definēts."
 
 #: folderarchive/folderarchiveagentcheckcollection.cpp:87
 #, kde-format
@@ -2891,7 +2879,7 @@ msgstr "Nevar pārvietot vēstules."
 #: folderarchive/folderarchivemanager.cpp:73
 #, kde-format
 msgid "Unable to fetch folder. Error reported: %1"
-msgstr "Neizdevās izgūt mapi. Kļūda: '%1"
+msgstr "Neizdevās izgūt mapi. Kļūda: %1"
 
 #: folderarchive/folderarchivemanager.cpp:79
 #, kde-format
@@ -2994,7 +2982,7 @@ msgstr "&Dublēt esošu „vCard“"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "No existing identity with a vCard is available."
-msgstr ""
+msgstr "Nav pieejama neviena esoša identitāte ar „vCard“."
 
 #: identity/identityaddvcarddialog.cpp:95 identity/newidentitydialog.cpp:92
 #, kde-format
@@ -3017,7 +3005,7 @@ msgstr "Neizdevās palaist „OpenPGP“ sertifikāta ģenerēšanu: %1"
 #, kde-format
 msgctxt "@title"
 msgid "Generating an OpenPGP Certificate…"
-msgstr "Ģenerēt „OpenPGP“ sertifikātu…"
+msgstr "Ģenerē „OpenPGP“ sertifikātu…"
 
 #: identity/identitydialog.cpp:245
 #, kde-format
@@ -3037,7 +3025,7 @@ msgstr "Neizdevās ģenerēt „OpenPGP“ sertifikātu: %1"
 #, kde-format
 msgctxt "@info:status"
 msgid "Key generation was cancelled."
-msgstr "Atslēgas ģenerēšana ir atcelta"
+msgstr "Atslēgas ģenerēšana ir atcelta."
 
 #: identity/identitydialog.cpp:308
 #, kde-format
@@ -3065,7 +3053,7 @@ msgstr "Rediģēt identitāti"
 #, kde-format
 msgctxt "@title:tab General identity settings."
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: identity/identitydialog.cpp:370
 #, kde-format
@@ -3119,9 +3107,9 @@ msgstr ""
 "<qt><h3>E-pasta adrese</h3><p>Šajā laukā jānorāda pilna sava e-pasta adrese."
 "</p><p>Šī ir galvenā adrese, kas tiks izmantota visām izejošajām vēstulēm. "
 "Ja jums ir vairāk par vienu e-pasta adresi, vai nu izveidojiet jaunu "
-"identitāti vai papildu sinonīmus primārajai identitātei zemāk esošajā "
-"lauciņā.</p><p>Atstājot to tukšu vai ierakstot nepareizi, citiem cilvēkiem "
-"būs grūtības jums atbildēt.</p></qt>"
+"identitāti, vai pievienojiet papildu adrešu sinonīmus zemāk esošajā laukā.</"
+"p><p>Atstājot to tukšu vai ierakstot nepareizi, citiem cilvēkiem būs "
+"grūtības jums atbildēt.</p></qt>"
 
 #: identity/identitydialog.cpp:427
 #, kde-format
@@ -3162,7 +3150,7 @@ msgid ""
 msgstr ""
 "<qt><p>Šeit norādītā „OpenPGP“ atslēga tiks izmantota vēstuļu digitālai "
 "parakstīšanai. Varat izmantot arī „GnuPG“ atslēgas.</p><p>Šo lauciņu varat "
-"atstāt tukšu, bet tādā gadījumā „KMai“ nevarēs digitāli parakstīt e-pastus, "
+"atstāt tukšu, bet tādā gadījumā „KMail“ nevarēs digitāli parakstīt e-pastus, "
 "izmantojot „OpenPGP“, tomēr parastas e-pasta funkcijas nebūs traucētas.</"
 "p><p>Vairāk par atslēgām varat uzzināt lapā <a>https://www.gnupg.org</a></"
 "p></qt>"
@@ -3203,7 +3191,7 @@ msgstr ""
 "sev un lai redaktorā darbotos funkcija „Pievienot manu publisko atslēgu“. "
 "Tāpat varat izmantot arī „GnuPG“ atslēgas.</p><p>Varat šo lauciņu atstāt "
 "tukšu, bet tādā gadījumā „KMail“ nevarēs šifrēt jūsu izejošo vēstuļu "
-"kopijas , izmantojot „OpenPGP“, tomēr normālas e-pasta funkcijas nebūs "
+"kopijas, izmantojot „OpenPGP“, tomēr parastās e-pasta funkcijas nebūs "
 "traucētas.</p><p>Vairāk par atslēgām varat uzzināt lapā <a>https://www.gnupg."
 "org</a></p></qt>"
 
@@ -3243,8 +3231,9 @@ msgid ""
 msgstr ""
 "<qt><p>Šeit norādītais S/MIME sertifikāts tiks izmantots jums nosūtīto "
 "vēstuļu šifrēšanai un vēstuļu redaktora „Pievienot manu sertifikātu“ "
-"iespējai.</p><p>Varat atstāt šo tukšu, bet tad „KMail“ nevarēs parakstīt "
-"jūsu vēstules, tomēr tas netraucēs ikdienas pasta lietošanai.</p></qt>"
+"iespējai.</p><p>Varat atstāt šo tukšu, bet tad „KMail“ nevarēs šifrēt sev "
+"paredzētās izejošo vēstuļu kopijas, izmantojot S/MIME, tomēr tas netraucēs "
+"ikdienas pasta lietošanai.</p></qt>"
 
 #: identity/identitydialog.cpp:543
 #, kde-format
@@ -3278,7 +3267,7 @@ msgstr "Ļaut citiem zināt, ka dodat priekšroku šifrēšanai"
 #: identity/identitydialog.cpp:577
 #, kde-format
 msgid "Overwrite global settings for security defaults"
-msgstr "Pārrakstīt globālos iestatījumu drošības noklusējumiem"
+msgstr "Pārrakstīt globālos drošības noklusējuma iestatījumus"
 
 #: identity/identitydialog.cpp:580
 #, kde-format
@@ -3314,7 +3303,7 @@ msgstr "Brīdināt, mēģinot nosūtīt nešifrētas vēstules"
 #, kde-format
 msgctxt "@title:tab Advanced identity settings."
 msgid "Advanced"
-msgstr "Paplašināti"
+msgstr "Papildu"
 
 #: identity/identitydialog.cpp:612
 #, kde-format
@@ -3333,11 +3322,11 @@ msgid ""
 "address.</p><p>If in doubt, leave this field blank.</p></qt>"
 msgstr ""
 "<qt><h3>Adrese atbildēšanai</h3><p>Šis <tt>„Atbildēt uz:“</tt> galvenes "
-"ieraksts satur no normālās <tt>„No:“</tt> adreses atšķirīgu e-pasta adresei."
-"</p><p>Tas var būt noderīgi, ja vairākas personas strādā kopā un pilda "
-"līdzīgu lomu. Piemēram, varbūt gribat, lai jūsu nosūtītajiem e-pastiem būtu "
-"savs <tt>„No:“</tt> lauks, bet atbildes nonāktu grupas kopējā adresē.</"
-"p><p>Ja šaubāties, atstājiet šo lauciņu tukšu.</p></qt>"
+"ieraksts satur no parastās <tt>„No:“</tt> adreses atšķirīgu e-pasta adresi.</"
+"p><p>Tas var būt noderīgi, ja vairākas personas strādā kopā un pilda līdzīgu "
+"lomu. Piemēram, varbūt gribat, lai nosūtīto vēstuļu <tt>„No:“</tt> laukā "
+"būtu jūsu adrese, bet atbildes nonāktu grupas kopējā adresē.</p><p>Ja "
+"šaubāties, atstājiet šo lauciņu tukšu.</p></qt>"
 
 #: identity/identitydialog.cpp:634
 #, kde-format
@@ -3356,10 +3345,10 @@ msgid ""
 "blank.</p></qt>"
 msgstr ""
 "<qt><h3>CC (kopijas) adreses</h3><p>Te ievadītās adreses tiks pievienotas "
-"katrai ar šo identitāti nosūtītājai vēstulei.</p><p>Visbiežāk šo iespēju "
+"katrai ar šo identitāti nosūtītajai vēstulei.</p><p>Visbiežāk šo iespēju "
 "izmanto, lai katras nosūtītās vēstules kopiju nosūtītu uz citu savu kontu.</"
 "p><p>Lai norādītu vairāk par vienu adresi, atsevišķus CC kopiju saņēmējus "
-"atdaliet ar komatu.</p><p>Ja šaubāties, lauciņu atstājat tukšu.</p></qt>"
+"atdaliet ar komatu.</p><p>Ja šaubāties, lauciņu atstājiet tukšu.</p></qt>"
 
 #: identity/identitydialog.cpp:656
 #, kde-format
@@ -3377,7 +3366,7 @@ msgid ""
 "yours.</p><p>To specify more than one address, use commas to separate the "
 "list of BCC recipients.</p><p>If in doubt, leave this field blank.</p></qt>"
 msgstr ""
-"<qt><h3>BCC (aklās kopijas) adrese</h3><p>Šeit ievadītās adreses tiks "
+"<qt><h3>BCC (aklās kopijas) adreses</h3><p>Šeit ievadītās adreses tiks "
 "pievienotas katrai ar šo identitāti nosūtītajai vēstulei. Citiem saņēmējiem "
 "tās nebūs redzamas.</p><p>Šo parasti lieto, lai nosūtītu katras sūtītās "
 "vēstules kopiju citam jūsu kontam.</p><p>Lai norādītu vairākas aklās kopijas "
@@ -3437,7 +3426,7 @@ msgstr "&Mēstuļu mape:"
 #: identity/identitydialog.cpp:710
 #, kde-format
 msgid "Configure Expire Folder..."
-msgstr "Konfigurēt mapes derīgumu..."
+msgstr "Konfigurēt mapes derīgumu…"
 
 #: identity/identitydialog.cpp:721
 #, kde-format
@@ -3467,13 +3456,13 @@ msgstr "Automātiskās labošanas valoda:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Restore default domain name"
-msgstr "Atjaunot noklusētā domēna nosaukumu"
+msgstr "Atjaunot noklusējuma domēna nosaukumu"
 
 #: identity/identitydialog.cpp:748
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Defaul&t domain:"
-msgstr "&Noklusētais domēns:"
+msgstr "&Noklusējuma domēns:"
 
 #: identity/identitydialog.cpp:754
 #, kde-format
@@ -3481,7 +3470,7 @@ msgid ""
 "<qt><p>The default domain is used to complete email addresses that only "
 "consist of the user's name.</p></qt>"
 msgstr ""
-"<qt><p>Noklusētais domēns tiek izmantots e-pasta adrešu automātiskai "
+"<qt><p>Noklusējuma domēns tiek izmantots e-pasta adrešu automātiskai "
 "pabeigšanai, ja adresē norādīts tikai lietotāja vārds.</p></qt>"
 
 #: identity/identitydialog.cpp:771
@@ -3547,8 +3536,8 @@ msgid ""
 "This might result in warning messages on the receiving side when trying to "
 "verify signatures made with this configuration."
 msgstr ""
-"Viena no norādītajām „OpenPGP“ parakstīšanas atslēgām nesatur lietotāja ID "
-"ar konfigurēto e-pasta adresi kā tās identitāti (%1).\n"
+"Viena no norādītajām „OpenPGP“ parakstīšanas atslēgām nesatur nevienu "
+"lietotāja ID ar šai identitātei konfigurēto e-pasta adresi (%1).\n"
 "Saņēmējam var parādīties brīdinājuma paziņojumi, mēģinot pārbaudīt šādu "
 "parakstu."
 
@@ -3558,8 +3547,8 @@ msgid ""
 "One of the configured OpenPGP encryption keys does not contain any user ID "
 "with the configured email address for this identity (%1)."
 msgstr ""
-"Viena no norādītajām „OpenPGP“ parakstīšanas atslēgām nesatur lietotāja ID "
-"ar konfigurēto e-pasta adresi kā tās identitāti (%1)."
+"Viena no norādītajām „OpenPGP“ šifrēšanas atslēgām nesatur nevienu lietotāja "
+"ID ar šai identitātei konfigurēto e-pasta adresi (%1)."
 
 #: identity/identitydialog.cpp:947
 #, kde-format
@@ -3687,8 +3676,8 @@ msgstr "<qt>Vai tiešām vēlaties noņemt identitāti ar nosaukumu <b>%1</b>?</
 msgid "Do you really want to remove this %1 identity?"
 msgid_plural "Do you really want to remove these %1 identities?"
 msgstr[0] "Vai tiešām vēlaties noņemt šo %1 identitāti?"
-msgstr[1] "Vai tiešām vēlaties noņemt šī %1 identitātes?"
-msgstr[2] "Vai tiešām vēlaties noņemt šī %1 identitātes?"
+msgstr[1] "Vai tiešām vēlaties noņemt šīs %1 identitātes?"
+msgstr[2] "Vai tiešām vēlaties noņemt šīs %1 identitātes?"
 
 #: identity/identityngpage.cpp:207
 #, kde-format
@@ -3726,7 +3715,7 @@ msgstr "Pārdēvēt"
 #, kde-format
 msgctxt "@action"
 msgid "Set as Default"
-msgstr "Iestatīt kā noklusējuma"
+msgstr "Iestatīt kā noklusējumu"
 
 #: identity/newidentitydialog.cpp:39
 #, kde-format
@@ -3753,11 +3742,10 @@ msgid "&Duplicate existing identity"
 msgstr "&Dublēt esošo identitāti"
 
 #: identity/signatureconfigurator.cpp:107
-#, fuzzy, kde-format
-#| msgid "<b>Bad</b> signature"
+#, kde-format
 msgctxt "@option:check"
 msgid "&Enable signature"
-msgstr "<b>Nederīgs</b> paraksts"
+msgstr "&Ieslēgt parakstu"
 
 #: identity/signatureconfigurator.cpp:109
 #, kde-format
@@ -3765,61 +3753,55 @@ msgid ""
 "Check this box if you want KMail to append a signature to mails written with "
 "this identity."
 msgstr ""
+"Atzīmējiet šo, ja vēlaties, lai „KMail“ pievienotu parakstu vēstulēm, kas "
+"rakstītas ar šo identitāti."
 
 #: identity/signatureconfigurator.cpp:118
 #, kde-format
 msgid "Click on the widgets below to obtain help on the input methods."
 msgstr ""
-"Nospiediet uz zemāk esošajiem rīkiem, lai iegūtu palīdzību par ievades "
-"metodēm."
+"Noklikšķiniet uz zemāk esošajiem logrīkiem, lai saņemtu palīdzību par "
+"ievades metodēm."
 
 #: identity/signatureconfigurator.cpp:120
-#, fuzzy, kde-format
-#| msgctxt "continuation of \"obtain picture from\""
-#| msgid "Input Field Below"
+#, kde-format
 msgctxt "continuation of \"obtain signature text from\""
 msgid "Input Field Below"
-msgstr "Zemāk esošā lauka"
+msgstr "Zemāk esošā ievades lauka"
 
 #: identity/signatureconfigurator.cpp:121
-#, fuzzy, kde-format
-#| msgid "&File"
+#, kde-format
 msgctxt "continuation of \"obtain signature text from\""
 msgid "File"
-msgstr "&Datne"
+msgstr "Datnes"
 
 #: identity/signatureconfigurator.cpp:122
-#, fuzzy, kde-format
-#| msgid "Insert Result of Command"
+#, kde-format
 msgctxt "continuation of \"obtain signature text from\""
 msgid "Output of Command"
-msgstr "Ievietot komandas rezultātu"
+msgstr "Komandas izvades"
 
 #: identity/signatureconfigurator.cpp:123
-#, fuzzy, kde-format
-#| msgid "Obtain pic&ture from:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Obtain signature &text from:"
-msgstr "Iegūt a&ttēlu no:"
+msgstr "Iegūt paraksta &tekstu no:"
 
 #: identity/signatureconfigurator.cpp:163
-#, fuzzy, kde-format
-#| msgid "Use this field to enter an arbitrary X-Face string."
+#, kde-format
 msgid "Use this field to enter an arbitrary static signature."
-msgstr "Šajā laukā varat ievadīt patvaļīgu X-Face virkni."
+msgstr "Šajā laukā varat ievadīt jebkādu statisku parakstu."
 
 #: identity/signatureconfigurator.cpp:203
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Use HTML"
+#, kde-format
 msgctxt "@option:check"
 msgid "&Use HTML"
-msgstr "Izmantot HTML"
+msgstr "&Lietot HTML"
 
 #: identity/signatureconfigurator.cpp:219
 #, kde-format
 msgid "Text File (*.txt)"
-msgstr ""
+msgstr "Teksta datne (*.txt)"
 
 #: identity/signatureconfigurator.cpp:221
 #, kde-format
@@ -3827,25 +3809,26 @@ msgid ""
 "Use this requester to specify a text file that contains your signature. It "
 "will be read every time you create a new mail or append a new signature."
 msgstr ""
+"Ar šo izvēles lauku norādiet teksta datni, kurā ir jūsu paraksts. Tā tiks "
+"nolasīta katru reizi, kad izveidojat jaunu vēstuli vai pievienojat jaunu "
+"parakstu."
 
 #: identity/signatureconfigurator.cpp:224
-#, fuzzy, kde-format
-#| msgid "Specify e&ditor:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "S&pecify file:"
-msgstr "Norādīt re&daktoru:"
+msgstr "&Norādīt datni:"
 
 #: identity/signatureconfigurator.cpp:231
-#, fuzzy, kde-format
-#| msgid "&File"
+#, kde-format
 msgctxt "@action:button"
 msgid "Edit &File"
-msgstr "&Datne"
+msgstr "Rediģēt &datni"
 
 #: identity/signatureconfigurator.cpp:232
 #, kde-format
 msgid "Opens the specified file in a text editor."
-msgstr ""
+msgstr "Atver norādīto datni teksta redaktorā."
 
 #: identity/signatureconfigurator.cpp:252
 #, kde-format
@@ -3856,37 +3839,38 @@ msgid ""
 "signature. Usual commands for use with this mechanism are \"fortune\" or "
 "\"ksig -random\". (Be careful, script needs a shebang line)."
 msgstr ""
+"Šeit varat ievadīt jebkādu komandu — ar ceļu vai bez tā, atkarībā no tā, vai "
+"komanda atrodas jūsu meklēšanas ceļā (Path). Katrai jaunai vēstulei „KMail“ "
+"izpildīs šo komandu un tās izvadi (standarta izvadē) izmantos kā parakstu. "
+"Šim mehānismam parasti izmanto komandas „fortune“ vai „ksig -random“. "
+"(Uzmanieties — skriptam jābūt „shebang“ rindai.)"
 
 #: identity/signatureconfigurator.cpp:258
-#, fuzzy, kde-format
-#| msgid "&Pre-command:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "S&pecify command:"
-msgstr "&Prekomanda:"
+msgstr "&Norādīt komandu:"
 
 #: identity/signatureconfigurator.cpp:418
 #, kde-format
 msgid "This text file size exceeds 1kb."
-msgstr ""
+msgstr "Šīs teksta datnes izmērs pārsniedz 1kb."
 
 #: identity/signatureconfigurator.cpp:418
-#, fuzzy, kde-format
-#| msgid "Files"
+#, kde-format
 msgctxt "@title:window"
 msgid "Text File Size"
-msgstr "Faili"
+msgstr "Teksta datnes izmērs"
 
 #: identity/signatureconfigurator.cpp:438
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Use HTML"
+#, kde-format
 msgid "&Use HTML"
-msgstr "Izmantot HTML"
+msgstr "&Lietot HTML"
 
 #: identity/signatureconfigurator.cpp:448
 #, kde-format
 msgid "&Use HTML (disabling removes formatting)"
-msgstr ""
+msgstr "&Lietot HTML (izslēdzot tiek noņemts formatējums)"
 
 #: identity/xfaceconfigurator.cpp:41
 #, kde-format
@@ -3913,8 +3897,8 @@ msgid ""
 "Examples are available at <a href=\"https://ace.home.xs4all.nl/X-Faces/"
 "\">https://ace.home.xs4all.nl/X-Faces/</a>."
 msgstr ""
-"Piemēri ir atrodami lapā <a href=\"http://www.xs4all.nl/~ace/X-Faces/"
-"\">http://www.xs4all.nl/~ace/X-Faces/</a>."
+"Piemēri ir atrodami lapā <a href=\"https://ace.home.xs4all.nl/X-Faces/"
+"\">https://ace.home.xs4all.nl/X-Faces/</a>."
 
 #: identity/xfaceconfigurator.cpp:126
 #, kde-format
@@ -3953,7 +3937,7 @@ msgstr ""
 #: identity/xfaceconfigurator.cpp:181
 #, kde-format
 msgid "Install pngquant to obtain better image quality."
-msgstr "Instalēt „pngquant“, lai iegūtu labāku attēla kvalitāti."
+msgstr "Instalējiet „pngquant“, lai iegūtu labāku attēla kvalitāti."
 
 #: identity/xfaceconfigurator.cpp:268
 #, kde-format
@@ -3969,9 +3953,9 @@ msgstr "E-pasts ir pievienots."
 #, kde-format
 msgid "Distribution list %2 is empty, it cannot be used."
 msgid_plural "Distribution lists %2 are empty, they cannot be used."
-msgstr[0] "Izplatīšanas saraksts „%2“ ir tukšs, to nevar izmantot."
-msgstr[1] "Izplatīšanas saraksti „%2“ ir tukši, to nevar izmantot."
-msgstr[2] "Izplatīšanas saraksti „%2“ ir tukši, to nevar izmantot."
+msgstr[0] "Adresātu saraksts „%2“ ir tukšs, to nevar izmantot."
+msgstr[1] "Adresātu saraksti „%2“ ir tukši, tos nevar izmantot."
+msgstr[2] "Adresātu saraksti „%2“ ir tukši, tos nevar izmantot."
 
 #: job/clearcachejobinfolderandsubfolderjob.cpp:72
 #, kde-format
@@ -4109,7 +4093,7 @@ msgstr "&Dzēst"
 #: job/removeduplicatemessageinfolderandsubfolderjob.cpp:72
 #, kde-format
 msgid "Removing duplicates"
-msgstr "Dzēst dublētas vēstules"
+msgstr "Dzēš dublētās vēstules"
 
 #: job/removeduplicatemailjob.cpp:59
 #: job/removeduplicatemessageinfolderandsubfolderjob.cpp:95
@@ -4137,9 +4121,7 @@ msgid "Set subject of message"
 msgstr "Pievienot vēstules tematu"
 
 #: kmail_options.h:17
-#, fuzzy, kde-format
-#| msgctxt "Settings regarding the subject when composing a message."
-#| msgid "Subject"
+#, kde-format
 msgid "Subject"
 msgstr "Temats"
 
@@ -4149,10 +4131,9 @@ msgid "Send CC: to 'address'. This can be repeated"
 msgstr "Nosūtīt CC: uz „adresi“. Šo darbību var atkārtot"
 
 #: kmail_options.h:18 kmail_options.h:19 kmail_options.h:20
-#, fuzzy, kde-format
-#| msgid "&Address Book"
+#, kde-format
 msgid "Address"
-msgstr "&Adrešu grāmata"
+msgstr "Adrese"
 
 #: kmail_options.h:19
 #, kde-format
@@ -4177,10 +4158,9 @@ msgid "Read message body from 'file'"
 msgstr "Nolasīt vēstules pamattekstu no „datnes“"
 
 #: kmail_options.h:22
-#, fuzzy, kde-format
-#| msgid "&File"
+#, kde-format
 msgid "File"
-msgstr "&Datne"
+msgstr "Datne"
 
 #: kmail_options.h:23
 #, kde-format
@@ -4189,23 +4169,20 @@ msgid "Set body of message"
 msgstr "Iestatīt vēstules pamattekstu"
 
 #: kmail_options.h:23
-#, fuzzy, kde-format
-#| msgid "Rich Text"
+#, kde-format
 msgid "Text"
-msgstr "Formatēts teksts"
+msgstr "Teksts"
 
 #: kmail_options.h:24
 #, kde-format
 msgctxt "@info:shell"
 msgid "Add an attachment to the mail. This can be repeated"
-msgstr "Pievienot vēstulei piesaistni. Darbību varat atkārtot"
+msgstr "Pievienot vēstulei pielikumu. Šo darbību var atkārtot"
 
 #: kmail_options.h:24
-#, fuzzy, kde-format
-#| msgctxt "Attachement indication"
-#| msgid "Attachment"
+#, kde-format
 msgid "Attachment Url"
-msgstr "Pielikums"
+msgstr "Pielikuma URL"
 
 #: kmail_options.h:25
 #, kde-format
@@ -4232,10 +4209,9 @@ msgid "Set identity name"
 msgstr "Iestatīt identitātes nosaukumu"
 
 #: kmail_options.h:28
-#, fuzzy, kde-format
-#| msgid "Identity:"
+#, kde-format
 msgid "Identity"
-msgstr "Identitāte:"
+msgstr "Identitāte"
 
 #: kmail_options.h:29
 #, kde-format
@@ -4244,10 +4220,9 @@ msgid "View the given message file"
 msgstr "Skatīt norādīto vēstules datni"
 
 #: kmail_options.h:29
-#, fuzzy, kde-format
-#| msgid "Message"
+#, kde-format
 msgid "Message Url"
-msgstr "Vēstule"
+msgstr "Vēstules URL"
 
 #: kmail_options.h:30
 #, kde-format
@@ -4256,10 +4231,9 @@ msgid "Set body of message as html"
 msgstr "Iestatīt vēstules pamattekstu kā HTML"
 
 #: kmail_options.h:30
-#, fuzzy, kde-format
-#| msgid "Body of Message"
+#, kde-format
 msgid "Body Message"
-msgstr "Vēstules teksts"
+msgstr "Vēstules pamatteksts"
 
 #: kmail_options.h:32
 #, kde-format
@@ -4271,7 +4245,7 @@ msgstr "Uzskaitīt pieejamās opcijas lietotāja atgriezeniskajai saitei"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Activate Debug Mode"
-msgstr ""
+msgstr "Aktivizēt atkļūdošanas režīmu"
 
 #: kmail_options.h:37
 #, kde-format
@@ -4321,13 +4295,13 @@ msgstr "&Mape"
 #: kmmainwin.rc:290
 #, kde-format
 msgid "Apply Filters on Folder"
-msgstr "Pielietot mapei visus filtrus"
+msgstr "Lietot filtrus mapei"
 
 #. i18n: ectx: Menu (apply_filters_folder_recursive_actions)
 #: kmail_part.rc:140 kmail_part.rc:293 kmmainwin.rc:140 kmmainwin.rc:295
 #, kde-format
 msgid "Apply Filters on Folder and all its Subfolders"
-msgstr "Pielietot filtrus mapei un tās apakšmapēm"
+msgstr "Lietot filtrus mapei un visām tās apakšmapēm"
 
 #. i18n: ectx: Menu (file)
 #. i18n: ectx: Menu (message)
@@ -4352,7 +4326,7 @@ msgstr "Pā&rsūtīt"
 #: kmail_part.rc:192 kmmainwidget.cpp:3354 kmmainwin.rc:192
 #, kde-format
 msgid "A&pply Filter"
-msgstr "&Pielietot filtru"
+msgstr "&Lietot filtru"
 
 #. i18n: ectx: Menu (tools)
 #: kmail_part.rc:207 kmmainwin.rc:207
@@ -4377,7 +4351,7 @@ msgstr "&Palīdzība"
 #: kmail_part.rc:348 kmcomposerui.rc:111 kmmainwin.rc:350 kmreadermainwin.rc:89
 #, kde-format
 msgid "Main Toolbar"
-msgstr "Galvenā rīkjosla "
+msgstr "Galvenā rīkjosla"
 
 #: kmcommands.cpp:293
 #, kde-format
@@ -4421,7 +4395,7 @@ msgid ""
 "Do you want to forward the selected messages as attachments in one message "
 "(as a MIME digest) or as individual messages?"
 msgstr ""
-"Vai vēlaties pārsūtīt izvēlētās vēstules kā piesaistnes vienā vēstulei (kā "
+"Vai vēlaties pārsūtīt atlasītās vēstules kā pielikumus vienā vēstulē (kā "
 "MIME krājumu) vai kā atsevišķas vēstules?"
 
 #: kmcommands.cpp:929
@@ -4460,7 +4434,7 @@ msgstr "Dzēš vēstules"
 #, kde-format
 msgctxt "@info:progress"
 msgid "Deleting Attachments"
-msgstr "Dzēš piesaistnes"
+msgstr "Dzēš pielikumus"
 
 #. i18n: ectx: Menu (insert)
 #: kmcomposerui.rc:38
@@ -4490,13 +4464,13 @@ msgstr "HTML rīkjosla"
 #: kmcomposerui.rc:167
 #, kde-format
 msgid "Text Direction Toolbar"
-msgstr "Teksta  virziena rīkjosla"
+msgstr "Teksta virziena rīkjosla"
 
 #: kmkernel.cpp:730
 #, kde-format
 msgid "KMail is set to be offline; all network jobs are suspended"
 msgstr ""
-"„KMail“ ir pārslēgta nesaistes režīmā. Visas tīkla darbības tiek atliktas"
+"„KMail“ ir pārslēgts bezsaistes režīmā; visas tīkla darbības ir apturētas"
 
 #: kmkernel.cpp:747 kmmainwidget.cpp:2519 kmmainwidget.cpp:2530
 #, kde-format
@@ -4520,18 +4494,19 @@ msgid ""
 "KMail is set to be online; all network jobs will resume when a network "
 "connection is detected"
 msgstr ""
-"„KMail“ tiek pārslēgts tiešsaistes režīmā. Visas tīkla darbības ir atsāktas"
+"„KMail“ tiek pārslēgts tiešsaistes režīmā. Visas tīkla darbības tiks "
+"atsāktas, tiklīdz tiks konstatēts tīkla savienojums"
 
 #: kmkernel.cpp:852
 #, kde-format
 msgid "KMail is currently in offline mode. How do you want to proceed?"
-msgstr "„KMail“ pašlaik atrodas nesaistes režīmā. Ko vēlaties darīt tālāk?"
+msgstr "„KMail“ pašlaik atrodas bezsaistes režīmā. Ko vēlaties darīt tālāk?"
 
 #: kmkernel.cpp:854
 #, kde-format
 msgctxt "@title:window"
 msgid "Online/Offline"
-msgstr "Tiešsaiste/nesaiste"
+msgstr "Tiešsaiste/bezsaiste"
 
 #: kmkernel.cpp:855
 #, kde-format
@@ -4543,7 +4518,7 @@ msgstr "Strādāt tiešsaistē"
 #, kde-format
 msgctxt "@action:button"
 msgid "Work Offline"
-msgstr "Strādāt nesaistē"
+msgstr "Strādāt bezsaistē"
 
 #: kmkernel.cpp:880
 #, kde-format
@@ -4553,7 +4528,7 @@ msgstr "Konstatēts tīkla savienojums, visi tīkla darbi ir atsākti"
 #: kmkernel.cpp:883
 #, kde-format
 msgid "No network connection detected, all network jobs are suspended"
-msgstr "Nav atrasts tīkla savienojumus, visi tīkla darbi gaida izpildi"
+msgstr "Nav konstatēts tīkla savienojums, visi tīkla darbi ir apturēti"
 
 #: kmkernel.cpp:977
 #, kde-format
@@ -4575,11 +4550,12 @@ msgstr "Neizdevās atvērt automātiskās saglabāšanas datni"
 msgid "This identity has been changed to use the default transport:"
 msgid_plural ""
 "These %1 identities have been changed to use the default transport:"
-msgstr[0] "Šī %1 identitāte ir izmainīta, lai izmantotu noklusēto transportu:"
+msgstr[0] ""
+"Šī %1 identitāte ir izmainīta, lai izmantotu noklusējuma transportu:"
 msgstr[1] ""
-"Šīs %1 identitātes ir izmainītas, lai izmantotu noklusēto transportu:"
+"Šīs %1 identitātes ir izmainītas, lai izmantotu noklusējuma transportu:"
 msgstr[2] ""
-"Šīs %1 identitātes ir izmainītas, lai izmantotu noklusēto transportu:"
+"Šīs %1 identitātes ir izmainītas, lai izmantotu noklusējuma transportu:"
 
 #: kmkernel.cpp:1554
 #, kde-format
@@ -4636,10 +4612,9 @@ msgid "Followup Reminder Agent was not registered."
 msgstr "Atgādinājumu aģents nav reģistrēts."
 
 #: kmlaunchexternalcomponent.cpp:69
-#, fuzzy, kde-format
-#| msgid "Send Later Agent was not registered."
+#, kde-format
 msgid "Snooze Agent was not registered."
-msgstr "Atliktas nosūtīšanas aģents nav reģistrēts."
+msgstr "Atlikšanas aģents nav reģistrēts."
 
 #: kmlaunchexternalcomponent.cpp:81 kmlaunchexternalcomponent.cpp:89
 #, kde-format
@@ -4660,13 +4635,13 @@ msgstr "„KMail“ kļūda"
 #, kde-format
 msgid ""
 "Could not start \"ImportWizard\" program. Please check your installation."
-msgstr "Neizdevās palaist „ImportWizard“ programmu. Pārbaudiet instalāciju."
+msgstr "Neizdevās palaist „ImportWizard“ lietotni. Pārbaudiet instalāciju."
 
 #: kmlaunchexternalcomponent.cpp:107 kmlaunchexternalcomponent.cpp:115
 #, kde-format
 msgctxt "@title:window"
 msgid "Unable to start \"ImportWizard\" program"
-msgstr "Neizdevās palaist „ImportWizard“ programmu."
+msgstr "Neizdevās palaist „ImportWizard“ lietotni"
 
 #: kmlaunchexternalcomponent.cpp:130 kmlaunchexternalcomponent.cpp:138
 #, kde-format
@@ -4679,7 +4654,7 @@ msgstr "Neizdevās palaist „PIM datu eksportētāju“. Pārbaudiet instalāci
 #, kde-format
 msgctxt "@title:window"
 msgid "Unable to start \"PIM Data Exporter\" program"
-msgstr "Neizdevās palaist „PIM datu eksportētāju“."
+msgstr "Neizdevās palaist „PIM datu eksportētāju“"
 
 #: kmlaunchexternalcomponent.cpp:169
 #, kde-format
@@ -4699,7 +4674,7 @@ msgstr "Neizdevās palaist „ImportWizard“"
 #, kde-format
 msgid "Another mailer was found on system. Do you want to import data from it?"
 msgstr ""
-"Sistēmā atrasts cits e-pasta piegādātājs. Vai vēlaties no tā importēt datus?"
+"Sistēmā atrasta cita e-pasta lietotne. Vai vēlaties no tās importēt datus?"
 
 #: kmmainwidget.cpp:324
 #, kde-format
@@ -4785,7 +4760,7 @@ msgid ""
 "<qt>Are you sure you want to move all messages from folder <b>%1</b> to the "
 "trash?</qt>"
 msgstr ""
-"<qt>Vai tiešām vēlaties pārvietot visas vēstules no mapes<b>%1</b> uz "
+"<qt>Vai tiešām vēlaties pārvietot visas vēstules no mapes <b>%1</b> uz "
 "atkritni?</qt>"
 
 #: kmmainwidget.cpp:1555
@@ -4819,7 +4794,7 @@ msgid ""
 "compromised by other present and anticipated security exploits."
 msgstr ""
 "Ārēju saišu ielādēšana HTML vēstulē padara jūs pieejamākus mēstuļu "
-"sūtītājiem un palielina iespēju ka jūsu sistēma tiks uzlauzta, izmantojot "
+"sūtītājiem un palielina iespēju, ka jūsu sistēma tiks uzlauzta, izmantojot "
 "kādu esošu vai nākotnes drošības ievainojamību."
 
 #: kmmainwidget.cpp:1639 kmmainwidget.cpp:4913
@@ -4991,23 +4966,23 @@ msgid_plural ""
 "The selection contains only encrypted messages, from which it's currently "
 "not possible to delete attachments."
 msgstr[0] ""
-"Atlasītā vēstule ir šifrēta. Šobrīd nav iespējams dzēst šifrētas vēstules "
-"piesaistnes."
+"Atlasītā vēstule ir šifrēta. Šobrīd nav iespējams dzēst pielikumus no "
+"šifrētām vēstulēm."
 msgstr[1] ""
-"Atlasītas ir tikai šifrētas vēstules. Šobrīd nav iespējams dzēst šifrētas "
-"vēstules piesaistnes."
+"Atlasītas ir tikai šifrētas vēstules, no kurām šobrīd nav iespējams dzēst "
+"pielikumus."
 msgstr[2] ""
-"Atlasītas ir tikai šifrētas vēstules. Šobrīd nav iespējams dzēst šifrētas "
-"vēstules piesaistnes."
+"Atlasītas ir tikai šifrētas vēstules, no kurām šobrīd nav iespējams dzēst "
+"pielikumus."
 
 #: kmmainwidget.cpp:2455
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Attachments from Encrypted Message"
 msgid_plural "Delete Attachments from Encrypted Messages"
-msgstr[0] "Dzēst šifrētas vēstules piesaistnes"
-msgstr[1] "Dzēst šifrētu vēstuļu piesaistnes"
-msgstr[2] "Dzēst šifrētu vēstuļu piesaistnes"
+msgstr[0] "Dzēst šifrētas vēstules pielikumus"
+msgstr[1] "Dzēst šifrētu vēstuļu pielikumus"
+msgstr[2] "Dzēst šifrētu vēstuļu pielikumus"
 
 #: kmmainwidget.cpp:2460
 #, kde-format
@@ -5018,14 +4993,14 @@ msgid_plural ""
 "<html>Do you really want to delete all attachments from the %1 selected "
 "messages?<br />Once deleted, they cannot be restored.</html>"
 msgstr[0] ""
-"<html><p>Vai tiešām vēlaties dzēst visa %1 atlasītās vēstules piesaistnes?"
+"<html><p>Vai tiešām vēlaties dzēst visus pielikumus no %1 atlasītās vēstules?"
 "<br />Pēc dzēšanas tos vairs nevarēs atjaunot.</p></html>"
 msgstr[1] ""
-"<html><p>Vai tiešām vēlaties dzēst visas %1 atlasīto vēstuļu piesaistnes?"
-"<br />Pēc dzēšanas tos vairs nevarēs atjaunot.</p></html>"
+"<html><p>Vai tiešām vēlaties dzēst visus pielikumus no %1 atlasītajām "
+"vēstulēm?<br />Pēc dzēšanas tos vairs nevarēs atjaunot.</p></html>"
 msgstr[2] ""
-"<html><p>Vai tiešām vēlaties dzēst visas %1 atlasīto vēstuļu piesaistnes?"
-"<br />Pēc dzēšanas tos vairs nevarēs atjaunot.</p></html>"
+"<html><p>Vai tiešām vēlaties dzēst visus pielikumus no %1 atlasītajām "
+"vēstulēm?<br />Pēc dzēšanas tos vairs nevarēs atjaunot.</p></html>"
 
 #: kmmainwidget.cpp:2467
 #, kde-format
@@ -5033,7 +5008,7 @@ msgid ""
 "<html><p>Note that deleting attachments from a cryptographically signed "
 "message will invalidate its signature.</p></html>"
 msgstr ""
-"<html><p>Ievērojiet, ka piesaistņu dzēšana no kriptogrāfiski parakstītas "
+"<html><p>Ievērojiet, ka pielikumu dzēšana no kriptogrāfiski parakstītas "
 "vēstules tās parakstu padarīs nederīgu.</p></html>"
 
 #: kmmainwidget.cpp:2472
@@ -5042,19 +5017,19 @@ msgid ""
 "<html><p>It's not currently possible to delete attachments from encrypted "
 "messages.<br />Encrypted messages will be ignored.</p></html>"
 msgstr ""
-"<html><p>Šobrīd nav iespējams dzēst piesaistnes no šifrētām vēstulēm.<br /"
+"<html><p>Šobrīd nav iespējams dzēst pielikumus no šifrētām vēstulēm.<br /"
 ">Šifrētās vēstules tiks ignorētas.</p></html>"
 
 #: kmmainwidget.cpp:2477
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Attachments"
-msgstr "Dzēst piesaistnes"
+msgstr "Dzēst pielikumus"
 
 #: kmmainwidget.cpp:2506
 #, kde-format
 msgid "Work Offline"
-msgstr "Strādāt nesaistē"
+msgstr "Strādāt bezsaistē"
 
 #: kmmainwidget.cpp:2509
 #, kde-format
@@ -5070,7 +5045,7 @@ msgstr "Saglabāt &kā…"
 #, kde-format
 msgctxt "@action"
 msgid "&Expire All Folders"
-msgstr "Dzēst &novecojušo no visām mapēm"
+msgstr "Dzēst &novecojušās vēstules no visām mapēm"
 
 #: kmmainwidget.cpp:2973
 #, kde-format
@@ -5149,18 +5124,16 @@ msgid "Edit \"Out of Office\" Replies…"
 msgstr "Rediģēt „Neesmu birojā“ atbildes…"
 
 #: kmmainwidget.cpp:3082
-#, fuzzy, kde-format
-#| msgid "Expand All Groups"
+#, kde-format
 msgctxt "@action"
 msgid "Expand All"
-msgstr "Izvērst visas grupas"
+msgstr "Izvērst visu"
 
 #: kmmainwidget.cpp:3087
-#, fuzzy, kde-format
-#| msgid "Collapse All Groups"
+#, kde-format
 msgctxt "@action"
 msgid "Collapse All"
-msgstr "Sakļaut visas grupas"
+msgstr "Sakļaut visu"
 
 #: kmmainwidget.cpp:3098 util.cpp:189
 #, kde-format
@@ -5187,7 +5160,7 @@ msgstr "Dzēst pa&vedienu"
 #: kmmainwidget.cpp:3119 kmmainwidget.cpp:4173
 #, kde-format
 msgid "&Find Messages…"
-msgstr "&Atrast vēstules…"
+msgstr "&Meklēt vēstules…"
 
 #: kmmainwidget.cpp:3125
 #, kde-format
@@ -5239,7 +5212,7 @@ msgstr "Ielādēt ā&rējos resursus"
 #: kmmainwidget.cpp:3224
 #, kde-format
 msgid "Copy Message To…"
-msgstr "Kopēt vēstuli uz..."
+msgstr "Kopēt vēstuli uz…"
 
 #: kmmainwidget.cpp:3226
 #, kde-format
@@ -5249,7 +5222,7 @@ msgstr "Pārvietot vēstuli uz…"
 #: kmmainwidget.cpp:3231
 #, kde-format
 msgid "&New Message…"
-msgstr "&Jauna vēstule"
+msgstr "&Jauna vēstule…"
 
 #: kmmainwidget.cpp:3233
 #, kde-format
@@ -5288,7 +5261,7 @@ msgstr "Filtrēt pēc &sūtītāja…"
 #, kde-format
 msgctxt "@action"
 msgid "Filter on &To…"
-msgstr "Filtru pēc &saņēmēja……"
+msgstr "Filtrēt pēc &saņēmēja…"
 
 #: kmmainwidget.cpp:3276
 #, kde-format
@@ -5356,13 +5329,13 @@ msgstr "&Ignorēt pavedienu"
 #: kmmainwidget.cpp:3333 kmreadermainwin.cpp:491
 #, kde-format
 msgid "Save A&ttachments…"
-msgstr "Saglabāt &piesaistnes…"
+msgstr "Saglabāt &pielikumus…"
 
 #: kmmainwidget.cpp:3337
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Delete All Attachments"
-msgstr "Dzēst visas piesaistnes"
+msgstr "Dzēst visus pielikumus"
 
 #: kmmainwidget.cpp:3345
 #, kde-format
@@ -5372,7 +5345,7 @@ msgstr "Kopēt atšifrētu uz…"
 #: kmmainwidget.cpp:3349
 #, kde-format
 msgid "Appl&y All Filters"
-msgstr "Pielietot visus &filtrus"
+msgstr "Lietot visus &filtrus"
 
 #: kmmainwidget.cpp:3358
 #, kde-format
@@ -5405,7 +5378,7 @@ msgstr "Izvērst visus &pavedienus"
 #: kmmainwidget.cpp:3375
 #, kde-format
 msgid "Expand all threads in the current folder"
-msgstr "Izvēst visus pavedienus aktīvajā mapē"
+msgstr "Izvērst visus pavedienus aktīvajā mapē"
 
 #: kmmainwidget.cpp:3379
 #, kde-format
@@ -5568,12 +5541,12 @@ msgstr "Pievienot mapi iecienītajām…"
 #: kmmainwidget.cpp:3514 kmmainwidget.cpp:3522
 #, kde-format
 msgid "Apply All Filters"
-msgstr "Pielietot visus filtrus"
+msgstr "Lietot visus filtrus"
 
 #: kmmainwidget.cpp:3535
 #, kde-format
 msgid "Apply Filters on Folder and All its Subfolders"
-msgstr "Pielietot filtrus mapei un tās apakšmapēm"
+msgstr "Lietot filtrus mapei un visām tās apakšmapēm"
 
 #: kmmainwidget.cpp:3540
 #, kde-format
@@ -5706,7 +5679,7 @@ msgstr "Marķēt visas vēstules šajā mapē un visās apakšmapēs kā izlasī
 #, kde-format
 msgctxt "@action"
 msgid "Remove Duplicates in This Folder and All its Subfolder"
-msgstr "Noņemtu dublikātus šajā mapē un tās apakšmapēs"
+msgstr "Noņemt dublikātus šajā mapē un visās tās apakšmapēs"
 
 #: kmmainwidget.cpp:3704
 #, kde-format
@@ -5769,13 +5742,12 @@ msgstr "&Atsaukt: „%1“"
 #: kmmainwidget.cpp:4275
 #, kde-format
 msgid "&Redo"
-msgstr ""
+msgstr "&Atkārtot"
 
 #: kmmainwidget.cpp:4277
-#, fuzzy, kde-format
-#| msgid "&Undo: \"%1\""
+#, kde-format
 msgid "&Redo: \"%1\""
-msgstr "&Atsaukt: „%1“"
+msgstr "&Atkārtot: „%1“"
 
 #: kmmainwidget.cpp:4334
 #, kde-format
@@ -5786,7 +5758,7 @@ msgstr "Filtrēt %1"
 #, kde-format
 msgctxt "Show shortcut for focus quick search. Don't change it"
 msgid "Search… <%1>"
-msgstr "Meklē… <%1>"
+msgstr "Meklēt… <%1>"
 
 #: kmmainwidget.cpp:4910
 #, kde-format
@@ -5796,7 +5768,7 @@ msgid ""
 "present and anticipated security exploits."
 msgstr ""
 "HTML izmantošana vēstulēs padara jūs mazāk aizsargātus no mēstulēm un "
-"palielina iespēju ka jūsu sistēma tiks uzlauzta izmantojot kādu esošu vai "
+"palielina iespēju, ka jūsu sistēma tiks uzlauzta, izmantojot kādu esošu vai "
 "nākotnes drošības ievainojamību."
 
 #: kmmainwidget.cpp:4914
@@ -5816,7 +5788,7 @@ msgid ""
 msgstr ""
 "Jums ir iestatīts vairāk par vienu e-pasta kontu.\n"
 "Vai vēlaties ieslēgt apvienotās e-pastu kastītes iespēju, lai vienuviet "
-"redzētu abu kontu iesūtni, nosūtītās vēstules un melnrakstus?\n"
+"redzētu visu kontu iesūtni, nosūtītās vēstules un melnrakstus?\n"
 "Apvienotās e-pasta kastītes varat konfigurēt, izveidot pielāgotas vai\n"
 "šo funkciju pilnībā izslēgt „KMail“ spraudņu iestatījumos."
 
@@ -5894,7 +5866,7 @@ msgstr "Nevar nokopēt vienumu. %1"
 #: kmreaderwin.cpp:119
 #, kde-format
 msgid "New Message To…"
-msgstr "Jauna vēstule…"
+msgstr "Jauna vēstule adresātam…"
 
 #: kmreaderwin.cpp:125
 #, kde-format
@@ -5995,7 +5967,7 @@ msgstr "Uzgaidiet . . ."
 #: kmreaderwin.cpp:278 kmreaderwin.cpp:287
 #, kde-format
 msgid "Offline"
-msgstr "Nesaistē"
+msgstr "Bezsaistē"
 
 #: kmreaderwin.cpp:280
 #, kde-format
@@ -6003,7 +5975,7 @@ msgid ""
 "KMail is currently in offline mode. Click <a href=\"kmail:goOnline\">here</"
 "a> to go online . . .</p>"
 msgstr ""
-"„KMail“ darbojas nesaistes režīmā. Klikšķiniet <a href=\"kmail:goOnline"
+"„KMail“ darbojas bezsaistes režīmā. Klikšķiniet <a href=\"kmail:goOnline"
 "\">te</a>, lai atgrieztos tiešsaistē . . .</p>"
 
 #: kmreaderwin.cpp:289
@@ -6012,7 +5984,7 @@ msgid ""
 "Account is currently in offline mode. Click <a href=\"kmail:goResourceOnline"
 "\">here</a> to go online . . .</p>"
 msgstr ""
-"Šobrīd konts atrodas nesaistes režīmā. Klikšķiniet <a href=\"kmail:"
+"Šobrīd konts atrodas bezsaistes režīmā. Klikšķiniet <a href=\"kmail:"
 "goResourceOnline\">te</a>, lai ieslēgtu tiešsaistes režīmu . . .</p>"
 
 #: kmreaderwin.cpp:855
@@ -6044,17 +6016,14 @@ msgid "Cannot move message. %1"
 msgstr "Nevar pārvietot vēstuli. %1"
 
 #: kmundoredomanager.cpp:134
-#, fuzzy, kde-format
-#| msgid "Move Message"
-#| msgid_plural "Move Messages"
+#, kde-format
 msgid "Move messages"
-msgstr "Pārvietot vēstuli"
+msgstr "Pārvietot vēstules"
 
 #: kmundoredomanager.cpp:170
-#, fuzzy, kde-format
-#| msgid "Message Status"
+#, kde-format
 msgid "Change Messages Status"
-msgstr "Vēstules statuss"
+msgstr "Mainīt vēstuļu statusu"
 
 #: kontactplugin/kmail/kcmkmailsummary.cpp:32
 #, kde-format
@@ -6076,8 +6045,8 @@ msgid ""
 "in the summary. If this option is not enabled, then only the base folder "
 "path will be shown."
 msgstr ""
-"Ieslēdziet šo iespēju, ja kopsavilkumā vēlaties sarakstē redzēt pilnu ceļu "
-"uz katru mapi. Ja šī iespēja nav ieslēgta, tad redzēsiet tikai ceļu līdz "
+"Ieslēdziet šo iespēju, ja kopsavilkumā vēlaties redzēt pilnu ceļu uz katru "
+"uzskaitīto mapi. Ja šī iespēja nav ieslēgta, tad redzēsiet tikai ceļu līdz "
 "pamata mapei."
 
 #: kontactplugin/kmail/kmail_plugin.cpp:40
@@ -6093,7 +6062,8 @@ msgid ""
 "You will be presented with a dialog where you can create and send a new "
 "email message."
 msgstr ""
-"Atvērsies lodziņš, kurā varēsiet izveidot un no sūtīt jaunu e-pasta vēstuli."
+"Atvērsies dialoglodziņš, kurā varēsiet izveidot un nosūtīt jaunu e-pasta "
+"vēstuli."
 
 #: kontactplugin/kmail/kmail_plugin.cpp:51
 #, kde-format
@@ -6170,8 +6140,8 @@ msgid ""
 "Choosing this will show a dialog where you can select which summaries you "
 "want to see and also allow you to configure the summaries to your liking."
 msgstr ""
-"Atvērsies lodziņš, kurā varēsiet atlasīt, kādus kopsavilkumu vēlaties redzēt "
-"un arī varēsiet konfigurēt kopsavilkumus pēc savām vēlmēm."
+"Atvērsies dialoglodziņš, kurā varēsiet atlasīt, kādus kopsavilkumus vēlaties "
+"redzēt un arī varēsiet konfigurēt kopsavilkumus pēc savām vēlmēm."
 
 #: kontactplugin/summary/summaryview_part.cpp:109
 #, kde-format
@@ -6252,7 +6222,7 @@ msgstr "&Atbildēt…"
 #: messageactions.cpp:69 searchdialog/searchwindowdialog.cpp:166
 #, kde-format
 msgid "Reply to &All…"
-msgstr "Atbilde &visiem…"
+msgstr "Atbildēt &visiem…"
 
 #: messageactions.cpp:70
 #, kde-format
@@ -6280,7 +6250,7 @@ msgstr "&Iekļautu…"
 #, kde-format
 msgctxt "@action:inmenu Message->Forward->"
 msgid "As &Attachment…"
-msgstr "Kā &piesaistni…"
+msgstr "Kā &pielikumu…"
 
 #: messageactions.cpp:75
 #, kde-format
@@ -6320,7 +6290,7 @@ msgstr "&Rediģēt kā jaunu"
 #, kde-format
 msgctxt "@action"
 msgid "Filter on Mailing-&List…"
-msgstr "Filtrēt &vēstkopu…"
+msgstr "Filtrēt pēc &vēstkopas…"
 
 #: messageactions.cpp:82
 #, kde-format
@@ -6351,11 +6321,10 @@ msgid "Archive Message"
 msgstr "Arhivēt vēstuli"
 
 #: messageactions.cpp:89
-#, fuzzy, kde-format
-#| msgid "&Configure KMail…"
+#, kde-format
 msgctxt "@action"
 msgid "&Configure Snooze…"
-msgstr "&Konfigurēt „KMail“…"
+msgstr "&Konfigurēt atlikšanu…"
 
 #: messageactions.cpp:90
 #, kde-format
@@ -6378,7 +6347,7 @@ msgstr "Vēstuļu atgādinājumi…"
 #: messageactions.cpp:505
 #, kde-format
 msgid "Filter on Mailing-List…"
-msgstr "Vēstkopas filtrs…"
+msgstr "Filtrēt pēc vēstkopas…"
 
 #: messageactions.cpp:544
 #, kde-format
@@ -6393,7 +6362,7 @@ msgstr "Vēstkopas nosaukums: %1"
 #: messageactions.cpp:547
 #, kde-format
 msgid "Open Message in List Archive"
-msgstr "Atvērt ziņojumu saraksta arhīvā"
+msgstr "Atvērt vēstuli vēstkopas arhīvā"
 
 #: messageactions.cpp:550
 #, kde-format
@@ -6424,7 +6393,7 @@ msgstr "Atrakstīties no vēstkopas"
 #: messageactions.cpp:577
 #, kde-format
 msgid "Filter on Mailing-List %1…"
-msgstr "Filtrēt vēstkopu „%1“…"
+msgstr "Filtrēt pēc vēstkopas „%1“…"
 
 #: messageactions.cpp:747
 #, kde-format
@@ -6464,7 +6433,7 @@ msgstr "Pārbūvēt indeksu"
 #, kde-format
 msgctxt "@action:button"
 msgid "Search Anyway"
-msgstr "Sūtīt tāpat"
+msgstr "Tomēr meklēt"
 
 #: searchdialog/incompleteindexdialog.cpp:199
 #, kde-format
@@ -6517,7 +6486,7 @@ msgstr "Meklēšana neizdevās kļūdu dēļ: <ul><li>%1</li></ul>"
 #, kde-format
 msgctxt "@title:window"
 msgid "Find Messages"
-msgstr "Atrast vēstules"
+msgstr "Meklēt vēstules"
 
 #: searchdialog/searchwindowdialog.cpp:97
 #, kde-format
@@ -6535,12 +6504,12 @@ msgstr "&Iekļautu…"
 #, kde-format
 msgctxt "Message->Forward->"
 msgid "As &Attachment…"
-msgstr "Kā &piesaistni…"
+msgstr "Kā &pielikumu…"
 
 #: searchdialog/searchwindowdialog.cpp:196
 #, kde-format
 msgid "Save Attachments…"
-msgstr "Saglabā piesaistni…"
+msgstr "Saglabāt pielikumus…"
 
 #: searchdialog/searchwindowdialog.cpp:202
 #, kde-format
@@ -6569,10 +6538,9 @@ msgid "Last Search"
 msgstr "Pēdējā meklēšana"
 
 #: searchdialog/searchwindowdialog.cpp:430
-#, fuzzy, kde-format
-#| msgid "You did not selected a valid folder."
+#, kde-format
 msgid "You did not select a valid folder."
-msgstr "Neatlasījāt derīgu mapi"
+msgstr "Neatlasījāt derīgu mapi."
 
 #: searchdialog/searchwindowdialog.cpp:444
 #, kde-format
@@ -6598,9 +6566,7 @@ msgstr "Aizmirsāt pievienot nosacījumus."
 #, kde-format
 msgid ""
 "Contains condition cannot be used with a number of characters inferior to 4."
-msgstr ""
-"Satur nosacījumu, ko nevar lietot ar rakstzīmju skaitu, kas ir ir mazāks par "
-"četrām."
+msgstr "Nosacījumu „Satur“ nevar lietot ar mazāk nekā četrām rakstzīmēm."
 
 #: searchdialog/searchwindowdialog.cpp:517
 #, kde-format
@@ -6635,7 +6601,7 @@ msgid ""
 "\"%1\"."
 msgstr ""
 "Radās problēmas, pārdēvējot meklēšanas mapi. Bieži tam iemesls ir tāds, ka "
-"eksistē cita meklēšanas mape ar šādu pašu nosaukumu. Kļūda atgrieza „%1“."
+"eksistē cita meklēšanas mape ar šādu pašu nosaukumu. Atgrieztā kļūda: „%1“."
 
 #: searchdialog/searchwindowdialog.cpp:772
 #, kde-format
@@ -6672,20 +6638,20 @@ msgid ""
 "(or moving to an archive folder) the messages that are marked 'Important' or "
 "'Action Item'"
 msgstr ""
-"Šis aizsargā 'Svarīgas' un 'Darāmas' vēstules pret automātisku vecu vēstuļu "
-"izdzēšanu (vai pārvietošanu uz arhīva mapi) "
+"Šī iespēja aizsargā „Svarīgas“ un „Darāmas“ vēstules pret automātisku vecu "
+"vēstuļu izdzēšanu (vai pārvietošanu uz arhīva mapi)"
 
 #. i18n: ectx: label, entry (AllowLocalFlags), group (Behaviour)
 #: settings/kmail.kcfg:55
 #, kde-format
 msgid "Allow local flags in read-only folders"
-msgstr "Atļaut lokālus karodziņus tikai lasāmām mapēm"
+msgstr "Atļaut lokālus karogus tikai lasāmās mapēs"
 
 #. i18n: ectx: label, entry (SendOnCheck), group (Behaviour)
 #: settings/kmail.kcfg:59
 #, kde-format
 msgid "Send queued mail on mail check"
-msgstr "Nosūtīt ierindotās vēstules pārbaudot pastu"
+msgstr "Nosūtīt ierindotās vēstules, pārbaudot pastu"
 
 #. i18n: ectx: whatsthis, entry (SendOnCheck), group (Behaviour)
 #: settings/kmail.kcfg:60
@@ -6695,8 +6661,9 @@ msgid ""
 "manual or all mail checks, or whether you do not want messages to be sent "
 "automatically at all. </p></qt>"
 msgstr ""
-"<qt><p>Norādiet vai KMail, veicot rokas pasta pārbaudi, nosūtīt izsūtāmajās "
-"saliktās vēstules, vai nesūtīt tās automātiski. </p></qt>"
+"<qt><p>Norādiet, vai „KMail“ nosūtīt visas izsūtnē esošās vēstules, veicot "
+"pašrocīgu vai jebkuru pasta pārbaudi, vai arī vēstules automātiski nesūtīt "
+"vispār. </p></qt>"
 
 #. i18n: ectx: whatsthis, entry (LastSelectedFolder), group (FolderSelectionDialog)
 #: settings/kmail.kcfg:71
@@ -6708,7 +6675,7 @@ msgstr "Pēdējā mapju izvēles logā izvēlētā mape."
 #: settings/kmail.kcfg:77
 #, kde-format
 msgid "Enable speech to text"
-msgstr ""
+msgstr "Ieslēgt runas pārvēršanu tekstā"
 
 #. i18n: ectx: label, entry (SystemTrayEnabled), group (General)
 #: settings/kmail.kcfg:87
@@ -6726,7 +6693,7 @@ msgstr "Sākt minimizētu sistēmas ikonu joslā"
 #: settings/kmail.kcfg:95
 #, kde-format
 msgid "Show Unread Email in TaskBar"
-msgstr "Sistēmas ikonu joslā rādīt nelasītos e-pastus"
+msgstr "Uzdevumu joslā rādīt nelasīto e-pastu skaitu"
 
 #. i18n: ectx: label, entry (ExternalEditor), group (General)
 #: settings/kmail.kcfg:99
@@ -6738,7 +6705,7 @@ msgstr "Norādīt re&daktoru:"
 #: settings/kmail.kcfg:103
 #, kde-format
 msgid "Use e&xternal editor instead of composer"
-msgstr "Lietot ā&rēju redaktorau vēstuļu rakstītāja vietā"
+msgstr "Lietot ā&rēju redaktoru vēstuļu rakstītāja vietā"
 
 #. i18n: ectx: label, entry (CloseToQuotaThreshold), group (General)
 #: settings/kmail.kcfg:109
@@ -6746,7 +6713,7 @@ msgstr "Lietot ā&rēju redaktorau vēstuļu rakstītāja vietā"
 msgid ""
 "The threshold for when to warn the user that a folder is nearing its quota "
 "limit."
-msgstr "Slieksnis, kad brīdināt ka mapes izmērs tuvojas maksimālajai kvotai."
+msgstr "Slieksnis, kad brīdināt, ka mapes izmērs tuvojas maksimālajai kvotai."
 
 #. i18n: ectx: label, entry (EmptyTrashOnExit), group (General)
 #: settings/kmail.kcfg:113
@@ -6758,7 +6725,7 @@ msgstr "Beidzot darbu, iztīrīt lokālo atkritnes mapi"
 #: settings/kmail.kcfg:117
 #, kde-format
 msgid "Delete messages without confirmation"
-msgstr "Dzēst vēstule, nelūdzot apstiprinājumu"
+msgstr "Dzēst vēstules, nelūdzot apstiprinājumu"
 
 #. i18n: ectx: label, entry (StartSpecificFolderAtStartup), group (General)
 #: settings/kmail.kcfg:121
@@ -6770,7 +6737,7 @@ msgstr "Sākt noteiktā mapē"
 #: settings/kmail.kcfg:125
 #, kde-format
 msgid "Specify the folder to open when the program is started"
-msgstr "Norādīt mapi, kuru atvērt, programmu ieslēdzot"
+msgstr "Norādīt mapi, kuru atvērt, lietotni ieslēdzot"
 
 #. i18n: ectx: label, entry, group (General)
 #: settings/kmail.kcfg:157
@@ -6801,7 +6768,7 @@ msgstr "Rādīt mapju ātrās meklēšanas joslu"
 #: settings/kmail.kcfg:176
 #, kde-format
 msgid "Forward Inline As Default."
-msgstr "Noklusēti pārsūtīt vēstules iegulti."
+msgstr "Pēc noklusējuma pārsūtīt vēstules iegulti."
 
 #. i18n: ectx: label, entry (TooManyRecipients), group (Composer)
 #: settings/kmail.kcfg:179
@@ -6825,7 +6792,7 @@ msgstr ""
 #: settings/kmail.kcfg:201
 #, kde-format
 msgid "Confirm &before send"
-msgstr "Ap&stiprināt pirms sūtšanas"
+msgstr "Ap&stiprināt pirms sūtīšanas"
 
 #. i18n: ectx: label, entry (CheckSpellingBeforeSend), group (Composer)
 #: settings/kmail.kcfg:208
@@ -6837,17 +6804,11 @@ msgstr "Pirms sūtīšanas pārbaudīt pareizrakstību"
 #: settings/kmail.kcfg:212
 #, kde-format
 msgid "Automatically request &message disposition notifications"
-msgstr "Automātiski pirprasīt &vēstuļu saņemšanas apstiprinājumus"
+msgstr "Automātiski pieprasīt &vēstuļu saņemšanas paziņojumus"
 
 #. i18n: ectx: whatsthis, entry (RequestMDN), group (Composer)
 #: settings/kmail.kcfg:213
-#, fuzzy, kde-format
-#| msgid ""
-#| "<qt><p>Enable this option if you want KMail to request Message "
-#| "Disposition Notifications (MDNs) for each of your outgoing messages.</"
-#| "p><p>This option only affects the default; you can still enable or "
-#| "disable MDN requesting on a per-message basis in the composer, menu item "
-#| "<em>Options</em>-><em>Request Disposition Notification</em>.</p></qt>"
+#, kde-format
 msgid ""
 "<qt><p>Enable this option if you want KMail to request Message Disposition "
 "Notifications (MDNs) for each of your outgoing messages.</p><p>This option "
@@ -6855,11 +6816,12 @@ msgid ""
 "a per-message basis in the composer, menu item <em>Options</em>→<em>Request "
 "Disposition Notification</em>.</p></qt>"
 msgstr ""
-"<qt><p>Ieslēdziet šo iespēju, ja vēlaties, ka KMail visām nosūtītajām "
-"vēstulēm pieprasa vēstules saņemšanas paziņojumu (MDN) .</p><p>Šis "
-"iestatījums ietekmē tikai noklusēto vērtību, jūs katrai vēstulei varat to "
-"indivuduāli ieslēgt vai izslēgt, izvēlnē <em>Opcijas</em>-><em>Pieprasīt "
-"saņemšanas paziņojumu</em>.</p></qt>"
+"<qt><p>Ieslēdziet šo iespēju, ja vēlaties, lai „KMail“ katrai izejošajai "
+"vēstulei pieprasītu vēstules saņemšanas paziņojumu (MDN).</p><p>Šis "
+"iestatījums ietekmē tikai noklusējuma vērtību; jūs joprojām varat MDN "
+"pieprasīšanu ieslēgt vai izslēgt katrai vēstulei atsevišķi vēstuļu "
+"rakstītāja izvēlnē <em>Opcijas</em>→<em>Pieprasīt saņemšanas paziņojumu</em>."
+"</p></qt>"
 
 #. i18n: ectx: label, entry (AutosaveInterval), group (Composer)
 #: settings/kmail.kcfg:234
@@ -6875,16 +6837,16 @@ msgid ""
 "The interval used to create the backups is set here. You can disable "
 "autosaving by setting it to the value 0."
 msgstr ""
-"Iespējams regulāri izveidot vēstules rakstīšanas loga teksta rezerves "
-"kopiju. Šeit var norādīt rezerves kopēšanas intervālu. Jūs varat atslēgt "
-"rezerves kopijas, šeit ievadot 0."
+"Vēstuļu rakstīšanas loga tekstam var regulāri izveidot dublējumu. Šeit var "
+"norādīt dublējumu veidošanas intervālu. Automātisko saglabāšanu var izslēgt, "
+"ievadot vērtību 0."
 
 #. i18n: ectx: label, entry (ShowSnippetManager), group (Composer)
 #: settings/kmail.kcfg:240
 #, kde-format
 msgid "Show the Text Snippet Management and Insertion Panel in the composer."
 msgstr ""
-"Vēstuļu rakstitājā rādīt teksta fragmentu pārvaldnieku un ievietošanas "
+"Vēstuļu rakstītājā rādīt teksta fragmentu pārvaldnieku un ievietošanas "
 "paneli."
 
 #. i18n: ectx: label, entry (CryptoStoreEncrypted), group (Composer)
@@ -6897,7 +6859,7 @@ msgstr "Ja atzīmēts, nosūtītās vēstules tiks uzglabātas šifrētā veidā
 #: settings/kmail.kcfg:249
 #, kde-format
 msgid "A list of all the recently used URLs"
-msgstr "Saraksts ar nesen izmantotajām URL"
+msgstr "Saraksts ar visiem nesen izmantotajiem URL"
 
 #. i18n: ectx: label, entry (RecentEncodings), group (Composer)
 #: settings/kmail.kcfg:255
@@ -6921,7 +6883,7 @@ msgstr "Validēt nosūtīšanas noklusējuma saīsni"
 #: settings/kmail.kcfg:316
 #, kde-format
 msgid "Message preview pane:"
-msgstr "Vēstules priekšskatījuma lauks:"
+msgstr "Vēstules priekšskatījuma panelis:"
 
 #. i18n: ectx: label, entry (readerWindowMode), group (Geometry)
 #: settings/kmail.kcfg:319
@@ -6963,25 +6925,25 @@ msgstr "Īss mapju saraksts"
 #: settings/kmail.kcfg:345
 #, kde-format
 msgid "Message template for new message"
-msgstr "Sagatave jaunai vēstulei"
+msgstr "Veidne jaunai vēstulei"
 
 #. i18n: ectx: label, entry (TemplateReply), group (GlobalTemplates)
 #: settings/kmail.kcfg:350
 #, kde-format
 msgid "Message template for reply"
-msgstr "Sagatave atbildei"
+msgstr "Veidne atbildei"
 
 #. i18n: ectx: label, entry (TemplateReplyAll), group (GlobalTemplates)
 #: settings/kmail.kcfg:355
 #, kde-format
 msgid "Message template for reply to all"
-msgstr "Sagatave atbildei visiem"
+msgstr "Veidne atbildei visiem"
 
 #. i18n: ectx: label, entry (TemplateForward), group (GlobalTemplates)
 #: settings/kmail.kcfg:360
 #, kde-format
 msgid "Message template for forward"
-msgstr "Sagatave pārsūtīšanai"
+msgstr "Veidne pārsūtīšanai"
 
 #. i18n: ectx: label, entry (QuoteString), group (GlobalTemplates)
 #: settings/kmail.kcfg:365
@@ -6999,52 +6961,49 @@ msgstr "Norādīt politikas parādīšanai izmantoto politiku"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Snooze"
-msgstr ""
+msgstr "Atlikt"
 
 #: snooze/snoozemenu.cpp:21
 #, kde-format
 msgctxt "@action"
 msgid "One hour later"
-msgstr ""
+msgstr "Pēc vienas stundas"
 
 #: snooze/snoozemenu.cpp:26
 #, kde-format
 msgctxt "@action"
 msgid "Eight hours later"
-msgstr ""
+msgstr "Pēc astoņām stundām"
 
 #: snooze/snoozemenu.cpp:31
 #, kde-format
 msgctxt "@action"
 msgid "Tomorrow"
-msgstr ""
+msgstr "Rīt"
 
 #: snooze/snoozemenu.cpp:36
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "&Next Message"
+#, kde-format
 msgctxt "@action"
 msgid "Next week"
-msgstr "&Nākamā vēstule"
+msgstr "Nākamnedēļ"
 
 #: snooze/snoozemenu.cpp:42
-#, fuzzy, kde-format
-#| msgid "Custom Account…"
+#, kde-format
 msgctxt "@action"
 msgid "Custom…"
-msgstr "Pielāgots konts…"
+msgstr "Pielāgots…"
 
 #: snooze/snoozeselectdatetimedialog.cpp:21
 #, kde-format
 msgctxt "@title:window"
 msgid "Snooze Until"
-msgstr ""
+msgstr "Atlikt līdz"
 
 #: snooze/snoozeselectdatetimedialog.cpp:35
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Wake up on:"
-msgstr ""
+msgstr "Atgriešanās laiks:"
 
 #: tag/tagactionmanager.cpp:87 tag/tagactionmanager.cpp:204
 #, kde-format
@@ -7177,7 +7136,7 @@ msgstr "Pā&rdēvēt"
 #: ui/identityngpage.ui:70
 #, kde-format
 msgid "Remove the selected identity"
-msgstr "Izņemt atlasīto identitāti"
+msgstr "Noņemt atlasīto identitāti"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, mSetAsDefaultButton)
 #: ui/identityngpage.ui:86
@@ -7189,7 +7148,7 @@ msgstr "Atlasīto identitāti izmantot pēc noklusējuma"
 #: ui/identityngpage.ui:89
 #, kde-format
 msgid "Set as &Default"
-msgstr "Iestatīt kā &noklusējuma"
+msgstr "Iestatīt kā &noklusējumu"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ui/incompleteindexdialog.ui:29
@@ -7202,8 +7161,8 @@ msgid ""
 msgstr ""
 "Dažas no mapēm, kurās vēlaties meklēt, nav pilnībā indeksētas vai netiek "
 "indeksētas. Visas atzīmētās mapes tiks ieplānotas prioritārai atkārtotai "
-"indeksēšanai. Ja kādu mapi noņemsiet, tā tika un tā var tikt indeksēta "
-"vēlāk, ja vien tā nav manuāli izņemta no indeksēšanas saraksta."
+"indeksēšanai. Ja kādai mapei noņemsiet atzīmi, tā tik un tā var tikt "
+"indeksēta vēlāk, ja vien tā nav manuāli izņemta no indeksēšanas saraksta."
 
 #. i18n: ectx: property (text), widget (QPushButton, selectAllBtn)
 #: ui/incompleteindexdialog.ui:52
@@ -7215,19 +7174,19 @@ msgstr "&Atlasīt visu"
 #: ui/incompleteindexdialog.ui:59
 #, kde-format
 msgid "Unselect All"
-msgstr "&Noņemt atlasi"
+msgstr "Noņemt atlasi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowPopupAfterDnD)
 #: ui/miscpagemaintab.ui:19
 #, kde-format
 msgid "&Ask for action after dragging messages to another folder"
-msgstr "&Vaicāt ko darīt pēc vēstuļu pārvilkšanas jaunā mapē"
+msgstr "&Vaicāt, ko darīt pēc vēstuļu pārvilkšanas citā mapē"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_EmptyTrashOnExit)
 #: ui/miscpagemaintab.ui:26
 #, kde-format
 msgid "Empty local &trash folder on program exit"
-msgstr "&Izslēdzot programmu, iztīrīt lokālo atkritnes mapi"
+msgstr "&Izslēdzot lietotni, iztīrīt lokālo atkritnes mapi"
 
 #. i18n: ectx: property (text), widget (QLabel, mLoopLabel)
 #: ui/miscpagemaintab.ui:39
@@ -7346,16 +7305,16 @@ msgstr ""
 "<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
 "weight:600;\">Iet uz apli visās mapēs:</span> Meklēšana turpināsies vēstuļu "
-"saraksta augšā. Ja programma neatradīs nevienu nelasītu vēstuli, meklēšana "
+"saraksta augšā. Ja lietotne neatradīs nevienu nelasītu vēstuli, meklēšana "
 "turpināsies nākamajā mapē.</p>\n"
 "<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\">Līdzīgi arī meklējot "
 "iepriekšējo nelasīto vēstuli, meklēšana sāksies no vēstuļu saraksta apakšas "
-"un turpināsies līdz nākamajai mapei atkarībā no izvēlētās opcijas.</p>\n"
+"un turpināsies uz iepriekšējo mapi atkarībā no izvēlētās opcijas.</p>\n"
 "<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
 "right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
 "weight:600;\">Iet uz apli visās apzīmētajās mapēs: </span>Šī opcija nozīmē "
-"to pašu, ko „Iet uz apli visās mapēs“, bet programma ņems vērā tikai tās "
+"to pašu, ko „Iet uz apli visās mapēs“, bet lietotne ņems vērā tikai tās "
 "mapes, kas ir iezīmētas ar mapes īpašību „Veikt darbības ar jaunu/nelasītu "
 "pastu šajā mapē“.</p></body></html>"
 
@@ -7381,7 +7340,7 @@ msgstr "Iet uz apli visās mapēs"
 #: ui/miscpagemaintab.ui:146
 #, kde-format
 msgid "Loop in All Marked Folders"
-msgstr "Iet uz apli apzīmētajās mapēs"
+msgstr "Iet uz apli visās apzīmētajās mapēs"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, mDelayedMarkTime)
 #: ui/miscpagemaintab.ui:157
@@ -7403,10 +7362,9 @@ msgstr "Ļaut dzēst vēstules bez apstiprinājuma"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_EnableFolderDnD)
 #: ui/miscpagemaintab.ui:187
-#, fuzzy, kde-format
-#| msgid "Send &messages in outbox folder:"
+#, kde-format
 msgid "Enable drag and drop messages into folders"
-msgstr "&Nosūtīt izsūtnē esošās vēstules."
+msgstr "Ieslēgt vēstuļu vilkšanu un nomešanu mapēs"
 
 #. i18n: ectx: property (text), widget (QRadioButton, mChkbxAllFolders)
 #: ui/searchwindow.ui:17
@@ -7472,7 +7430,7 @@ msgstr "Šifrēt melnrakstus"
 #: ui/securitypageencryptiontab.ui:33
 #, kde-format
 msgid "Check to store messages encrypted "
-msgstr "Atzīmējiet, lai vēstules glabātu šifrētā formā"
+msgstr "Atzīmējiet, lai vēstules glabātu šifrētā formā "
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_CryptoStoreEncrypted)
 #: ui/securitypageencryptiontab.ui:41
@@ -7489,11 +7447,11 @@ msgid ""
 "</p></qt>"
 msgstr ""
 "<qt>\n"
-"<h1>Vēstures glabāt šifrētas</h1>\n"
+"<h1>Glabāt vēstules šifrētas</h1>\n"
 "Atzīmējot šo lauciņu, nosūtītās vēstules tiks glabātas šifrētas, kādas tās "
 "tiek arī nosūtītas. Šo iespēju nav ieteicams izmantot, jo, izbeidzoties "
 "nepieciešamā sertifikāta derīguma termiņam, šīs vēstules vairs nevarēsiet "
-"izlasīt..\n"
+"izlasīt.\n"
 "<p>\n"
 "Tomēr vietējie noteikumi var noteikt, ka šī iespēja ir jāieslēdz. Ja "
 "nezināt, kā rīkoties, sazinieties ar vietējo administratoru.\n"
@@ -7565,7 +7523,7 @@ msgstr ""
 #: ui/securitypageencryptiontab.ui:132
 #, kde-format
 msgid "For end-user certificates/&keys:"
-msgstr "Gala lietotāja sertifikāti/atslēgas"
+msgstr "Gala lietotāja sertifikātiem/&atslēgām:"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, mWarnEncrChainCertExpiresSB)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, mWarnEncrKeyExpiresSB)
@@ -7591,8 +7549,8 @@ msgid ""
 msgstr ""
 "<qt>\n"
 "<h1>Brīdināt, ja beidzas ķēdē esoša sertifikāta derīgums</h1>\n"
-"Iestatiet minimālo dienu skaitu visiem sertifikātiem ķēdē, kurā tie būs "
-"derīgi bez brīdinājumiem.\n"
+"Iestatiet minimālo dienu skaitu, cik ilgi visiem ķēdes sertifikātiem jābūt "
+"derīgiem, lai netiktu izdots brīdinājums.\n"
 "<p>\n"
 "Ieteicamais SPHINX iestatījums ir 14 dienu.\n"
 "</p></qt>"
@@ -7647,7 +7605,7 @@ msgstr ""
 #: ui/securitypageencryptiontab.ui:254
 #, kde-format
 msgid "For &root certificates:"
-msgstr "Saknes sertifikātiem:"
+msgstr "&Saknes sertifikātiem:"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, mWarnEncrRootCertExpiresSB)
 #: ui/securitypageencryptiontab.ui:300
@@ -7704,7 +7662,7 @@ msgid ""
 msgstr ""
 "<b>BRĪDINĀJUMS:</b> HTML atļaušana e-pastā var paaugstināt ielaušanās risku "
 "jūsu sistēmā, izmantojot esošas un vēl neatklātas drošības ievainojamības. "
-"<a href=\"whatsthis1\">Vairāk par HTML vēstulēm...</a> <a href="
+"<a href=\"whatsthis1\">Vairāk par HTML vēstulēm…</a> <a href="
 "\"whatsthis2\">Vairāk par ārējām saitēm…</a>"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mHtmlMailCheck)
@@ -7725,12 +7683,12 @@ msgid ""
 "KMail's main window.</p></qt>"
 msgstr ""
 "<qt><p>Dažreiz vēstules tiek nosūtītas abos formātos. Šis iestatījums "
-"pārvalda vai rādīt vēstules HTML daļu vai vienkāršā teksta daļu.</p><p>Rādot "
+"nosaka, vai rādīt vēstules HTML daļu vai vienkāršā teksta daļu.</p><p>Rādot "
 "HTML daļu, vēstules saturs izskatīsies glītāk, bet tas arī palielina risku "
 "ļaunprātīgi izmantot kādu jūsu sistēmas drošības ievainojamību.</p><p>Rādot "
-"vienkāršu tekstu tiks zaudēts gandrīz viss vēstules formatējums, tomēr "
+"vienkāršā teksta daļu, tiks zaudēts gandrīz viss vēstules formatējums, tomēr "
 "ļaunprātīga HTML attēlotāja („QtWebEngine“) potenciāla drošības cauruma "
-"izmantošana tiek padarīta praktiski <em>neiespējama</em></p><p>Tālāk "
+"izmantošana tiek padarīta praktiski <em>neiespējama</em>.</p><p>Tālāk "
 "norādītā iespēja aizsargā pret vienu no HTML vēstuļu biežākajām ļaunprātīgām "
 "izmantošanām, tomēr tā nevar garantēt pret drošības problēmām, kas nebija "
 "zināmas šīs „KMail“ versijas veidošanas laikā.</p><p>Tāpēc ieteicams "
@@ -7742,7 +7700,7 @@ msgstr ""
 #: ui/securitypagegeneraltab.ui:51
 #, kde-format
 msgid "Prefer HTML to plain text"
-msgstr "Dot priekšroku HTML"
+msgstr "Dot priekšroku HTML, nevis vienkāršam tekstam"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, mExternalReferences)
 #: ui/securitypagegeneraltab.ui:60
@@ -7759,14 +7717,14 @@ msgid ""
 "should be aware of the possible problem.</p></qt>"
 msgstr ""
 "<qt><p>Dažas HTML e-pasta reklāmas satur saites uz, piemēram, attēliem, ko "
-"reklamētāji izmanto, lai noskaidrotu vai jūs esat atvēris viņu sūtīto "
+"reklamētāji izmanto, lai noskaidrotu, vai jūs esat atvēris viņu sūtīto "
 "vēstuli (&quot;tīmekļa informatori&quot;).</p><p>Parasti nav nekāda iemesla "
 "vēstulēm ielādēt attēlus no interneta, jo sūtītājs nepieciešamos attēlus "
 "pievieno pašai vēstulei.</p><p>Lai aizsargātu pret ļaunprātīgu HTML "
-"attēlošanas iespēju izmantošanu, „KMai“l šī opcija pēc noklusējuma ir "
-"<em>izslēgta</em>.</p><p>Tomēr, ja jūs tā vēlaties, piemēram, redzēt attālus "
-"HTML vēstulēs, kas tai nav pievienoti, varat šo opciju ieslēgt, tomēr jums "
-"ir jāapzinās iespējamās problēmas.</p></qt>"
+"attēlošanas iespēju izmantošanu, „KMail“ šī opcija pēc noklusējuma ir "
+"<em>izslēgta</em>.</p><p>Tomēr, ja jūs tā vēlaties, piemēram, redzēt HTML "
+"vēstulēs attēlus, kas tām nav pievienoti, varat šo opciju ieslēgt, tomēr "
+"jums ir jāapzinās iespējamās problēmas.</p></qt>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mExternalReferences)
 #: ui/securitypagegeneraltab.ui:63
@@ -7842,7 +7800,7 @@ msgstr "Apskatot, mēģināt automātiski atšifrēt šifrētas vēstules"
 #: ui/securitypagegeneraltab.ui:188
 #, kde-format
 msgid "Certificate && Key Bundle Attachments"
-msgstr "Sertifikātu un atslēgas saišķu piesaistnes"
+msgstr "Sertifikātu un atslēgu saišķu pielikumi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mAutomaticallyImportAttachedKeysCheck)
 #: ui/securitypagegeneraltab.ui:194
@@ -7891,9 +7849,9 @@ msgid ""
 "sense e.g. for customer relationship management, it has been made available."
 "</li></ul></qt>"
 msgstr ""
-"<qt><h3>Vēstules saņemšanas paziņošanas politika</h3><p>MDN vispārīgs "
+"<qt><h3>Vēstules saņemšanas paziņošanas politika</h3><p>MDN ir vispārīgs "
 "jēdziens tam, ko vēl parasti vienkārši sauc par <b>izlasīšanas "
-"apstiprinājumu</b>. Vēstules autors pieprasa lai saņēmēja pasta programma "
+"apstiprinājumu</b>. Vēstules autors pieprasa, lai saņēmēja pasta lietotne "
 "nosūta saņemšanas paziņojumu, lai autors varētu uzzināt, kas ir noticis ar "
 "nosūtīto vēstuli. Parasti saņemšanas paziņojumi ir <b>parādīta</b> (proti, "
 "izlasīta), <b>dzēsta</b> un <b>nosūtīta</b> (proti, pārsūtīta).</"
@@ -7903,13 +7861,13 @@ msgstr ""
 "pieprasījumiem, tikai pavaicājot atļauju lietotājam. Šādā veidā jūs varat "
 "dažām vēstulēm nosūtīt MDN, bet citām ignorēt.</li><li><em>Liegt</em>: "
 "vienmēr nosūta <b>aizliegts</b> paziņojumu. Šis ir tikai <em>nedaudz</em> "
-"labāk nekā vienmēr sūtīt MDN. Autors joprojām zinās, ka vēstule ir nosūtīta, "
-"bet nevarēs pateikt kas tieši ar to ir izdarīts.</li><li><em>Sūtīt vienmēr</"
-"em>: Vienmēr sūta pieprasītos saņemšanas paziņojumus. Tas nozīmē, ka "
-"vēstules autors zinās, kad vēstule tika atvērta, kā arī zinās, kas ar to ir "
-"izdarīts (izlasīta, izdzēsta, utt.). Tas nav ieteicams, bet var noderēt, "
-"piemēram, klientu attiecību pārvaldē, tāpēc eksistē arī šāda iespēja.</li></"
-"ul></qt>"
+"labāk nekā vienmēr sūtīt MDN. Autors joprojām zinās, ka ar vēstuli kaut kas "
+"ir darīts, bet nevarēs pateikt, kas tieši ar to ir izdarīts.</"
+"li><li><em>Sūtīt vienmēr</em>: Vienmēr sūta pieprasītos saņemšanas "
+"paziņojumus. Tas nozīmē, ka vēstules autors zinās, kad vēstule tika atvērta, "
+"kā arī zinās, kas ar to ir izdarīts (izlasīta, izdzēsta, utt.). Tas nav "
+"ieteicams, bet var noderēt, piemēram, klientu attiecību pārvaldē, tāpēc "
+"eksistē arī šāda iespēja.</li></ul></qt>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioIgnore)
 #: ui/securitypagemdntab.ui:33
@@ -8029,22 +7987,19 @@ msgstr "OCSP atbildētāja paraksts:"
 
 #. i18n: ectx: property (whatsThis), widget (KLineEdit, OCSPResponderURL)
 #: ui/smimeconfiguration.ui:74
-#, fuzzy, kde-format
-#| msgid ""
-#| "Enter here the address of the server for online validation of "
-#| "certificates (OCSP responder). The URL is usually starting with http://."
+#, kde-format
 msgid ""
 "Enter here the address of the server for online validation of certificates "
 "(OCSP responder). The URL is usually starting with https://."
 msgstr ""
 "Šeit ievadiet tiešsaistes sertifikātu pārbaudes servera (OCSP atbildētāja) "
-"adresi. Tā parasti sākas ar http://."
+"adresi. Tā parasti sākas ar https://."
 
 #. i18n: ectx: property (text), widget (QCheckBox, ignoreServiceURLCB)
 #: ui/smimeconfiguration.ui:91
 #, kde-format
 msgid "Ignore service URL of certificates"
-msgstr "Ignorēt sertifikātu servisa URL"
+msgstr "Ignorēt sertifikātu pakalpojuma URL"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, doNotCheckCertPolicyCB)
 #: ui/smimeconfiguration.ui:101
@@ -8054,9 +8009,9 @@ msgid ""
 "certificate policy is allowed. If this option is selected, policies are not "
 "checked."
 msgstr ""
-"Noklusēti „GnuPG“ izmanto datni „~/.gnupg/policies.txt“, lai pārbaudītu, vai "
-"sertifikāta politika ir pieļaujama. Ieslēdzot šo iespēju, šī pārbaude netiks "
-"veikta."
+"Pēc noklusējuma „GnuPG“ izmanto datni „~/.gnupg/policies.txt“, lai "
+"pārbaudītu, vai sertifikāta politika ir pieļaujama. Ieslēdzot šo iespēju, šī "
+"pārbaude netiks veikta."
 
 #. i18n: ectx: property (text), widget (QCheckBox, doNotCheckCertPolicyCB)
 #: ui/smimeconfiguration.ui:104
@@ -8071,8 +8026,8 @@ msgid ""
 "If this option is checked, Certificate Revocation Lists are never used to "
 "validate S/MIME certificates."
 msgstr ""
-"Ja šis ir ieslēgts S/MIME sertifikātu pārbaudei nekad netiek izmantoti "
-"Sertifikātu anulēšanas saraksti."
+"Ja šis ir ieslēgts, S/MIME sertifikātu pārbaudei nekad netiek izmantoti "
+"sertifikātu anulēšanas saraksti."
 
 #. i18n: ectx: property (text), widget (QCheckBox, neverConsultCB)
 #: ui/smimeconfiguration.ui:114
@@ -8087,8 +8042,8 @@ msgid ""
 "If this option is checked, missing issuer certificates are fetched when "
 "necessary (this applies to both validation methods, CRLs and OCSP)"
 msgstr ""
-"Ja šis ir ieslēgts, pazuduši izdevēja sertifikāti tiek ielādēti pēc "
-"vajadzības (tas strādā abām pārbaudes metodēm — CRL un OCSP)"
+"Ja šis ir ieslēgts, trūkstošie izdevēju sertifikāti tiek ielādēti pēc "
+"vajadzības (tas attiecas uz abām pārbaudes metodēm — CRL un OCSP)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, fetchMissingCB)
 #: ui/smimeconfiguration.ui:124
@@ -8166,7 +8121,7 @@ msgid ""
 "requests relating to S/MIME. The syntax is host:port, for instance myproxy."
 "nowhere.com:3128."
 msgstr ""
-"Šeit ievadiet jūs HTTP starpniekservera adresi, ko izmantot visiem HTTP "
+"Šeit ievadiet jūsu HTTP starpniekservera adresi, ko izmantot visiem HTTP "
 "pieprasījumiem, kas saistīti ar S/MIME. Sintakse ir „resursdators:ports“, "
 "piemēram „mansstarpniekserveris.nekur.lv:3128“."
 
@@ -8229,17 +8184,17 @@ msgid ""
 msgstr ""
 "Šeit ievadot LDAP serveri, visi LDAP pieprasījumi vispirms tiks sūtīti tam. "
 "Proti, šis iestatījums aizstāj jebkuru norādītu resursdatoru un portu LDAP "
-"URL adresē un tiks izmantots arī tad, ja adresē nav norādīts ports. Citi "
-"LDAP serveri tiks izmantoti tikai tad, ja neizdodas sazināties ar "
-"„starpnieku“.\n"
-"Sintakse ir RESURSDATORS vai RESURSDATORS:PORTS\" Ja PORTS nav norādīts, "
-"programma izmantos 389. portu (standarta LDAP portu)."
+"URL adresē un tiks izmantots arī tad, ja adresē nav norādīts resursdators un "
+"ports. Citi LDAP serveri tiks izmantoti tikai tad, ja neizdodas sazināties "
+"ar „starpnieku“.\n"
+"Sintakse ir „RESURSDATORS“ vai „RESURSDATORS:PORTS“. Ja PORTS nav norādīts, "
+"lietotne izmantos 389. portu (standarta LDAP portu)."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ui/xfaceconfigurator.ui:19
 #, kde-format
 msgid "Send picture with every message:"
-msgstr "Pievienot attēlu katrai vēstulei"
+msgstr "Sūtīt attēlu ar katru vēstuli:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, enableComboBox)
 #: ui/xfaceconfigurator.ui:27
@@ -8273,9 +8228,9 @@ msgid ""
 "message. For example, this could be a picture of you or a glyph. It is shown "
 "in the recipient's mail client (if supported)."
 msgstr ""
-"„KMail“ var katrai vēstulei pievienot mazu (48✕48 pikseļi) melnbaltu attēlu. "
-"Tas var saturēt, piemēram, attēlu ar jums vai kādu logotipu. Tas tiek "
-"parādīts saņēmēja pasta programmā, ja saņēmēja programma to atbalsta."
+"„KMail“ var katrai vēstulei pievienot mazu (48✕48 pikseļi) zemas kvalitātes "
+"attēlu. Tas var saturēt, piemēram, attēlu ar jums vai kādu logotipu. Tas "
+"tiek parādīts saņēmēja pasta lietotnē, ja saņēmēja lietotne to atbalsta."
 
 #. i18n: ectx: property (text), widget (QLabel, modeInfo)
 #: ui/xfaceconfigurator.ui:75
@@ -8284,11 +8239,10 @@ msgid "An informative text about the current mode!"
 msgstr "Informatīvs teksts par pašreizējo režīmu!"
 
 #: undosend/undosendcombobox.cpp:22
-#, fuzzy, kde-format
-#| msgid "%1 seconds"
+#, kde-format
 msgid "1 second"
 msgid_plural "%1 seconds"
-msgstr[0] "%1 sekundes"
+msgstr[0] "%1 sekunde"
 msgstr[1] "%1 sekundes"
 msgstr[2] "%1 sekundes"
 
@@ -8321,7 +8275,7 @@ msgstr "Konta informācija"
 #, kde-format
 msgid "Number and type of accounts configured in KMail (receiver and sender)."
 msgstr ""
-"„KMail“ programmā konfigurēto kontu skaits un tips (kā saņēmējs un "
+"„KMail“ lietotnē konfigurēto kontu skaits un tips (kā saņēmējs un "
 "nosūtītājs)."
 
 #: userfeedback/plugininfosource.cpp:20
@@ -8332,7 +8286,7 @@ msgstr "Spraudņu informācija"
 #: userfeedback/plugininfosource.cpp:25
 #, kde-format
 msgid "Plugins used in KMail."
-msgstr "„KMail“ lietotie spraudņi"
+msgstr "„KMail“ lietotie spraudņi."
 
 #: util.cpp:40
 #, kde-format
@@ -8341,27 +8295,26 @@ msgid ""
 "It appears that this email address from %1 is not being monitored. Do you "
 "wish to reply to this email?"
 msgstr ""
+"Šķiet, ka šī e-pasta adrese no %1 netiek pārraudzīta. Vai vēlaties atbildēt "
+"uz šo vēstuli?"
 
 #: util.cpp:41
-#, fuzzy, kde-format
-#| msgid "Email Address"
+#, kde-format
 msgctxt "@title:window"
 msgid "Email Address not Monitored"
-msgstr "E-pasta adrese"
+msgstr "E-pasta adrese netiek pārraudzīta"
 
 #: util.cpp:42
-#, fuzzy, kde-format
-#| msgid "Do &Not Sign"
+#, kde-format
 msgctxt "@action:button"
 msgid "Do Not Send"
-msgstr "&Nevajag paraksīt"
+msgstr "Nesūtīt"
 
 #: util.cpp:43
-#, fuzzy, kde-format
-#| msgid "&Send Mail"
+#, kde-format
 msgctxt "@action:button"
 msgid "Send EMail"
-msgstr "&Sūtīt pastu"
+msgstr "Sūtīt e-pastu"
 
 #: util.cpp:192
 #, kde-format
@@ -8387,7 +8340,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Unable to start account wizard"
-msgstr "Neizdevās palaist kontu vedni"
+msgstr "Neizdevās palaist konta vedni"
 
 #: widgets/displaymessageformatactionmenu.cpp:19
 #, kde-format
@@ -8398,13 +8351,13 @@ msgstr "Ziņojuma noklusējuma formāts"
 #, kde-format
 msgctxt "@action"
 msgid "Prefer &HTML to Plain Text"
-msgstr "Dot priekšroku &HTML"
+msgstr "Dot priekšroku &HTML, nevis vienkāršam tekstam"
 
 #: widgets/displaymessageformatactionmenu.cpp:30
 #, kde-format
 msgctxt "@action"
 msgid "Prefer &Plain Text to HTML"
-msgstr "Dot priekšroku &vienkāršam tekstam"
+msgstr "Dot priekšroku &vienkāršam tekstam, nevis HTML"
 
 #: widgets/displaymessageformatactionmenu.cpp:36
 #, kde-format
@@ -8413,14 +8366,12 @@ msgid "Use Global Setting"
 msgstr "Lietot globālos iestatījumus"
 
 #: widgets/vacationscriptindicatorwidget.cpp:129
-#, fuzzy, kde-format
-#| msgid "Out of office reply active on server"
-#| msgid_plural "Out of office reply active on servers"
+#, kde-format
 msgid "Out of office reply active on server"
 msgid_plural "Out of office reply active on %1 servers"
-msgstr[0] "Serverī ir ieslēgta „Neesmu birojā“ atbilde"
-msgstr[1] "Serveros ir ieslēgta „Neesmu birojā“ atbilde"
-msgstr[2] "Serveros ir ieslēgta „Neesmu birojā“ atbilde"
+msgstr[0] "„Neesmu birojā“ atbilde ir ieslēgta %1 serverī"
+msgstr[1] "„Neesmu birojā“ atbilde ir ieslēgta %1 serveros"
+msgstr[2] "„Neesmu birojā“ atbilde ir ieslēgta %1 serveros"
 
 #: widgets/zoomlabelwidget.cpp:22
 #, kde-format
@@ -8448,7 +8399,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "Atļaut eksportēt tekstu automātiskās ģenerēšanas redaktoru spraudņos."
 
 #, fuzzy
-#~| msgid "Failed to send (some) queued messages."
 #~ msgid "Fix text to speech support (enqueue messages)"
 #~ msgstr "Neizdevās nosūtīt (dažas) ierindotās vēstules."
 
@@ -8848,12 +8798,10 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Ievadiet rakstzīmju kopu:"
 
 #, fuzzy
-#~| msgid "Do you really want to remove this group and all its snippets?"
 #~ msgid "Do you want to remove this selected charset?"
 #~ msgstr "Vai tiešām vēlaties noņemt šo grupu un visus fragmentus tajā?"
 
 #, fuzzy
-#~| msgid "Charset"
 #~ msgid "Add Charset:"
 #~ msgstr "Rakstzīmju kopa"
 
@@ -8866,7 +8814,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Šī rakstzīmju kopa netiek atbalstīta."
 
 #, fuzzy
-#~| msgid "Encoding"
 #~ msgctxt "Menu item"
 #~ msgid "Encoding"
 #~ msgstr "Kodējums"
@@ -8883,7 +8830,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "qt>"
 
 #, fuzzy
-#~| msgid "Undefined Encryption Key"
 #~ msgctxt "@title:window"
 #~ msgid "Undefined Encryption Key"
 #~ msgstr "Nav norādīta šifrēšanas atslēga"
@@ -8914,8 +8860,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "iespēju tikai, ja jums nav citas izvēles."
 
 #, fuzzy
-#~| msgctxt "type of folder content"
-#~| msgid "Contacts"
 #~ msgid "kontactsummary"
 #~ msgstr "Kontakti"
 
@@ -8923,13 +8867,10 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Rakstīšana"
 
 #, fuzzy
-#~| msgctxt "Miscellaneous template commands menu"
-#~| msgid "Miscellaneous"
 #~ msgid "Miscellaneous"
 #~ msgstr "Dažādi"
 
 #, fuzzy
-#~| msgid "&Automatically sign messages"
 #~ msgid "Automatically sign messages"
 #~ msgstr "&Automātiski parakstīt vēstules"
 
@@ -8971,14 +8912,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Ieslēdziet, lai jūs brīdinātu, ja sūtāt neparakstītu vēstuli."
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>\n"
-#~| "<h1>Warn When Trying To Send Unsigned Messages</h1>\n"
-#~| "If this box is checked, you will be warned when you try to send parts of "
-#~| "or the whole message unsigned.\n"
-#~| "<p>\n"
-#~| "It is recommended to leave this option turned on for maximum integrity.\n"
-#~| "</qt>"
 #~ msgid ""
 #~ "<qt>\n"
 #~ "<h1>Warn When Trying To Send Unsigned Messages</h1>\n"
@@ -9000,14 +8933,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Ieslēdziet, lai jūs brīdinātu, ja sūtāt nešifrētas vēstules."
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>\n"
-#~| "<h1>Warn When Trying To Send Unencrypted Messages</h1>\n"
-#~| "If this box is checked, you will be warned when you try to send parts of "
-#~| "or the whole message unencrypted.\n"
-#~| "<p>\n"
-#~| "It is recommended to leave this option turned on for maximum integrity.\n"
-#~| "</qt>"
 #~ msgid ""
 #~ "<qt>\n"
 #~ "<h1>Warn When Trying To Send Unencrypted Messages</h1>\n"
@@ -9032,14 +8957,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Šifrēšana"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>\n"
-#~| "<h1>Warn If Signature Certificate Expires</h1>\n"
-#~| "Select the minimum number of days the signature certificate should be "
-#~| "valid without issuing a warning.\n"
-#~| "<p>\n"
-#~| "The recommended SPHINX setting is 14 days.\n"
-#~| "</qt>"
 #~ msgid ""
 #~ "<qt>\n"
 #~ "<h1>Warn If Signature Certificate Expires</h1>\n"
@@ -9058,14 +8975,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "</qt>"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>\n"
-#~| "<h1>Warn If CA Certificate Expires</h1>\n"
-#~| "Select the minimum number of days the CA certificate should be valid "
-#~| "without issuing a warning.\n"
-#~| "<p>\n"
-#~| "The recommended SPHINX setting is 14 days.\n"
-#~| "</qt>"
 #~ msgid ""
 #~ "<qt>\n"
 #~ "<h1>Warn If CA Certificate Expires</h1>\n"
@@ -9084,7 +8993,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "</qt>"
 
 #, fuzzy
-#~| msgid "Select Font"
 #~ msgid "Select from Contacts..."
 #~ msgstr "Izvēlēties fontu"
 
@@ -9165,17 +9073,14 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Tēma"
 
 #, fuzzy
-#~| msgid "Prefer HTML to plain text"
 #~ msgid "Prefer HTML to text"
 #~ msgstr "Dot priekšroku HTML"
 
 #, fuzzy
-#~| msgid "Prefer &HTML to Plain Text"
 #~ msgid "Prefer text to HTML"
 #~ msgstr "Dot priekšroku &HTML"
 
 #, fuzzy
-#~| msgid "Reset Font Settings"
 #~ msgid "Use Global Settings"
 #~ msgstr "Atjaunot fontu iesatījumus"
 
@@ -9183,8 +9088,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "&Lietot pielāgotas vēstuļu sagataves šai mapei"
 
 #, fuzzy
-#~| msgctxt "@title:column"
-#~| msgid "->"
 #~ msgctxt "@label No size available"
 #~ msgid "-"
 #~ msgstr "->"
@@ -9201,7 +9104,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "&Aizvietot"
 
 #, fuzzy
-#~| msgid "Use message indicator"
 #~ msgid "Use Less Bandwidth"
 #~ msgstr "Lietot vēstuļu ziņotāju"
 
@@ -9209,7 +9111,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Teksta fragmenti"
 
 #, fuzzy
-#~| msgid "Check Mail In"
 #~ msgid "Check Mail Url Tracking"
 #~ msgstr "Pārbaudīt pastu no"
 
@@ -9227,14 +9128,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "Ieslēdziet, lai jūs brīdinātu, ja sertifikātā nav norādīta e-pasta adrese"
 
 #, fuzzy
-#~| msgid ""
-#~| "<qt>\n"
-#~| "<h1>Warn if receiver's email address is not in certificate</h1>\n"
-#~| "If this option is checked, a warning is issued if the email address of "
-#~| "the receiver is not contained in the certificate used for encrypting.\n"
-#~| "<p>\n"
-#~| "It is recommended to leave this option turned on for maximum security.\n"
-#~| "</qt>"
 #~ msgid ""
 #~ "<qt>\n"
 #~ "<h1>Warn If Receiver's Email Address Is Not In Certificate</h1>\n"
@@ -9253,12 +9146,10 @@ msgstr "Tālummaiņa: %1%"
 #~ "</qt>"
 
 #, fuzzy
-#~| msgid "Warn if &Receiver's Email Address is Not in Certificate"
 #~ msgid "Warn if &receiver's email address is not in certificate"
 #~ msgstr "Brīdināt ja se&rtifikātā nav saņēmēja e-pasta adreses"
 
 #, fuzzy
-#~| msgid "Never sign/encrypt when sa&ving as draft"
 #~ msgid "Always sign/encrypt when sa&ving as draft"
 #~ msgstr "Nekad nevajag parakstīt/šifrēt sa&glabājot kā melnrakstu"
 
@@ -9273,24 +9164,18 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "GnuPG žurnālu skatītājs"
 
 #, fuzzy
-#~| msgid "Select the KMail identity used for this account"
 #~ msgid "Select an identity for this message"
 #~ msgstr "Izvēlieties KMail identitāti šim kontam"
 
 #, fuzzy
-#~| msgid "%1 match (%2)"
-#~| msgid_plural "%1 matches (%2)"
 #~ msgid "Image (%1)"
 #~ msgstr "%1 atbilst (%2)"
 
 #, fuzzy
-#~| msgid "Message Body"
 #~ msgid "Message (*.mbox)"
 #~ msgstr "Vēstules ķermenis"
 
 #, fuzzy
-#~| msgctxt "Permissions"
-#~| msgid "All"
 #~ msgctxt "sync everything"
 #~ msgid "All"
 #~ msgstr "Pilnas"
@@ -9321,135 +9206,104 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "&Kontu vednis..."
 
 #, fuzzy
-#~| msgid "email"
 #~ msgid "kmail2"
 #~ msgstr "e-pasts"
 
 #, fuzzy
-#~| msgid "&Archive File:"
 #~ msgid "Modify Archive Mail"
 #~ msgstr "&Arhīva fails:"
 
 #, fuzzy
-#~| msgid "&Archive File:"
 #~ msgid "Add Archive Mail"
 #~ msgstr "&Arhīva fails:"
 
 #, fuzzy
-#~| msgid "F&ormat:"
 #~ msgid "Format:"
 #~ msgstr "F&ormāts:"
 
 #, fuzzy
-#~| msgid "Path"
 #~ msgid "Path:"
 #~ msgstr "Ceļš"
 
 #, fuzzy
-#~| msgctxt "@label:spinbox Set the size of the logfile to unlimited."
-#~| msgid "unlimited"
 #~ msgid "unlimited"
 #~ msgstr "neierobežots"
 
 #, fuzzy
-#~| msgid "&Archive File:"
 #~ msgid "Configure Archive Mail Agent"
 #~ msgstr "&Arhīva fails:"
 
 #, fuzzy
-#~| msgid "&Archive File:"
 #~ msgid "Archive Mail Agent"
 #~ msgstr "&Arhīva fails:"
 
 #, fuzzy
-#~| msgid "Never Automatically"
 #~ msgid "Archive emails automatically."
 #~ msgstr "Automātiski nekad"
 
 #, fuzzy
-#~| msgctxt "@title:column Name of the mime header."
-#~| msgid "Name"
 #~ msgid "Name"
 #~ msgstr "Nosaukums"
 
 #, fuzzy
-#~| msgid "List Archives"
 #~ msgid "Last archive"
 #~ msgstr "Vēstkopas arhīvi"
 
 #, fuzzy
-#~| msgid "&Archive File:"
 #~ msgid "Next archive in"
 #~ msgstr "&Arhīva fails:"
 
 #, fuzzy
-#~| msgid "Jump to Folder..."
 #~ msgid "Open Containing Folder..."
 #~ msgstr "Pāriet uz mapi..."
 
 #, fuzzy
-#~| msgid "&Archive File:"
 #~ msgid "Archive now"
 #~ msgstr "&Arhīva fails:"
 
 #, fuzzy
-#~| msgid "&Folder:"
 #~ msgid "Folder: %1"
 #~ msgstr "&Mape:"
 
 #, fuzzy
-#~| msgid "&Archive File:"
 #~ msgid "Archive will be done %1"
 #~ msgstr "&Arhīva fails:"
 
 #, fuzzy
-#~| msgid ""
-#~| "You have chosen to send all queued email using an unencrypted transport, "
-#~| "do you want to continue? "
 #~ msgid "Do you want to delete selected items? Do you want to continue?"
 #~ msgstr ""
 #~ "Jūs izvēlējāties nosūtīt visas ierindotās vēstules izmantojot nešifrētu "
 #~ "transportu, vai vēlaties turpināt? "
 
 #, fuzzy
-#~| msgid "Remove Identity"
 #~ msgid "Remove items"
 #~ msgstr "Noņemt identitāti"
 
 #, fuzzy
-#~| msgid "Go to Archive"
 #~ msgid "Start to archive %1"
 #~ msgstr "Iet uz arhīvu"
 
 #, fuzzy
-#~| msgid "Configure KMail..."
 #~ msgid "Configure"
 #~ msgstr "Konfigurēt KMail..."
 
 #, fuzzy
-#~| msgid "&Find Messages..."
 #~ msgid "Follow Up Reminder Agent"
 #~ msgstr "&Meklēt vēstules..."
 
 #, fuzzy
-#~| msgctxt "Email recipient"
-#~| msgid "To"
 #~ msgid "To"
 #~ msgstr "Kam"
 
 #, fuzzy
-#~| msgid "Answer: "
 #~ msgid "Answer"
 #~ msgstr "Atbilde: "
 
 #, fuzzy
-#~| msgid "Receiver"
 #~ msgid "Received"
 #~ msgstr "Saņēmējs"
 
 #, fuzzy
-#~| msgctxt "@title Message template"
-#~| msgid "New Message"
 #~ msgid "Show Message"
 #~ msgstr "Jauna vēstule"
 
@@ -9488,12 +9342,10 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Žurnalēt filtru darbības"
 
 #, fuzzy
-#~| msgid "Log size limit:"
 #~ msgid "Log size limit:"
 #~ msgstr "Žurnāla izmēra ierobežojums:"
 
 #, fuzzy
-#~| msgid "KB"
 #~ msgid " KB"
 #~ msgstr "KB"
 
@@ -9526,108 +9378,83 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "<b>Filtra noteikumi atbilst.</b>"
 
 #, fuzzy
-#~| msgid "Filter Log Viewer"
 #~ msgctxt "Notification when the filter log was enabled"
 #~ msgid "Mail Filter Log Enabled"
 #~ msgstr "Filtru žurnāla skatītājs"
 
 #, fuzzy
-#~| msgctxt "@info:status Finished view fill"
-#~| msgid "Ready"
 #~ msgid "Ready"
 #~ msgstr "Pabeigts"
 
 #, fuzzy
-#~| msgid "Filtering"
 #~ msgid "Filtering in %1"
 #~ msgstr "Filtrēšana"
 
 #, fuzzy
-#~| msgid "Send Later"
 #~ msgid "Send Later Agent"
 #~ msgstr "Sūtīt vēlāk"
 
 #, fuzzy
-#~| msgid "Send Later"
 #~ msgid "Send around"
 #~ msgstr "Sūtīt vēlāk"
 
 #, fuzzy
-#~| msgid "Message Body"
 #~ msgid "Message Id"
 #~ msgstr "Vēstules ķermenis"
 
 #, fuzzy
-#~| msgid "Send Now"
 #~ msgid "Send now"
 #~ msgstr "Sūtīt uzreiz"
 
 #, fuzzy
-#~| msgctxt "Permissions"
-#~| msgid "None"
 #~ msgid "No"
 #~ msgstr "Nav"
 
 #, fuzzy
-#~| msgid "Do you really want to remove this group and all its snippets?"
 #~ msgid "Do you want to remove messages as well?"
 #~ msgstr "Vai tiešām vēlaties noņemt šo grupu un visus fragmentus tajā?"
 
 #, fuzzy
-#~| msgid " messages"
 #~ msgid "Remove messages"
 #~ msgstr " vēstules"
 
 #, fuzzy
-#~| msgid " message"
-#~| msgid_plural " messages"
 #~ msgid "Not message found."
 #~ msgstr " ziņa"
 
 #, fuzzy
-#~| msgid " message"
-#~| msgid_plural " messages"
 #~ msgid "No message found."
 #~ msgstr " ziņa"
 
 #, fuzzy
-#~| msgid "Error while retrieving messages."
 #~ msgid "Error during fetching message."
 #~ msgstr "Kļūda ielādējot vēstules."
 
 #, fuzzy
-#~| msgid "Copy or Move Messages to %1"
 #~ msgid "Cannot fetch message. %1"
 #~ msgstr "Kopēt vai pārvietot vēstules uz %1"
 
 #, fuzzy
-#~| msgid "Message List - Unread Messages"
 #~ msgid "Message is not a real message"
 #~ msgstr "Vēstuļu saraksts - nelasītas vēstules"
 
 #, fuzzy
-#~| msgid "Copy or Move Messages to %1"
 #~ msgid "Cannot send message."
 #~ msgstr "Kopēt vai pārvietot vēstules uz %1"
 
 #, fuzzy
-#~| msgctxt "@info:tooltip Formats to something like 'Messages sent Yesterday'"
-#~| msgid "Messages sent %1"
 #~ msgid "Message sent"
 #~ msgstr "%1 nosūtītas vēstules"
 
 #, fuzzy
-#~| msgid "Error"
 #~ msgid "Error found"
 #~ msgstr "Kļūda"
 
 #, fuzzy
-#~| msgid "Save As..."
 #~ msgid "Save..."
 #~ msgstr "Saglabāt kā.."
 
 #, fuzzy
-#~| msgid "View Attachment: %1"
 #~ msgctxt "@title:window"
 #~ msgid "Properties for Attachment %1"
 #~ msgstr "Skatīt pielikumu: %1"
@@ -9636,82 +9463,66 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr " baitiem"
 
 #, fuzzy
-#~| msgid "Please select an action."
 #~ msgctxt "@info"
 #~ msgid "Must select an item first."
 #~ msgstr "Lūdzu izvēlieties darbību."
 
 #, fuzzy
-#~| msgid "Unable to open archive for writing."
 #~ msgctxt "@info"
 #~ msgid "Unable to open file for writing, check file permissions."
 #~ msgstr "Neizdevās atvērt arhīvu rakstīšanai."
 
 #, fuzzy
-#~| msgctxt "@title:tab View settings for a folder."
-#~| msgid "View"
 #~ msgctxt "@action:inmenu"
 #~ msgid "View"
 #~ msgstr "Skats"
 
 #, fuzzy
-#~| msgid "Open With..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "View With..."
 #~ msgstr "Atvērt ar..."
 
 #, fuzzy
-#~| msgid "Forward To..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "Extract To..."
 #~ msgstr "Pārsūtīt..."
 
 #, fuzzy
-#~| msgid "Properties"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Properties"
 #~ msgstr "Īpašības"
 
 #, fuzzy
-#~| msgid "Message Part Properties"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Message Properties"
 #~ msgstr "Vēstules daļas īpašības"
 
 #, fuzzy
-#~| msgctxt "@title Message template"
-#~| msgid "New Message"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Show Message Text"
 #~ msgstr "Jauna vēstule"
 
 #, fuzzy
-#~| msgid "New Message To..."
 #~ msgctxt "@action:inmenu"
 #~ msgid "Save Message Text As..."
 #~ msgstr "Jauna vēstule..."
 
 #, fuzzy
-#~| msgid "Default folder"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Default Folder..."
 #~ msgstr "Noklusētā mape"
 
 #, fuzzy
-#~| msgid "No folder selected"
 #~ msgctxt "@info:status"
 #~ msgid "No file loaded"
 #~ msgstr "Nav norādīta mape"
 
 #, fuzzy
-#~| msgid "Unable to open folder '%1'."
 #~ msgctxt "@info"
 #~ msgid "Unable to open file \"%1\"."
 #~ msgstr "Neizdevās atvert mapi '%1'."
 
 #, fuzzy
-#~| msgctxt "filename for the %1-th unnamed attachment"
-#~| msgid "attachment.%1"
 #~ msgctxt "@info:status"
 #~ msgid "%1 attachment found"
 #~ msgid_plural "%1 attachments found"
@@ -9720,140 +9531,111 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr[2] "pielikums.%1"
 
 #, fuzzy
-#~| msgid "Save to File"
 #~ msgctxt "@title:window"
 #~ msgid "Open TNEF File"
 #~ msgstr "Saglabāt failā"
 
 #, fuzzy
-#~| msgid "Failed to create folder"
 #~ msgctxt "@info"
 #~ msgid "Unable to extract file \"%1\"."
 #~ msgstr "Neizdevās izveidot mapi"
 
 #, fuzzy
-#~| msgid "The file does not contain a message."
 #~ msgctxt "@info"
 #~ msgid "The message does not contain any Rich Text data."
 #~ msgstr "Šis fails nesatur vēstuli"
 
 #, fuzzy
-#~| msgid "Unable to open archive for writing."
 #~ msgctxt "@info"
 #~ msgid "Unable to open file \"%1\" for writing, check file permissions."
 #~ msgstr "Neizdevās atvērt arhīvu rakstīšanai."
 
 #, fuzzy
-#~| msgid "&Open with '%1'"
 #~ msgid "Open &with %1"
 #~ msgstr "&Atvērt ar '%1'"
 
 #, fuzzy
-#~| msgid "%"
 #~ msgctxt "@item:inmenu Open With, %1 is application name"
 #~ msgid "%1"
 #~ msgstr "%"
 
 #, fuzzy
-#~| msgid "&Open With..."
 #~ msgctxt "@title:menu"
 #~ msgid "&Open With"
 #~ msgstr "&Atvērt ar..."
 
 #, fuzzy
-#~| msgid "Other Actio&ns..."
 #~ msgctxt "@action:inmenu Open With"
 #~ msgid "&Other..."
 #~ msgstr "Citas &darbības..."
 
 #, fuzzy
-#~| msgid "&Open With..."
 #~ msgctxt "@title:menu"
 #~ msgid "&Open With..."
 #~ msgstr "&Atvērt ar..."
 
 #, fuzzy
-#~| msgctxt "message status"
-#~| msgid "Action Item"
 #~ msgid "&Action"
 #~ msgstr "Nepieciešama darbība"
 
 #, fuzzy
-#~| msgid "To Field Name"
 #~ msgctxt "@title:column file name"
 #~ msgid "File Name"
 #~ msgstr "Saņēmēja lauka pilns vārds"
 
 #, fuzzy
-#~| msgid "Type"
 #~ msgctxt "@title:column file type"
 #~ msgid "File Type"
 #~ msgstr "Tips"
 
 #, fuzzy
-#~| msgid "Size"
 #~ msgctxt "@title:column file size"
 #~ msgid "Size"
 #~ msgstr "Izmērs"
 
 #, fuzzy
-#~| msgid "Additional arguments for chiasmus:"
 #~ msgid "An optional argument 'file' "
 #~ msgstr "Papildus chiasmus argumenti:"
 
 #, fuzzy
-#~| msgid "Message Part Properties"
 #~ msgid "Message Properties"
 #~ msgstr "Vēstules daļas īpašības"
 
 #, fuzzy
-#~| msgctxt "@title:column Name of the mime header."
-#~| msgid "Name"
 #~ msgctxt "@title:column property name"
 #~ msgid "Name"
 #~ msgstr "Nosaukums"
 
 #, fuzzy
-#~| msgctxt "@title:column Value of the mimeheader."
-#~| msgid "Value"
 #~ msgctxt "@title:column property value"
 #~ msgid "Value"
 #~ msgstr "Vērtība"
 
 #, fuzzy
-#~| msgctxt "@label:textbox Description of the option"
-#~| msgid "Description:"
 #~ msgid "Description:"
 #~ msgstr "Apraksts:"
 
 #, fuzzy
-#~| msgid "Index:"
 #~ msgid "Index:"
 #~ msgstr "Indekss:"
 
 #, fuzzy
-#~| msgid "&Template type:"
 #~ msgid "MIME type:"
 #~ msgstr "&Sagataves veids:"
 
 #, fuzzy
-#~| msgid "Importing folder %1"
 #~ msgid "Improved virtual folders"
 #~ msgstr "Importē mapi %1"
 
 #, fuzzy
-#~| msgid "Trash folder:"
 #~ msgid "Tag folders"
 #~ msgstr "Miskastes mape:"
 
 #, fuzzy
-#~| msgid "Check Mail"
 #~ msgid "Check Url"
 #~ msgstr "Pārbaudīt pastu"
 
 #, fuzzy
-#~| msgctxt "Corresponds to Folder->Move All Messages to Trash"
-#~| msgid "Ask for co&nfirmation before moving all messages to trash"
 #~ msgid "Ask for confirmation before moving all messages to trash"
 #~ msgstr "Vaicāt apstipri&nājumu, pirms pārvietot visas vēstules uz miskasti"
 
@@ -9865,12 +9647,10 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Rāmis apkārt HTML vēstuļu brīdinājumam"
 
 #, fuzzy
-#~| msgid "Ta&g Settings"
 #~ msgid "Plugins Settings"
 #~ msgstr "Ta&gu iestatījumi"
 
 #, fuzzy
-#~| msgid "GnuPG support"
 #~ msgid "Plugins"
 #~ msgstr "GnuPG atbalsts "
 
@@ -9934,7 +9714,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "un vēstuļu rakstītāja \"Pievienot manu sertifikātu\" iespējai."
 
 #, fuzzy
-#~| msgid "Act on new/unread mail in this folder"
 #~ msgid "Show unread mail in tray icon"
 #~ msgstr "Darboties ar jaunām/nelasītām vēstulēm šajā mapē."
 
@@ -9949,23 +9728,18 @@ msgstr "Tālummaiņa: %1%"
 #~ "individuālām vēstulēm."
 
 #, fuzzy
-#~| msgid "KMail Filter"
 #~ msgid "Mail Merge"
 #~ msgstr "KMail filtrs"
 
 #, fuzzy
-#~| msgid "&View Source"
 #~ msgid "Source:"
 #~ msgstr "Skatīt pirm&kodu"
 
 #, fuzzy
-#~| msgid "Storage Size"
 #~ msgid "Manage Storage Service"
 #~ msgstr "Glabāšanas izmērs"
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not start certificate manager; please check your installation."
 #~ msgid ""
 #~ "Could not start storage service manager; please check your installation."
 #~ msgstr ""
@@ -9973,12 +9747,10 @@ msgstr "Tālummaiņa: %1%"
 #~ "instalāciju."
 
 #, fuzzy
-#~| msgid "A critical error occurred. Processing stops here."
 #~ msgid "An error occurred while sending the file."
 #~ msgstr "Notika kritiska kļūda. Apstrāde tika apturēta."
 
 #, fuzzy
-#~| msgid "Load Profile"
 #~ msgid "Upload file"
 #~ msgstr "Ielādēt profilu"
 
@@ -10004,28 +9776,22 @@ msgstr "Tālummaiņa: %1%"
 #~ "izmantota noklusētā sagatavju mape."
 
 #, fuzzy
-#~| msgctxt "@action:inmenu Font setting"
-#~| msgid "Custom..."
 #~ msgid "Zoom..."
 #~ msgstr "Pielāgots..."
 
 #, fuzzy
-#~| msgid "Reset Font"
 #~ msgid "Reset"
 #~ msgstr "Atstatīt fontu"
 
 #, fuzzy
-#~| msgid "Lose Characters"
 #~ msgid "Insert Special Character"
 #~ msgstr "Padaudēs rakstzīmes"
 
 #, fuzzy
-#~| msgid "Foreground Color"
 #~ msgid "Background Color"
 #~ msgstr "Priekšplāna krāsa"
 
 #, fuzzy
-#~| msgid "Use the selected identity by default"
 #~ msgid "Use the selected value as your identity for future messages"
 #~ msgstr "Noklusēti izmantot izvēlēto identitāti"
 
@@ -10059,10 +9825,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "vēstules rakstīšanas logos."
 
 #, fuzzy
-#~| msgid ""
-#~| "Remember this identity, so that it will be used in future composer "
-#~| "windows as well.\n"
-#~| "        "
 #~ msgid ""
 #~ "Remember this dictionary, so that it will be used in future composer "
 #~ "windows as well.\n"
@@ -10076,17 +9838,14 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Apciemota saite"
 
 #, fuzzy
-#~| msgid "&Account Wizard..."
 #~ msgid "&Import Wizard..."
 #~ msgstr "&Kontu vednis..."
 
 #, fuzzy
-#~| msgid "Prefer &HTML to Plain Text"
 #~ msgid "Prefer Html To Text"
 #~ msgstr "Dot priekšroku &HTML"
 
 #, fuzzy
-#~| msgid "Prefer &HTML to Plain Text"
 #~ msgid "Prefer Text To Html"
 #~ msgstr "Dot priekšroku &HTML"
 
@@ -10301,7 +10060,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Pret&vīrusu vednis..."
 
 #, fuzzy
-#~| msgid "no proxy"
 #~ msgid "Proxy"
 #~ msgstr "bez starpniekservera"
 
@@ -10313,25 +10071,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "uzgaidiet . . .</p>&nbsp;"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "%1: KMail version; %2: help:// URL; %3: homepage URL; %4: generated list "
-#~| "of new features; %5: First-time user text (only shown on first start); "
-#~| "%6: generated list of important changes; --- end of comment ---"
-#~| msgid ""
-#~| "<h2 style='margin-top: 0px;'>Welcome to KMail %1</h2><p>KMail is the "
-#~| "email client for the K Desktop Environment. It is designed to be fully "
-#~| "compatible with Internet mailing standards including MIME, SMTP, POP3 "
-#~| "and IMAP.</p>\n"
-#~| "<ul><li>KMail has many powerful features which are described in the <a "
-#~| "href=\"%2\">documentation</a></li>\n"
-#~| "<li>The <a href=\"%3\">KMail homepage</A> offers information about new "
-#~| "versions of KMail</li></ul>\n"
-#~| "%6\n"
-#~| "%4\n"
-#~| "%5\n"
-#~| "<p>We hope that you will enjoy KMail.</p>\n"
-#~| "<p>Thank you,</p>\n"
-#~| "<p style='margin-bottom: 0px'>&nbsp; &nbsp; The KMail Team</p>"
 #~ msgctxt ""
 #~ "%1: KMail version; %2: help:// URL; %3: generated list of new features; "
 #~ "%4: First-time user text (only shown on first start); %5: generated list "
@@ -10419,10 +10158,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "bultu taustiņus pa kreisi un pa labi?</p>\n"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>...that you can rapidly create filters on sender, recipient,\n"
-#~| "subject and mailing lists with <em>Message-&gt;Create&nbsp;Filter</em>?</"
-#~| "p>\n"
 #~ msgid ""
 #~ "<p>...that you can rapidly create filters on sender, recipient,\n"
 #~ "subject and mailing lists with <em>Message-&gt;Create Filter</em>?</p>\n"
@@ -10432,13 +10167,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "em>?</p>\n"
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>...that you can associate mailing lists with folders in the\n"
-#~| "<em>Folder-&gt;Mailing List Management</em> dialog? You can then use\n"
-#~| "<em>Message-&gt;New&nbsp;Message&nbsp;to&nbsp;Mailing&nbsp;List...</em>\n"
-#~| "to open the composer with the mailing list address preset.\n"
-#~| "Alternatively, you can click with the middle mouse button on the folder."
-#~| "</p>\n"
 #~ msgid ""
 #~ "<p>...that you can associate mailing lists with folders in the\n"
 #~ "<em>Folder-&gt;Mailing List Management</em> dialog? You can then use\n"
@@ -10510,12 +10238,10 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "&Pīkstiens"
 
 #, fuzzy
-#~| msgid "email"
 #~ msgid "kmail"
 #~ msgstr "e-pasts"
 
 #, fuzzy
-#~| msgid "Configure &Filters..."
 #~ msgid "Configure Web Shortcuts..."
 #~ msgstr "Konfigurēt &filtrus..."
 
@@ -10523,17 +10249,14 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Rediģēt nesenās adreses..."
 
 #, fuzzy
-#~| msgid "Edit Recent Addresses..."
 #~ msgid "Edit, add or remove recent addresses"
 #~ msgstr "Rediģēt nesenās adreses..."
 
 #, fuzzy
-#~| msgid "Configure KMail..."
 #~ msgid "Configure Email Blacklist..."
 #~ msgstr "Konfigurēt KMail..."
 
 #, fuzzy
-#~| msgid "&Help"
 #~ msgid "Help"
 #~ msgstr "&Palīdzība"
 
@@ -10547,27 +10270,22 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Noņe&mt citēšanas rakstzīmes"
 
 #, fuzzy
-#~| msgid "Lose the formatting?"
 #~ msgid "Paste Without Formatting"
 #~ msgstr "Vai zaudēt formatējumu?"
 
 #, fuzzy
-#~| msgid "Configure KMail..."
 #~ msgid "Configure..."
 #~ msgstr "Konfigurēt KMail..."
 
 #, fuzzy
-#~| msgid "Chang&e..."
 #~ msgid "Change Case"
 #~ msgstr "Mai&nīt..."
 
 #, fuzzy
-#~| msgid "Date: "
 #~ msgid "Date:"
 #~ msgstr "Datums: "
 
 #, fuzzy
-#~| msgid "Show s&igned/encrypted text after composing"
 #~ msgid "Show signed/encrypted text after composing"
 #~ msgstr "Pēc vēstules uzrakstīšanas parādīt &parakstīto šifrēto tekstu"
 
@@ -10585,13 +10303,10 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Pēc vēstules uzrakstīšanas parādīt &parakstīto šifrēto tekstu"
 
 #, fuzzy
-#~| msgctxt "@title:tab"
-#~| msgid "POP Settings"
 #~ msgid "Chiasmus Settings..."
 #~ msgstr "POP iestatījumi"
 
 #, fuzzy
-#~| msgid "&Rename"
 #~ msgid "name"
 #~ msgstr "Pā&rdēvēt"
 
@@ -10650,12 +10365,10 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Pārbudīt vai ir KMail D-Bus saskarne"
 
 #, fuzzy
-#~| msgid "KMail Question"
 #~ msgid "KMail Migration"
 #~ msgstr "KMail jautājums"
 
 #, fuzzy
-#~| msgid "Migrate Mail Files?"
 #~ msgid "Migration Failed"
 #~ msgstr "Migrēt pastkastes failus?"
 
@@ -10669,7 +10382,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Jauns &logs"
 
 #, fuzzy
-#~| msgid "Remove Entry"
 #~ msgid "Remove account?"
 #~ msgstr "Izņemt ierakstu..."
 
@@ -10680,68 +10392,53 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "&Noņemt"
 
 #, fuzzy
-#~| msgid "Message Id"
 #~ msgid "Message Delayed..."
 #~ msgstr "Vēstules Id"
 
 #, fuzzy
-#~| msgid "Add new tag"
 #~ msgid "Addnewtag..."
 #~ msgstr "Pievienot jaunu tagu"
 
 #, fuzzy
-#~| msgid "Modify Account"
 #~ msgid "Edit Accounts Order"
 #~ msgstr "Rediģēt kontu"
 
 #, fuzzy
-#~| msgid "&Use custom colors"
 #~ msgid "Use custom order"
 #~ msgstr "&Lietot pielāgotas krāsas"
 
 #, fuzzy
-#~| msgctxt "Move selected filter up."
-#~| msgid "Up"
 #~ msgctxt "Move selected account up."
 #~ msgid "Up"
 #~ msgstr "Uz augšu"
 
 #, fuzzy
-#~| msgctxt "Move selected filter down."
-#~| msgid "Down"
 #~ msgctxt "Move selected account down."
 #~ msgid "Down"
 #~ msgstr "Uz leju"
 
 #, fuzzy
-#~| msgctxt "@item:inlistbox Inline mail forwarding"
-#~| msgid "Inline"
 #~ msgid "online"
 #~ msgstr "Iekļauti"
 
 #, fuzzy
-#~| msgid "Account Name"
 #~ msgid "Agent Name"
 #~ msgstr "Konts nosaukums"
 
 #, fuzzy
-#~| msgid "Warn if the number of recipients is larger than"
 #~ msgid "Warn when inserting attachments larger than:"
 #~ msgstr "Brīdināt, ja saņēmēju skaits ir lielāks par"
 
 #, fuzzy
-#~| msgid "MB"
 #~ msgctxt "mega bytes"
 #~ msgid " MB"
 #~ msgstr "MB"
 
 #, fuzzy
-#~| msgid "Save Attachment As"
 #~ msgid "Use storage service for big attachment"
 #~ msgstr "Saglabā pielikumu kā"
 
 #, fuzzy
-#~| msgid "Save Attachment As"
 #~ msgid "Use storage service when attachment is larger than this limit"
 #~ msgstr "Saglabā pielikumu kā"
 
@@ -10764,61 +10461,47 @@ msgstr "Tālummaiņa: %1%"
 #~ "to kalendāram."
 
 #, fuzzy
-#~| msgid "Search folder &name:"
 #~ msgctxt "@label:listbox"
 #~ msgid "Archive folder name:"
 #~ msgstr "Meklēt mapes &nosaukumu:"
 
 #, fuzzy
-#~| msgid "Configure &Filters..."
 #~ msgid "&Configure Folder Archive Agent..."
 #~ msgstr "Konfigurēt &filtrus..."
 
 #, fuzzy
-#~| msgid "Use recent addresses for autocompletion"
 #~ msgid "Recipient auto-completion"
 #~ msgstr "Izmantot nesen lietotās adreses automātiskai pabeigšanai"
 
 #, fuzzy
-#~| msgid "Distribution Lists"
 #~ msgid "Distribution lists"
 #~ msgstr "Adresātu saraksti"
 
 #, fuzzy
-#~| msgid "Perfect and by References"
 #~ msgid "Per-contact crypto preferences"
 #~ msgstr "Perfekti un pēc atsaucēm"
 
 #, fuzzy
-#~| msgid "KWallet Not Available"
 #~ msgid "Search Not Available"
 #~ msgstr "Nav pieejams KWallet"
 
 #, fuzzy
-#~| msgid "&Debug Sieve..."
 #~ msgid "Debug Nepomuk..."
 #~ msgstr "Atkļū&dot Sieve..."
 
 #, fuzzy
-#~| msgid "Messages"
 #~ msgid "Messages:"
 #~ msgstr "Vēstules"
 
 #, fuzzy
-#~| msgctxt "type of folder storage"
-#~| msgid "Search"
 #~ msgid "Search"
 #~ msgstr "Meklēt"
 
 #, fuzzy
-#~| msgid " message"
-#~| msgid_plural " messages"
 #~ msgid "No message found"
 #~ msgstr " ziņa"
 
 #, fuzzy
-#~| msgid " message"
-#~| msgid_plural " messages"
 #~ msgid "1 message found"
 #~ msgid_plural "%1 messages found"
 #~ msgstr[0] " ziņa"
@@ -10826,27 +10509,22 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr[2] " ziņu"
 
 #, fuzzy
-#~| msgid "Error connecting to server %1"
 #~ msgid "Error on fetching item"
 #~ msgstr "Kļūda savienojoties ar serveri %1"
 
 #, fuzzy
-#~| msgid "Save Attachment As"
 #~ msgid "Use Storage Service for Attachments"
 #~ msgstr "Saglabā pielikumu kā"
 
 #, fuzzy
-#~| msgid "Send Later"
 #~ msgid "Send Later Preferences..."
 #~ msgstr "Sūtīt vēlāk"
 
 #, fuzzy
-#~| msgid "Configure &Filters..."
 #~ msgid "Configure Send Later Agent..."
 #~ msgstr "Konfigurēt &filtrus..."
 
 #, fuzzy
-#~| msgid "Configure &Notifications..."
 #~ msgid "Configure Vacation"
 #~ msgstr "Ko&nfigurēt paziņojumus..."
 
@@ -10864,7 +10542,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Nav konfigurēta servera puses filtrēšana"
 
 #, fuzzy
-#~| msgid "&Mail Transport"
 #~ msgid "&Translator"
 #~ msgstr "&Pasta transports:"
 
@@ -10882,13 +10559,10 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Brīdināt, ja ir norādīti varāk nekā šitik saņēmēji"
 
 #, fuzzy
-#~| msgid "Moving messages to trash failed."
 #~ msgid "Moving messages to trash failed"
 #~ msgstr "Neizdevās pārvietot vēstules uz miskasti."
 
 #, fuzzy
-#~| msgctxt "type of folder storage"
-#~| msgid "Search"
 #~ msgctxt "@title:window"
 #~ msgid "Search"
 #~ msgstr "Meklēt"
@@ -10905,27 +10579,22 @@ msgstr "Tālummaiņa: %1%"
 #~ "paliek iespēja atslēgt parakstīšanu individuālām vēstulēm."
 
 #, fuzzy
-#~| msgid "Message"
 #~ msgid "Message:"
 #~ msgstr "Vēstule"
 
 #, fuzzy
-#~| msgid "Show favorite folder view"
 #~ msgid "Do not show the favorite folders view."
 #~ msgstr "Rādīt iecienīto mapju skatu"
 
 #, fuzzy
-#~| msgid "Show favorite folder view"
 #~ msgid "Show favorite folders in icon mode."
 #~ msgstr "Rādīt iecienīto mapju skatu"
 
 #, fuzzy
-#~| msgid "Show favorite folder view"
 #~ msgid "Show favorite folders in list mode."
 #~ msgstr "Rādīt iecienīto mapju skatu"
 
 #, fuzzy
-#~| msgid "New Mail Notification"
 #~ msgid "New Mail Notifier Agent"
 #~ msgstr "Jaunu vēstuļu paziņojums"
 
@@ -10988,12 +10657,10 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Saņemts jauns pasts"
 
 #, fuzzy
-#~| msgid "Custom Templates"
 #~ msgid "Custom Headers Style"
 #~ msgstr "Pielāgotas sagataves"
 
 #, fuzzy
-#~| msgid "Tag List"
 #~ msgid "As List"
 #~ msgstr "Tagu saraksts"
 
@@ -11014,7 +10681,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Pievienot vēstulei 'galveni'"
 
 #, fuzzy
-#~| msgid "in address book"
 #~ msgid "Add address book"
 #~ msgstr "ir adrešu grāmatā"
 
@@ -11034,7 +10700,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Pievienot tagu"
 
 #, fuzzy
-#~| msgid "File Already Exists"
 #~ msgid "Tag %1 already exists"
 #~ msgstr "Fails jau pastāv"
 
@@ -11112,15 +10777,12 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "<b>%f</b> tiks aizvietots ar rediģējamā faila nosaukumu."
 
 #, fuzzy
-#~| msgid ""
-#~| "Could not start certificate manager. Please check your installation."
 #~ msgid "Could not start backupmail. Please check your installation."
 #~ msgstr ""
 #~ "Neizdevās palaist sertifikātu pārvaldnieku. Lūdzu pārbaudiet jūsu "
 #~ "instalāciju."
 
 #, fuzzy
-#~| msgid "Unable to create account"
 #~ msgid "Unable to start backupmail"
 #~ msgstr "Neizdevās izveidot kontu"
 
@@ -11150,14 +10812,10 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Rādīt pogu &rīkjoslā"
 
 #, fuzzy
-#~| msgid "Show attachment list."
 #~ msgid "Show tree attachment"
 #~ msgstr "Rādītu pielikumu sarakstu."
 
 #, fuzzy
-#~| msgid ""
-#~| "When encrypting emails, always also encr&ypt to the certificate of my "
-#~| "own identity"
 #~ msgid ""
 #~ "When encrypting emails, always also encrypt to the certificate of my own "
 #~ "identity"
@@ -11176,12 +10834,10 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Speciāls &transports:"
 
 #, fuzzy
-#~| msgid "Searching in %1 (message %2)"
 #~ msgid "Searching in %1"
 #~ msgstr "Meklē iekš %1 (vēstule %2)"
 
 #, fuzzy
-#~| msgid "Distribution list \"%1\" is empty, it cannot be used."
 #~ msgid "Distributions lists %1 are empty, they cannot be used."
 #~ msgstr "Adresātu saraksts \"%1\" ir tukšs, to nevar izmantot."
 
@@ -11189,7 +10845,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Neizdevās arhivēt mapi '%1'."
 
 #, fuzzy
-#~| msgid "Archiving failed."
 #~ msgid "Archiving failed"
 #~ msgstr "Arhivēšana neizdevās."
 
@@ -11228,7 +10883,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Neizdevās izveido mapju struktūru arhīva failā mapei '%1'."
 
 #, fuzzy
-#~| msgid "Unable to retrieve a message for folder '%1'."
 #~ msgid "Unable to get message list for folder %1."
 #~ msgstr "Neizdevās iegūt vēstuli no mapes '%1'."
 
@@ -11452,8 +11106,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Nevar apstādāt vēstules: "
 
 #, fuzzy
-#~| msgid "%1 match so far (%2)"
-#~| msgid_plural "%1 matches so far (%2)"
 #~ msgid "%1 match so far"
 #~ msgid_plural "%1 matches so far"
 #~ msgstr[0] "pagaidām %1 atbilstība (%2)"
@@ -11464,7 +11116,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Vēstuļu saraksts - jaunas vēstules"
 
 #, fuzzy
-#~| msgid "Cryptography"
 #~ msgctxt "Preferred format:"
 #~ msgid "Crypto"
 #~ msgstr "Kriptogrāfija"
@@ -11652,8 +11303,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "nav skaidrs kas apmeklē kuru notikumu."
 
 #, fuzzy
-#~| msgid ""
-#~| "This setting allows you to disable alarms for folders shared by others. "
 #~ msgid ""
 #~ "This setting allows you to disable alarms for folders shared by others."
 #~ msgstr ""
@@ -11661,7 +11310,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "citi. "
 
 #, fuzzy
-#~| msgid "Block free/&busy and alarms locally"
 #~ msgid "Block alarms locally"
 #~ msgstr "Lokāli bloķēt &brīvs/aizņemts un atgādinājumus"
 
@@ -11701,13 +11349,11 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Pamata"
 
 #, fuzzy
-#~| msgid "Snippet %1"
 #~ msgctxt "@action"
 #~ msgid "Snippet %1"
 #~ msgstr "Fragments %1"
 
 #, fuzzy
-#~| msgid "Add Group"
 #~ msgctxt "@title:window"
 #~ msgid "Add Group"
 #~ msgstr "Pievienot grupu"
@@ -11722,27 +11368,22 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Rediģēt grupu"
 
 #, fuzzy
-#~| msgid "Rename..."
 #~ msgid "Rename &Group..."
 #~ msgstr "Pārdēvēt..."
 
 #, fuzzy
-#~| msgid "&Remove"
 #~ msgid "&Remove Group"
 #~ msgstr "Aiz&vākt"
 
 #, fuzzy
-#~| msgid "Text Snippets"
 #~ msgid "&Insert Snippet"
 #~ msgstr "Teksta fragmenti"
 
 #, fuzzy
-#~| msgid "Edit Snippet"
 #~ msgid "&Edit Snippet..."
 #~ msgstr "Rediģēt fragmentu"
 
 #, fuzzy
-#~| msgid "Remove Entry"
 #~ msgid "&Remove Snippet"
 #~ msgstr "Izņemt ierakstu..."
 
@@ -11753,7 +11394,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Pievienot g&rupu..."
 
 #, fuzzy
-#~| msgid "Please enter the value for <b>%1</b>:"
 #~ msgctxt "@title"
 #~ msgid "Please enter the value for <emphasis>%1</emphasis>:"
 #~ msgstr "Lūdzu ievadiet <b>%1</b> vērtību:"
@@ -11768,9 +11408,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Padarīt vērtību par &noklusēto"
 
 #, fuzzy
-#~| msgid ""
-#~| "Enable this to save the value entered to the right as the default value "
-#~| "for this variable"
 #~ msgctxt "@info:tooltip"
 #~ msgid ""
 #~ "Enable this to save the value entered to the right as the default value "
@@ -11780,10 +11417,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "noklusēto vērtību"
 
 #, fuzzy
-#~| msgid ""
-#~| "If you enable this option, the value entered to the right will be saved. "
-#~| "If you use the same variable later, even in another snippet, the value "
-#~| "entered to the right will be the default value for that variable."
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""
 #~ "If you enable this option, the value entered to the right will be saved. "
@@ -12067,8 +11700,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "pieteikšanās formā vajadzētu būt pateiktam, kurš tas ir."
 
 #, fuzzy
-#~| msgctxt "@action:button Open recipient selection dialog."
-#~| msgid "Se&lect..."
 #~ msgid "Se&lect..."
 #~ msgstr "Izvē&lēties..."
 
@@ -12209,14 +11840,12 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Nav norādīta mape"
 
 #, fuzzy
-#~| msgid "Please select a folder to expire messages into."
 #~ msgid ""
 #~ "Please select a different folder than the current folder to expire "
 #~ "message into."
 #~ msgstr "Lūdzu norādiet mapi, kurā pārvietot vecās vēstules."
 
 #, fuzzy
-#~| msgid "No Folder Selected"
 #~ msgid "Wrong Folder Selected"
 #~ msgstr "Nav norādīta mape"
 
@@ -12231,7 +11860,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Atzīmēt visas vēstules kā &lasītas"
 
 #, fuzzy
-#~| msgid "Copy Folder"
 #~ msgid "Copy Folder"
 #~ msgid_plural "Copy %1 Folders"
 #~ msgstr[0] "Kopēt mapi"
@@ -12632,7 +12260,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Kam"
 
 #, fuzzy
-#~| msgid "Organization:"
 #~ msgid "Organization"
 #~ msgstr "Organizācija:"
 
@@ -12646,32 +12273,26 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Atbilst &jebkam no šī"
 
 #, fuzzy
-#~| msgid "&Rename"
 #~ msgid "Username"
 #~ msgstr "Pā&rdēvēt"
 
 #, fuzzy
-#~| msgid "Check inter&val:"
 #~ msgid "Check interval in minutes"
 #~ msgstr "Pārbaudes inter&vāls:"
 
 #, fuzzy
-#~| msgid "&Server supports Sieve"
 #~ msgid "Define if server supports sieve"
 #~ msgstr "&Serveris atbalsta Sieve"
 
 #, fuzzy
-#~| msgid "&Reuse host and login configuration"
 #~ msgid "Define if we reuse host and login configuration"
 #~ msgstr "Izmantot &esošo resursdatora un pieteikšanās konfigurāciju"
 
 #, fuzzy
-#~| msgid "Managesieve &port:"
 #~ msgid "Define sieve port"
 #~ msgstr "Managesieve &ports:"
 
 #, fuzzy
-#~| msgid "&Alternate URL:"
 #~ msgid "Define alternate URL"
 #~ msgstr "&Alternatīvs URL:"
 
@@ -12691,8 +12312,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "pārsūtīta."
 
 #, fuzzy
-#~| msgctxt "filename for an unnamed attachment"
-#~| msgid "attachment.1"
 #~ msgctxt ""
 #~ "comma-separated list of keywords that are used to detect whether the user "
 #~ "forgot to attach his attachment"
@@ -12709,20 +12328,16 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Izveido jaunu apakšmapi šobrīd izvēlētajā mapē"
 
 #, fuzzy
-#~| msgid "New Folder"
 #~ msgctxt "@title:window"
 #~ msgid "New Folder"
 #~ msgstr "Jauna mape"
 
 #, fuzzy
-#~| msgctxt "@title:column Name of the recipient."
-#~| msgid "Name"
 #~ msgctxt "@label:textbox, name of a thing"
 #~ msgid "Name"
 #~ msgstr "Vārds"
 
 #, fuzzy
-#~| msgid "Could Not Create Folder"
 #~ msgid "Could not create folder: %1"
 #~ msgstr "Nevar izveidot mapi"
 
@@ -12769,7 +12384,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Pasts: %1"
 
 #, fuzzy
-#~| msgid "New Column"
 #~ msgid "View Columns"
 #~ msgstr "Jauna kolona"
 
@@ -12849,8 +12463,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Noņemt vēstulei svarīgs &iezīmi"
 
 #, fuzzy
-#~| msgctxt "message status"
-#~| msgid "Important"
 #~ msgid "Important"
 #~ msgstr "Svarīga"
 
@@ -12884,24 +12496,18 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Jauna"
 
 #, fuzzy
-#~| msgid "Could not decrypt the data."
 #~ msgid "Could not write all data to file."
 #~ msgstr "Neizdevās atšifrēt datus."
 
 #, fuzzy
-#~| msgid "Unable to finalize the archive file."
 #~ msgid "Could not finalize the file."
 #~ msgstr "Neizdevās finalizēt arhīva failu."
 
 #, fuzzy
-#~| msgid "Cannot open file:"
 #~ msgid "Could not open file."
 #~ msgstr "Nevar atvērt failu:"
 
 #, fuzzy
-#~| msgid ""
-#~| "Autosaving the message as %1 failed.\n"
-#~| "Reason: %2"
 #~ msgid ""
 #~ "Autosaving the message as %1 failed.\n"
 #~ "%2\n"
@@ -12911,7 +12517,6 @@ msgstr "Tālummaiņa: %1%"
 #~ "Iemesls: %2"
 
 #, fuzzy
-#~| msgid "Error while copying messages."
 #~ msgid ""
 #~ "Error composing message:\n"
 #~ "\n"
@@ -12919,7 +12524,6 @@ msgstr "Tālummaiņa: %1%"
 #~ msgstr "Kļūda kopējot vēstules."
 
 #, fuzzy
-#~| msgid "Error while uploading message"
 #~ msgid "Error Queueing Message"
 #~ msgstr "Kļūda augšupielādējot vēstuli"
 
@@ -18499,14 +18103,10 @@ msgstr "Tālummaiņa: %1%"
 #~ "peles vidējo pogu."
 
 #, fuzzy
-#~| msgid ""
-#~| "A file named \"%1\" already exists. Are you sure you want to overwrite "
-#~| "it?"
 #~ msgid "The specified file already exists. Do you want to overwrite it?"
 #~ msgstr "Fails ar nosaukumu \"%1\" jau pastāv. Vai vēlaties to pārrakstīt?"
 
 #, fuzzy
-#~| msgid "&Overwrite"
 #~ msgid "Overwrite"
 #~ msgstr "&Pārrakstīt"
 

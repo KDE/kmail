@@ -285,7 +285,7 @@ msgstr "PGP 6 qöllab-quvvatlaşini beta sinovdan ötkaziş"
 
 #: aboutdata.cpp:178
 msgid "Bug fixes, cleaned up context menus"
-msgstr "Xatolarni tuzatiş, kontekst menyularini tartibga keliş"
+msgstr "Xatolarni tuzatiş, kontekst menyularini tartibga keltiriş"
 
 #: aboutdata.cpp:181
 msgid "Port to MS Windows®"
@@ -712,7 +712,7 @@ msgstr "Belgilangan kenglikdagi şrift"
 
 #: configuredialog/configureappearancepage.cpp:135
 msgid "Composer"
-msgstr "Bastakor"
+msgstr "Xat tuzuvçi"
 
 #: configuredialog/configureappearancepage.cpp:136
 msgid "Printing Output"
@@ -1061,7 +1061,7 @@ msgstr "Maxsus andozalar"
 #, kde-format
 msgctxt "Settings regarding the subject when composing a message."
 msgid "Subject"
-msgstr "Subyekt"
+msgstr "Mavzu"
 
 #: configuredialog/configurecomposerpage.cpp:85
 #, kde-format
@@ -1255,7 +1255,7 @@ msgstr "Xabarni uşbu belgilangan oraliqda avtomatik saqlaş"
 #, kde-format
 msgctxt "@title:group"
 msgid "Composer"
-msgstr "Bastakor"
+msgstr "Xat tuzuvçi"
 
 #: configuredialog/configurecomposerpage.cpp:386
 #, kde-format
@@ -1399,7 +1399,7 @@ msgstr "'Content-Type' ruxsat etilgan satr emas. Uşbu sarlavha saqlanmaydi."
 #, kde-format
 msgctxt "@title:window"
 msgid "Invalid header"
-msgstr "Notoğri sarlavha"
+msgstr "Notöğri sarlavha"
 
 #: configuredialog/configurecomposerpage.cpp:872
 #, kde-format
@@ -1472,7 +1472,7 @@ msgstr "Taklifnomalar"
 #: configuredialog/configuremiscpage.cpp:43
 #, kde-format
 msgid "Printing"
-msgstr "Çop etilmoqda"
+msgstr "Çop etiş"
 
 #: configuredialog/configuremiscpage.cpp:46
 #, kde-format
@@ -1542,7 +1542,7 @@ msgstr "Akonadi agentlari"
 #: configuredialog/configuresecuritypage.cpp:50
 #, kde-format
 msgid "Reading"
-msgstr "Öqilmoqda"
+msgstr "Öqiş"
 
 #: configuredialog/configuresecuritypage.cpp:52
 #, kde-format
@@ -1650,7 +1650,7 @@ msgstr "Jildni arxivlaş"
 #, kde-format
 msgctxt "@action"
 msgid "Archive"
-msgstr "Arxiv"
+msgstr "Arxivlaş"
 
 #: dialog/archivefolderdialog.cpp:75
 #, kde-format
@@ -1813,7 +1813,7 @@ msgstr "&Mavzu:"
 #, kde-format
 msgctxt "@title:window"
 msgid "Composer"
-msgstr "Bastakor"
+msgstr "Xat tuzuvçi"
 
 #: editor/kmcomposerwin.cpp:1250 editor/kmcomposerwin.cpp:1284
 #, kde-format
@@ -1823,7 +1823,7 @@ msgstr "Xatni &yuboriş"
 #: editor/kmcomposerwin.cpp:1257 editor/kmcomposerwin.cpp:1290
 #, kde-format
 msgid "&Send Mail Via"
-msgstr "Xatni &orqali yuboriş"
+msgstr "Xatni quyidagi &orqali yuboriş"
 
 #: editor/kmcomposerwin.cpp:1259
 #, kde-format
@@ -1838,13 +1838,13 @@ msgstr "&Keyinroq yuboriş"
 #: editor/kmcomposerwin.cpp:1268 editor/kmcomposerwin.cpp:1281
 #, kde-format
 msgid "Send &Later Via"
-msgstr "Keyinroq &orqali yuboriş"
+msgstr "Keyinroq quyidagi &orqali yuboriş"
 
 #: editor/kmcomposerwin.cpp:1270
 #, kde-format
 msgctxt "Queue the message for sending at a later date"
 msgid "Queue"
-msgstr "Navbat"
+msgstr "Navbatga qöyiş"
 
 #: editor/kmcomposerwin.cpp:1299
 #, kde-format
@@ -2244,7 +2244,7 @@ msgstr "Ilova nomi böş bölişi mumkin emas"
 #, kde-format
 msgctxt "@title:window"
 msgid "Invalid Attachment Name"
-msgstr "Notoğri ilova nomi"
+msgstr "Notöğri ilova nomi"
 
 #: editor/kmcomposerwin.cpp:2486
 #, kde-format
@@ -3118,7 +3118,7 @@ msgstr ""
 "manzilingiz bölişi kerak.</p><p>Uşbu manzil asosiy hisoblanib, barça çiquvçi "
 "xatlar uçun işlatiladi. Agar sizda bir neçta manzil bölsa, yangi şaxs "
 "yarating yoki quyidagi maydonga qöşimça taxallus manzillarini qöşing.</"
-"p><p>Agar buni böş qoldirsangiz yoki notoğri kiritsangiz, odamlar sizga "
+"p><p>Agar buni böş qoldirsangiz yoki notöğri kiritsangiz, odamlar sizga "
 "javob berişda qiynaladi.</p></qt>"
 
 #: identity/identitydialog.cpp:427
@@ -3243,7 +3243,7 @@ msgstr ""
 "uçun va xat tuzuvçidagi \"Sertifikatimni biriktiriş\" funksiyasi uçun "
 "işlatiladi.</p><p>Buni böş qoldirişingiz mumkin, lekin KMail S/MIME "
 "yordamida çiquvçi xabarlar nusxalarini sizga şifrlab bera olmaydi; oddiy "
-"poçta funksiyalariga ta’sir qilmaydi.</p></qt>"
+"poçta funksiyalariga taʼsir qilmaydi.</p></qt>"
 
 #: identity/identitydialog.cpp:543
 #, kde-format
@@ -3521,7 +3521,7 @@ msgstr "Faoliyatlar"
 #: identity/identitydialog.cpp:861
 #, kde-format
 msgid "Invalid Email Alias \"%1\""
-msgstr "Notoğri elektron poçta taxallusi \"%1\""
+msgstr "Notöğri elektron poçta taxallusi \"%1\""
 
 #: identity/identitydialog.cpp:869
 #, kde-format
@@ -3539,7 +3539,7 @@ msgstr "Böş elektron poçta manzili"
 #, kde-format
 msgctxt "@title:window"
 msgid "Invalid Email Address"
-msgstr "Notoğri elektron poçta manzili"
+msgstr "Notöğri elektron poçta manzili"
 
 #: identity/identitydialog.cpp:931
 #, kde-format
@@ -3969,7 +3969,7 @@ msgstr[1] "%2 tarqatiş röyxatlari böş, ulardan foydalanib bölmaydi."
 #: job/clearcachejobinfolderandsubfolderjob.cpp:72
 #, kde-format
 msgid "Clear Akonadi Cache"
-msgstr "Akonadi keşi tozalaş"
+msgstr "Akonadi keşini tozalaş"
 
 #: job/clearcachejobinfolderandsubfolderjob.cpp:94
 #: job/removeduplicatemailjob.cpp:54
@@ -4133,7 +4133,7 @@ msgstr "Xabar mavzusini belgilaş"
 #: kmail_options.h:17
 #, kde-format
 msgid "Subject"
-msgstr "Subyekt"
+msgstr "Mavzu"
 
 #: kmail_options.h:18
 #, kde-format
@@ -4330,7 +4330,7 @@ msgstr "Maxsus javob"
 #: kmail_part.rc:173 kmmainwin.rc:173 kmreadermainwin.rc:56
 #, kde-format
 msgid "&Forward"
-msgstr "&Oldinga"
+msgstr "&Uzatiş"
 
 #. i18n: ectx: Menu (apply_filter_actions)
 #: kmail_part.rc:192 kmmainwidget.cpp:3354 kmmainwin.rc:192
@@ -4449,7 +4449,7 @@ msgstr "Ilovalar öçirilmoqda"
 #: kmcomposerui.rc:38
 #, kde-format
 msgid "Insert"
-msgstr "Insert"
+msgstr "Qöyiş"
 
 #. i18n: ectx: Menu (options)
 #: kmcomposerui.rc:49
@@ -4994,8 +4994,8 @@ msgstr[0] ""
 "<html><p>Tanlangan xabardan barça ilovalarni haqiqatan ham öçirmoqçimisiz?"
 "<br />Öçirilgandan keyin ularni tiklab bölmaydi.</p></html>"
 msgstr[1] ""
-"<html>Tanlangan %1 ta xabardan barça ilovalarni haqiqatan ham öçirmoqçimisiz?"
-"<br />Öçirilgandan keyin ularni tiklab bölmaydi.</html>"
+"<html><p>Tanlangan %1 ta xabardan barça ilovalarni haqiqatan ham "
+"öçirmoqçimisiz?<br />Öçirilgandan keyin ularni tiklab bölmaydi.</p></html>"
 
 #: kmmainwidget.cpp:2467
 #, kde-format
@@ -5076,7 +5076,7 @@ msgstr "Onlayn holat (nomaʼlum)"
 #: kmmainwidget.cpp:3004
 #, kde-format
 msgid "Send Queued Messages Via"
-msgstr "Navbatdagi xabarlarni orqali yuboriş"
+msgstr "Navbatdagi xabarlarni ... orqali yuboriş"
 
 #: kmmainwidget.cpp:3023
 #, kde-format
@@ -5551,7 +5551,7 @@ msgstr "KMail maʼlumotlarini import/eksport qiliş…"
 #: kmmainwidget.cpp:3546
 #, kde-format
 msgid "New AddressBook Contact…"
-msgstr "Yangi AddressBook kontakti…"
+msgstr "Yangi manzillar kitobi kontakti…"
 
 #: kmmainwidget.cpp:3561 kmmainwidget.cpp:4206
 #, kde-format
@@ -6271,7 +6271,7 @@ msgstr "Xabarni &belgilaş"
 #, kde-format
 msgctxt "Message->"
 msgid "&Forward"
-msgstr "&Oldinga"
+msgstr "&Uzatiş"
 
 #: messageactions.cpp:79
 #, kde-format
@@ -6448,14 +6448,14 @@ msgstr "Töplamlar indekslanmoqda…"
 #: searchdialog/kmsearchmessagemodel.cpp:96
 #, kde-format
 msgid "From"
-msgstr "Qayerdan"
+msgstr "Kimdan"
 
 #: searchdialog/kmsearchmessagemodel.cpp:86
 #: searchdialog/kmsearchmessagemodel.cpp:99
 #, kde-format
 msgctxt "Receiver of the email"
 msgid "To"
-msgstr "Qayerga"
+msgstr "Kimga"
 
 #: searchdialog/kmsearchmessagemodel.cpp:89
 #: searchdialog/kmsearchmessagemodel.cpp:102
@@ -7003,7 +7003,7 @@ msgstr "... gaça keçiktiriş"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Wake up on:"
-msgstr "Uygötiş vaqti:"
+msgstr "Uyğotiş vaqti:"
 
 #: tag/tagactionmanager.cpp:87 tag/tagactionmanager.cpp:204
 #, kde-format
@@ -7681,14 +7681,14 @@ msgid ""
 "can set this option on a per-folder basis from the <i>Folder</i> menu of "
 "KMail's main window.</p></qt>"
 msgstr ""
-"<qt><p>Xabarlar ba’zan ikkala formatda ham keladi. Uşbu parametr HTML "
+"<qt><p>Xabarlar baʼzan ikkala formatda ham keladi. Uşbu parametr HTML "
 "qismini yoki oddiy matn qismini körsatişni xohlaysizmi, şunini boşqaradi.</"
 "p><p>HTML qismini körsatiş xabarni yaxşiroq körinişga keltiradi, ammo ayni "
-"paytda xavfsizlik tösiqlaridan foydalaniş xavfini oşiradi.</p><p>Oddiy matn "
-"qismini körsatiş xabar formatlanişining köp qismini yöqotadi, ammo HTML "
-"rendereridagi (QtWebEngine) xavfsizlik tösiqlaridan foydalanişni deyarli "
+"paytda xavfsizlik zaifliklaridan foydalaniş xavfini oşiradi.</p><p>Oddiy "
+"matn qismini körsatiş xabar formatlanişining köp qismini yöqotadi, ammo HTML "
+"rendereridagi (QtWebEngine) xavfsizlik zaifliklaridan foydalanişni deyarli "
 "<em>imkonsiz</em> qiladi.</p><p>Quyidagi parametr HTML xabarlardan bir keng "
-"tarqalgan suiiste’molga qarşi himoya qiladi, ammo KMail ning uşbu versiyasi "
+"tarqalgan suiisteʼmolga qarşi himoya qiladi, ammo KMail ning uşbu versiyasi "
 "yozilgan paytda maʼlum bölmagan xavfsizlik muammolaridan himoya qila olmaydi."
 "</p><p>Şuning uçun oddiy matndan köra HTML ni afzal <em>körmaslik</em> "
 "tavsiya etiladi.</p><p><b>Eslatma:</b> Uşbu parametrni har bir jild uçun "
@@ -7720,7 +7720,7 @@ msgstr ""
 "havolalarni (&quot;veb-mayoqçalar&quot;) öz içiga oladi.</p><p>Rasmlarni "
 "Internetdan bunday yuklaş uçun heç qanday asosli sabab yöq, çunki yuboruvçi "
 "har doim kerakli rasmlarni töğridan-töğri xabarga biriktirişi mumkin.</"
-"p><p>KMail ning HTML körsatiş funksiyasidan bunday suiiste’mol qilişdan "
+"p><p>KMail ning HTML körsatiş funksiyasidan bunday suiisteʼmol qilişdan "
 "himoyalaniş uçun uşbu parametr sukut böyiça <em>öçirilgan</em>.</p><p>Biroq, "
 "agar siz, masalan, unga biriktirilmagan HTML xabarlardagi rasmlarni körişni "
 "xohlasangiz, uşbu parametrni yoqişingiz mumkin, lekin yuzaga kelişi mumkin "

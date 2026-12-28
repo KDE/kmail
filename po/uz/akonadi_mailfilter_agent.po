@@ -41,7 +41,8 @@ msgid ""
 "data is collected and shown only when logging is turned on. "
 msgstr ""
 "Bu yerda filtr faoliyatini jurnalga yozişni yoqişingiz yoki öçirişingiz "
-"mumkin. Jurnal maʼlumotlari faqat jurnal yoqilganda töplanadi. "
+"mumkin. Albatta, jurnal maʼlumotlari faqat jurnal yoqilganda töplanadi va "
+"körsatiladi. "
 
 #: filterlogdialog.cpp:98
 #, kde-format
@@ -69,9 +70,10 @@ msgid ""
 "about the result of the evaluation of all rules of a single filter will be "
 "given."
 msgstr ""
-"Qöllanilgan filtrlarning qoidalari tekşiruvi haqidagi maʼlumotlarni "
-"boşqarişingiz mumkin: belgilansa, har bir qoida uçun batafsil maʼlumot "
-"beriladi."
+"Qöllanilgan filtrlarning filtr qoidalari tekşiruvi haqidagi maʼlumotlarni "
+"boşqarişingiz mumkin: bu parametr belgilansa, har bir alohida filtr qoidasi "
+"uçun batafsil maʼlumot beriladi; aks holda, faqat bitta filtrning barça "
+"qoidalari tekşiruvi natijasi haqida maʼlumot beriladi."
 
 #: filterlogdialog.cpp:122
 #, kde-format
@@ -110,8 +112,10 @@ msgid ""
 "collected log data exceeds this limit then the oldest data will be discarded "
 "until the limit is no longer exceeded. "
 msgstr ""
-"Jurnal maʼlumotlarini töplaş vaqtinçalik xotiradan foydalanadi; bu yerda "
-"maksimal xotira hajmini çeklaşingiz mumkin. "
+"Jurnal maʼlumotlarini töplaş ularni vaqtinça saqlaş uçun xotiradan "
+"foydalanadi; bu yerda işlatiladigan maksimal xotira miqdorini çeklaşingiz "
+"mumkin: agar töplangan jurnal maʼlumotlari hajmi bu çegaradan oşib ketsa, "
+"çegara oşmay qolguniça eng eski maʼlumotlar öçirib taşlanadi. "
 
 #: filterlogdialog.cpp:335
 #, kde-format

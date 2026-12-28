@@ -3,13 +3,14 @@
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:08+0000\n"
-"PO-Revision-Date: 2025-08-21 12:56+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #: sendlaterconfigurewidget.cpp:59
 #, kde-format
@@ -146,13 +147,15 @@ msgid "Message sent"
 msgstr "Vēstule ir nosūtīta"
 
 #: sendlatermanager.cpp:195
-#, fuzzy, kde-format
-#| msgid "An error was found. Do you want to resend it?"
+#, kde-format
 msgid ""
 "An error was found:\n"
 "%1\n"
 "Do you want to resend it?"
-msgstr "Atrasta kļūda. Vai vēlaties sūtīt no jauna?"
+msgstr ""
+"Atrasta kļūda:\n"
+"%1\n"
+"Vai vēlaties to nosūtīt no jauna?"
 
 #: sendlatermanager.cpp:196
 #, kde-format

@@ -42,13 +42,13 @@ msgstr "Hozir uyğotiş"
 #, kde-format
 msgctxt "@title:column send mail from"
 msgid "From"
-msgstr "Qayerdan"
+msgstr "Kimdan"
 
 #: snoozeconfigurewidget.cpp:65
 #, kde-format
 msgctxt "@title:column mail subject"
 msgid "Subject"
-msgstr "Subyekt"
+msgstr "Mavzu"
 
 #: snoozeconfigurewidget.cpp:66
 #, kde-format

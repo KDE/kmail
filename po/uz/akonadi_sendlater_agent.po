@@ -19,12 +19,12 @@ msgstr ""
 #: sendlaterconfigurewidget.cpp:59
 #, kde-format
 msgid "To"
-msgstr "Qayerga"
+msgstr "Kimga"
 
 #: sendlaterconfigurewidget.cpp:59
 #, kde-format
 msgid "Subject"
-msgstr "Subyekt"
+msgstr "Mavzu"
 
 #: sendlaterconfigurewidget.cpp:59
 #, kde-format

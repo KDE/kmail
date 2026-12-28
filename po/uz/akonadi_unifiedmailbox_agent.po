@@ -83,7 +83,7 @@ msgstr "Birlaştirilgan poçta qutisini sozlaş"
 #: unifiedmailboxeditor.cpp:99
 #, kde-format
 msgid "Name:"
-msgstr "Ismi:"
+msgstr "Nomi:"
 
 #: unifiedmailboxeditor.cpp:104
 #, kde-format

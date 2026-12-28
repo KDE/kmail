@@ -19,12 +19,12 @@ msgstr ""
 #: followupreminderinfowidget.cpp:67
 #, kde-format
 msgid "To"
-msgstr "Qayerga"
+msgstr "Kimga"
 
 #: followupreminderinfowidget.cpp:67
 #, kde-format
 msgid "Subject"
-msgstr "Subyekt"
+msgstr "Mavzu"
 
 #: followupreminderinfowidget.cpp:67
 #, kde-format

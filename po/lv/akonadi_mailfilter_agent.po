@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kmail package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-05 18:52+0000\n"
-"PO-Revision-Date: 2024-10-02 16:10+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.08.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #: filterlogdialog.cpp:48
 #, kde-format
@@ -72,11 +73,11 @@ msgid ""
 "about the result of the evaluation of all rules of a single filter will be "
 "given."
 msgstr ""
-"Varat kontrolēt žurnāla atgriezenisko saiti attiecībā uz filtrēšanas "
-"noteikumu vai pielietoto filtru izvērtējumu. Šī iespēja sniegs detalizētu "
-"atgriezenisko saiti par katru atsevišķo noteikumu. Pretējā gadījumā "
-"saņemsiet tikai atgriezenisko saiti par viena filtra visu noteikumu "
-"rezultātu."
+"Varat kontrolēt žurnāla atgriezenisko saiti par lietoto filtru noteikumu "
+"izvērtējumu: ja šī iespēja ir atzīmēta, tiks sniegta detalizēta "
+"atgriezeniskā saite par katru atsevišķu filtra noteikumu; pretējā gadījumā "
+"tiks sniegta tikai atgriezeniskā saite par viena filtra visu noteikumu "
+"izvērtējuma rezultātu."
 
 #: filterlogdialog.cpp:122
 #, kde-format
@@ -117,7 +118,7 @@ msgid ""
 msgstr ""
 "Žurnāla datu ievākšana izmanto atmiņu pagaidu datu glabāšanai. Šis "
 "iestatījums ļauj noteikt maksimālo atļauto izmantotās atmiņas daudzumu. Ja "
-"ievākto žurnāla datu apmērs pārsniedz norādīto limitu, programma dzēsīs "
+"ievākto žurnāla datu apmērs pārsniedz norādīto limitu, lietotne dzēsīs "
 "vecākos datus tik daudz, lai netiktu pārsniegts norādītais limits. "
 
 #: filterlogdialog.cpp:335
@@ -143,17 +144,17 @@ msgstr "Filtrē %1. vēstuli no %2"
 #: filtermanager.cpp:182
 #, kde-format
 msgid "Error applying mail filter move"
-msgstr "Kļūda, pielietojot pasta filtru pārvietošanai"
+msgstr "Kļūda, lietojot pasta filtra pārvietošanas darbību"
 
 #: filtermanager.cpp:190
 #, kde-format
 msgid "Error applying mail filter delete"
-msgstr "Kļūda, pielietojot pasta filtru dzēšanai"
+msgstr "Kļūda, lietojot pasta filtra dzēšanas darbību"
 
 #: filtermanager.cpp:198
 #, kde-format
 msgid "Error applying mail filter modifications"
-msgstr "Kļūda, pielietojot pasta filtru rediģēšanai"
+msgstr "Kļūda, lietojot pasta filtra izmaiņas"
 
 #: filtermanager.cpp:215
 #, kde-format
@@ -178,7 +179,7 @@ msgstr "Filtrē vēstules"
 #: mailfilteragent.cpp:92
 #, kde-format
 msgid "Starting"
-msgstr ""
+msgstr "Sāk"
 
 #: mailfilteragent.cpp:114
 #, kde-format
@@ -189,7 +190,7 @@ msgstr "Pasta filtra žurnāls ir ieslēgts"
 #: mailfilteragent.cpp:116
 #, kde-format
 msgid "Show Log"
-msgstr ""
+msgstr "Rādīt žurnālu"
 
 #: mailfilteragent.cpp:183
 #, kde-format
@@ -202,10 +203,9 @@ msgid "Filtering in %1"
 msgstr "Filtrē „%1“"
 
 #: mailfilteragent.cpp:393
-#, fuzzy, kde-format
-#| msgid "Filtering messages"
+#, kde-format
 msgid "Finished filtering, %1 message processed"
 msgid_plural "Finished filtering, %1 messages processed"
-msgstr[0] "Filtrē vēstules"
-msgstr[1] "Filtrē vēstules"
-msgstr[2] "Filtrē vēstules"
+msgstr[0] "Filtrēšana pabeigta, apstrādāta %1 vēstule"
+msgstr[1] "Filtrēšana pabeigta, apstrādātas %1 vēstules"
+msgstr[2] "Filtrēšana pabeigta, apstrādātas %1 vēstules"

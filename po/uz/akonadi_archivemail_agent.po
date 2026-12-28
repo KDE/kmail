@@ -217,7 +217,7 @@ msgstr "Kunlar"
 #: widgets/unitcombobox.cpp:14
 #, kde-format
 msgid "Weeks"
-msgstr "Hafta"
+msgstr "Haftalar"
 
 #: widgets/unitcombobox.cpp:15
 #, kde-format

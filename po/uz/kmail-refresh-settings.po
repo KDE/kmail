@@ -74,7 +74,7 @@ msgstr "Tugatiş"
 #, kde-format
 msgctxt "@action:button"
 msgid "Clean"
-msgstr "Toza"
+msgstr "Tozalaş"
 
 #: refreshsettingscleanuppage.cpp:57
 #, kde-format
