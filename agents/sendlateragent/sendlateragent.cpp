@@ -32,9 +32,7 @@ SendLaterAgent::SendLaterAgent(const QString &id)
     , mManager(new SendLaterManager(this))
 {
     connect(mManager, &SendLaterManager::needUpdateConfigDialogBox, this, &SendLaterAgent::needUpdateConfigDialogBox);
-    connect(this, &SendLaterAgent::configurationDialogAccepted, mManager, [this]() {
-        mManager->load();
-    });
+    connect(this, &Akonadi::AgentBase::reloadConfiguration, this, &SendLaterAgent::reload);
     new SendLaterAgentAdaptor(this);
     QDBusConnection::sessionBus().registerObject(u"/SendLaterAgent"_s, this, QDBusConnection::ExportAdaptors);
 
