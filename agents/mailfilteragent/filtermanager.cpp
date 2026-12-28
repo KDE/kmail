@@ -247,7 +247,8 @@ void FilterManager::Private::beginFiltering(const Akonadi::Item &item) const
                 dateTime = msgDate->dateTime();
             }
             const QString date = QLocale().toString(dateTime, QLocale::LongFormat);
-            const QString logText(i18n("<b>Begin filtering on message \"%1\" from \"%2\" at \"%3\" :</b>", subject, from, date));
+            const QString logText(
+                i18n("<b>Begin filtering on message \"%1\" from \"%2\" at \"%3\" :</b>", subject.toHtmlEscaped(), from.toHtmlEscaped(), date));
             FilterLog::instance()->add(logText, FilterLog::PatternDescription);
         }
     }
