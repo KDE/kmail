@@ -228,7 +228,7 @@ void SendLaterManager::sendDone(MessageComposer::SendLaterInfo *info)
 
 void SendLaterManager::removeLaterInfo(MessageComposer::SendLaterInfo *info)
 {
-    mListSendLaterInfo.removeAll(mCurrentInfo);
+    mListSendLaterInfo.removeAll(info);
     mCurrentInfo = nullptr;
     removeInfo(info->itemId());
 }
