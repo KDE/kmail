@@ -85,7 +85,7 @@ void SendLaterAgent::doSetOnline(bool online)
 void SendLaterAgent::reload()
 {
     qCDebug(SENDLATERAGENT_LOG) << " void SendLaterAgent::reload()";
-    if (SendLaterAgentSettings::enabled()) {
+    if (isOnline() && SendLaterAgentSettings::enabled()) {
         mManager->load(true);
     }
 }
@@ -99,7 +99,8 @@ void SendLaterAgent::setEnableAgent(bool enabled)
     SendLaterAgentSettings::setEnabled(enabled);
     SendLaterAgentSettings::self()->save();
     if (enabled) {
-        mManager->load();
+        mAgentInitialized = true;
+        reload();
     } else {
         mManager->stopAll();
     }
