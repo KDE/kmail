@@ -34,6 +34,7 @@
 
 #include "kmail_debug.h"
 #include "kmreadermainwin.h"
+#include "kmreaderwin.h"
 #include "kmundoredomanager.h"
 #include "secondarywindow.h"
 #include "util.h"

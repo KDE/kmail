@@ -12,19 +12,21 @@
 #include "config-kmail.h"
 #include "kmail_export.h"
 #include "kmkernel.h" // for access to config
-#include "kmreaderwin.h" //for inline actions
 
 #include <MailCommon/FolderTreeWidget>
 
-#include "messageactions.h"
 #include <Akonadi/StandardMailActionManager>
 #include <KXMLGUIClient>
 #include <MailCommon/FolderSettings>
+#include <MessageComposer/MessageFactoryNG>
 #include <MessageList/View>
 #include <QPointer>
 #include <QTimer>
 
 #include <KAboutData>
+
+class KMReaderWin;
+
 namespace MailTransport
 {
 class Transport;
@@ -67,6 +69,7 @@ class WebHitTestResult;
 
 namespace KMail
 {
+class MessageActions;
 class SearchWindowDialog;
 class VacationScriptIndicatorWidget;
 class TagActionManager;
