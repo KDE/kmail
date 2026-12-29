@@ -184,7 +184,9 @@ void SendLaterManager::sendError(MessageComposer::SendLaterInfo *info, ErrorType
                 qCWarning(SENDLATERAGENT_LOG) << " Impossible to make online send dispatcher";
             }
             // Remove item which create error ?
-            if (!info->isRecurrence()) {
+            if (info->isRecurrence()) {
+                SendLaterUtil::changeRecurrentDate(info);
+            } else {
                 removeLaterInfo(info);
             }
             break;
