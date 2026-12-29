@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: bosnianuniversetranslation\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-28 12:39+0000\n"
 "PO-Revision-Date: 2013-10-19 23:24+0000\n"
 "Last-Translator: Samir Ribić <Unknown>\n"
 "Language-Team: Bosnian <bs@li.org>\n"
@@ -175,12 +175,12 @@ msgstr "<b>Procjenjujem pravila filtera:</b> "
 msgid "<b>Filter rules have matched.</b>"
 msgstr "<b>Pravila filtera se poklapaju.</b>"
 
-#: filtermanager.cpp:250
+#: filtermanager.cpp:251
 #, kde-format
 msgid "<b>Begin filtering on message \"%1\" from \"%2\" at \"%3\" :</b>"
 msgstr "<b>Počni filtirrati poruku \"%1\" od \"%2\" na \"%3\" :</b>"
 
-#: filtermanager.cpp:583 mailfilteragent.cpp:222
+#: filtermanager.cpp:584 mailfilteragent.cpp:222
 #, kde-format
 msgid "Filtering messages"
 msgstr "Filtriram poruke"

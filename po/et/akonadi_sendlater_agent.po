@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-29 01:00+0000\n"
 "PO-Revision-Date: 2020-01-02 11:46+0200\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -48,45 +48,45 @@ msgstr "Kirja ID"
 msgid "No messages waiting…"
 msgstr "Ühtegi kirja pole ootel..."
 
-#: sendlaterconfigurewidget.cpp:96
+#: sendlaterconfigurewidget.cpp:95
 #, fuzzy, kde-format
 #| msgid "Send now"
 msgctxt "@action"
 msgid "Send now"
 msgstr "Saada kohe"
 
-#: sendlaterconfigurewidget.cpp:99
+#: sendlaterconfigurewidget.cpp:98
 #, fuzzy, kde-format
 #| msgid "Delete"
 msgctxt "@action"
 msgid "Delete"
 msgstr "Kustuta"
 
-#: sendlaterconfigurewidget.cpp:157
+#: sendlaterconfigurewidget.cpp:156
 #, kde-format
 msgid "Yes"
 msgstr "Jah"
 
-#: sendlaterconfigurewidget.cpp:157
+#: sendlaterconfigurewidget.cpp:156
 #, kde-format
 msgid "No"
 msgstr "Ei"
 
-#: sendlaterconfigurewidget.cpp:211
+#: sendlaterconfigurewidget.cpp:210
 #, kde-format
 msgid "Do you want to delete the selected item?"
 msgid_plural "Do you want to delete the selected items?"
 msgstr[0] "Kas kustutada valitud element?"
 msgstr[1] "Kas kustutada valitud elemendid?"
 
-#: sendlaterconfigurewidget.cpp:212
+#: sendlaterconfigurewidget.cpp:211
 #, fuzzy, kde-format
 #| msgid "Delete"
 msgctxt "@title:window"
 msgid "Delete Items"
 msgstr "Kustuta"
 
-#: sendlaterconfigurewidget.cpp:220
+#: sendlaterconfigurewidget.cpp:219
 #, fuzzy, kde-format
 #| msgid "Do you want to remove the messages as well?"
 msgid "Do you want to delete the message as well?"
@@ -94,14 +94,14 @@ msgid_plural "Do you want to delete the messages as well?"
 msgstr[0] "Kas eemaldada ka kirjad?"
 msgstr[1] "Kas eemaldada ka kirjad?"
 
-#: sendlaterconfigurewidget.cpp:221
+#: sendlaterconfigurewidget.cpp:220
 #, fuzzy, kde-format
 #| msgid "Remove messages"
 msgctxt "@title:window"
 msgid "Delete Messages"
 msgstr "Kirjade eemaldamine"
 
-#: sendlaterconfigurewidget.cpp:223
+#: sendlaterconfigurewidget.cpp:222
 #, fuzzy, kde-format
 #| msgid "Delete"
 msgctxt "@action:button"

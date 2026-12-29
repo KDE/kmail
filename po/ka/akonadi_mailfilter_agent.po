@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:52+0000\n"
+"POT-Creation-Date: 2026-12-28 12:39+0000\n"
 "PO-Revision-Date: 2025-10-17 03:42+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -164,14 +164,14 @@ msgstr "<b>ფილტრის წესების შეფასება:
 msgid "<b>Filter rules have matched.</b>"
 msgstr "<b>ფილტრის წესები, რომლებიც დაემთხვა.</b>"
 
-#: filtermanager.cpp:250
+#: filtermanager.cpp:251
 #, kde-format
 msgid "<b>Begin filtering on message \"%1\" from \"%2\" at \"%3\" :</b>"
 msgstr ""
 "<b>გაფილტვრა დაიწყება შეტყობინებაზე \"%1\" \"%2\"-სგან მისამართზე \"%3\" :</"
 "b>"
 
-#: filtermanager.cpp:583 mailfilteragent.cpp:222
+#: filtermanager.cpp:584 mailfilteragent.cpp:222
 #, kde-format
 msgid "Filtering messages"
 msgstr "შეტყობინებების გაფილტვრა"

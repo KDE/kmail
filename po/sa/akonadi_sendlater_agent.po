@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-06 01:08+0000\n"
+"POT-Creation-Date: 2026-12-29 01:00+0000\n"
 "PO-Revision-Date: 2024-12-24 20:39+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -49,55 +49,55 @@ msgstr "सन्देश Id"
 msgid "No messages waiting…"
 msgstr "न सन्देशाः प्रतीक्षन्ते…"
 
-#: sendlaterconfigurewidget.cpp:96
+#: sendlaterconfigurewidget.cpp:95
 #, kde-format
 msgctxt "@action"
 msgid "Send now"
 msgstr "अधुना प्रेषयतु"
 
-#: sendlaterconfigurewidget.cpp:99
+#: sendlaterconfigurewidget.cpp:98
 #, kde-format
 msgctxt "@action"
 msgid "Delete"
 msgstr "लुप्"
 
-#: sendlaterconfigurewidget.cpp:157
+#: sendlaterconfigurewidget.cpp:156
 #, kde-format
 msgid "Yes"
 msgstr "आम्‌"
 
-#: sendlaterconfigurewidget.cpp:157
+#: sendlaterconfigurewidget.cpp:156
 #, kde-format
 msgid "No"
 msgstr "नहि"
 
-#: sendlaterconfigurewidget.cpp:211
+#: sendlaterconfigurewidget.cpp:210
 #, kde-format
 msgid "Do you want to delete the selected item?"
 msgid_plural "Do you want to delete the selected items?"
 msgstr[0] "चयनितं द्रव्यं विलोपयितुम् इच्छति वा ?"
 msgstr[1] "चयनितवस्तूनि विलोपयितुम् इच्छति वा ?"
 
-#: sendlaterconfigurewidget.cpp:212
+#: sendlaterconfigurewidget.cpp:211
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Items"
 msgstr "द्रव्यं विलोपयन्तु"
 
-#: sendlaterconfigurewidget.cpp:220
+#: sendlaterconfigurewidget.cpp:219
 #, kde-format
 msgid "Do you want to delete the message as well?"
 msgid_plural "Do you want to delete the messages as well?"
 msgstr[0] "किं भवन्तः सन्देशं अपि विलोपयितुम् इच्छन्ति ?"
 msgstr[1] "किं भवन्तः सन्देशान् अपि विलोपयितुम् इच्छन्ति ?"
 
-#: sendlaterconfigurewidget.cpp:221
+#: sendlaterconfigurewidget.cpp:220
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Messages"
 msgstr "सन्देशान् विलोपयन्तु"
 
-#: sendlaterconfigurewidget.cpp:223
+#: sendlaterconfigurewidget.cpp:222
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Delete"
