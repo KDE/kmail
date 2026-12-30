@@ -41,6 +41,7 @@
 #include <QMenu>
 #include <QMenuBar>
 #include <QModelIndex>
+#include <QPointer>
 #include <QStatusBar>
 #include <QUrl>
 
@@ -672,7 +673,12 @@ void KMReaderMainWin::slotContactSearchJobForMessagePopupDone(KJob *job)
     const QUrl url = job->property("url").toUrl();
     const auto result = job->property("webhitresult").value<WebEngineViewer::WebHitTestResult>();
 
-    showMessagePopup(msg, url, imageUrl, aPoint, contactAlreadyExists, uniqueContactFound, result);
+    QMetaObject::invokeMethod(
+        this,
+        [this, msg, url, imageUrl, aPoint, contactAlreadyExists, uniqueContactFound, result]() {
+            showMessagePopup(msg, url, imageUrl, aPoint, contactAlreadyExists, uniqueContactFound, result);
+        },
+        Qt::QueuedConnection);
 }
 
 void KMReaderMainWin::showMessagePopup(const Akonadi::Item &msg,
@@ -683,7 +689,7 @@ void KMReaderMainWin::showMessagePopup(const Akonadi::Item &msg,
                                        bool uniqueContactFound,
                                        const WebEngineViewer::WebHitTestResult &result)
 {
-    QMenu *menu = nullptr;
+    QPointer<QMenu> menu;
 
     bool urlMenuAdded = false;
     bool copyAdded = false;
