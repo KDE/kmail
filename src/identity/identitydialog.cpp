@@ -1010,7 +1010,7 @@ void IdentityDialog::setIdentity(KIdentityManagementCore::Identity &ident)
     mAutocrypt->setChecked(ident.autocryptEnabled());
     mAutocryptPrefer->setChecked(ident.autocryptPrefer());
     mOverrideDefault->setChecked(ident.encryptionOverride());
-    if (!ident.encryptionOverride()) {
+    if (ident.encryptionOverride()) {
         mAutoSign->setChecked(ident.pgpAutoSign());
         mAutoEncrypt->setChecked(ident.pgpAutoEncrypt());
         mWarnNotSign->setChecked(ident.warnNotSign());
