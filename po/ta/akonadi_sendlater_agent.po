@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:00+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2024-08-18 17:33+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-i18n-doc@kde.org>\n"
@@ -141,7 +141,7 @@ msgstr "அஞ்சலை அனுப்ப முடியவில்லை.
 msgid "Message sent"
 msgstr "அஞ்சல் அனுப்பப்பட்டது"
 
-#: sendlatermanager.cpp:195
+#: sendlatermanager.cpp:197
 #, fuzzy, kde-format
 #| msgid "An error was found. Do you want to resend it?"
 msgid ""
@@ -150,13 +150,13 @@ msgid ""
 "Do you want to resend it?"
 msgstr "சிக்கல் நேர்ந்த‍து. அஞ்சலை மீண்டும் அனுப்ப வேண்டுமா?"
 
-#: sendlatermanager.cpp:196
+#: sendlatermanager.cpp:198
 #, kde-format
 msgctxt "@title:window"
 msgid "Error found"
 msgstr "சிக்கல் நேர்ந்த‍து"
 
-#: sendlatermanager.cpp:197
+#: sendlatermanager.cpp:199
 #, kde-format
 msgctxt "@action:button"
 msgid "Resend"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:00+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2026-11-22 00:24+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -139,7 +139,7 @@ msgstr "메시지를 보낼 수 없습니다."
 msgid "Message sent"
 msgstr "메시지 보냄"
 
-#: sendlatermanager.cpp:195
+#: sendlatermanager.cpp:197
 #, kde-format
 msgid ""
 "An error was found:\n"
@@ -150,13 +150,13 @@ msgstr ""
 "%1\n"
 "메시지를 다시 보내시겠습니까?"
 
-#: sendlatermanager.cpp:196
+#: sendlatermanager.cpp:198
 #, kde-format
 msgctxt "@title:window"
 msgid "Error found"
 msgstr "오류 발생"
 
-#: sendlatermanager.cpp:197
+#: sendlatermanager.cpp:199
 #, kde-format
 msgctxt "@action:button"
 msgid "Resend"

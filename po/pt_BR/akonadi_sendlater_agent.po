@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi_sendlater_agent\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:00+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2026-10-22 09:42-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -146,7 +146,7 @@ msgstr "Não é possível enviar a mensagem."
 msgid "Message sent"
 msgstr "Mensagem enviada"
 
-#: sendlatermanager.cpp:195
+#: sendlatermanager.cpp:197
 #, kde-format
 msgid ""
 "An error was found:\n"
@@ -157,13 +157,13 @@ msgstr ""
 "%1\n"
 "Deseja tentar enviá-la novamente?"
 
-#: sendlatermanager.cpp:196
+#: sendlatermanager.cpp:198
 #, kde-format
 msgctxt "@title:window"
 msgid "Error found"
 msgstr "Erro encontrado"
 
-#: sendlatermanager.cpp:197
+#: sendlatermanager.cpp:199
 #, kde-format
 msgctxt "@action:button"
 msgid "Resend"

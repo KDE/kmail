@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:00+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2024-12-15 15:58+0530\n"
 "Last-Translator: Kali <EMAIL@ADDRESS>\n"
 "Language-Team: Hindi <fedora-trans-hi@redhat.com>\n"
@@ -141,7 +141,7 @@ msgstr ""
 msgid "Message sent"
 msgstr ""
 
-#: sendlatermanager.cpp:195
+#: sendlatermanager.cpp:197
 #, kde-format
 msgid ""
 "An error was found:\n"
@@ -149,13 +149,13 @@ msgid ""
 "Do you want to resend it?"
 msgstr ""
 
-#: sendlatermanager.cpp:196
+#: sendlatermanager.cpp:198
 #, kde-format
 msgctxt "@title:window"
 msgid "Error found"
 msgstr ""
 
-#: sendlatermanager.cpp:197
+#: sendlatermanager.cpp:199
 #, kde-format
 msgctxt "@action:button"
 msgid "Resend"

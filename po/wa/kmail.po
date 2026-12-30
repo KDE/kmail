@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-22 01:02+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2013-07-06 02:07+0200\n"
 "Last-Translator: Jean Cayron <jean.cayron@gmail.com>\n"
 "Language-Team: Walloon <linux-wa@walon.org>\n"
@@ -358,7 +358,7 @@ msgid "Fixed many IMAP bugs"
 msgstr ""
 
 #: aboutdata.cpp:195 collectionpage/collectionmailinglistpage.cpp:79
-#: kmmainwidget.cpp:212 kmmainwidget.cpp:4222 kmreaderwin.cpp:261
+#: kmmainwidget.cpp:214 kmmainwidget.cpp:4224 kmreaderwin.cpp:261
 #: kmsystemtray.cpp:45 kmsystemtray.cpp:74
 #, kde-format
 msgid "KMail"
@@ -1792,7 +1792,7 @@ msgctxt "@title:window for archiving a folder"
 msgid "Archive Folder"
 msgstr "Ridant d' årtchivaedje"
 
-#: dialog/archivefolderdialog.cpp:63 kmmainwidget.cpp:3689
+#: dialog/archivefolderdialog.cpp:63 kmmainwidget.cpp:3691
 #, fuzzy, kde-format
 #| msgid "Archive"
 msgctxt "@action"
@@ -2058,7 +2058,7 @@ msgstr "&Stitchî on fitchî tecse..."
 msgid "&Insert Recent Text File"
 msgstr "&Stitchî on fitchî tecse eployî dierinnmint"
 
-#: editor/kmcomposerwin.cpp:1329 kmmainwidget.cpp:3014
+#: editor/kmcomposerwin.cpp:1329 kmmainwidget.cpp:3016
 #, kde-format
 msgid "&Address Book"
 msgstr "Cal&pin d' adresses"
@@ -3119,7 +3119,7 @@ msgid "Reopen Closed Viewer"
 msgstr "Poster novea messaedje"
 
 #. i18n: ectx: property (text), widget (QLabel, image)
-#: identity/encodedimagepicker.cpp:87 kmcommands.cpp:1966
+#: identity/encodedimagepicker.cpp:87 kmcommands.cpp:1967
 #: ui/encodedimagepicker.ui:37
 #, kde-format
 msgid "Image"
@@ -4536,7 +4536,7 @@ msgid "F&older"
 msgstr "R&idant"
 
 #. i18n: ectx: Menu (apply_filters_folder_actions)
-#: kmail_part.rc:135 kmail_part.rc:288 kmmainwidget.cpp:3530 kmmainwin.rc:135
+#: kmail_part.rc:135 kmail_part.rc:288 kmmainwidget.cpp:3532 kmmainwin.rc:135
 #: kmmainwin.rc:290
 #, fuzzy, kde-format
 #| msgid "Appl&y All Filters On Folder"
@@ -4569,7 +4569,7 @@ msgid "&Forward"
 msgstr "Rica&ssî:"
 
 #. i18n: ectx: Menu (apply_filter_actions)
-#: kmail_part.rc:192 kmmainwidget.cpp:3354 kmmainwin.rc:192
+#: kmail_part.rc:192 kmmainwidget.cpp:3356 kmmainwin.rc:192
 #, kde-format
 msgid "A&pply Filter"
 msgstr "Mete les &passetes èn alaedje"
@@ -4599,46 +4599,46 @@ msgstr "&Aidance"
 msgid "Main Toolbar"
 msgstr "Mwaisse båre ås usteyes"
 
-#: kmcommands.cpp:293
+#: kmcommands.cpp:294
 #, fuzzy, kde-format
 #| msgid "Please wait"
 msgctxt "@title:window"
 msgid "Please wait"
 msgstr "Tårdjîz s' i vs plait"
 
-#: kmcommands.cpp:296 kmcommands.cpp:369
+#: kmcommands.cpp:297 kmcommands.cpp:370
 #, kde-format
 msgid "Please wait while the message is transferred"
 msgid_plural "Please wait while the %1 messages are transferred"
 msgstr[0] "Tårdjîz s' i vs plait tins kel messaedje est berweté"
 msgstr[1] "Tårdjîz s' i vs plait tins k' les %1 messaedjes sont berwetés"
 
-#: kmcommands.cpp:522
+#: kmcommands.cpp:523
 #, fuzzy, kde-format
 #| msgid "Save to File"
 msgctxt "@title:window"
 msgid "Save To File"
 msgstr "Schaper en on fitchî"
 
-#: kmcommands.cpp:707
+#: kmcommands.cpp:708
 #, fuzzy, kde-format
 #| msgid "Open Message"
 msgctxt "@title:window"
 msgid "Open Message"
 msgstr "Drovi messaedje"
 
-#: kmcommands.cpp:707
+#: kmcommands.cpp:708
 #, fuzzy, kde-format
 #| msgid "&Message"
 msgid "Message"
 msgstr "&Messaedje"
 
-#: kmcommands.cpp:736
+#: kmcommands.cpp:737
 #, kde-format
 msgid "The file does not contain a message."
 msgstr "I gn a pont d' messaedje e fitchî."
 
-#: kmcommands.cpp:925
+#: kmcommands.cpp:926
 #, kde-format
 msgid ""
 "Do you want to forward the selected messages as attachments in one message "
@@ -4647,41 +4647,41 @@ msgstr ""
 "Voloz vs ricassî les messaedjes tchoezis come des ataetchmints dins on seu "
 "messaedje (come on MIME groupé) ou come de messaedjes diferins ?"
 
-#: kmcommands.cpp:929
+#: kmcommands.cpp:930
 #, fuzzy, kde-format
 #| msgid "Send As Digest"
 msgctxt "@action:button"
 msgid "Send As Digest"
 msgstr "Evoyî come groupé"
 
-#: kmcommands.cpp:930
+#: kmcommands.cpp:931
 #, fuzzy, kde-format
 #| msgid "Send Individually"
 msgctxt "@action:button"
 msgid "Send Individually"
 msgstr "Evoyî come diferins"
 
-#: kmcommands.cpp:1345
+#: kmcommands.cpp:1346
 #, kde-format
 msgid "Filtering messages"
 msgstr "Dji passe les messaedjes al passete"
 
-#: kmcommands.cpp:1354
+#: kmcommands.cpp:1355
 #, kde-format
 msgid "Filtering message %1 of %2"
 msgstr "Dji passe li messaedje %1 di %2 al passete"
 
-#: kmcommands.cpp:1576 kmcommands.cpp:1712
+#: kmcommands.cpp:1577 kmcommands.cpp:1713
 #, kde-format
 msgid "Moving messages"
 msgstr "Dji bodje les messaedjes"
 
-#: kmcommands.cpp:1576 kmcommands.cpp:1722
+#: kmcommands.cpp:1577 kmcommands.cpp:1723
 #, kde-format
 msgid "Deleting messages"
 msgstr "Dji disface les messaedjes"
 
-#: kmcommands.cpp:1862
+#: kmcommands.cpp:1863
 #, fuzzy, kde-format
 #| msgid "Delete Attachment"
 msgctxt "@info:progress"
@@ -4724,13 +4724,13 @@ msgid "KMail is set to be offline; all network jobs are suspended"
 msgstr ""
 "KMail est metou disraloyî : totes les bouyes avå l' rantoele sont djokêyes"
 
-#: kmkernel.cpp:747 kmmainwidget.cpp:2519 kmmainwidget.cpp:2530
+#: kmkernel.cpp:747 kmmainwidget.cpp:2521 kmmainwidget.cpp:2532
 #, fuzzy, kde-format
 #| msgid "Sendmail"
 msgid "Send Email"
 msgstr "Sendmail"
 
-#: kmkernel.cpp:747 kmmainwidget.cpp:2519 kmmainwidget.cpp:2530
+#: kmkernel.cpp:747 kmmainwidget.cpp:2521 kmmainwidget.cpp:2532
 #, fuzzy, kde-format
 #| msgid "About to send email..."
 msgid "Impossible to send email"
@@ -4951,7 +4951,7 @@ msgctxt "@title:window"
 msgid "Unable to start ImportWizard"
 msgstr "Dji n' sai enonder l' macrea d' abagaedje"
 
-#: kmmainwidget.cpp:321
+#: kmmainwidget.cpp:323
 #, fuzzy, kde-format
 #| msgid ""
 #| "An other mailer was found on system. Do you want to import data from it?"
@@ -4960,89 +4960,89 @@ msgstr ""
 "Èn ôte emileu a stî trové sol sistinme. Voloz vs abaguer des dnêyes di ci "
 "ci ?"
 
-#: kmmainwidget.cpp:324
+#: kmmainwidget.cpp:326
 #, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Import"
 msgstr "&Aberweter..."
 
-#: kmmainwidget.cpp:325
+#: kmmainwidget.cpp:327
 #, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Do Not Import"
 msgstr "&Ni nén Ecripter"
 
-#: kmmainwidget.cpp:330
+#: kmmainwidget.cpp:332
 #, kde-format
 msgid "Could not start the import wizard. Please check your installation."
 msgstr ""
 "Dji n' a savou abaguer l' macrea d' abagaedje. Verifyîz vost astalaedje, s' "
 "i vs plait."
 
-#: kmmainwidget.cpp:332
+#: kmmainwidget.cpp:334
 #, kde-format
 msgid "Unable to start import wizard"
 msgstr "Dji n' sai enonder l' macrea d' abagaedje"
 
-#: kmmainwidget.cpp:1417
+#: kmmainwidget.cpp:1419
 #, fuzzy, kde-format
 #| msgid "(no templates)"
 msgctxt "@action"
 msgid "(loading templates…)"
 msgstr "(pont d' modele)"
 
-#: kmmainwidget.cpp:1441
+#: kmmainwidget.cpp:1443
 #, kde-format
 msgid "No Subject"
 msgstr "Nou sudjet"
 
-#: kmmainwidget.cpp:1454
+#: kmmainwidget.cpp:1456
 #, kde-format
 msgid "(no templates)"
 msgstr "(pont d' modele)"
 
-#: kmmainwidget.cpp:1505
+#: kmmainwidget.cpp:1507
 #, kde-format
 msgid "This folder does not have any expiry options set"
 msgstr "Ci ridant ci n' a nole tchuze d' espiraedje di defineye"
 
-#: kmmainwidget.cpp:1511
+#: kmmainwidget.cpp:1513
 #, kde-format
 msgid "<qt>Are you sure you want to expire the folder <b>%1</b>?</qt>"
 msgstr "<qt>Estoz seur di voleur fé espirer l' ridant <b>%1</b> ?</qt>"
 
-#: kmmainwidget.cpp:1512
+#: kmmainwidget.cpp:1514
 #, kde-format
 msgid "Expire Folder"
 msgstr "Fé espirer l' ridant"
 
-#: kmmainwidget.cpp:1512
+#: kmmainwidget.cpp:1514
 #, fuzzy, kde-format
 #| msgid "&Expire"
 msgctxt "@action:button"
 msgid "&Expire"
 msgstr "Fé &espirer"
 
-#: kmmainwidget.cpp:1529
+#: kmmainwidget.cpp:1531
 #, fuzzy, kde-format
 #| msgid "Empty Trash"
 msgctxt "@title:window"
 msgid "Empty Trash"
 msgstr "Vudî li batch"
 
-#: kmmainwidget.cpp:1529
+#: kmmainwidget.cpp:1531
 #, fuzzy, kde-format
 #| msgid "Move to Trash"
 msgctxt "@title:window"
 msgid "Move to Trash"
 msgstr "Taper å batch"
 
-#: kmmainwidget.cpp:1530
+#: kmmainwidget.cpp:1532
 #, kde-format
 msgid "Are you sure you want to empty the trash folder?"
 msgstr "Voloz vs vudî l' ridant do batch po do bon ?"
 
-#: kmmainwidget.cpp:1532
+#: kmmainwidget.cpp:1534
 #, kde-format
 msgid ""
 "<qt>Are you sure you want to move all messages from folder <b>%1</b> to the "
@@ -5051,29 +5051,29 @@ msgstr ""
 "<qt>Voloz vs po do bon bodjî tos les messaedjes do ridant <b>%1</b> viè l' "
 "batch ?</qt>"
 
-#: kmmainwidget.cpp:1555
+#: kmmainwidget.cpp:1557
 #, kde-format
 msgid "Moved all messages to the trash"
 msgstr "Tos les messaedjes ont stî tapés å batch"
 
-#: kmmainwidget.cpp:1609
+#: kmmainwidget.cpp:1611
 #, kde-format
 msgid "Are you sure you want to expire all old messages?"
 msgstr "Voloz vs fé espirer tos les vîs messaedjes po do bon ?"
 
-#: kmmainwidget.cpp:1610
+#: kmmainwidget.cpp:1612
 #, kde-format
 msgid "Expire Old Messages?"
 msgstr "Fé espirer les vîs messaedjes ?"
 
-#: kmmainwidget.cpp:1611
+#: kmmainwidget.cpp:1613
 #, fuzzy, kde-format
 #| msgid "Expire"
 msgctxt "@action:button"
 msgid "Expire"
 msgstr "Espirer"
 
-#: kmmainwidget.cpp:1636
+#: kmmainwidget.cpp:1638
 #, kde-format
 msgid ""
 "Loading external references in html mail will make you more vulnerable to "
@@ -5085,21 +5085,21 @@ msgstr ""
 "sistinme soeye fwait cron pa des ôtes espwets d' såvrité prezints ou "
 "anticipés."
 
-#: kmmainwidget.cpp:1639 kmmainwidget.cpp:4913
+#: kmmainwidget.cpp:1641 kmmainwidget.cpp:4915
 #, fuzzy, kde-format
 #| msgid "Security Warning"
 msgctxt "@title:window"
 msgid "Security Warning"
 msgstr "Advertixhmint di såvrité"
 
-#: kmmainwidget.cpp:1640
+#: kmmainwidget.cpp:1642
 #, fuzzy, kde-format
 #| msgid "Load External References"
 msgctxt "@action:button"
 msgid "Load External References"
 msgstr "Tcherdjî dfoûtrinnès referinces"
 
-#: kmmainwidget.cpp:1713
+#: kmmainwidget.cpp:1715
 #, kde-format
 msgid ""
 "<qt>Do you really want to delete the selected message?<br />Once deleted, it "
@@ -5114,150 +5114,150 @@ msgstr[1] ""
 "<qt>Voloz vs disfacer po do bon les %1 messaedjes tchoezis ?<br />On côp "
 "disfacés, on n' les sårè pus rapexhî.</qt>"
 
-#: kmmainwidget.cpp:1718
+#: kmmainwidget.cpp:1720
 #, fuzzy, kde-format
 #| msgid "Delete Messages"
 msgctxt "@title:window"
 msgid "Delete Messages"
 msgstr "Disfacer les messaedjes"
 
-#: kmmainwidget.cpp:1718
+#: kmmainwidget.cpp:1720
 #, fuzzy, kde-format
 #| msgid "Delete Message"
 msgctxt "@title:window"
 msgid "Delete Message"
 msgstr "Disfacer l' messaedje"
 
-#: kmmainwidget.cpp:1733
+#: kmmainwidget.cpp:1735
 #, fuzzy, kde-format
 #| msgid "Moving messages"
 msgid "Moving messages…"
 msgstr "Dji bodje les messaedjes"
 
-#: kmmainwidget.cpp:1735 kmmainwidget.cpp:1928
+#: kmmainwidget.cpp:1737 kmmainwidget.cpp:1930
 #, fuzzy, kde-format
 #| msgid "Deleting messages"
 msgid "Deleting messages…"
 msgstr "Dji disface les messaedjes"
 
-#: kmmainwidget.cpp:1750 kmmainwidget.cpp:1952
+#: kmmainwidget.cpp:1752 kmmainwidget.cpp:1954
 #, kde-format
 msgid "Messages deleted successfully."
 msgstr "Messaedjes disfacés comifåt."
 
-#: kmmainwidget.cpp:1752
+#: kmmainwidget.cpp:1754
 #, kde-format
 msgid "Messages moved successfully."
 msgstr "Messaedjes bodjîs comifåt."
 
-#: kmmainwidget.cpp:1757 kmmainwidget.cpp:1965
+#: kmmainwidget.cpp:1759 kmmainwidget.cpp:1967
 #, kde-format
 msgid "Deleting messages failed."
 msgstr "Li disfaçaedje des messaedjes a fwait berwete."
 
-#: kmmainwidget.cpp:1759 kmmainwidget.cpp:1978
+#: kmmainwidget.cpp:1761 kmmainwidget.cpp:1980
 #, kde-format
 msgid "Deleting messages canceled."
 msgstr "Dj' a rnoncî a disfacé les messaedjes."
 
-#: kmmainwidget.cpp:1763
+#: kmmainwidget.cpp:1765
 #, kde-format
 msgid "Moving messages failed."
 msgstr "Li bodjaedje des messaedjes a fwait berwete."
 
-#: kmmainwidget.cpp:1765
+#: kmmainwidget.cpp:1767
 #, kde-format
 msgid "Moving messages canceled."
 msgstr "Dj' a rnoncî a bodjî les messaedjes"
 
-#: kmmainwidget.cpp:1834
+#: kmmainwidget.cpp:1836
 #, fuzzy, kde-format
 #| msgid "Move Messages to Folder"
 msgctxt "@title:window"
 msgid "Move Messages to Folder"
 msgstr "Bodjî les messaedjes e ridant"
 
-#: kmmainwidget.cpp:1859
+#: kmmainwidget.cpp:1861
 #, fuzzy, kde-format
 #| msgid "Copying messages..."
 msgid "Copying messages…"
 msgstr "Dji copeye les messaedjes..."
 
-#: kmmainwidget.cpp:1867
+#: kmmainwidget.cpp:1869
 #, kde-format
 msgid "Messages copied successfully."
 msgstr "Messaedjes copyîs comifåt."
 
-#: kmmainwidget.cpp:1870
+#: kmmainwidget.cpp:1872
 #, kde-format
 msgid "Copying messages failed."
 msgstr "Li copiaedje des messaedjes a fwait berwete."
 
-#: kmmainwidget.cpp:1872
+#: kmmainwidget.cpp:1874
 #, kde-format
 msgid "Copying messages canceled."
 msgstr "Dj' a rnoncî a copyî les messaedjes."
 
-#: kmmainwidget.cpp:1882
+#: kmmainwidget.cpp:1884
 #, fuzzy, kde-format
 #| msgid "Copy Messages to Folder"
 msgctxt "@title:window"
 msgid "Copy Messages to Folder"
 msgstr "Copyî les messaedjes e ridant"
 
-#: kmmainwidget.cpp:1925
+#: kmmainwidget.cpp:1927
 #, fuzzy, kde-format
 #| msgid "Moving messages to trash..."
 msgid "Moving messages to trash…"
 msgstr "Dji tape les messaedjes å batch..."
 
-#: kmmainwidget.cpp:1932
+#: kmmainwidget.cpp:1934
 #, fuzzy, kde-format
 #| msgid "Moving messages to trash..."
 msgid "Deleting and moving messages to trash…"
 msgstr "Dji tape les messaedjes å batch..."
 
-#: kmmainwidget.cpp:1949
+#: kmmainwidget.cpp:1951
 #, kde-format
 msgid "Messages moved to trash successfully."
 msgstr "Messaedjes tapés å batch comifåt."
 
-#: kmmainwidget.cpp:1956
+#: kmmainwidget.cpp:1958
 #, fuzzy, kde-format
 #| msgid "Messages moved to trash successfully."
 msgid "Messages moved to trash or deleted successfully"
 msgstr "Messaedjes tapés å batch comifåt."
 
-#: kmmainwidget.cpp:1962
+#: kmmainwidget.cpp:1964
 #, kde-format
 msgid "Moving messages to trash failed."
 msgstr "Li tapaedje å batch des messaedjes a fwait berwete."
 
-#: kmmainwidget.cpp:1969
+#: kmmainwidget.cpp:1971
 #, fuzzy, kde-format
 #| msgid "Moving messages to trash failed."
 msgid "Deleting or moving messages to trash failed."
 msgstr "Li tapaedje å batch des messaedjes a fwait berwete."
 
-#: kmmainwidget.cpp:1975
+#: kmmainwidget.cpp:1977
 #, kde-format
 msgid "Moving messages to trash canceled."
 msgstr "Dj' a rnoncî a taper les messaedjes å batch."
 
-#: kmmainwidget.cpp:1982
+#: kmmainwidget.cpp:1984
 #, fuzzy, kde-format
 #| msgid "Moving messages to trash canceled."
 msgid "Deleting or moving messages to trash canceled."
 msgstr "Dj' a rnoncî a taper les messaedjes å batch."
 
-#: kmmainwidget.cpp:2259
+#: kmmainwidget.cpp:2261
 #, fuzzy, kde-format
 #| msgid "Jump to Folder"
 msgctxt "@title:window"
 msgid "Jump to Folder"
 msgstr "Potchî dins ç' ridant ci"
 
-#: kmmainwidget.cpp:2452
+#: kmmainwidget.cpp:2454
 #, kde-format
 msgid ""
 "The selected message is encrypted. It's currently not possible to delete "
@@ -5268,7 +5268,7 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
-#: kmmainwidget.cpp:2455
+#: kmmainwidget.cpp:2457
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Attachments from Encrypted Message"
@@ -5276,7 +5276,7 @@ msgid_plural "Delete Attachments from Encrypted Messages"
 msgstr[0] ""
 msgstr[1] ""
 
-#: kmmainwidget.cpp:2460
+#: kmmainwidget.cpp:2462
 #, fuzzy, kde-format
 #| msgid ""
 #| "<qt>Do you really want to delete the selected message?<br />Once deleted, "
@@ -5297,132 +5297,132 @@ msgstr[1] ""
 "<qt>Voloz vs disfacer po do bon les %1 messaedjes tchoezis ?<br />On côp "
 "disfacés, on n' les sårè pus rapexhî.</qt>"
 
-#: kmmainwidget.cpp:2467
+#: kmmainwidget.cpp:2469
 #, kde-format
 msgid ""
 "<html><p>Note that deleting attachments from a cryptographically signed "
 "message will invalidate its signature.</p></html>"
 msgstr ""
 
-#: kmmainwidget.cpp:2472
+#: kmmainwidget.cpp:2474
 #, kde-format
 msgid ""
 "<html><p>It's not currently possible to delete attachments from encrypted "
 "messages.<br />Encrypted messages will be ignored.</p></html>"
 msgstr ""
 
-#: kmmainwidget.cpp:2477
+#: kmmainwidget.cpp:2479
 #, fuzzy, kde-format
 #| msgid "Delete Attachment"
 msgctxt "@title:window"
 msgid "Delete Attachments"
 msgstr "Disfacer l' ataetchmint"
 
-#: kmmainwidget.cpp:2506
+#: kmmainwidget.cpp:2508
 #, kde-format
 msgid "Work Offline"
 msgstr "Ovrer disraloyî"
 
-#: kmmainwidget.cpp:2509
+#: kmmainwidget.cpp:2511
 #, kde-format
 msgid "Work Online"
 msgstr "Ovrer raloyî"
 
-#: kmmainwidget.cpp:2957
+#: kmmainwidget.cpp:2959
 #, fuzzy, kde-format
 #| msgid "Save &As..."
 msgid "Save &As…"
 msgstr "Sch&aper et rlomer..."
 
-#: kmmainwidget.cpp:2968
+#: kmmainwidget.cpp:2970
 #, fuzzy, kde-format
 #| msgid "&Expire All Folders"
 msgctxt "@action"
 msgid "&Expire All Folders"
 msgstr "Fé &espirer tos les ridants"
 
-#: kmmainwidget.cpp:2973
+#: kmmainwidget.cpp:2975
 #, kde-format
 msgid "Check &Mail"
 msgstr "Waitî s' i gn a des e&miles"
 
-#: kmmainwidget.cpp:2981
+#: kmmainwidget.cpp:2983
 #, kde-format
 msgid "Check Mail In"
 msgstr "Waitî s' i gn a des emiles e"
 
-#: kmmainwidget.cpp:2986
+#: kmmainwidget.cpp:2988
 #, kde-format
 msgid "Check Mail"
 msgstr "Waitî s' i gn a des emiles"
 
-#: kmmainwidget.cpp:2987
+#: kmmainwidget.cpp:2989
 #, fuzzy, kde-format
 #| msgid "Check Mail"
 msgctxt "@info:tooltip"
 msgid "Check Mail"
 msgstr "Waitî s' i gn a des emiles"
 
-#: kmmainwidget.cpp:2991
+#: kmmainwidget.cpp:2993
 #, kde-format
 msgid "&Send Queued Messages"
 msgstr "Evoyî li &cawêye des messaedjes"
 
-#: kmmainwidget.cpp:2999
+#: kmmainwidget.cpp:3001
 #, kde-format
 msgid "Online status (unknown)"
 msgstr "Estat do raloyaedje (nén cnoxhou)"
 
-#: kmmainwidget.cpp:3004
+#: kmmainwidget.cpp:3006
 #, kde-format
 msgid "Send Queued Messages Via"
 msgstr "Evoyî li &cawêye des messaedjes via"
 
-#: kmmainwidget.cpp:3023
+#: kmmainwidget.cpp:3025
 #, kde-format
 msgid "Certificate Manager"
 msgstr "Manaedjeu d' acertineures"
 
-#: kmmainwidget.cpp:3033
+#: kmmainwidget.cpp:3035
 #, fuzzy, kde-format
 #| msgid "&Import Messages..."
 msgid "&Import Messages…"
 msgstr "&Abaguer des messaedjes..."
 
-#: kmmainwidget.cpp:3043
+#: kmmainwidget.cpp:3045
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "&Debug Sieve…"
 msgstr "&Radjouter siervice..."
 
-#: kmmainwidget.cpp:3050
+#: kmmainwidget.cpp:3052
 #, fuzzy, kde-format
 #| msgid "Filter Log Viewer"
 msgctxt "@action"
 msgid "Filter &Log Viewer…"
 msgstr "Håyneu des djournås des passetes"
 
-#: kmmainwidget.cpp:3055
+#: kmmainwidget.cpp:3057
 #, fuzzy, kde-format
 #| msgid "Notification"
 msgctxt "@action"
 msgid "Notification History…"
 msgstr "Notifiaedje"
 
-#: kmmainwidget.cpp:3060
+#: kmmainwidget.cpp:3062
 #, kde-format
 msgctxt "@action"
 msgid "&Import from another Email Client…"
 msgstr ""
 
-#: kmmainwidget.cpp:3065
+#: kmmainwidget.cpp:3067
 #, fuzzy, kde-format
 #| msgid "Edit \"Out of Office\" Replies..."
 msgctxt "@action"
 msgid "Edit \"Out of Office\" Replies…"
 msgstr "Candjî response foû do buro..."
 
-#: kmmainwidget.cpp:3082
+#: kmmainwidget.cpp:3084
 #, fuzzy, kde-format
 #| msgctxt "View->"
 #| msgid "Ex&pand All Threads"
@@ -5430,7 +5430,7 @@ msgctxt "@action"
 msgid "Expand All"
 msgstr "Totafwait m&ostrer totes les lignoûles"
 
-#: kmmainwidget.cpp:3087
+#: kmmainwidget.cpp:3089
 #, fuzzy, kde-format
 #| msgctxt "View->"
 #| msgid "C&ollapse All Threads"
@@ -5438,388 +5438,388 @@ msgctxt "@action"
 msgid "Collapse All"
 msgstr "Totafwait c&atchî totes les lignoûles"
 
-#: kmmainwidget.cpp:3098 util.cpp:189
+#: kmmainwidget.cpp:3100 util.cpp:189
 #, kde-format
 msgctxt "@action Hard delete, bypassing trash"
 msgid "&Delete"
 msgstr "&Disfacer"
 
-#: kmmainwidget.cpp:3103
+#: kmmainwidget.cpp:3105
 #, fuzzy, kde-format
 #| msgid "M&ove Thread to Trash"
 msgctxt "@action"
 msgid "M&ove Thread to Trash"
 msgstr "&Taper l' lignoûle å batch"
 
-#: kmmainwidget.cpp:3107
+#: kmmainwidget.cpp:3109
 #, kde-format
 msgid "Move thread to trashcan"
 msgstr "Taper l' lignoûle å batch"
 
-#: kmmainwidget.cpp:3110 kmmainwidget.cpp:4171
+#: kmmainwidget.cpp:3112 kmmainwidget.cpp:4173
 #, kde-format
 msgid "Delete T&hread"
 msgstr "Disfacer li f&yis di messaedjes"
 
-#: kmmainwidget.cpp:3119 kmmainwidget.cpp:4173
+#: kmmainwidget.cpp:3121 kmmainwidget.cpp:4175
 #, fuzzy, kde-format
 #| msgid "Find Messages"
 msgid "&Find Messages…"
 msgstr "Trover des messaedjes"
 
-#: kmmainwidget.cpp:3125
+#: kmmainwidget.cpp:3127
 #, fuzzy, kde-format
 #| msgid "Select &All Messages"
 msgctxt "@action"
 msgid "Select &All Messages"
 msgstr "T&choezi tos les messaedjes"
 
-#: kmmainwidget.cpp:3132
+#: kmmainwidget.cpp:3134
 #, fuzzy, kde-format
 #| msgid "&Mailing List Management..."
 msgctxt "@action"
 msgid "&Mailing List Management…"
 msgstr "Manaedjmint des c&opinreyes..."
 
-#: kmmainwidget.cpp:3140
+#: kmmainwidget.cpp:3142
 #, fuzzy, kde-format
 #| msgid "Identity Name"
 msgctxt "@action"
 msgid "&Clear Akonadi Cache…"
 msgstr "No del idintité"
 
-#: kmmainwidget.cpp:3145
+#: kmmainwidget.cpp:3147
 #, fuzzy, kde-format
 #| msgid "Appl&y All Filters On Folder"
 msgctxt "@action"
 msgid "&Clear Akonadi Cache in This Folder and All its Subfolders"
 msgstr "Mete totes les &passetes e-n alaedje sol ridant"
 
-#: kmmainwidget.cpp:3150
+#: kmmainwidget.cpp:3152
 #, fuzzy, kde-format
 #| msgid "&Assign Shortcut..."
 msgid "&Assign Shortcut…"
 msgstr "&Aroyî rascourti..."
 
-#: kmmainwidget.cpp:3168
+#: kmmainwidget.cpp:3170
 #, fuzzy, kde-format
 #| msgid "&Expiration Settings"
 msgctxt "@action"
 msgid "&Expiration Settings"
 msgstr "Apontiaedjes di l' &espiraedje"
 
-#: kmmainwidget.cpp:3193
+#: kmmainwidget.cpp:3195
 #, fuzzy, kde-format
 #| msgid "Archive Folder"
 msgctxt "@action"
 msgid "&Archive Folder…"
 msgstr "Ridant d' årtchivaedje"
 
-#: kmmainwidget.cpp:3201
+#: kmmainwidget.cpp:3203
 #, fuzzy, kde-format
 #| msgid "Load E&xternal References"
 msgctxt "@action"
 msgid "Load E&xternal References"
 msgstr "Tcherdjî d&foûtrinnès referinces"
 
-#: kmmainwidget.cpp:3224
+#: kmmainwidget.cpp:3226
 #, fuzzy, kde-format
 #| msgid "Copy Message To..."
 msgid "Copy Message To…"
 msgstr "Copyî messaedje aviè..."
 
-#: kmmainwidget.cpp:3226
+#: kmmainwidget.cpp:3228
 #, fuzzy, kde-format
 #| msgid "Move Message To..."
 msgid "Move Message To…"
 msgstr "Bodjî messaedje aviè..."
 
-#: kmmainwidget.cpp:3231
+#: kmmainwidget.cpp:3233
 #, fuzzy, kde-format
 #| msgid "New Message"
 msgid "&New Message…"
 msgstr "Novea messaedje"
 
-#: kmmainwidget.cpp:3233
+#: kmmainwidget.cpp:3235
 #, kde-format
 msgctxt "@action:intoolbar New Empty Message"
 msgid "New"
 msgstr "Novea"
 
-#: kmmainwidget.cpp:3241
+#: kmmainwidget.cpp:3243
 #, kde-format
 msgid "Message From &Template"
 msgstr "&Messaedje a pårti d' on modele"
 
-#: kmmainwidget.cpp:3247
+#: kmmainwidget.cpp:3249
 #, fuzzy, kde-format
 #| msgid "New Message t&o Mailing-List..."
 msgid "New Message t&o Mailing-List…"
 msgstr "Novea messaedje po 'ne &djåspinreye"
 
-#: kmmainwidget.cpp:3253
+#: kmmainwidget.cpp:3255
 #, kde-format
 msgid "&Create Filter"
 msgstr "Fé 'ne &passete"
 
-#: kmmainwidget.cpp:3257
+#: kmmainwidget.cpp:3259
 #, fuzzy, kde-format
 #| msgid "Filter on &Subject..."
 msgctxt "@action"
 msgid "Filter on &Subject…"
 msgstr "Fé 'ne passete sol &sudjet..."
 
-#: kmmainwidget.cpp:3264
+#: kmmainwidget.cpp:3266
 #, fuzzy, kde-format
 #| msgid "Filter on &From..."
 msgctxt "@action"
 msgid "Filter on &From…"
 msgstr "Fé 'ne passete so l' &evoyeu..."
 
-#: kmmainwidget.cpp:3270
+#: kmmainwidget.cpp:3272
 #, fuzzy, kde-format
 #| msgid "Filter on &To..."
 msgctxt "@action"
 msgid "Filter on &To…"
 msgstr "Fé 'ne passete sol &riçuveu..."
 
-#: kmmainwidget.cpp:3276
+#: kmmainwidget.cpp:3278
 #, fuzzy, kde-format
 #| msgid "Filter on &To..."
 msgctxt "@action"
 msgid "Filter on &Cc…"
 msgstr "Fé 'ne passete sol &riçuveu..."
 
-#: kmmainwidget.cpp:3290
+#: kmmainwidget.cpp:3292
 #, kde-format
 msgid "Mark &Thread"
 msgstr "Marker li Li&gnoûle"
 
-#: kmmainwidget.cpp:3293
+#: kmmainwidget.cpp:3295
 #, kde-format
 msgid "Mark Thread as &Read"
 msgstr "Marker li Lignoûle come &Léjhowe"
 
-#: kmmainwidget.cpp:3296
+#: kmmainwidget.cpp:3298
 #, kde-format
 msgid "Mark all messages in the selected thread as read"
 msgstr "Marker tos les messaedjes di cisse lignoûle come léjhous"
 
-#: kmmainwidget.cpp:3299
+#: kmmainwidget.cpp:3301
 #, kde-format
 msgid "Mark Thread as &Unread"
 msgstr "Marker li Lignoûle come &Nén Léjhowe"
 
-#: kmmainwidget.cpp:3302
+#: kmmainwidget.cpp:3304
 #, kde-format
 msgid "Mark all messages in the selected thread as unread"
 msgstr "Marker tos les messaedjes di cisse lignoûle come nén léjhous."
 
-#: kmmainwidget.cpp:3308
+#: kmmainwidget.cpp:3310
 #, kde-format
 msgid "Mark Thread as &Important"
 msgstr "Marker li Lignoûle come &Impôrtante"
 
-#: kmmainwidget.cpp:3311
+#: kmmainwidget.cpp:3313
 #, fuzzy, kde-format
 #| msgid "Remove &Important Thread Mark"
 msgctxt "@action:button"
 msgid "Remove &Important Thread Mark"
 msgstr "Oister l' marke di lignoûle di messaedje &impôrtante"
 
-#: kmmainwidget.cpp:3314
+#: kmmainwidget.cpp:3316
 #, kde-format
 msgid "Mark Thread as &Action Item"
 msgstr "Marker li lignoûle come &Afwaire a fé"
 
-#: kmmainwidget.cpp:3317
+#: kmmainwidget.cpp:3319
 #, fuzzy, kde-format
 #| msgid "Remove &Action Item Thread Mark"
 msgctxt "@action:button"
 msgid "Remove &Action Item Thread Mark"
 msgstr "Oister l' marke di lignoûle d' &afwaire a fé impôrtante"
 
-#: kmmainwidget.cpp:3321
+#: kmmainwidget.cpp:3323
 #, kde-format
 msgid "&Watch Thread"
 msgstr "Marker li Li&gnoûle"
 
-#: kmmainwidget.cpp:3325
+#: kmmainwidget.cpp:3327
 #, kde-format
 msgid "&Ignore Thread"
 msgstr "&Passer houte li lignoûle"
 
-#: kmmainwidget.cpp:3333 kmreadermainwin.cpp:491
+#: kmmainwidget.cpp:3335 kmreadermainwin.cpp:491
 #, fuzzy, kde-format
 #| msgid "Save Attachment As"
 msgid "Save A&ttachments…"
 msgstr "Schaper et rlomer l' ataetchmint"
 
-#: kmmainwidget.cpp:3337
+#: kmmainwidget.cpp:3339
 #, fuzzy, kde-format
 #| msgid "Save All Attachments..."
 msgctxt "@action:inmenu"
 msgid "Delete All Attachments"
 msgstr "Schaper tos ls ataetchmints..."
 
-#: kmmainwidget.cpp:3345
+#: kmmainwidget.cpp:3347
 #, fuzzy, kde-format
 #| msgid "Copy Item To..."
 msgid "Copy Decrypted To…"
 msgstr "Copyî cayet viè..."
 
-#: kmmainwidget.cpp:3349
+#: kmmainwidget.cpp:3351
 #, kde-format
 msgid "Appl&y All Filters"
 msgstr "Mete totes les &passetes èn alaedje"
 
-#: kmmainwidget.cpp:3358
+#: kmmainwidget.cpp:3360
 #, kde-format
 msgctxt "View->"
 msgid "&Expand Thread / Group"
 msgstr "Totafwait &mostrer l' lignoûle / groupe"
 
-#: kmmainwidget.cpp:3361
+#: kmmainwidget.cpp:3363
 #, kde-format
 msgid "Expand the current thread or group"
 msgstr "Totafwait mostrer l' lignoûle ou groupe do moumint"
 
-#: kmmainwidget.cpp:3365
+#: kmmainwidget.cpp:3367
 #, kde-format
 msgctxt "View->"
 msgid "&Collapse Thread / Group"
 msgstr "Totafwait &catchî l' lignoûle / groupe"
 
-#: kmmainwidget.cpp:3368
+#: kmmainwidget.cpp:3370
 #, kde-format
 msgid "Collapse the current thread or group"
 msgstr "Totafwait catchî l' lignoûle ou groupe do moumint"
 
-#: kmmainwidget.cpp:3372
+#: kmmainwidget.cpp:3374
 #, kde-format
 msgctxt "View->"
 msgid "Ex&pand All Threads"
 msgstr "Totafwait m&ostrer totes les lignoûles"
 
-#: kmmainwidget.cpp:3375
+#: kmmainwidget.cpp:3377
 #, kde-format
 msgid "Expand all threads in the current folder"
 msgstr "Totafwait mostrer totes les lignoûles dins l' ridant do moumint"
 
-#: kmmainwidget.cpp:3379
+#: kmmainwidget.cpp:3381
 #, kde-format
 msgctxt "View->"
 msgid "C&ollapse All Threads"
 msgstr "Totafwait c&atchî totes les lignoûles"
 
-#: kmmainwidget.cpp:3382
+#: kmmainwidget.cpp:3384
 #, kde-format
 msgid "Collapse all threads in the current folder"
 msgstr "Totafwait catchî totes les lignoûles dins l' ridant do moumint"
 
-#: kmmainwidget.cpp:3386
+#: kmmainwidget.cpp:3388
 #, fuzzy, kde-format
 #| msgid "&Display Message"
 msgctxt "@action"
 msgid "&Display Message"
 msgstr "&Mostrer l' messaedje"
 
-#: kmmainwidget.cpp:3393
+#: kmmainwidget.cpp:3395
 #, fuzzy, kde-format
 #| msgid "&Next Message"
 msgctxt "@action"
 msgid "&Next Message"
 msgstr "Messaedje &shuvant"
 
-#: kmmainwidget.cpp:3396
+#: kmmainwidget.cpp:3398
 #, kde-format
 msgid "Go to the next message"
 msgstr "Potchî å messaedje shuvant"
 
-#: kmmainwidget.cpp:3400
+#: kmmainwidget.cpp:3402
 #, fuzzy, kde-format
 #| msgid "Next &Unread Message"
 msgctxt "@action"
 msgid "Next &Unread Message"
 msgstr "Messaedje &nén léjhou shuvant"
 
-#: kmmainwidget.cpp:3408
+#: kmmainwidget.cpp:3410
 #, kde-format
 msgctxt "@action:inmenu Goto next unread message"
 msgid "Next"
 msgstr "Shuvant"
 
-#: kmmainwidget.cpp:3409
+#: kmmainwidget.cpp:3411
 #, kde-format
 msgid "Go to the next unread message"
 msgstr "Potchî å messaedje nén léjhou shuvant"
 
-#: kmmainwidget.cpp:3413
+#: kmmainwidget.cpp:3415
 #, fuzzy, kde-format
 #| msgid "&Previous Message"
 msgctxt "@action"
 msgid "&Previous Message"
 msgstr "Messaedje di d&vant"
 
-#: kmmainwidget.cpp:3415
+#: kmmainwidget.cpp:3417
 #, kde-format
 msgid "Go to the previous message"
 msgstr "Potchî å messaedje di dvant"
 
-#: kmmainwidget.cpp:3420
+#: kmmainwidget.cpp:3422
 #, fuzzy, kde-format
 #| msgid "Previous Unread &Message"
 msgctxt "@action"
 msgid "Previous Unread &Message"
 msgstr "&Messaedje di dvant nén léjhou"
 
-#: kmmainwidget.cpp:3428
+#: kmmainwidget.cpp:3430
 #, kde-format
 msgctxt "@action:inmenu Goto previous unread message."
 msgid "Previous"
 msgstr "Di dvant"
 
-#: kmmainwidget.cpp:3429
+#: kmmainwidget.cpp:3431
 #, kde-format
 msgid "Go to the previous unread message"
 msgstr "Potchî å messaedje nén léjhou di dvant"
 
-#: kmmainwidget.cpp:3433
+#: kmmainwidget.cpp:3435
 #, fuzzy, kde-format
 #| msgid "Next Unread &Folder"
 msgctxt "@action"
 msgid "Next Unread &Folder"
 msgstr "&Ridant shuvant nén léjhou"
 
-#: kmmainwidget.cpp:3439
+#: kmmainwidget.cpp:3441
 #, kde-format
 msgid "Go to the next folder with unread messages"
 msgstr "Potchî å ridant d' après k' a des messaedjes nén léjhous"
 
-#: kmmainwidget.cpp:3442
+#: kmmainwidget.cpp:3444
 #, fuzzy, kde-format
 #| msgid "Previous Unread F&older"
 msgctxt "@action"
 msgid "Previous Unread F&older"
 msgstr "Ri&dant di dvant nén léjhou"
 
-#: kmmainwidget.cpp:3448
+#: kmmainwidget.cpp:3450
 #, kde-format
 msgid "Go to the previous folder with unread messages"
 msgstr "Potchî å ridant di dvant k' a des messaedjes nén léjhous"
 
-#: kmmainwidget.cpp:3452
+#: kmmainwidget.cpp:3454
 #, kde-format
 msgctxt "Go->"
 msgid "Next Unread &Text"
 msgstr "&messaedje nén léjhou shuvant"
 
-#: kmmainwidget.cpp:3455
+#: kmmainwidget.cpp:3457
 #, kde-format
 msgid "Go to the next unread text"
 msgstr "Potchî å messaedje nén léjhou shuvant"
 
-#: kmmainwidget.cpp:3457
+#: kmmainwidget.cpp:3459
 #, kde-format
 msgid ""
 "Scroll down current message. If at end of current message, go to next unread "
@@ -5828,308 +5828,308 @@ msgstr ""
 "Disrôler viè l' dizo l' messaedje do moumint. S' il est al difén do "
 "messaedje do moumint, va å messaedje nén léjhou shuvant."
 
-#: kmmainwidget.cpp:3465
+#: kmmainwidget.cpp:3467
 #, fuzzy, kde-format
 #| msgid "Configure &Filters..."
 msgid "Configure &Filters…"
 msgstr "Apontyî les &passetes..."
 
-#: kmmainwidget.cpp:3471
+#: kmmainwidget.cpp:3473
 #, fuzzy, kde-format
 msgctxt "@action"
 msgid "Manage &Sieve Scripts…"
 msgstr "Profils k' i gn a"
 
-#: kmmainwidget.cpp:3476
+#: kmmainwidget.cpp:3478
 #, fuzzy, kde-format
 #| msgid "Add Account"
 msgid "&Add Account…"
 msgstr "Radjouter on conte"
 
-#: kmmainwidget.cpp:3481
+#: kmmainwidget.cpp:3483
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "What's new"
 msgstr ""
 
-#: kmmainwidget.cpp:3488
+#: kmmainwidget.cpp:3490
 #, fuzzy, kde-format
 #| msgid "Configure &Notifications..."
 msgid "Configure &Notifications…"
 msgstr "Apontyî les &Notifiaedjes..."
 
-#: kmmainwidget.cpp:3495
+#: kmmainwidget.cpp:3497
 #, fuzzy, kde-format
 #| msgid "&Configure KMail..."
 msgid "&Configure KMail…"
 msgstr "Apont&yî KMail..."
 
-#: kmmainwidget.cpp:3502
+#: kmmainwidget.cpp:3504
 #, fuzzy, kde-format
 #| msgid "Expire"
 msgctxt "@action"
 msgid "Expire…"
 msgstr "Espirer"
 
-#: kmmainwidget.cpp:3508
+#: kmmainwidget.cpp:3510
 #, fuzzy, kde-format
 #| msgid "Add Favorite Folder"
 msgid "Add Favorite Folder…"
 msgstr "Radjouter favori ridant"
 
-#: kmmainwidget.cpp:3514 kmmainwidget.cpp:3522
+#: kmmainwidget.cpp:3516 kmmainwidget.cpp:3524
 #, fuzzy, kde-format
 #| msgid "Appl&y All Filters"
 msgid "Apply All Filters"
 msgstr "Mete totes les &passetes èn alaedje"
 
-#: kmmainwidget.cpp:3535
+#: kmmainwidget.cpp:3537
 #, fuzzy, kde-format
 #| msgid "Appl&y All Filters On Folder"
 msgid "Apply Filters on Folder and All its Subfolders"
 msgstr "Mete totes les &passetes e-n alaedje sol ridant"
 
-#: kmmainwidget.cpp:3540
+#: kmmainwidget.cpp:3542
 #, fuzzy, kde-format
 #| msgid "&Export KMail Data..."
 msgid "Import/Export KMail Data…"
 msgstr "&Ebaguer les dnêyes di KMail.."
 
-#: kmmainwidget.cpp:3546
+#: kmmainwidget.cpp:3548
 #, fuzzy, kde-format
 #| msgid "New AddressBook Contact..."
 msgid "New AddressBook Contact…"
 msgstr "Novea contak e calpin d' adresses"
 
-#: kmmainwidget.cpp:3561 kmmainwidget.cpp:4206
+#: kmmainwidget.cpp:3563 kmmainwidget.cpp:4208
 #, fuzzy, kde-format
 #| msgid "&Settings"
 msgid "Account &Settings"
 msgstr "A&pontiaedjes"
 
-#: kmmainwidget.cpp:3565
+#: kmmainwidget.cpp:3567
 #, fuzzy, kde-format
 #| msgid "Identity Name"
 msgid "Restart Account"
 msgstr "No del idintité"
 
-#: kmmainwidget.cpp:3582
+#: kmmainwidget.cpp:3584
 #, fuzzy, kde-format
 #| msgid "Copy Message to Folder"
 msgctxt "@action"
 msgid "Copy Message to Folder"
 msgstr "Copyî li messaedje e ridant"
 
-#: kmmainwidget.cpp:3588
+#: kmmainwidget.cpp:3590
 #, fuzzy, kde-format
 #| msgid "Jump to Folder"
 msgid "Jump to Folder…"
 msgstr "Potchî dins ç' ridant ci"
 
-#: kmmainwidget.cpp:3594
+#: kmmainwidget.cpp:3596
 #, fuzzy, kde-format
 #| msgid "Abort Current Operation"
 msgctxt "@action"
 msgid "Abort Current Operation"
 msgstr "Abandner operåcion do moumint"
 
-#: kmmainwidget.cpp:3600
+#: kmmainwidget.cpp:3602
 #, fuzzy, kde-format
 #| msgid "Focus on Next Folder"
 msgctxt "@action"
 msgid "Focus on Next Folder"
 msgstr "Mete èn evidince li ridant d' après"
 
-#: kmmainwidget.cpp:3606
+#: kmmainwidget.cpp:3608
 #, fuzzy, kde-format
 #| msgid "Focus on Previous Folder"
 msgctxt "@action"
 msgid "Focus on Previous Folder"
 msgstr "Mete èn evidince li ridant di dvant"
 
-#: kmmainwidget.cpp:3612
+#: kmmainwidget.cpp:3614
 #, fuzzy, kde-format
 #| msgid "Select Folder with Focus"
 msgctxt "@action"
 msgid "Select Folder with Focus"
 msgstr "Tchoezi l' ridant avou l' focusse"
 
-#: kmmainwidget.cpp:3619
+#: kmmainwidget.cpp:3621
 #, fuzzy, kde-format
 #| msgid "Focus on First Folder"
 msgctxt "@action"
 msgid "Focus on First Folder"
 msgstr "Mete e-n evidince li prumî ridant"
 
-#: kmmainwidget.cpp:3625
+#: kmmainwidget.cpp:3627
 #, fuzzy, kde-format
 #| msgid "Focus on Last Folder"
 msgctxt "@action"
 msgid "Focus on Last Folder"
 msgstr "Mete èn evidince li dierin ridant"
 
-#: kmmainwidget.cpp:3631
+#: kmmainwidget.cpp:3633
 #, fuzzy, kde-format
 #| msgid "Focus on Next Message"
 msgctxt "@action"
 msgid "Focus on Next Message"
 msgstr "Mete e-n evidince li messaedje shuvant"
 
-#: kmmainwidget.cpp:3637
+#: kmmainwidget.cpp:3639
 #, fuzzy, kde-format
 #| msgid "Focus on Previous Message"
 msgctxt "@action"
 msgid "Focus on Previous Message"
 msgstr "Focusse sol messaedje di dvant"
 
-#: kmmainwidget.cpp:3643
+#: kmmainwidget.cpp:3645
 #, fuzzy, kde-format
 #| msgid "Select First Message"
 msgctxt "@action"
 msgid "Select First Message"
 msgstr "Tchoezi prumî messaedje"
 
-#: kmmainwidget.cpp:3649
+#: kmmainwidget.cpp:3651
 #, fuzzy, kde-format
 #| msgid "Select Last Message"
 msgctxt "@action"
 msgid "Select Last Message"
 msgstr "Tchoezi dierin messaedje"
 
-#: kmmainwidget.cpp:3655
+#: kmmainwidget.cpp:3657
 #, fuzzy, kde-format
 #| msgid "Select Message with Focus"
 msgctxt "@action"
 msgid "Select Message with Focus"
 msgstr "Tchoezi li messaedje avou metaedje e-n evidince"
 
-#: kmmainwidget.cpp:3662
+#: kmmainwidget.cpp:3664
 #, fuzzy, kde-format
 #| msgid "Set Focus to Quick Search"
 msgctxt "@action"
 msgid "Set Focus to Quick Search"
 msgstr "Mete e-n evidince li roed cweraedje"
 
-#: kmmainwidget.cpp:3670
+#: kmmainwidget.cpp:3672
 #, fuzzy, kde-format
 #| msgid "Extend Selection to Previous Message"
 msgctxt "@action"
 msgid "Extend Selection to Previous Message"
 msgstr "Sitinde li tchoes å messaedje di dvant"
 
-#: kmmainwidget.cpp:3676
+#: kmmainwidget.cpp:3678
 #, fuzzy, kde-format
 #| msgid "Extend Selection to Next Message"
 msgctxt "@action"
 msgid "Extend Selection to Next Message"
 msgstr "Sitinde li tchoes å messaedje shuvant"
 
-#: kmmainwidget.cpp:3683
+#: kmmainwidget.cpp:3685
 #, fuzzy, kde-format
 #| msgid "Move Message to Folder"
 msgctxt "@action"
 msgid "Move Message to Folder"
 msgstr "Bodjî li messaedje e ridant"
 
-#: kmmainwidget.cpp:3693
+#: kmmainwidget.cpp:3695
 #, fuzzy, kde-format
 #| msgid "Appl&y All Filters On Folder"
 msgctxt "@action"
 msgid "Mark All Messages As Read in This Folder and All its Subfolder"
 msgstr "Mete totes les &passetes e-n alaedje sol ridant"
 
-#: kmmainwidget.cpp:3698
+#: kmmainwidget.cpp:3700
 #, fuzzy, kde-format
 #| msgid "Appl&y All Filters On Folder"
 msgctxt "@action"
 msgid "Remove Duplicates in This Folder and All its Subfolder"
 msgstr "Mete totes les &passetes e-n alaedje sol ridant"
 
-#: kmmainwidget.cpp:3704
+#: kmmainwidget.cpp:3706
 #, fuzzy, kde-format
 #| msgid "Previous Unread F&older"
 msgctxt "@action"
 msgid "Previous Selected Folder"
 msgstr "Ri&dant di dvant nén léjhou"
 
-#: kmmainwidget.cpp:3711
+#: kmmainwidget.cpp:3713
 #, fuzzy, kde-format
 #| msgid "Delete Folder"
 msgctxt "@action"
 msgid "Next Selected Folder"
 msgstr "Disfacer l' ridant"
 
-#: kmmainwidget.cpp:3740
+#: kmmainwidget.cpp:3742
 #, fuzzy, kde-format
 #| msgid "Add Favorite Folder"
 msgctxt "@title:window"
 msgid "Add Favorite Folder"
 msgstr "Radjouter favori ridant"
 
-#: kmmainwidget.cpp:4159
+#: kmmainwidget.cpp:4161
 #, kde-format
 msgid "&Delete Search"
 msgstr "&Disfacer cweraedje"
 
-#: kmmainwidget.cpp:4171
+#: kmmainwidget.cpp:4173
 #, kde-format
 msgid "M&ove Thread to Trash"
 msgstr "&Taper l' lignoûle å batch"
 
-#: kmmainwidget.cpp:4173
+#: kmmainwidget.cpp:4175
 #, fuzzy, kde-format
 msgid "Edit Search…"
 msgstr "Aspougnî..."
 
-#: kmmainwidget.cpp:4204
+#: kmmainwidget.cpp:4206
 #, fuzzy, kde-format
 #| msgid "Configure KMail..."
 msgid "Configure Unified Mailbox"
 msgstr "Apontyî KMail..."
 
-#: kmmainwidget.cpp:4215
+#: kmmainwidget.cpp:4217
 #, kde-format
 msgid "E&mpty Trash"
 msgstr "&Vudî li batch"
 
-#: kmmainwidget.cpp:4215
+#: kmmainwidget.cpp:4217
 #, kde-format
 msgid "&Move All Messages to Trash"
 msgstr "&Taper tos les messaedjes å batch"
 
-#: kmmainwidget.cpp:4263
+#: kmmainwidget.cpp:4265
 #, kde-format
 msgid "&Undo"
 msgstr ""
 
-#: kmmainwidget.cpp:4265
+#: kmmainwidget.cpp:4267
 #, kde-format
 msgid "&Undo: \"%1\""
 msgstr ""
 
-#: kmmainwidget.cpp:4275
+#: kmmainwidget.cpp:4277
 #, kde-format
 msgid "&Redo"
 msgstr ""
 
-#: kmmainwidget.cpp:4277
+#: kmmainwidget.cpp:4279
 #, kde-format
 msgid "&Redo: \"%1\""
 msgstr ""
 
-#: kmmainwidget.cpp:4334
+#: kmmainwidget.cpp:4336
 #, kde-format
 msgid "Filter %1"
 msgstr "Passete %1"
 
-#: kmmainwidget.cpp:4902
+#: kmmainwidget.cpp:4904
 #, fuzzy, kde-format
 #| msgid "Searching..."
 msgctxt "Show shortcut for focus quick search. Don't change it"
 msgid "Search… <%1>"
 msgstr "Dji cwîre..."
 
-#: kmmainwidget.cpp:4910
+#: kmmainwidget.cpp:4912
 #, kde-format
 msgid ""
 "Use of HTML in mail will make you more vulnerable to \"spam\" and may "
@@ -6140,14 +6140,14 @@ msgstr ""
 "« spams » eyet pôreut agrandi l' possibilité k' vosse sistinme soeye fwait "
 "cron pa des ôtes espwets d' såvrité prezints ou anticipés."
 
-#: kmmainwidget.cpp:4914
+#: kmmainwidget.cpp:4916
 #, fuzzy, kde-format
 #| msgid "Use HTML"
 msgctxt "@action:button"
 msgid "Use HTML"
 msgstr "Si siervi d' HTML"
 
-#: kmmainwidget.cpp:5065
+#: kmmainwidget.cpp:5067
 #, kde-format
 msgid ""
 "You have more than one email account set up.\n"
@@ -6157,46 +6157,46 @@ msgid ""
 "disable the feature completely in KMail's Plugin settings."
 msgstr ""
 
-#: kmmainwidget.cpp:5068
+#: kmmainwidget.cpp:5070
 #, kde-format
 msgid "Enable Unified Mailboxes?"
 msgstr ""
 
-#: kmmainwidget.cpp:5069
+#: kmmainwidget.cpp:5071
 #, fuzzy, kde-format
 #| msgid "Configure KMail..."
 msgctxt "@action:button"
 msgid "Enable Unified Mailboxes"
 msgstr "Apontyî KMail..."
 
-#: kmmainwidget.cpp:5070
+#: kmmainwidget.cpp:5072
 #, fuzzy, kde-format
 #| msgid "C&ancel"
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "&Rinoncî"
 
-#: kmmainwidget.cpp:5104
+#: kmmainwidget.cpp:5106
 #, fuzzy, kde-format
 #| msgid "Do you want to remove account '%1'?"
 msgid "Do you want to restart Akonadi?"
 msgstr "Voloz vs oister l' conte « %1 » ?"
 
-#: kmmainwidget.cpp:5105
+#: kmmainwidget.cpp:5107
 #, fuzzy, kde-format
 #| msgid "Identity Name"
 msgctxt "@title:window"
 msgid "Restart Akonadi"
 msgstr "No del idintité"
 
-#: kmmainwidget.cpp:5106
+#: kmmainwidget.cpp:5108
 #, fuzzy, kde-format
 #| msgid "Restart"
 msgctxt "@action:button"
 msgid "Restart"
 msgstr "Renonder"
 
-#: kmmainwidget.cpp:5113
+#: kmmainwidget.cpp:5115
 #, fuzzy, kde-format
 #| msgid "Akonadi porting"
 msgid "Akonadi restarted."

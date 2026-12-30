@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:00+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2020-09-20 09:37+0300\n"
 "Last-Translator: Stelios <sstavra@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -146,7 +146,7 @@ msgstr "Αδυναμία αποστολής του μηνύματος."
 msgid "Message sent"
 msgstr "Το μήνυμα εστάλη"
 
-#: sendlatermanager.cpp:195
+#: sendlatermanager.cpp:197
 #, fuzzy, kde-format
 #| msgid "An error was found. Do you want to resend it?"
 msgid ""
@@ -155,13 +155,13 @@ msgid ""
 "Do you want to resend it?"
 msgstr "Βρέθηκε σφάλμα. Επιθυμείτε να το στείλετε ξανά;"
 
-#: sendlatermanager.cpp:196
+#: sendlatermanager.cpp:198
 #, kde-format
 msgctxt "@title:window"
 msgid "Error found"
 msgstr "Βρέθηκε σφάλμα"
 
-#: sendlatermanager.cpp:197
+#: sendlatermanager.cpp:199
 #, kde-format
 msgctxt "@action:button"
 msgid "Resend"

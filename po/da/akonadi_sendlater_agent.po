@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:00+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2020-07-27 22:48+0200\n"
 "Last-Translator: Martin Schlander <mschlander@opensuse.org>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -148,7 +148,7 @@ msgstr "Kan ikke sende brevet."
 msgid "Message sent"
 msgstr "Brev afsendt"
 
-#: sendlatermanager.cpp:195
+#: sendlatermanager.cpp:197
 #, fuzzy, kde-format
 #| msgid "An error was found. Do you want to resend it?"
 msgid ""
@@ -157,14 +157,14 @@ msgid ""
 "Do you want to resend it?"
 msgstr "Der opstod en fejl. Vil du sende det igen?"
 
-#: sendlatermanager.cpp:196
+#: sendlatermanager.cpp:198
 #, fuzzy, kde-format
 #| msgid "Error found"
 msgctxt "@title:window"
 msgid "Error found"
 msgstr "En fejl opstod"
 
-#: sendlatermanager.cpp:197
+#: sendlatermanager.cpp:199
 #, kde-format
 msgctxt "@action:button"
 msgid "Resend"

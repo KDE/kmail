@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:00+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2020-01-02 11:46+0200\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -148,7 +148,7 @@ msgstr "Kirja saatmine nurjus."
 msgid "Message sent"
 msgstr "Kiri saadetud"
 
-#: sendlatermanager.cpp:195
+#: sendlatermanager.cpp:197
 #, fuzzy, kde-format
 #| msgid "An error was found. Do you want to resend it?"
 msgid ""
@@ -157,14 +157,14 @@ msgid ""
 "Do you want to resend it?"
 msgstr "Tekkis tõrge. Kas saata uuesti?"
 
-#: sendlatermanager.cpp:196
+#: sendlatermanager.cpp:198
 #, fuzzy, kde-format
 #| msgid "Error found"
 msgctxt "@title:window"
 msgid "Error found"
 msgstr "Tekkis tõrge"
 
-#: sendlatermanager.cpp:197
+#: sendlatermanager.cpp:199
 #, kde-format
 msgctxt "@action:button"
 msgid "Resend"

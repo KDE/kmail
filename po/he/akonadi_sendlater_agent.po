@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:00+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2026-11-05 13:13+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -146,7 +146,7 @@ msgstr "אי אפשר לשלוח הודעה."
 msgid "Message sent"
 msgstr "ההודעה נשלחה"
 
-#: sendlatermanager.cpp:195
+#: sendlatermanager.cpp:197
 #, kde-format
 msgid ""
 "An error was found:\n"
@@ -157,13 +157,13 @@ msgstr ""
 "%1\n"
 "לשלוח מחדש?"
 
-#: sendlatermanager.cpp:196
+#: sendlatermanager.cpp:198
 #, kde-format
 msgctxt "@title:window"
 msgid "Error found"
 msgstr "התגלתה שגיאה"
 
-#: sendlatermanager.cpp:197
+#: sendlatermanager.cpp:199
 #, kde-format
 msgctxt "@action:button"
 msgid "Resend"

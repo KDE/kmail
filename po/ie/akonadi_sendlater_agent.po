@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:00+0000\n"
+"POT-Creation-Date: 2026-12-30 01:13+0000\n"
 "PO-Revision-Date: 2024-08-01 21:41+0700\n"
 "Last-Translator: OIS <mistresssilvara@hotmail.com>\n"
 "Language-Team: Interlingue <>\n"
@@ -143,7 +143,7 @@ msgstr "Proprietás de missage"
 msgid "Message sent"
 msgstr "Proprietás de missage"
 
-#: sendlatermanager.cpp:195
+#: sendlatermanager.cpp:197
 #, fuzzy, kde-format
 msgid ""
 "An error was found:\n"
@@ -153,7 +153,7 @@ msgstr ""
 "Un errore evenit extraente <filename>%1</filename>. Omni sequent archives ne "
 "va esser extraet."
 
-#: sendlatermanager.cpp:196
+#: sendlatermanager.cpp:198
 #, fuzzy, kde-format
 msgctxt "@title:window"
 msgid "Error found"
@@ -161,7 +161,7 @@ msgstr ""
 "Un errore evenit extraente <filename>%1</filename>. Omni sequent archives ne "
 "va esser extraet."
 
-#: sendlatermanager.cpp:197
+#: sendlatermanager.cpp:199
 #, kde-format
 msgctxt "@action:button"
 msgid "Resend"
