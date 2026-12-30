@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 03:02+0000\n"
-"PO-Revision-Date: 2026-12-07 17:40+0300\n"
+"PO-Revision-Date: 2026-12-29 23:53+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -26,7 +26,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -981,7 +981,7 @@ msgstr "Tepsiye küçültülmüş olarak başlat"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show unread email in Taskbar"
-msgstr "Sistem tepsisinde okunmamış e-postaları göster"
+msgstr "Görev çubuğunda okunmamış e-postaları göster"
 
 #: configuredialog/configureappearancepage.cpp:868
 #, kde-format
@@ -4459,7 +4459,7 @@ msgid ""
 "Resource %1 is broken.\n"
 "%2"
 msgstr ""
-"%1 özkaynağı bozuk.\n"
+"%1 kaynağı bozuk.\n"
 "%2"
 
 #: kmkernel.cpp:1816 kmkernel.cpp:1822
@@ -4486,7 +4486,7 @@ msgstr "Posta Birleştirme Aracısı kayıtlı değil."
 #: kmlaunchexternalcomponent.cpp:64
 #, kde-format
 msgid "Followup Reminder Agent was not registered."
-msgstr "Takip Et Anımsatıcı Aracı kayıtlı değil."
+msgstr "Takip Anımsatma Aracısı kayıtlı değil."
 
 #: kmlaunchexternalcomponent.cpp:69
 #, kde-format
@@ -4972,7 +4972,7 @@ msgstr "Sieve &Hata Ayıklaması…"
 #, kde-format
 msgctxt "@action"
 msgid "Filter &Log Viewer…"
-msgstr "&Günlük Görüntüleyicisini Süz…"
+msgstr "Süzgeç &Günlüğü Görüntüleyicisi…"
 
 #: kmmainwidget.cpp:3046
 #, kde-format
@@ -5177,7 +5177,7 @@ msgstr "Konunun Ö&nemli İmini Kaldır"
 #: kmmainwidget.cpp:3305
 #, kde-format
 msgid "Mark Thread as &Action Item"
-msgstr "Konuyu Yapılacak &Olarak İmle"
+msgstr "Konuyu &Eylem Ögesi Olarak İmle"
 
 #: kmmainwidget.cpp:3308
 #, kde-format
@@ -6165,7 +6165,7 @@ msgstr "E-posta &Listesine Göre Süz…"
 #, kde-format
 msgctxt "@action"
 msgid "Add Followup Reminder…"
-msgstr "Takip Et Anımsatıcısı Ekle…"
+msgstr "Takip Anımsatıcısı Ekle…"
 
 #: messageactions.cpp:84
 #, kde-format
@@ -6211,7 +6211,7 @@ msgstr "Gecikmeli İletiler…"
 #, kde-format
 msgctxt "@action"
 msgid "Followup Reminder Messages…"
-msgstr "Takip Et Anımsatıcı İletileri…"
+msgstr "Takip Anımsatıcısı İletileri…"
 
 #: messageactions.cpp:501
 #, kde-format
@@ -6560,7 +6560,7 @@ msgstr "Tepsiye küçültülmüş olarak başlat"
 #: settings/kmail.kcfg:95
 #, kde-format
 msgid "Show Unread Email in TaskBar"
-msgstr "Sistem tepsisinde okunmamış e-postayı göster"
+msgstr "Okunmamış e-postayı görev çubuğunda göster"
 
 #. i18n: ectx: label, entry (ExternalEditor), group (General)
 #: settings/kmail.kcfg:99
@@ -7077,7 +7077,7 @@ msgstr "Bir klasöre &girerken:"
 #: ui/miscpagemaintab.ui:68
 #, kde-format
 msgid "E&xclude important messages from expiry"
-msgstr "Önemli iletileri süre dolumuna dahil etme"
+msgstr "Önemli iletileri süre dolumuna dâhil etme"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_ActionEnterFolder)
 #: ui/miscpagemaintab.ui:76
@@ -7107,7 +7107,7 @@ msgstr "En eski iletiye atla"
 #: ui/miscpagemaintab.ui:105
 #, kde-format
 msgid "Mar&k selected message as read after"
-msgstr "Seçiliyi iletiyi ş&undan sonra okundu olarak imle:"
+msgstr "Seçili iletiyi ş&undan sonra okundu olarak imle:"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, kcfg_LoopOnGotoUnread)
 #: ui/miscpagemaintab.ui:127
@@ -7267,7 +7267,7 @@ msgstr "Klasörler Seç…"
 #: ui/searchwindow.ui:113
 #, kde-format
 msgid "Search folder &name:"
-msgstr "&Klasör adını ara:"
+msgstr "Arama klasörü &adı:"
 
 #. i18n: ectx: property (text), widget (QPushButton, mSearchFolderOpenBtn)
 #: ui/searchwindow.ui:133
@@ -7771,7 +7771,7 @@ msgstr "Özgün iletiden alıntı yap:"
 #: ui/securitypagemdntab.ui:99
 #, kde-format
 msgid "Nothing"
-msgstr "Hiçbir şey yapma"
+msgstr "Hiçbir şey"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioFull)
 #: ui/securitypagemdntab.ui:109
@@ -7834,7 +7834,7 @@ msgstr ""
 #: ui/smimeconfiguration.ui:33
 #, kde-format
 msgid "Validate certificates online (OCSP)"
-msgstr "Sertifikaları çevrim içi doğrula (OSCP)"
+msgstr "Sertifikaları çevrim içi doğrula (OCSP)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, OCSPGroupBox)
 #: ui/smimeconfiguration.ui:40
@@ -7967,8 +7967,8 @@ msgid ""
 "(which comes from the environment variable http_proxy) will be used for any "
 "HTTP request."
 msgstr ""
-"Bu seçenek seçilirse sağda gösterilen HTTP vekilinin değeri (çevresel "
-"değişken http_proxy’den gelir) herhangi bir HTTP isteği için kullanılacaktır."
+"Bu seçenek seçilirse sağda gösterilen HTTP vekilinin değeri (http_proxy "
+"ortam değişkeninden gelir) herhangi bir HTTP isteği için kullanılacaktır."
 
 #. i18n: ectx: property (text), widget (QRadioButton, honorHTTPProxyRB)
 #: ui/smimeconfiguration.ui:179
@@ -8037,7 +8037,7 @@ msgstr "Sertifikaların LDAP CRL dağıtım noktalarını yok say"
 #: ui/smimeconfiguration.ui:246
 #, kde-format
 msgid "Primary host for LDAP requests:"
-msgstr "LDAP istemleri için birincil makine:"
+msgstr "LDAP istekleri için birincil ana bilgisayar:"
 
 #. i18n: ectx: property (whatsThis), widget (KLineEdit, customLDAPProxy)
 #: ui/smimeconfiguration.ui:257
@@ -8108,10 +8108,8 @@ msgstr "Geçerli kip için bilgilendirici bir metin!"
 
 #: undosend/undosendcombobox.cpp:22
 #, fuzzy, kde-format
-#| msgid "1 second"
-#| msgid_plural "%1 seconds"
 msgid "%1 seconds"
-msgstr "1 saniye"
+msgstr "%1 saniye"
 
 #: undosend/undosendcombobox.cpp:25
 #, kde-format
