@@ -125,7 +125,8 @@ void SnoozeWakeUpJob::notifyUser()
     notification->setComponentName(u"akonadi_snooze_agent"_s);
     notification->setIconName(u"kmail"_s);
     notification->setTitle(i18n("Snoozed message is back"));
-    notification->setText(mInfo.from().isEmpty() ? mInfo.subject() : i18nc("%1: subject, %2: sender", "%1\nFrom: %2", mInfo.subject(), mInfo.from()));
+    const QString subject = mInfo.subject().toHtmlEscaped();
+    notification->setText(mInfo.from().isEmpty() ? subject : i18nc("%1: subject, %2: sender", "%1\nFrom: %2", subject, mInfo.from().toHtmlEscaped()));
 
     auto showMailAction = notification->addAction(i18n("Show mail…"));
     connect(showMailAction, &KNotificationAction::activated, this, &SnoozeWakeUpJob::slotOpenMail);

@@ -4219,7 +4219,7 @@ void KMComposerWin::slotRecipientLineIconClicked(MessageComposer::RecipientLineN
         "be used for this recipient. If there is no suitable certificate in the list "
         "you can also search for external certificates by clicking the button: "
         "search for external certificates.</qt>",
-        recipient->name().isEmpty() ? recipient->email() : recipient->name());
+        recipient->name().isEmpty() ? recipient->email().toHtmlEscaped() : recipient->name().toHtmlEscaped());
 
     const bool opgp = containsOpenPGP(cryptoMessageFormat());
     const bool x509 = containsSMIME(cryptoMessageFormat());

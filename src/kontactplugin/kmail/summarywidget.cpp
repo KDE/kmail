@@ -144,7 +144,7 @@ void SummaryWidget::displayModel(const QModelIndex &parent, int &counter, const 
                     i18n("<qt><b>%1</b>"
                          "<br/>Total: %2<br/>"
                          "Unread: %3</qt>",
-                         col.name(),
+                         col.name().toHtmlEscaped(),
                          stats.count(),
                          stats.unreadCount()));
 

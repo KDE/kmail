@@ -98,7 +98,7 @@ SettingsDialog::SettingsDialog(const KSharedConfigPtr &config, UnifiedMailboxMan
             auto item = mBoxModel->itemFromIndex(indexes[0]);
             if (const auto mailbox = item->data().value<UnifiedMailbox *>();
                 KMessageBox::warningTwoActions(this,
-                                               i18n("Do you really want to remove unified mailbox <b>%1</b>?", mailbox->name()),
+                                               i18n("Do you really want to remove unified mailbox <b>%1</b>?", mailbox->name().toHtmlEscaped()),
                                                i18nc("@title:window", "Really Remove?"),
                                                KStandardGuiItem::remove(),
                                                KStandardGuiItem::cancel())
