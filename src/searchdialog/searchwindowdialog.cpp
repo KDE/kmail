@@ -717,6 +717,9 @@ void SearchWindowDialog::enableGUI()
 
 Akonadi::Item::List SearchWindowDialog::selectedMessages() const
 {
+    if (!mUi.mLbxMatches->selectionModel()) {
+        return {};
+    }
     const QModelIndexList lst = mUi.mLbxMatches->selectionModel()->selectedRows();
     Akonadi::Item::List messages;
     messages.reserve(lst.size());
