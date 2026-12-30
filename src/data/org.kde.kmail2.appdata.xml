@@ -466,6 +466,7 @@
           <li xml:lang="ru">Добавлен агент отложенных писем</li>
           <li xml:lang="sk">Pridaný agent odkladania</li>
           <li xml:lang="sl">Dodaj agenta za dremež</li>
+          <li xml:lang="sv">Lägg till väntetidsagent</li>
           <li xml:lang="tr">Erteleme Aracısı eklendi.</li>
           <li xml:lang="uk">Додано агент відкладання</li>
           <li>Implement Plasma Activities.</li>
@@ -485,6 +486,7 @@
           <li xml:lang="ru">Реализована поддержка комнат Plasma.</li>
           <li xml:lang="sk">Implementované aktivity Plasma.</li>
           <li xml:lang="sl">Implemenira Plasmine dejavnosti.</li>
+          <li xml:lang="sv">Implementera Plasma-aktiviteter.</li>
           <li xml:lang="tr">Plasma Etkinlikler desteği eklendi.</li>
           <li xml:lang="uk">Реалізовано простори дій Плазми.</li>
         </ul>
