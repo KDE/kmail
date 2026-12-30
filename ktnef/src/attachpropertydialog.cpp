@@ -77,7 +77,7 @@ void AttachPropertyDialog::readConfig()
 void AttachPropertyDialog::setAttachment(KTNEFAttach *attach)
 {
     QString s = attach->fileName().isEmpty() ? attach->name() : attach->fileName();
-    mUI.mFilename->setText("<b>"_L1 + s + "</b>"_L1);
+    mUI.mFilename->setText("<b>"_L1 + s.toHtmlEscaped() + "</b>"_L1);
     setWindowTitle(i18nc("@title:window", "Properties for Attachment %1", s));
     mUI.mDisplay->setText(attach->displayName());
     mUI.mMime->setText(attach->mimeTag());
