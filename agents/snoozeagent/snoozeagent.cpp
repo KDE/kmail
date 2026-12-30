@@ -191,6 +191,10 @@ void SnoozeAgent::discoverSnoozeCollection()
     auto job = new Akonadi::CollectionFetchJob(Akonadi::Collection::root(), Akonadi::CollectionFetchJob::FirstLevel, this);
     job->fetchScope().setResource(identifier());
     connect(job, &Akonadi::CollectionFetchJob::result, this, [job]() {
+        if (job->error() != KJob::NoError) {
+            qCWarning(SNOOZEAGENT_LOG) << "Fetch collection failed:" << job->errorString();
+            return;
+        }
         const Akonadi::Collection::List collections = job->collections();
         const Akonadi::Collection::Id id = collections.isEmpty() ? -1 : collections.first().id();
         if (id != Snooze::SnoozeUtil::snoozeCollectionId()) {
