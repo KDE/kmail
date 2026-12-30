@@ -48,7 +48,7 @@ bool SnoozeInfoConfigWidget::save() const
 {
     // The agent drops the attribute, the link and its config entry itself.
     Snooze::SnoozeUtil::cancelSnooze(mWidget->messagesToUnsnooze());
-    return false;
+    return true;
 }
 
 void SnoozeInfoConfigWidget::slotNeedToReloadConfig()
