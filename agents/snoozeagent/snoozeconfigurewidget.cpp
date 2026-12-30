@@ -128,7 +128,7 @@ QList<Akonadi::Item::Id> SnoozeWidget::messagesToUnsnooze() const
 
 void SnoozeWidget::slotRemoveItem()
 {
-    const QList<QTreeWidgetItem *> listItems = mTreeWidget->selectedItems();
+    QList<QTreeWidgetItem *> listItems = mTreeWidget->selectedItems();
     if (listItems.isEmpty()) {
         return;
     }
@@ -142,7 +142,8 @@ void SnoozeWidget::slotRemoveItem()
     if (answer != KMessageBox::ButtonCode::PrimaryAction) {
         return;
     }
-    for (QTreeWidgetItem *item : listItems) {
+    listItems = mTreeWidget->selectedItems();
+    for (QTreeWidgetItem *item : std::as_const(listItems)) {
         mListMessagesToUnsnooze << static_cast<SnoozeItem *>(item)->info()->itemId();
         delete item;
     }
