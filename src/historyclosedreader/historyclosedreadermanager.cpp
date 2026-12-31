@@ -61,11 +61,10 @@ void HistoryClosedReaderManager::removeItem(Akonadi::Item::Id id)
     if (mClosedReaderInfos.isEmpty()) {
         return;
     }
-    auto infoIt = std::find_if(mClosedReaderInfos.cbegin(), mClosedReaderInfos.cend(), [&id](const HistoryClosedReaderInfo &info) {
-        return info.item() == id;
-    });
-    if (infoIt != mClosedReaderInfos.cend()) {
-        mClosedReaderInfos.removeAll(*infoIt);
+    if (mClosedReaderInfos.removeIf([id](const auto &info) {
+            return info.item() == id;
+        })
+        > 0) {
         Q_EMIT historyClosedReaderChanged();
     }
 }
