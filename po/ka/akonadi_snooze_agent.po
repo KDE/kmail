@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-05 00:56+0000\n"
+"POT-Creation-Date: 2026-12-30 12:32+0000\n"
 "PO-Revision-Date: 2026-10-28 04:07+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -85,19 +85,19 @@ msgctxt "@action:button"
 msgid "Unsnooze"
 msgstr "ჩაჩუმების გაუქმება"
 
-#: snoozeconfigurewidget.cpp:177
+#: snoozeconfigurewidget.cpp:178
 #, kde-format
 msgctxt "@action"
 msgid "Show Message"
 msgstr "შეტყობინების ჩვენება"
 
-#: snoozeconfigurewidget.cpp:180
+#: snoozeconfigurewidget.cpp:181
 #, kde-format
 msgctxt "@action"
 msgid "Wake Up Now"
 msgstr "ახლა გაღვიძება"
 
-#: snoozeconfigurewidget.cpp:182
+#: snoozeconfigurewidget.cpp:183
 #, kde-format
 msgctxt "@action"
 msgid "Unsnooze"

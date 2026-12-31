@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-05 00:56+0000\n"
+"POT-Creation-Date: 2026-12-30 12:32+0000\n"
 "PO-Revision-Date: 2026-11-22 00:26+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -81,19 +81,19 @@ msgctxt "@action:button"
 msgid "Unsnooze"
 msgstr "지연 해제"
 
-#: snoozeconfigurewidget.cpp:177
+#: snoozeconfigurewidget.cpp:178
 #, kde-format
 msgctxt "@action"
 msgid "Show Message"
 msgstr "메시지 보기"
 
-#: snoozeconfigurewidget.cpp:180
+#: snoozeconfigurewidget.cpp:181
 #, kde-format
 msgctxt "@action"
 msgid "Wake Up Now"
 msgstr "지금 깨우기"
 
-#: snoozeconfigurewidget.cpp:182
+#: snoozeconfigurewidget.cpp:183
 #, kde-format
 msgctxt "@action"
 msgid "Unsnooze"

@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadi_snooze_agent\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-05 00:56+0000\n"
+"POT-Creation-Date: 2026-12-30 12:32+0000\n"
 "PO-Revision-Date: 2026-12-27 16:52+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -87,19 +87,19 @@ msgctxt "@action:button"
 msgid "Unsnooze"
 msgstr "Atcelt atlikšanu"
 
-#: snoozeconfigurewidget.cpp:177
+#: snoozeconfigurewidget.cpp:178
 #, kde-format
 msgctxt "@action"
 msgid "Show Message"
 msgstr "Rādīt vēstuli"
 
-#: snoozeconfigurewidget.cpp:180
+#: snoozeconfigurewidget.cpp:181
 #, kde-format
 msgctxt "@action"
 msgid "Wake Up Now"
 msgstr "Atgriezt tagad"
 
-#: snoozeconfigurewidget.cpp:182
+#: snoozeconfigurewidget.cpp:183
 #, kde-format
 msgctxt "@action"
 msgid "Unsnooze"

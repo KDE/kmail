@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-05 00:56+0000\n"
+"POT-Creation-Date: 2026-12-30 12:32+0000\n"
 "PO-Revision-Date: 2026-11-05 00:56+0000\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -82,19 +82,19 @@ msgctxt "@action:button"
 msgid "Unsnooze"
 msgstr ""
 
-#: snoozeconfigurewidget.cpp:177
+#: snoozeconfigurewidget.cpp:178
 #, kde-format
 msgctxt "@action"
 msgid "Show Message"
 msgstr ""
 
-#: snoozeconfigurewidget.cpp:180
+#: snoozeconfigurewidget.cpp:181
 #, kde-format
 msgctxt "@action"
 msgid "Wake Up Now"
 msgstr ""
 
-#: snoozeconfigurewidget.cpp:182
+#: snoozeconfigurewidget.cpp:183
 #, kde-format
 msgctxt "@action"
 msgid "Unsnooze"

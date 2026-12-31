@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-05 00:56+0000\n"
+"POT-Creation-Date: 2026-12-30 12:32+0000\n"
 "PO-Revision-Date: 2026-10-27 09:55\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -81,19 +81,19 @@ msgctxt "@action:button"
 msgid "Unsnooze"
 msgstr "取消暂停提示"
 
-#: snoozeconfigurewidget.cpp:177
+#: snoozeconfigurewidget.cpp:178
 #, kde-format
 msgctxt "@action"
 msgid "Show Message"
 msgstr "显示消息"
 
-#: snoozeconfigurewidget.cpp:180
+#: snoozeconfigurewidget.cpp:181
 #, kde-format
 msgctxt "@action"
 msgid "Wake Up Now"
 msgstr "立即唤醒"
 
-#: snoozeconfigurewidget.cpp:182
+#: snoozeconfigurewidget.cpp:183
 #, kde-format
 msgctxt "@action"
 msgid "Unsnooze"
