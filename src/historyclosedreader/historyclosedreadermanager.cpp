@@ -28,7 +28,7 @@ void HistoryClosedReaderManager::addInfo(HistoryClosedReaderInfo info)
         // Remove same element.
         mClosedReaderInfos.removeAll(info);
         if (mClosedReaderInfos.count() >= 10) {
-            mClosedReaderInfos.takeFirst();
+            mClosedReaderInfos.removeFirst();
         }
         mClosedReaderInfos.append(std::move(info));
         Q_EMIT historyClosedReaderChanged();
