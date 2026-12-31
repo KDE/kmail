@@ -4181,10 +4181,9 @@ void KMMainWidget::updateFolderMenu()
 
     mShowFolderShortcutDialogAction->setEnabled(folderWithContent);
     actionlist << akonadiStandardAction(Akonadi::StandardActionManager::ManageLocalSubscriptions);
-    if (mCurrentCollection.parentCollection() != Akonadi::Collection::root()) {
-        mGUIClient->unplugActionList(u"resource_settings"_s);
-        mGUIClient->unplugActionList(u"resource_restart"_s);
-    } else {
+    mGUIClient->unplugActionList(u"resource_settings"_s);
+    mGUIClient->unplugActionList(u"resource_restart"_s);
+    if (mCurrentCollection.parentCollection() == Akonadi::Collection::root()) {
         mGUIClient->plugActionList(u"resource_settings"_s, {mAccountSettings});
         mGUIClient->plugActionList(u"resource_restart"_s, {mRestartAccountSettings});
     }
