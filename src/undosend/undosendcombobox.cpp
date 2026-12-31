@@ -21,8 +21,8 @@ void UndoSendCombobox::initialize()
         const int numberOfSeconds = i * 10;
         addItem(i18np("1 second", "%1 seconds", numberOfSeconds), numberOfSeconds);
     }
-    constexpr int fivemutes = 5 * 60;
-    addItem(i18n("5 minutes"), fivemutes);
+    constexpr int fiveMinutes = 5 * 60;
+    addItem(i18n("5 minutes"), fiveMinutes);
 }
 
 int UndoSendCombobox::delay() const
