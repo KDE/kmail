@@ -43,11 +43,14 @@ void HistoryClosedReaderMenu::updateMenu()
         addReOpenClosedAction();
         for (const auto &info : list) {
             QString subject = info.subject();
+            if (subject.isEmpty()) {
+                subject = i18n("No Subject");
+            }
             const QString originalSubject{subject};
             if (subject.length() > 61) {
                 subject = subject.first(60) + u"…"_s;
             }
-            auto action = new QAction(subject, menu());
+            auto action = new QAction(subject.replace(u'&', "&&"_L1), menu());
             action->setToolTip(originalSubject);
             connect(action, &QAction::triggered, this, [this, info]() {
                 const auto identifier = info.item();
