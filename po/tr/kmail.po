@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-22 03:02+0000\n"
-"PO-Revision-Date: 2026-12-29 23:53+0300\n"
+"PO-Revision-Date: 2026-12-30 16:49+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1270,7 +1270,7 @@ msgstr "Tez metin biçimlendirme araç çubuğunu etkinleştir"
 #: configuredialog/configurecomposerpage.cpp:580
 #, kde-format
 msgid "Repl&y Subject Prefixes"
-msgstr "&Yanıtlama Konusu Önekleri"
+msgstr "&Yanıtlama Konusu Ön Ekleri"
 
 #: configuredialog/configurecomposerpage.cpp:585
 #: configuredialog/configurecomposerpage.cpp:611
@@ -1280,7 +1280,7 @@ msgid ""
 "Recognize any sequence of the following prefixes (entries are case-"
 "insensitive regular expressions):"
 msgstr ""
-"Aşağıdaki öneklerin herhangi bir sıralamasını tanı (girdiler BÜYÜK/küçük "
+"Aşağıdaki ön eklerin herhangi bir sıralamasını tanı (girdiler BÜYÜK/küçük "
 "harf duyarsız düzenli ifadelerdir):"
 
 #: configuredialog/configurecomposerpage.cpp:593
@@ -1304,22 +1304,22 @@ msgstr "Değ&iştir…"
 #: configuredialog/configurecomposerpage.cpp:593
 #, kde-format
 msgid "Enter new reply prefix:"
-msgstr "Yeni yanıt önekini gir:"
+msgstr "Yeni yanıt ön ekini gir:"
 
 #: configuredialog/configurecomposerpage.cpp:594
 #, kde-format
 msgid "Do you want to remove reply prefix?"
-msgstr "Yanıt önekini kaldırmak istiyor musunuz?"
+msgstr "Yanıt ön ekini kaldırmak istiyor musunuz?"
 
 #: configuredialog/configurecomposerpage.cpp:596
 #, kde-format
 msgid "Reply Prefix:"
-msgstr "Yanıt öneki:"
+msgstr "Yanıt ön eki:"
 
 #: configuredialog/configurecomposerpage.cpp:607
 #, kde-format
 msgid "For&ward Subject Prefixes"
-msgstr "İletme &Konusu Önekleri"
+msgstr "İletme &Konusu Ön Ekleri"
 
 #. i18n: ectx: property (text), widget (QPushButton, mRemoveButton)
 #: configuredialog/configurecomposerpage.cpp:617 ui/identityngpage.ui:73
@@ -1340,17 +1340,17 @@ msgstr "Değiştir…"
 #: configuredialog/configurecomposerpage.cpp:617
 #, kde-format
 msgid "Enter new forward prefix:"
-msgstr "Yeni iletme önekini gir:"
+msgstr "Yeni iletme ön ekini gir:"
 
 #: configuredialog/configurecomposerpage.cpp:618
 #, kde-format
 msgid "Do you want to remove forward prefix?"
-msgstr "İletme önekini kaldırmak istiyor musunuz?"
+msgstr "İletme ön ekini kaldırmak istiyor musunuz?"
 
 #: configuredialog/configurecomposerpage.cpp:619
 #, kde-format
 msgid "Forward Prefix:"
-msgstr "İletme öneki:"
+msgstr "İletme ön eki:"
 
 #: configuredialog/configurecomposerpage.cpp:666
 #, kde-format
