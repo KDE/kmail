@@ -1,0 +1,4726 @@
+<chapter id="menus">
+
+<chapterinfo>
+<authorgroup>
+<author
+>&Daniel.Naber; &Daniel.Naber.mail; </author>
+<author
+>&David.Rugge; &David.Rugge.mail; </author>
+<author
+>&Michel.Boyer; <email
+>michel@klaralvdalens-datakonsult.se</email
+> </author>
+<author
+>&Laurent.Montel; &Laurent.Montel.mail; </author>
+<author
+>&Scarlett.Clark; &Scarlett.Clark.mail; </author>
+<author
+>&David.Bryant; &David.Bryant.mail; </author>
+
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<date
+>2021‒03‒31</date>
+<releaseinfo
+>5.14.2 (Uygulamalar 20.04.2)</releaseinfo>
+</chapterinfo>
+
+<title
+>Komut ve Menü Başvurusu</title>
+<para
+>&kmail; uygulamasına özel her menü ögesi aşağıda ele alınmıştır. Bir menü ögesinin işlevini yerine getiren bir klavye kısayolu varsa varsayılan kısayol, menü ögesiyle birlikte listelenmiştir.</para>
+
+<sect1 id="reader-menu-items">
+<title
+>&kmail; Okuyucu Penceresi</title>
+
+<sect2 id="reader-file-menu">
+<title
+>Dosya Menüsü</title>
+<screenshot>
+<screeninfo
+>Dosya Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="readerfile.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Dosya Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>Dosya Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<variablelist>
+<varlistentry id="file-new">
+  <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>Yeni &gt;</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>Burada, aşağıdaki dört yeni ögeden birini oluşturmayı seçebilirsiniz:</para>
+
+    <variablelist>
+    <varlistentry id="reader-file-new-newmessage">
+      <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>N</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Dosya</guimenu
+><guisubmenu
+>Yeni</guisubmenu
+> <guimenuitem
+>Yeni İleti…</guimenuitem
+></menuchoice
+></term>
+      <listitem
+><para
+>Yeni bir ileti oluşturur. Bu, yeni bir ileti yazabileceğiniz bir Oluşturucu penceresi açar.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry id="reader-file-new-message-from-template">
+      <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>Yeni</guisubmenu
+> <guisubmenu
+>Şablondan İleti &gt;</guisubmenu
+></menuchoice
+></term>
+      <listitem
+><para
+>Seçilen bir şablondan yeni bir ileti oluşturur. Şablon oluşturmayla ilgili ek bilgi için lütfen <link linkend="new-compose-from-templates"
+>Şablonlardan Oluşturma</link
+> bölümüne bakın. Kayıtlı şablonunuz yoksa <menuchoice
+> <guimenu
+>İleti</guimenu
+><guisubmenu
+>Şablondan İleti &gt;</guisubmenu
+> <guimenuitem
+>(şablon yok)</guimenuitem
+></menuchoice
+> görürsünüz.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry id="reader-add-folder">
+      <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>Yeni</guisubmenu
+><guimenuitem
+>Klasör Ekle…</guimenuitem
+></menuchoice
+></term>
+      <listitem
+><para
+>Yeni bir klasör oluşturur. Açılan iletişim kutusu, yeni klasöre bir ad vermenizi ister. Yeni klasör, seçili klasörün alt klasörü olarak oluşturulur.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry id="reader-new-addressbook-contact">
+      <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>Yeni</guisubmenu
+> <guimenuitem
+>Yeni Adres Defteri Kişisi…</guimenuitem
+></menuchoice
+></term>
+      <listitem
+><para
+>&kaddressbook; içine yeni bir girdi eklemenizi sağlayan <ulink url="help:/kaddressbook/how-to-add-a-new-contact.html"
+>Yeni Kişi</ulink
+> iletişim kutusunu açar.</para
+></listitem>
+    </varlistentry>
+    </variablelist>
+    <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+
+<varlistentry id="reader-file-open">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>O</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Dosya</guimenu
+><guimenuitem
+>Aç…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Kayıtlı e-posta iletilerini (.mbox dosyaları) açar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-open-recent">
+  <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Son Kullanılanı Aç</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Son açılan iletilerin bir listesini görüntüler. Bu listede yalnızca .mbox dosyası olarak kaydedilip sonradan açılan iletiler görünür. Böyle bir dosya yoksa bu menü ögesi gri görünür.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-file-save-as">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>S</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Dosya</guimenu
+><guimenuitem
+>Farklı Kaydet…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Şu anda görüntülenen iletiyi bir <filename role="extension"
+>.mbox</filename
+> dosyasına kaydeder. Bu dosya, tüm üst bilgileri ve ekleri &MIME; biçiminde içerir. Farklı bir biçimde (&eg; bir <filename role="extension"
+>.txt</filename
+> dosyası olarak) kaydetmek istiyorsanız <guilabel
+>Dosya adı uzantısını kendiliğinden seç (.mbox)</guilabel
+> kutusunun işaretini kaldırın ve dosyayı kaydetmeden önce dosya adı uzantısını ekleyin.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-file-export-pdf">
+  <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>PDF Olarak Dışa Aktar…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Şu anda görüntülenen iletiyi bir .pdf dosyası olarak dışa aktarır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-file-import-messages">
+  <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>İletiler İçe Aktar…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+><application
+>PIM İçe Aktarma Aracı</application
+> programını başlatır. Bu uygulama, çeşitli e-posta istemcilerindeki iletileri &kmail; uygulamasına içe aktarmanızı sağlar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-file-print-preview">
+  <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Baskı Ön İzleme…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+><action
+>E-postanızın yazdırıldığında nasıl görüneceğini gösterir.</action
+></para>
+  <note
+><para
+>Bu öge yalnızca bir yazıcı yapılandırılmışsa, çevrim içiyse ve kullanıma hazırsa etkinleşir.</para
+></note>
+  <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+
+<varlistentry id="reader-file-print">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>P</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Dosya</guimenu
+><guimenuitem
+>Yazdır…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Şu anda görüntülenen iletiyi yazdırmanızı sağlayan bir iletişim kutusu görüntüler.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-file-expire-all-folders">
+  <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Tüm Klasörlerin Süresini Doldur</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Tüm klasörlerden eski iletileri siler. Silme, her klasörün <link linkend="folders-properties-window"
+>Özellikler iletişim kutusundaki</link
+> kurallara göre yapılır (varsayılan, eski iletileri hiç silmemektir).</para>
+</listitem>
+</varlistentry>
+
+<varlistentry id="reader-empty-all-trash-folders">
+  <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Tüm Çöp Kutusu Klasörlerini Boşalt</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Tüm çöp klasörlerini, &ie; yerel çöp klasörünü ve &IMAP; sunucularında bulunabilecek tüm çöp klasörlerini boşaltmak için bu ögeyi kullanın. Çöpteki iletiler kalıcı olarak silinir ve geri alınamaz.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-work-offline">
+  <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Çevrim Dışı Çalış</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>&kmail; uygulamasını çevrim dışı kipe ayarlar. Bu, tüm ağ işlerini kapatır. Ağ bağlantısı olmadan çalışırken kullanışlıdır. Seçildiğinde bu öge <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Çevrim İçi Çalış</guimenuitem
+></menuchoice
+> olur; yeniden çevrim içi olmak için (e-posta gönderip almak için gereklidir) bu ögenin seçilmesi gerekir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-check-mail">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>L</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Dosya</guimenu
+><guimenuitem
+>Postayı Denetle</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Tüm hesaplarınızda yeni ileti olup olmadığını denetler.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-file-check-mail-in">
+  <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>Şurada Posta Denetle &gt;</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>Belirli bir hesapta yeni ileti olup olmadığını denetler; hesaplarınız bir alt menüde listelenir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-send-queued-messages">
+  <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Kuyruktaki İletileri Gönder</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Giden kutunuzdaki iletileri gönderir. İletiler, aktarım hataları nedeniyle veya çevrim dışıyken bir ileti yazıp göndermeye çalıştığınız için giden kutunuzda kalabilir. Giden kutunuzda ileti yoksa bu menü ögesi gri görünür.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-send-queued-messages-via">
+  <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Kuyruktaki İletileri Şununla Gönder &gt;</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Giden kutunuzdaki iletileri belirli bir giden hesapla gönderir. Bu, kuyruktaki iletilerinizi göndermek için hangi sunucunun kullanılacağını seçmenizi sağlar. Burada listelenmeleri için sunucular, &kmail; Uygulamasını Yapılandır iletişim kutusunun <menuchoice
+><guiicon
+>Hesaplar</guiicon
+><guilabel
+>Gönderim</guilabel
+> </menuchoice
+> sekmesinde yapılandırılmalıdır. Giden kutusu klasöründe ileti yoksa bu menü ögesi gri görünür.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-file-delayed">
+  <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Gecikmeli İletiler…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+><ulink url="help:/akonadi_sendlater_agent"
+>Akonadi Sonra Gönder Aracısı</ulink
+> iletişim kutusunu başlatır. Oluşturucunun <menuchoice
+> <guimenu
+>İleti</guimenu
+><guimenuitem
+>Sonra Gönder</guimenuitem
+></menuchoice
+> seçeneğiyle sonra teslim edilmek üzere kuyruğa alınan iletiler bu iletişim kutusunda görünür. Bunları değiştirebilir ve/veya silebilirsiniz. Ertelenen iletilerin giden kutusu klasöründe değil, taslaklar klasöründe depolandığını unutmayın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-file-followup">
+  <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Takip Anımsatıcısı İletileri…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+><ulink url="help:/akonadi_followupreminder_agent"
+>Akonadi Takip Anımsatma Aracısı</ulink
+> iletişim kutusunu başlatır. Oluşturucunun <menuchoice
+> <guimenu
+>Seçenekler</guimenu
+><guimenuitem
+>Takip Anımsatıcısı Oluştur…</guimenuitem
+></menuchoice
+> işleviyle oluşturulan takip anımsatıcısı iletileri (“yapılacaklar”) bu iletişim kutusunda görünür. Bu iletileri &RMB; bağlam menüsüyle silebilirsiniz.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-file-quit">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>Q</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Dosya</guimenu
+><guimenuitem
+>Çık</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>&kmail; uygulamasından çıkar.</para
+></listitem>
+</varlistentry>
+</variablelist>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+
+<sect2 id="reader-edit-menu">
+<title
+>Düzen Menüsü</title>
+<screenshot>
+<screeninfo
+>Düzen Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="readeredit.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Düzen Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>Düzen Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<para
+>Aradığınız menü ögesi eksikse lütfen &kde; Temelleri’ndeki <ulink url="help:/fundamentals/menus.html#menus-edit"
+>Düzen Menüsü</ulink
+> bölümüne bakın. Burada listelenen ögeler &kmail; uygulamasına özeldir.</para>
+
+<variablelist>
+
+<varlistentry id="reader-edit-copy-folder">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>C</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Düzen</guimenu
+><guimenuitem
+>Klasörü Kopyala</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili klasörün tüm içeriğine bir “Akonadi” işaretçisi oluşturur ve bu işaretçiyi panoya kopyalar. Ardından bir metin düzenleyicisinde yapılan yapıştırma işlemi yalnızca işaretçi metnini yapıştırır. Bir &kmail; klasöründe (veya &dolphin; dosya yöneticisinde) yapılan yapıştırma işlemi ise klasörün ve içeriğinin ikinci bir kopyasını oluşturur.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-edit-cut-folder">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>X</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Düzen</guimenu
+><guimenuitem
+>Klasörü Kes</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili klasöre bir “Akonadi” işaretçisi oluşturur ve bu işaretçiyi panoya kopyalar. Ardından bir metin düzenleyicisinde veya &dolphin; içinde yapılan “yapıştırma” işlemi, tam olarak önceki <guimenuitem
+>Klasörü Kopyala</guimenuitem
+> işlemi gibi davranır. &kmail; içinde yapılan yapıştırma işlemi ise klasörü ve içeriğini farklı bir konuma taşır (kaynak klasörden başka bir klasöre yapıştırılırsa).</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-edit-copy-message">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Alt;<keycap
+>C</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Düzen</guimenu
+><guimenuitem
+>İletiyi Kopyala</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili iletilere bir “Akonadi” işaretçisi oluşturur ve bu işaretçiyi panoya kopyalar. Ardından bir metin düzenleyicisinde yapılan yapıştırma işlemi yalnızca işaretçi metnini yapıştırır. Bir &kmail; klasöründe (veya &dolphin; dosya yöneticisinde) yapılan yapıştırma işlemi ise iletilerin üst bilgileri de içinde olmak üzere bir kopyasını oluşturur.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-edit-cut-message">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Alt;<keycap
+>X</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Düzen</guimenu
+><guimenuitem
+>İletiyi Kes</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili iletilere bir “Akonadi” işaretçisi oluşturur ve bu işaretçiyi panoya kopyalar. Ardından bir metin düzenleyicisinde veya &dolphin; içinde yapılan “yapıştırma” işlemi, tam olarak önceki <guimenuitem
+>İletiyi Kopyala</guimenuitem
+> işlemi gibi davranır. &kmail; içinde yapılan yapıştırma işlemi ise ya iletilerin ikinci bir kopyasını oluşturur (kaynak klasöre yapıştırılırsa) ya da iletileri farklı bir klasöre taşır (kaynak klasörden başka bir klasöre yapıştırılırsa).</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-edit-paste">
+  <term
+><menuchoice
+><shortcut
+>&Ctrl;<keycap
+>V</keycap
+></shortcut
+> <guimenu
+>Düzen</guimenu
+><guimenuitem
+>Yapıştır</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>“Yapıştırma” öncesindeki işleme bağlı olarak bir klasörün tüm içeriğini veya seçili iletilerin içeriğini yapıştırır. Bu işlem, okuyucu penceresinde seçili metni yapıştırmak için kullanılamaz. Bekleyen bir kopyalama/kesme işlemi yoksa bu seçenek gri görünür.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-edit-move-to-trash">
+  <term
+><menuchoice
+><shortcut
+>&Del;</shortcut
+> <guimenu
+>Düzen</guimenu
+><guimenuitem
+>Çöp Kutusuna Taşı</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili iletileri çöp klasörüne taşır. Seçili iletiler hâlihazırda çöp klasöründeyse kalıcı olarak silinir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-edit-move-thread-to-trash">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Del;</keycombo
+></shortcut
+> <guimenu
+>Düzen</guimenu
+><guimenuitem
+>Konuyu Çöp Kutusuna Taşı</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili konuyu, &eg; bir posta listesindeki yazışmayı çöp klasörüne taşır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-edit-find-in-message">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>F</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Düzen</guimenu
+><guimenuitem
+>İletide Bul…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Geçerli ileti metninde, <guilabel
+>Bul</guilabel
+> metin kutusuna girilen dizgeyi arar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-edit-select-all-messages">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>A</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Düzen</guimenu
+><guimenuitem
+>Tüm İletileri Seç</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Geçerli klasördeki tüm iletileri seçer.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-edit-select-all-text">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>T</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Düzen</guimenu
+><guimenuitem
+>Tüm Metni Seç</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Şu anda görüntülenen iletinin metnini seçer.</para
+></listitem>
+</varlistentry>
+
+</variablelist>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+
+<sect2 id="reader-view-menu">
+<title
+>Görünüm Menüsü</title>
+<screenshot>
+<screeninfo
+>Görünüm Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="readerview.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Görünüm Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>Görünüm Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<variablelist>
+<varlistentry id="reader-view-message-list">
+  <term
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+><guisubmenu
+>İleti Listesi &gt;</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>Bu alt menüde, ileti listesinin görünüşünü değiştirmek için şu seçenekler bulunur.</para>
+
+    <variablelist>
+    <varlistentry id="reader-view-messagelist-sorting">
+      <term
+><menuchoice
+><guisubmenu
+>Sıralama &gt;</guisubmenu
+></menuchoice
+></term>
+      <listitem
+><para
+>Sıralama düzeninizi özelleştirmek için şu seçenekleri içerir:</para>
+        <itemizedlist>
+        <listitem
+><para
+><guilabel
+>İleti Sıralama Düzeni</guilabel
+> ögesinin, çoğu açıklama gerektirmeyen birkaç seçeneği vardır. Aşağıdaki seçenekler hemen anlaşılmayabilir ve bir açıklamayı hak eder.</para>
+          <itemizedlist>
+            <listitem
+><para
+><guilabel
+>Gönderene/Alıcıya Göre (Akıllı)</guilabel
+>, gönderilen posta klasörünü görüntülerken alıcıyı, gelen kutusunu görüntülerken göndereni görüntüler.</para
+></listitem>
+
+            <listitem
+><para
+><guilabel
+>Eylem Ögesi Durumuna Göre</guilabel
+> ve <guilabel
+>Önem Durumuna Göre</guilabel
+>. Bu imlerin sıralanabilmesi için önce ayarlanmaları gerekir. İletilerinizi imlemeyle ilgili daha fazla bilgi için lütfen <link linkend="reader-mark-messages"
+>İletileri İmleme</link
+> bölümüne bakın.</para
+></listitem>
+          </itemizedlist>
+        </listitem>
+
+        <listitem
+><para
+><guilabel
+>İleti Sıralama Yönü</guilabel
+> ve <guilabel
+>Grup Sıralama Yönü</guilabel
+>, sırasıyla iletilerinizin ve gruplarınızın hangi yönde sıralanacağını değiştirmenizi sağlar. “Grup” seçeneklerinin yalnızca iletiler gruplar hâlinde toplandığında kullanılabildiğini unutmayın.</para
+></listitem>
+        <listitem
+><para
+><guilabel
+>Klasör Her Zaman Bu Sıralama Düzenini Kullansın</guilabel
+>, her klasör için farklı sıralama ayarları belirtmenizi sağlar.</para
+></listitem>
+        </itemizedlist>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry id="reader-view-messagelist-aggregation">
+      <term
+><menuchoice
+><guisubmenu
+>Toplama &gt;</guisubmenu
+></menuchoice
+></term>
+      <listitem
+><para
+>Bir toplama seçeneği seçmenizi sağlar. Toplama hakkında daha fazla bilgi için lütfen (<menuchoice
+> <guimenu
+>Ayarlar</guimenu
+><guisubmenu
+>&kmail; Uygulamasını Yapılandır…</guisubmenu
+></menuchoice
+> altındaki) <link linkend="configure-appearance-message-list"
+>Görünüş: İleti Listesi</link
+> sekmesine bakın.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry id="reader-view-messagelist-theme">
+      <term
+><menuchoice
+><guisubmenu
+>Tema &gt;</guisubmenu
+></menuchoice
+></term>
+      <listitem
+><para
+>Bir tema seçmenizi sağlar. Temalar hakkında daha fazla bilgi için lütfen (<menuchoice
+> <guimenu
+>Ayarlar</guimenu
+><guisubmenu
+>&kmail; Uygulamasını Yapılandır…</guisubmenu
+></menuchoice
+> altındaki) <link linkend="configure-appearance-message-list"
+>Görünüş: İleti Listesi</link
+> sekmesine bakın.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry id="reader-view-messagelist-create-new-tab">
+      <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>O</keycap
+></keycombo
+></shortcut
+> <guisubmenu
+>Yeni Sekme Oluştur</guisubmenu
+></menuchoice
+></term>
+      <listitem
+><para
+>Sekme araç çubuğunda yeni bir sekme oluşturur. Bu sekme, seçenek seçildiğinde görüntülemekte olduğunuz klasörü gösterir. Sekme araç çubuğu henüz görünür değilse bu seçeneği seçmek onu oluşturur. Pek çok klasörünüz varsa; ancak yalnızca birkaçına düzenli olarak erişiyorsanız sekme araç çubuğu kullanışlı olabilir.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry id="reader-view-messagelist-activate-next-tab">
+      <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&PgDn;</keycombo
+></shortcut
+> <guisubmenu
+>Sonraki Sekmeyi Etkinleştir</guisubmenu
+></menuchoice
+></term>
+      <listitem
+><para
+>Sekme araç çubuğundaki bir sonraki sekmeyle ilişkili klasörü açar.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry id="reader-view-messagelist-activate-previous-tab">
+      <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&PgUp;</keycombo
+></shortcut
+> <guisubmenu
+>Önceki Sekmeyi Etkinleştir</guisubmenu
+></menuchoice
+></term>
+      <listitem
+><para
+>Sekme araç çubuğundaki bir önceki sekmeyle ilişkili klasörü açar.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry id="reader-view-messagelist-move-tab-left">
+      <term
+><menuchoice
+><guisubmenu
+>Sekmeyi Sola Taşı</guisubmenu
+></menuchoice
+></term>
+      <listitem
+><para
+>Etkin sekmeyi sola kaydırarak sekme araç çubuğundaki sekmeleri yeniden sıralar. O sekme hâlihazırda en soldaysa en sağdaki konuma taşınır.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry id="reader-view-messagelist-move-tab-right">
+      <term
+><menuchoice
+><guisubmenu
+>Sekmeyi Sağa Taşı</guisubmenu
+></menuchoice
+></term>
+      <listitem
+><para
+>Etkin sekmeyi sağa kaydırarak sekme araç çubuğundaki sekmeleri yeniden sıralar. O sekme hâlihazırda en sağdaysa en soldaki konuma taşınır.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry id="reader-view-messagelist-close-tab">
+      <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>W</keycap
+></keycombo
+></shortcut
+> <guisubmenu
+>Sekmeyi Kapat</guisubmenu
+></menuchoice
+></term>
+      <listitem
+><para
+><action
+>Seçili sekmeyi kapatır.</action
+></para
+></listitem>
+    </varlistentry>
+    </variablelist>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+  </listitem>
+</varlistentry>
+
+<varlistentry id="reader-view-headers">
+  <term
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+><guisubmenu
+>Üst Bilgiler &gt;</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>Üst bilgi görünümünüzü seçer. Kullanılabilir üst bilgi görünümleriyle ilgili ayrıntılar için lütfen <link linkend="using-header-options"
+>Üst Bilgi Seçenekleri</link
+> bölümüne bakın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-view-attachments">
+  <term
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+><guimenuitem
+>Ekler &gt;</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Eklerin <guilabel
+>İleti ön izleme paneli</guilabel
+> içinde görünme biçimini değiştirir (&MIME; Ağacından bağımsızdır). Ekleri görüntülemeyle ilgili ayrıntılar için lütfen <link linkend="using-attachment-view-options"
+>Ek Seçenekleri</link
+> bölümüne bakın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-view-expand-thread-or-group">
+  <term
+><menuchoice
+><shortcut
+><keycap
+>.</keycap
+></shortcut
+> <guimenu
+>Görünüm</guimenu
+><guimenuitem
+>Konuyu/Grubu Genişlet</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Geçerli iletinin konusunu, &ie; geçerli iletiye yanıt olan tüm iletileri görüntüler.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-view-collapse-thread-or-group">
+  <term
+><menuchoice
+><shortcut
+><keycap
+>,</keycap
+></shortcut
+> <guimenu
+>Görünüm</guimenu
+><guimenuitem
+>Konuyu/Grubu Daralt</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Geçerli iletinin konusunu, &ie; geçerli iletiye yanıt olan tüm iletileri gizler.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-view-expand-all-threads">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>.</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Görünüm</guimenu
+><guimenuitem
+>Bütün Konuları Genişlet</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Geçerli klasördeki tüm konuları genişletir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-view-collapse-all-threads">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>,</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Görünüm</guimenu
+><guimenuitem
+>Bütün Tartışmaları Daralt</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Geçerli klasördeki tüm konuları daraltır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-view-save-display-format">
+  <term
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+><guimenuitem
+>Görüntü Biçimini Kaydet</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Görünüşe göre bu seçeneğin bir yere bir şey kaydetmesi gerekiyor; ancak henüz doğru çalışmıyor.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-view-restore-display-format">
+  <term
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+><guimenuitem
+>Görüntüleme Biçimini Geri Yükle</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Görünüşe göre bu seçeneğin, önceki “Kaydet” seçeneğinin kaydetmesi gereken şeyi geri yüklemesi gerekiyor; ancak o da henüz doğru çalışmıyor.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-view-disable-emoticon">
+  <term
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+><guimenuitem
+>Emojileri Devre Dışı Bırak</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>&kmail; uygulamasının <literal
+>:-)</literal
+> ifadesini <inlinemediaobject
+><imageobject
+><imagedata fileref="smile.png" format="PNG"/></imageobject
+> </inlinemediaobject
+> simgesine dönüştürmesini durdurmak için bu seçeneği seçin.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-view-use-fixed-font">
+  <term
+><menuchoice
+><shortcut
+><keycap
+>X</keycap
+></shortcut
+> <guimenu
+>Görünüm</guimenu
+><guimenuitem
+>Eş Aralıklı Yazı Tipi Kullan</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Geçerli klasördeki iletileri görüntülemek için eş aralıklı bir yazı tipi kullanır. Kullanılacak yazı tipi, &kmail; yapılandırma iletişim kutusunun <guilabel
+>Görünüş</guilabel
+> sayfasındaki <link linkend="configure-appearance-fonts"
+>Yazı Tipleri</link
+> sekmesinde yapılandırılabilir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-view-set-encoding">
+  <term
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+><guisubmenu
+>Kodlamayı Ayarla &gt;</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>İleti Bölmesinde kullanılacak karakter kodlamasını seçmenizi sağlar. Varsayılan <guilabel
+>Otomatik</guilabel
+> seçeneği neredeyse her durumda çalışmalıdır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-view-zoom">
+  <term
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+><guisubmenu
+>Yakınlaştır/Uzaklaştır &gt;</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>Bu seçenek, ön izleme bölmesinde görüntülenen her iletiyi yakınlaştırmanızı veya uzaklaştırmanızı sağlar.</para>
+  <para
+>&nbsp;</para
+><!-- add whitespace -->
+  </listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+
+<sect2 id="reader-go-menu">
+<title
+>Git Menüsü</title>
+<screenshot>
+<screeninfo
+>Git Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="readergo.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Git Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>Git Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<variablelist>
+<varlistentry id="reader-go-jump-to-folder">
+  <term
+><menuchoice
+><shortcut
+><keycap
+>J</keycap
+></shortcut
+> <guimenu
+>Git</guimenu
+><guimenuitem
+>Klasöre Atla…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Tüm klasörlerinizin bir listesini içeren bir iletişim kutusu gösterir. Görüntülemek istediğiniz klasöre tıklayın; klasör, ileti ön izleme bölmesinde görüntülenmek üzere açılır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-go-next-message">
+  <term
+><menuchoice
+><shortcut
+><keycap
+>N</keycap
+></shortcut
+> <guimenu
+>Git</guimenu
+><guimenuitem
+>Sonraki İleti</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İleti listesindeki bir sonraki iletiyi seçer. &Right; klavye kısayolu da bu işlevi yerine getirir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-go-next-unread-message">
+  <term
+><menuchoice
+><shortcut
+><keycap
+>&plus;</keycap
+></shortcut
+> <guimenu
+>Git</guimenu
+><guimenuitem
+>Sonraki Okunmamış İleti</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İleti listesindeki bir sonraki okunmamış iletiyi seçer. Seçili iletinin altında okunmamış ileti yoksa davranış <xref linkend="configure-misc-folders-go-unread"/> seçeneğinin değerine bağlıdır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-go-previous-message">
+  <term
+><menuchoice
+><shortcut
+><keycap
+>P</keycap
+></shortcut
+> <guimenu
+>Git</guimenu
+><guimenuitem
+>Önceki İleti</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İleti listesindeki bir önceki iletiyi seçer.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-go-previous-unread">
+  <term
+><menuchoice
+><shortcut
+><keycap
+>&minus;</keycap
+></shortcut
+> <guimenu
+>Git</guimenu
+><guimenuitem
+>Önceki Okunmamış İleti</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İleti listesindeki bir önceki okunmamış iletiyi seçer. Seçili iletinin üzerinde okunmamış ileti yoksa davranış <xref linkend="configure-misc-folders-go-unread"/> seçeneğinin değerine bağlıdır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-go-next-unread-folder">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Alt;<keycap
+>&plus;</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Git</guimenu
+><guimenuitem
+>Sonraki Okunmamış Klasör</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Okunmamış ileti içeren bir sonraki klasöre atlar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-go-previous-unread-folder">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Alt;<keycap
+>&minus;</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Git</guimenu
+><guimenuitem
+>Önceki Okunmamış Klasör</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Okunmamış ileti içeren bir önceki klasöre atlar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-go-next-unread-text">
+  <term
+><menuchoice
+><shortcut
+>&Space;</shortcut
+> <guimenu
+>Git</guimenu
+><guimenuitem
+>Sonraki Okunmamış Metin</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Henüz iletinin sonunda değilseniz aşağı kaydırır, aksi takdirde bir sonraki okunmamış iletiye atlar.</para>
+  <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+<sect2 id="reader-folder-menu">
+<title
+>Klasör Menüsü</title>
+<screenshot>
+<screeninfo
+>Klasör Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="readerfolder.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Klasör Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>Klasör Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<variablelist>
+<varlistentry id="reader-folder-properties">
+  <term
+><guimenu
+>Klasör Özellikleri</guimenu
+></term>
+  <listitem
+><para
+>Geçerli klasörün özelliklerini değiştirmenizi sağlayan <link linkend="folders-properties-window"
+>Klasör Özellikleri</link
+> iletişim kutusunu açar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-folder-add-folder">
+  <term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Klasör Ekle…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Sizden bir ad ister ve ardından geçerli klasörün alt klasörü olarak yeni bir klasör oluşturur. Bu, tam olarak <xref linkend="reader-add-folder"/> gibidir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-folder-mark-all-messages-as-read">
+  <term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Tüm İletileri Okundu Olarak İmle</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Geçerli klasördeki tüm okunmamış iletilerin durumunu “okundu” olarak ayarlar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-folder-mark-all-messages-as-read-subfolder">
+  <term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Bu Klasördeki ve Tüm Alt Klasörlerindeki Tüm İletileri Okundu Olarak İmle</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Geçerli klasördeki (ve tüm alt klasörlerindeki) tüm okunmamış iletilerin durumunu “okundu” olarak ayarlar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-folder-update-folder">
+  <term
+><menuchoice
+><shortcut
+><keycap
+>F5</keycap
+></shortcut
+> <guimenu
+>Klasör</guimenu
+><guimenuitem
+>Klasörü Güncelle</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili klasöre yeni posta gelip gelmediğini denetler.</para>
+  <note
+><para
+>Bu seçenek yalnızca &IMAP; klasörlerinde çalışır.</para
+></note>
+  <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+
+<varlistentry id="reader-folder-update-folder-and-all-its-subfolders">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>F5</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Klasör</guimenu
+><guimenuitem
+>Bu Klasörü ve Alt Klasörlerini Güncelle</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili klasöre veya onun alt klasörlerinden herhangi birine yeni posta gelip gelmediğini denetler.</para>
+  <note
+><para
+>Bu seçenek yalnızca &IMAP; klasörlerinde çalışır.</para
+></note>
+  <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+
+<varlistentry id="reader-folder-move-all-messages-to-trash">
+  <term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Tüm İletileri Çöp Kutusuna Taşı</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili klasördeki tüm iletileri çöp klasörüne taşır.</para>
+  <note
+><para
+>Bu öge, yalnızca seçili klasör bir çöp klasörü değilse kullanılabilir. Seçili klasör bir çöp klasörüyse bunun yerine <guilabel
+>Çöp Kutusunu Boşalt</guilabel
+> ögesini görürsünüz. O seçeneği seçmek, çöp klasöründeki iletileri kalıcı olarak silerek çöpü boşaltır.</para
+></note>
+  <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+
+<varlistentry id="reader-folder-delete-folder">
+  <term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Klasörü Sil</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili klasörü ve tüm içeriğini siler. Bir uyarı iletisi görüntülenir. Geçerli klasör, &kmail; uygulamasının önceden tanımlı klasörlerinden biriyse (gelen kutusu &etc;) bu menü ögesi gri görünür.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-folder-archive-folder">
+  <term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Klasörü Arşivle…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili klasörün bir arşivini oluşturabileceğiniz bir iletişim kutusu açar. Ayrıntılar için lütfen “&kmail; Kullanımı” bölümündeki <xref linkend="folder-archive"/> kısmına bakın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-folder-remove-duplicate-messages">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>*</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Klasör</guimenu
+><guimenuitem
+>Yinelenen İletileri Kaldır</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Klasörde yinelenen iletileri arar ve siler.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-folder-remove-duplicate-messages-subfolder">
+  <term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Bu Klasördeki ve Tüm Alt Klasörlerdeki Yinelenenleri Kaldır</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Klasörde ve alt klasörlerinde yinelenen iletileri arar, ardından yinelenenleri siler.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-folder-apply-filters-on-folder">
+  <term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Süzgeçleri Klasöre Uygula &gt;</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçilen süzgeçleri (Tümü, İstenmeyen veya İstenmeyen Değil) seçili klasöre uygular. Süzgeçler hakkında daha fazla bilgi için lütfen <link linkend="filter-dialog-id"
+>Süzgeç iletişim kutusu</link
+> bölümüne bakın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-folder-apply-filters-on-subfolders">
+  <term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Süzgeçleri Klasöre ve Tüm Alt Klasörlerine Uygula &gt;</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçilen süzgeçleri (Tümü, İstenmeyen veya İstenmeyen Değil) seçili klasöre ve alt klasörlerine uygular. Süzgeçler hakkında daha fazla bilgi için lütfen <link linkend="filter-dialog-id"
+>Süzgeç iletişim kutusu</link
+> bölümüne bakın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-folder-message-default-format">
+  <term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Varsayılan İleti Biçimi &gt;</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Burada üç seçenekten birini seçebilirsiniz: <guilabel
+>&HTML;’yi Düz Metne Tercih Et</guilabel
+>, <guilabel
+>Düz Metni &HTML;’ye Tercih Et</guilabel
+> veya <guilabel
+>Global Ayarı Kullan</guilabel
+>.</para>
+  <warning
+><para
+>Güvenlik nedeniyle, <guilabel
+>&HTML;’yi Düz Metne Tercih Et</guilabel
+> seçeneğini yalnızca hiçbir zaman güvenilmeyen ileti içeremeyecek klasörlerde seçmenizi öneririz.</para
+></warning>
+  <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+
+<varlistentry id="reader-folder-load-external-references">
+  <term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Dış Başvuruları Yükle</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>&HTML; iletileri etkinse (yukarıya bakın) görsellerin ve web’den bağlanan diğer kaynakların kendiliğinden indirilmesi seçeneği de sunulur.</para>
+  <warning
+><para
+>Bu seçenek, yalnızca <guilabel
+>&HTML;’yi Düz Metne Tercih Et</guilabel
+> seçiliyse kullanılabilir. Bu seçeneği açar ve sonradan <guimenuitem
+>Varsayılan İleti Biçimi</guimenuitem
+> ögesini değiştirmeye karar verirseniz geçiş yapmadan önce bu onay kutusunu temizlediğinizden emin olun. &kmail; içinde bir hata vardır: Bu ögenin onay kutusu temizlenmemişse ve bu seçenek gri görünüyorsa sonuçlar öngörülemez.</para
+></warning>
+  <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+
+<varlistentry id="reader-folder-mailing-list-management">
+  <term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>E-posta Listesi Yönetimi…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Bu, posta listesi yönetimi iletişim kutusunu açar. Bu seçenek, yalnızca geçerli klasör bir posta listesinden gelen iletiler içeriyorsa kullanılabilir. Posta listeleri hakkında daha fazla bilgi için lütfen <link linkend="folders-properties-mailinglist"
+>Posta Listesi iletişim kutusu</link
+> bölümüne bakın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-folder-assign-shortcut">
+  <term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Kısayol Ata…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Bu, seçili klasöre bir klavye kısayolu atamanızı sağlar.</para>
+  <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+<sect2 id="reader-message-menu">
+<title
+>İleti Menüsü</title>
+<screenshot>
+<screeninfo
+>İleti Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="readermessage.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>İleti Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>İleti Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<variablelist>
+<varlistentry id="reader-message-new-message">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>N</keycap
+></keycombo
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guimenuitem
+>Yeni İleti…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Yeni bir ileti yazabilmeniz için <link linkend="the-composer-window"
+>oluşturucu penceresini</link
+> açar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-new-message-to-mailing-list">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>N</keycap
+></keycombo
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guimenuitem
+>E-posta Listesine Yeni İleti…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Yeni bir ileti yazabilmeniz için oluşturucu penceresini açar. Geçerli klasör bir posta listesi barındırıyorsa ve bir gönderi adresi tanımlıysa oluşturucu penceresi açıldığında bu gönderi adresi <guilabel
+>Kime</guilabel
+> adresi olarak kendiliğinden girilir. Geçerli klasör bir posta listesi içermiyorsa bu öge gri görünür.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-reply">
+  <term
+><menuchoice
+><shortcut
+><keycap
+>R</keycap
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guimenuitem
+>Yanıtla…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Oluşturucu penceresini açar, seçili iletinin metnini alıntılayarak ekler ve <guilabel
+>Kime</guilabel
+> alanını (bir posta listesi iletisini yanıtlıyorsanız) posta listesi adresine veya gönderenin yeğlediği yanıt adresine ayarlar. <guilabel
+>Kime</guilabel
+> alanına hangi adresin ayarlanacağını denetlemek istiyorsanız <link linkend="reader-message-reply-special"
+>Özel Yanıt</link
+> ögesini kullanmalısınız. Gönderen kimlik, kendiliğinden bu iletinin gönderildiği kimlik olarak ayarlanır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-reply-all">
+  <term
+><menuchoice
+><shortcut
+><keycap
+>A</keycap
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guimenuitem
+>Tümünü Yanıtla…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Oluşturucu penceresini açar, seçili iletinin metnini alıntılayarak ekler ve <guilabel
+>Kime</guilabel
+> alanını (bir posta listesi iletisini yanıtlarken) posta listesi adresine veya gönderenin yeğlediği yanıt adresine ayarlar. <guilabel
+>Kopya (CC):</guilabel
+> alanı, kendi adresiniz dışında, seçili iletinin diğer tüm alıcılarının adresleriyle doldurulur. Gönderen kimlik, kendiliğinden bu iletinin gönderildiği kimlik olarak ayarlanır.</para>
+  <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-reply-special">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Shift;<keycap
+>A</keycap
+></keycombo
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guisubmenu
+>Özel Yanıt &gt;</guisubmenu
+><guimenuitem
+>Yazanı Yanıtla…</guimenuitem
+> </menuchoice
+></term>
+  <listitem
+><para
+>Oluşturucu penceresini açar, seçili iletinin metnini alıntılayarak ekler ve <guilabel
+>Kime</guilabel
+> alanını gönderenin yeğlediği yanıt adresine ayarlar. Gönderen kimlik, kendiliğinden bu iletinin gönderildiği kimlik olarak ayarlanır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-reply-special-reply-to-mailinglist">
+  <term
+><menuchoice
+><shortcut
+><keycap
+>L</keycap
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guisubmenu
+>Özel Yanıt &gt;</guisubmenu
+><guimenuitem
+>E-posta Listesini Yanıtla…</guimenuitem
+> </menuchoice
+></term>
+  <listitem
+><para
+>Oluşturucu penceresini açar, seçili iletinin metnini alıntılayarak ekler ve <guilabel
+>Kime</guilabel
+> alanını posta listesi adresine ayarlar. Seçili klasör için bir posta listesi adresi belirtmediyseniz ve &kmail;, gönderi adresini seçili iletiden belirleyemiyorsa <guilabel
+>Kime</guilabel
+> alanı boş olur. Gönderen kimlik, kendiliğinden bu iletinin gönderildiği kimlik olarak ayarlanır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-reply-special-reply-without-quote">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Shift;<keycap
+>R</keycap
+></keycombo
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guisubmenu
+>Özel Yanıt &gt;</guisubmenu
+><guimenuitem
+>Alıntısız Yanıtla…</guimenuitem
+> </menuchoice
+></term>
+  <listitem
+><para
+>Tam olarak <guimenuitem
+>Yanıtla…</guimenuitem
+> gibi çalışır; ancak seçili iletinin metni alıntılanmaz.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-reply-special-reply-with-custom-template">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guisubmenu
+>Özel Yanıt &gt;</guisubmenu
+> <guimenuitem
+>Özel Şablonla Yanıtla</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Bir ek seçenekle tam olarak <guimenuitem
+>Yanıtla…</guimenuitem
+> gibi çalışır: <link linkend="configure-composer-custom-templates"
+>Özel Şablonlar</link
+> ile yapılandırılmış özel bir şablon seçebilirsiniz.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-reply-special-reply-to-all-with-custom-template">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guisubmenu
+>Özel Yanıt &gt;</guisubmenu
+> <guimenuitem
+>Tümünü Özel Şablonla Yanıtla</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Bir ek seçenekle tam olarak <guimenuitem
+>Tümünü Yanıtla…</guimenuitem
+> gibi çalışır: <link linkend="configure-composer-custom-templates"
+>Özel Şablonlar</link
+> ile yapılandırılmış özel bir şablon seçebilirsiniz.</para>
+  <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-forward-as-attachment">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Shift;<keycap
+>F</keycap
+></keycombo
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guisubmenu
+>İlet &gt;</guisubmenu
+><guimenuitem
+>Ek Olarak</guimenuitem
+> </menuchoice
+></term>
+  <listitem
+><para
+>İletiyi yeni bir alıcıya iletir. İleti ve ekleri, yeni iletiye iliştirilir. Özgün iletinin üst bilgileri, iletilen iletiye katılır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-forward-inline">
+  <term
+><menuchoice
+><shortcut
+><keycap
+>F</keycap
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guisubmenu
+>İlet &gt;</guisubmenu
+><guimenuitem
+>Satır İçi</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İletinin metni ve bazı önemli üst bilgi alanları, iletilen bölümün nerede başladığını gösteren bir metinle birlikte yeni iletinin gövdesine kopyalanır. Ekler yeni iletiye iliştirilir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-forward-redirect">
+  <term
+><menuchoice
+><shortcut
+><keycap
+>E</keycap
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guisubmenu
+>İlet &gt;</guisubmenu
+><guimenuitem
+>Yeniden İlet</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Bu, “İlet” gibi çalışır; ancak ileti aynı kalır (<guilabel
+>Kimden</guilabel
+> alanı bile). İletiyi yeniden ileten kullanıcı, özel üst bilgi alanlarıyla (<literal
+>Redirect-From</literal
+>, <literal
+>Redirect-Date</literal
+>, <literal
+>Redirect-To</literal
+> &etc;) tanımlanır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-forward-with-custom-template">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guisubmenu
+>İlet &gt;</guisubmenu
+> <guimenuitem
+>Özel Şablonla</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Tam olarak “İlet” gibi çalışır; ancak <link linkend="configure-composer-custom-templates"
+>Özel Şablonlar</link
+> içindeki oluşturucu özel şablonları sekmesinde yapılandırılmış özel bir şablon seçmenizi sağlar.</para>
+  <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-send-again">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Yeniden Gönder…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Yeniden gönderilebilmesi için seçili iletiyle bir oluşturucu penceresi açar.</para>
+  <note
+><para
+>Bu menü ögesi, yalnızca sizin gönderdiğiniz iletiler, daha doğrusu <guilabel
+>Gönderilen</guilabel
+> durumundaki iletiler için kullanılabilir. Başka bir iletiyi yeniden göndermek isterseniz ileti listesindeki girdisine çift tıklayın. Veya iletiyi görüntüleyip <keycap
+>T</keycap
+> kısayolunu kullanın. Bunu, araç çubuğuna bir <guibutton
+>Yeni Olarak Düzenle</guibutton
+> düğmesi ekleyerek de yapabilirsiniz.</para
+></note>
+  <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+
+<!-- <varlistentry id="reader-message-edit-message">
+<term
+><menuchoice
+><shortcut
+><keycap
+>T</keycap
+></shortcut>
+<guimenu
+>Message</guimenu
+><guimenuitem
+>Edit Message</guimenuitem
+></menuchoice
+></term>
+<listitem
+><para
+>Opens the selected message in a composer window.</para
+></listitem>
+</varlistentry
+> -->
+
+<varlistentry id="reader-message-mailing-list">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Posta Listesi Adı: &gt;</guimenuitem
+></menuchoice
+></term>
+
+  <listitem
+><para
+>Posta listesi iletileri için birkaç seçenek sunar.</para>
+  <note
+><para
+>Bu seçeneğin kullanılabilmesi için geçerli çalışma klasörünün bir posta listesi olarak yapılandırılmış olması gerekir. Posta listelerini ayarlama hakkında bilgi edinmek için lütfen <link linkend="folders-properties-mailinglist"
+>Klasör Özellikleri: Posta Listesi</link
+> bölümüne bakın.</para
+></note>
+  <para
+>&nbsp;</para
+><!-- add whitespace -->
+  <para
+>Posta listesi klasörlerinde şu seçenekler kullanılabilir:</para>
+
+  <itemizedlist>
+    <listitem
+><para
+><guimenuitem
+>Yeni İleti Gönder (e-posta)</guimenuitem
+>, <guilabel
+>Kime</guilabel
+> adresini “Listeye Gönder” olarak yapılandırılan adrese ayarlar.</para
+></listitem>
+    <listitem
+><para
+><guimenuitem
+>Yardım İste (e-posta)</guimenuitem
+>, <guilabel
+>Kime</guilabel
+> adresini “Listeye Gönder” içinde yapılandırılan adrese ayarlar ve <guilabel
+>Konu</guilabel
+> alanına <literal
+>help</literal
+> sözcüğünü yerleştirir.</para
+></listitem>
+    <listitem
+><para
+><guimenuitem
+>Listeye Abone Ol (web)</guimenuitem
+>, varsayılan web tarayıcınızı yapılandırılan posta listesinin “abone ol” web sitesine yönlendirir.</para
+></listitem>
+    <listitem
+><para
+><guimenuitem
+>Listeye Abone Ol (e-posta)</guimenuitem
+>, <guilabel
+>Kime</guilabel
+> adresini posta listesinin abonelik adresine ayarlar ve <guilabel
+>Konu</guilabel
+> alanına <literal
+>subscribe</literal
+> sözcüğünü yerleştirir.</para
+></listitem>
+    <listitem
+><para
+><guimenuitem
+>Liste Aboneliğinden Çık (web)</guimenuitem
+>, varsayılan web tarayıcınızı yapılandırılan posta listesinin “abonelikten çık” web sitesine yönlendirir.</para
+></listitem>
+    <listitem
+><para
+><guimenuitem
+>Liste Aboneliğinden Çık (e-posta)</guimenuitem
+>, <guilabel
+>Kime</guilabel
+> adresini posta listesinin abonelik adresine ayarlar ve <guilabel
+>Konu</guilabel
+> alanına <literal
+>unsubscribe</literal
+> sözcüğünü yerleştirir.</para
+></listitem>
+  </itemizedlist>
+
+  <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-copy-message-to">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guisubmenu
+>İletiyi Şuraya Kopyala &gt;</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili iletileri belirtilen bir klasöre kopyalar. Son kullanılan klasörler, yerel klasörler veya belirli bir &IMAP; hesabı klasörü arasından seçim yapabilirsiniz.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-move-message-to">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guisubmenu
+>İletiyi Şuraya Taşı &gt;</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>Yukarıdaki “İletiyi Şuraya Kopyala” ile aynıdır; ancak bu seçenek, seçili iletileri seçilen klasöre kalıcı olarak taşır.</para>
+  <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+
+<varlistentry id="reader-mark-messages">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guisubmenu
+>İletiyi İmle &gt;</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili iletinin durumunu şu değerlerden biriyle değiştirmenizi sağlar:</para>
+  <informaltable
+><tgroup cols="3">
+    <thead
+><row
+><entry
+>Durum</entry
+><entry
+>Simge</entry
+><entry
+>Anlamı</entry
+></row
+></thead>
+
+    <tbody>
+    <row>
+    <entry
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>R</keycap
+></keycombo
+></shortcut
+> <guimenuitem
+>İletiyi Okundu Olarak İmle</guimenuitem
+></menuchoice
+></entry>
+    <entry
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-mark-read.png" format="PNG"/></imageobject>
+    </inlinemediaobject
+></entry>
+    <entry
+>İleti okunmuştur.</entry
+></row>
+
+    <row>
+    <entry
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>U</keycap
+></keycombo
+></shortcut
+> <guimenuitem
+>İletiyi Okunmadı Olarak İmle</guimenuitem
+></menuchoice
+></entry>
+    <entry
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-mark-unread.png" format="PNG"/></imageobject>
+    </inlinemediaobject
+></entry>
+    <entry
+>İleti henüz okunmamıştır.</entry
+></row>
+
+    <row>
+    <entry
+><guimenuitem
+>İletiyi Önemli Olarak İmle</guimenuitem
+></entry>
+    <entry
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-mark-important.png" format="PNG"/></imageobject>
+    </inlinemediaobject
+></entry>
+    <entry
+>Bu durum, &kmail; tarafından kendiliğinden ayarlanmaz. Sizin için bir biçimde önemli olan iletileri imlemek için serbestçe kullanabilirsiniz.</entry
+></row>
+
+    <row>
+    <entry
+><guimenuitem
+>Önemli İmini Kaldır</guimenuitem
+></entry>
+    <entry
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-mark-important.png" format="PNG"/></imageobject>
+    </inlinemediaobject
+></entry>
+    <entry
+>İletiden, önceden ayarlanmış bir önemli imini kaldırır.</entry
+></row>
+
+    <row>
+    <entry
+><guimenuitem
+>İletiyi Eylem Ögesi Olarak İmle</guimenuitem
+></entry>
+    <entry
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-mark-task.png" format="PNG"/></imageobject>
+    </inlinemediaobject
+></entry>
+    <entry
+>Bu durum, &kmail; tarafından kendiliğinden ayarlanmaz. Eylem ögesi olan (&eg; bir yapılacaklar listesi) iletileri imlemek için bunu kullanın.</entry
+></row>
+
+    <row
+><entry
+><guimenuitem
+>Eylem Ögesi İmini Kaldır</guimenuitem
+></entry>
+    <entry
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-mark-task.png" format="PNG"/></imageobject>
+    </inlinemediaobject
+></entry>
+    <entry
+>İletiden, önceden ayarlanmış bir eylem ögesi imini kaldırır.</entry
+></row>
+    </tbody>
+
+  </tgroup
+></informaltable>
+  <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+
+<varlistentry id="reader-mark-thread">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guisubmenu
+>Konuyu İmle</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>Bir konudaki tüm iletilerin durumunu şu biçimde değiştirmenizi sağlar:</para>
+  <informaltable
+><tgroup cols="3">
+    <thead
+><row
+><entry
+>Durum</entry
+><entry
+>Simge</entry
+><entry
+>Anlamı</entry
+></row
+></thead>
+
+    <tbody>
+    <row>
+    <entry
+><guimenuitem
+>Konuyu Okundu Olarak İmle</guimenuitem
+></entry>
+    <entry
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-mark-read.png" format="PNG"/></imageobject>
+    </inlinemediaobject
+></entry>
+    <entry
+>Konunun tamamı okunmuştur.</entry
+></row>
+
+    <row>
+    <entry
+><guimenuitem
+>Konuyu Okunmadı Olarak İmle</guimenuitem
+></entry>
+    <entry
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-mark-unread.png" format="PNG"/></imageobject>
+    </inlinemediaobject
+></entry>
+    <entry
+>Konu henüz okunmamıştır.</entry
+></row>
+
+    <row>
+    <entry
+><guimenuitem
+>Konuyu Önemli Olarak İmle</guimenuitem
+></entry>
+    <entry
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-mark-important.png" format="PNG"/></imageobject>
+    </inlinemediaobject
+></entry>
+    <entry
+>Bu durum, &kmail; tarafından kendiliğinden ayarlanmaz. Sizin için bir biçimde önemli olan konuları imlemek için serbestçe kullanabilirsiniz.</entry
+></row>
+
+    <row>
+    <entry
+><guimenuitem
+>Konunun Önemli İmini Kaldır</guimenuitem
+></entry>
+    <entry
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-mark-important.png" format="PNG"/></imageobject>
+    </inlinemediaobject
+></entry>
+    <entry
+>Konudan, önceden ayarlanmış bir “önemli” imini kaldırır.</entry
+></row>
+
+    <row>
+    <entry
+><guimenuitem
+>Konuyu Eylem Ögesi Olarak İmle</guimenuitem
+></entry>
+    <entry
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-mark-task.png" format="PNG"/></imageobject>
+    </inlinemediaobject
+></entry>
+    <entry
+>Bu durum, &kmail; tarafından kendiliğinden ayarlanmaz. Eylem ögesi olan (&eg; bir yapılacaklar listesi) konuları imlemek için bunu kullanın.</entry
+></row>
+
+    <row>
+    <entry
+><guimenuitem
+>Konunun Eylem Ögesi İmini Kaldır</guimenuitem
+></entry>
+    <entry
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-mark-task.png" format="PNG"/></imageobject>
+    </inlinemediaobject
+></entry>
+    <entry
+>Konudan, önceden ayarlanmış bir eylem ögesi imini kaldırır.</entry
+></row>
+
+    <row>
+    <entry
+><guimenuitem
+>Konuyu İzle</guimenuitem
+></entry>
+    <entry
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-thread-watch.png" format="PNG"/></imageobject>
+    </inlinemediaobject
+></entry>
+    <entry
+>İzlenen konu durumunu ayarlar; bu, Tez Arama Çubuğundaki açılır kutudan <guimenu
+>İzlenen</guimenu
+> durumunu seçerek ilgilendiğiniz konuları kolayca görüntülemenizi sağlar. (Süzülebilir kategorileri görüntülemek için <inlinemediaobject
+><imageobject
+><imagedata fileref="view-filter.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> simgesine tıklayın.)</entry
+></row>
+
+    <row>
+    <entry
+><guimenuitem
+>Konuyu Yok Say</guimenuitem
+></entry>
+    <entry
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-thread-ignored.png" format="PNG"/></imageobject>
+    </inlinemediaobject
+></entry>
+    <entry
+>Konuların tamamını yok saymanızı sağlar.</entry
+></row>
+    </tbody>
+
+  </tgroup
+></informaltable>
+  <para
+>&nbsp;</para
+><!-- add whitespace --></listitem>
+</varlistentry>
+
+<varlistentry id="message-create-filter">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guisubmenu
+>Süzgeç Oluştur</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+><link linkend="filter-dialog-id"
+>Süzgeç iletişim kutusunu</link
+>, yeni bir süzgeç eklenmiş olarak açar. Bu yeni süzgeç, seçtiğiniz alt menü ögesine bağlı olarak geçerli iletideki alanlara dayanır:</para>
+  <simplelist>
+    <member
+>Konuya Göre Süz…</member>
+    <member
+>Kimden Olduğuna Göre Süz…</member>
+    <member
+>Gidene Göre Süz…</member>
+    <member
+>Posta Listesine Göre Süz… (kullanılabilmesi için seçili ileti bir posta listesinden olmalıdır).</member>
+  </simplelist
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-apply-filter">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Süzgeç Uygula</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+><guimenuitem
+>Tüm Süzgeçleri Uygula</guimenuitem
+> işlemini yapmanızı sağlar. <link linkend="the-anti-spam-wizard"
+>Antispam Sihirbazı</link
+> ile istenmeyen posta süzmeyi ayarladıysanız <guimenuitem
+>İstenmeyen Olarak Sınıflandır</guimenuitem
+> ve <guimenuitem
+>İstenmeyen DEĞİL Olarak Sınıflandır</guimenuitem
+> seçenekleri de burada kullanılabilir.</para
+></listitem>
+</varlistentry>
+
+<!-- <varlistentry id="reader-message-create-to-do-reminder">
+<term
+><menuchoice>
+<guimenu
+>Message</guimenu>
+<guimenuitem
+>Create To-do/Reminder</guimenuitem>
+</menuchoice
+></term>
+<listitem
+><para
+><action
+>Brings up the &kontact; To-do/Reminder dialog</action
+> with options to add the selected email as a link, inline, or inline without attachments.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-message-add-note">
+<term
+><menuchoice>
+<guimenu
+>Message</guimenu>
+<guimenuitem
+>Add Note...</guimenuitem>
+</menuchoice
+></term>
+<listitem
+><para
+><action
+>Brings up the &kontact; Note dialog to add a note to the selected email.</action
+></para
+></listitem>
+</varlistentry
+>  These items have been moved to "Plugins", and can now only be invoked via the Toolbar. @dcb2021086 -->
+
+<varlistentry id="reader-message-viewsource">
+  <term
+><menuchoice
+><shortcut
+><keycap
+>V</keycap
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guimenuitem
+>Kaynağı Görüntüle</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İletiyi ve tüm üst bilgilerini yeni bir pencerede düz metin biçiminde gösterir. Bu, bir iletinin gerçekten nereden geldiğini anlamanıza yardımcı olabilir. </para>
+  <note
+><para
+>Bir iletideki <literal
+>From:</literal
+> üst bilgisinin kolayca taklit edilebileceğini bilmelisiniz. İletiyi göndermek için hangi posta sunucularının kullanıldığını, ileti üst bilgilerindeki <literal
+>Received:</literal
+> satırlarını inceleyerek her zaman öğrenebilirsiniz.</para
+></note>
+  <para
+>&nbsp;</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-show-message-structure">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Alt;<keycap
+>D</keycap
+></keycombo
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guimenuitem
+>İleti Yapısını Göster</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Bir iletinin her &MIME; bileşenini ayrı ayrı görüntülemenizi sağlayan, ön izleme bölmesinin altındaki alan olan yapı görüntüleyicisini görüntüler. Bu öge, yalnızca <link linkend="configure-plugins-tools"
+>Uzman Eklenti</link
+> etkinleştirilmişse bulunur.</para>
+  <para
+>&nbsp;</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+<sect2 id="reader-tools-menu">
+<title
+>Araçlar Menüsü</title>
+<screenshot>
+<screeninfo
+>Araçlar Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="readertools.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Araçlar Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>Araçlar Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<variablelist>
+
+<varlistentry id="reader-tools-find-messages">
+  <term
+><menuchoice
+><shortcut
+><keycap
+>S</keycap
+></shortcut
+> <guimenu
+>Araçlar</guimenu
+><guimenuitem
+>İletileri Bul…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Belirli özellikleri, &eg; belirli bir konusu olan iletileri aramanızı sağlayan bir arama penceresi açar. Arama seçenekleriyle ilgili ayrıntılar için lütfen <link linkend="filter-criteria"
+>Süzgeç Ölçütleri</link
+> bölümüne bakın.</para>
+  <para
+>Arama sonuçlarınız metin alanında görüntülenir; bulunan iletileri içeren bir klasörü görmek için <guibutton
+>Arama Klasörünü Aç</guibutton
+> ögesini kullanabilir veya istediğiniz iletiyi vurgulayıp <guibutton
+>İletiyi Aç</guibutton
+> ögesini seçebilirsiniz. &RMB; tıklanarak etkinleştirilen bir bağlam menüsünden ek eylemler de kullanılabilir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-tools-addressbook">
+  <term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Adres Defteri</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>&kde; e-posta adresi/kişisel iletişim bilgisi yönetim programı <ulink url="help:kaddressbook"
+>&kaddressbook;</ulink
+> uygulamasını başlatır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-tools-certificate-manager">
+  <term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Sertifika Yöneticisi</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>&kde; sertifika yöneticisi <ulink url="help:kleopatra"
+>&kleopatra;</ulink
+> uygulamasını başlatır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-tools-edit-out-of-office-replies">
+  <term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guisubmenu
+>“Ofis Dışında” Yanıtlarını Düzenle…</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>Tatil bildirimlerini ayarlamanızı sağlayan <guilabel
+>“Ofis Dışında” Yanıtlarını Yapılandır</guilabel
+> iletişim kutusunu açar.</para>
+  <note
+><para
+><guilabel
+>Ofis dışında yanıtı</guilabel
+> işlevi, sunucu tarafında süzmeye dayanır. Kullanmak için &IMAP; hesabı kurulumunuzun <link linkend="receiving-mail"
+>Süzme sekmesini</link
+> yapılandırmalısınız (&kolab; sunucusuyla ilgili seçeneklere bakın).</para
+></note>
+  <para
+>&nbsp;</para
+></listitem>
+</varlistentry>
+
+<!-- <varlistentry id="reader-tools-debug-sieve">
+<term
+><menuchoice>
+<guimenu
+>Tools</guimenu>
+<guisubmenu
+>Debug Sieve...</guisubmenu>
+</menuchoice
+></term>
+<listitem
+><para
+><action
+>Launch the <guilabel
+>Sieve Diagnostics</guilabel
+> dialog.</action
+> This is useful to debug sieve if you are having problems with it.</para>
+<note
+><para
+>You must have sieve support on your email server.</para
+></note
+></listitem>
+</varlistentry
+> -->
+
+<varlistentry id="reader-tools-filter-log-viewer">
+  <term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guisubmenu
+>Günlük Görüntüleyicisini Süz…</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>Süzgeç günlüğünün görüntüleyici penceresini açar; orada süzme sürecinin günlüğe kaydedilmesini denetlemek için bazı seçenekler bulursunuz. Günlükte, kullanılan süzgeç kuralları, bu kuralların değerlendirilme sonucu ve belirli bir iletiye hangi süzgeç eylemlerinin uygulandığı hakkında değerli bilgiler bulursunuz.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-tools-import-messages">
+  <term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guisubmenu
+>Başka E-posta İstemcisinden İçe Aktar…</guisubmenu
+> </menuchoice
+></term>
+  <listitem
+><para
+>Çok çeşitli e-posta istemcilerinden ayar ve e-posta içe aktarmaya yardımcı olan Akonadi İçe Aktarma Sihirbazı iletişim kutusunu açar. Ayrıntılar için lütfen <ulink url="help:/importwizard"
+>İçe Aktarma Sihirbazı</ulink
+> belgelendirmesine bakın.</para>
+  <note
+><para
+>Verileri içe aktarmadan önce &kmail; uygulamasını kapatın. Sihirbaz, &kmail; yapılandırma dosyasını değiştirebilir ve &kmail; çalışırken veri içe aktarmayı denerseniz öngörülemeyen sonuçlara neden olabilir.</para
+></note>
+  <para
+>&nbsp;</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-tools-export-data">
+  <term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guisubmenu
+>&kmail; Verisini İçe/Dışa Aktar…</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>Ayarlarınızı ve e-postanızı dışa aktarmaya veya bir yedek kopyadan geri yüklemeye yardımcı olan PIM Verisi Dışa Aktarıcısı iletişim kutusunu açar. Ayrıntılar için lütfen <ulink url="help:/pimdataexporter"
+>PIM Verisi Dışa Aktarıcısı</ulink
+> belgesine bakın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-tools-activity-log">
+  <term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Etkinlikleri Günlükle…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Belirli etkinlikleri günlüğe kaydeden Etkinlik Günlükleyicisini başlatır. Bu seçenek, yalnızca <guilabel
+>Etkinlikleri Günlükle</guilabel
+> eklentisi yüklendiğinde kullanılabilir. Öncelikle geliştiriciler içindir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-tools-anti-spam-wizard">
+  <term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>İstenmeyen Posta Sihirbazı…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İstenmeyen posta süzmeyi ayarlamanıza yardımcı olabilecek Antispam Sihirbazı’nı açar. Ayrıntılar için lütfen <link linkend="the-anti-spam-wizard"
+>Antispam Sihirbazı</link
+> bölümüne bakın. Bu seçenek, yalnızca <guilabel
+>Antispam</guilabel
+> eklentisi yüklendiğinde kullanılabilir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-tools-anti-virus-wizard">
+  <term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Antivirüs Sihirbazı…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Virüs taramasını ayarlamanıza yardımcı olabilecek Virüsten Koruma Sihirbazı’nı açar. Ayrıntılar için lütfen <link linkend="the-anti-virus-wizard"
+>Virüsten Koruma Sihirbazı</link
+> bölümüne bakın. Bu seçenek, yalnızca <guilabel
+>Antivirüs</guilabel
+> eklentisi yüklendiğinde kullanılabilir.</para>
+  <para
+>&nbsp;</para
+></listitem>
+</varlistentry>
+</variablelist>
+</sect2>
+
+
+<sect2 id="reader-settings-menu">
+<title
+>Ayarlar Menüsü</title>
+<screenshot>
+<screeninfo
+>Ayarlar Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="readersettings.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Ayarlar Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>Ayarlar Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<para
+>Aradığınız menü ögesi eksikse lütfen &kde; Temelleri’ndeki <ulink url="help:/fundamentals/menus.html#menus-settings"
+>Ayarlar Menüsü</ulink
+> bölümüne bakın. Burada listelenen ögeler &kmail; uygulamasına özeldir.</para>
+<variablelist>
+
+<varlistentry id="reader-settings-show-quick-search-bar">
+<term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>H</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Tez Arama Çubuğunu Göster</guimenuitem
+></menuchoice
+></term>
+<listitem
+><para
+>Ölçütlerinizle eşleşen iletileri hızla aramanızı sağlayan Tez Arama çubuğunu etkinleştirir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-settings-configure-filters">
+  <term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Süzgeçleri Yapılandır…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+><link linkend="filters"
+>İleti Süzgeçleri</link
+> iletişim kutusunu açar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="settings-manage-sieve-scripts">
+  <term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Sieve Betiklerini Yönet…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Posta sunucunuz sieve betiklerini (sunucu tarafında süzme) destekliyorsa bu betikleri burada yapılandırabilirsiniz.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="settings-add-account">
+  <term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+>Hesap Ekle…</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>Yeni veya ek hesaplar ayarlamaya yardımcı olan Hesap Sihirbazı iletişim kutusunu başlatır. Ayrıntılar için lütfen <link linkend="account-wizard"
+>Hesap Sihirbazı</link
+> bölümüne bakın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="reader-settings-configure-automatic-archiving">
+  <term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Kendiliğinden Arşivlemeyi Yapılandır…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Otomatik arşivlemeyi ayarlamak için bir iletişim kutusu başlatır. Ayrıntılar için bkz. <ulink url="help:/akonadi_archivemail_agent"
+>Otomatik Arşivleme</ulink
+>.</para
+></listitem>
+</varlistentry>
+
+<!-- <varlistentry id="reader-settings-configure-send-later-agent">
+<term
+><menuchoice>
+<guimenu
+>Settings</guimenu>
+<guimenuitem
+>Configure Send Later Agent...</guimenuitem>
+</menuchoice
+></term>
+<listitem
+><para
+><action
+>Brings up a dialog that allows you to modify and remove emails that have been sent using the send later feature.</action>
+ Please see <ulink url="help:/akonadi_sendlater_agent"
+>Send Later Agent</ulink
+> for details.</para
+></listitem>
+</varlistentry>
+<varlistentry id="reader-settings-configure-folder-archive-agent">
+<term
+><menuchoice>
+<guimenu
+>Settings</guimenu>
+<guimenuitem
+>Configure Folder Archive Agent...</guimenuitem>
+</menuchoice
+></term>
+<listitem
+><para
+><action
+>Brings up a dialog that allows you to configure accounts to use the folder archive agent feature with.</action>
+ Please see <ulink url="help:/akonadi_folderarchive_agent"
+>Folder Archive Agent</ulink
+> for details.</para
+></listitem>
+</varlistentry>
+<varlistentry id="reader-settings-configure-notifications">
+<term
+><menuchoice>
+<guimenu
+>Settings</guimenu>
+<guimenuitem
+>Configure Notifications...</guimenuitem>
+</menuchoice
+></term>
+<listitem
+><para
+><action
+>Opens a dialog that lets you configure what happens when new mail arrives,</action
+> &eg; play a sound, display a popup, &etc;</para
+></listitem>
+</varlistentry
+> These three options have been moved to the Plugins Configuration tab. @dcb2021086.  -->
+
+<varlistentry id="reader-settings-configure-kmail">
+  <term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>&kmail; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+><link linkend="configure"
+>&kmail; Uygulamasını Yapılandır</link
+> iletişim kutusunu açar. Oynayabileceğiniz yüzlerce değişken var. İyi eğlenceler!</para>
+  <para
+>&nbsp;</para
+></listitem>
+</varlistentry>
+
+</variablelist>
+</sect2>
+
+<sect2 id="reader-help-menu">
+<title
+>Yardım Menüsü</title>
+<screenshot>
+<screeninfo
+>Yardım Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="readerhelp.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Yardım Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>Yardım Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<para
+>Bu, bir ek ögeyle birlikte &kde; Temelleri’ndeki <ulink url="help:/fundamentals/menus.html#menus-help"
+>Yardım Menüsü</ulink
+>’dür.</para>
+
+<variablelist>
+<varlistentry id="reader-help-intro">
+  <term
+><menuchoice
+><guimenu
+>Yardım</guimenu
+><guimenuitem
+>&kmail; Tanıtımı</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+><link linkend="intro"
+>Tanıtım</link
+> karşılama ekranını açar.</para
+></listitem>
+</varlistentry>
+</variablelist>
+</sect2>
+</sect1>
+
+<sect1 id="composer-window-menus">
+<title
+>&kmail; Oluşturucu Penceresi</title>
+
+<sect2 id="composer-file-menu">
+<title
+>İleti Menüsü</title>
+<screenshot>
+<screeninfo
+>İleti Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="composermessage.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>İleti Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>İleti Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<variablelist>
+<varlistentry id="composer-message-new-composer">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>N</keycap
+></keycombo
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guimenuitem
+>Yeni Oluşturucu</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Bir ileti oluşturabilmeniz için yeni bir oluşturucu penceresi açar.</para
+></listitem>
+</varlistentry>
+
+<!-- <varlistentry id="composer-message-new-main-window">
+<term
+><menuchoice>
+<guimenu
+>Message</guimenu>
+<guimenuitem
+>New Main Window</guimenuitem>
+</menuchoice
+></term>
+<listitem
+><para
+><action
+>Creates a new main window.</action
+></para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-message-new-addressbook-contact">
+<term
+><menuchoice>
+<guimenu
+>Message</guimenu>
+<guimenuitem
+>New AddressBook Contact</guimenuitem>
+</menuchoice
+></term>
+<listitem
+><para
+><action
+>Brings up the &kontact; New Contact Dialog</action
+> to add a new contact your addressbook.</para
+></listitem>
+</varlistentry
+> These options not available in 5.14.2 @dcb2021088. -->
+
+<varlistentry id="composer-message-send-mail">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>Dönüş</keycap
+></keycombo
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guimenuitem
+>İletiyi Gönder</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İletiyi hemen gönderir. İletilerinizi göndermek için &SMTP; kullanıyorsanız ve &SMTP; sunucusuna ulaşılamıyorsa ileti giden kutusunda kalır ve bir hata iletisi alırsınız. Bağlantı sorunları çözüldükten sonra giden kutusundaki iletileri (okuyucu penceresinde) <link linkend="reader-send-queued-messages"
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Kuyruktaki İletileri Gönder</guimenuitem
+></menuchoice
+></link
+> ile gönderebilirsiniz.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-message-send-mail-via">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>İletiyi Şununla Gönder &gt;</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İletiyi göndermek için hangi giden posta sunucusunun kullanılacağını belirtmenizi sağlar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-message-send-later">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Sonra Gönder</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Sonra gönder iletişim kutusunu açar. Ayrıntılar için lütfen <ulink url="help:/akonadi_sendlater_agent"
+>Sonra Gönder</ulink
+> belgelendirmesine bakın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-message-send-later-via">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Şunu Kullanarak Sonra Gönder &gt;</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Ertelenen iletiyi göndermek için hangi giden posta sunucusunun kullanılacağını belirtmenizi sağlar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-message-save-as-file">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Dosyaya Kaydet</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İletiyi bir dosya olarak kaydeder. Üç biçim desteklenir: Zengin Metin (.html), düz metin (.txt) ve Açık Belge Biçimi (.odt).</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-message-save-as-draft">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>S</keycap
+></keycombo
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guimenuitem
+>Taslak Olarak Kaydet</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Sonradan bitirebilmeniz için iletiyi <guilabel
+>Taslaklar</guilabel
+> klasörüne kaydeder.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-message-save-as-template">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Şablon Olarak Kaydet</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İletinizi bir şablon olarak kaydetmenizi sağlar. Daha fazla bilgi için lütfen <link linkend="new-compose-from-templates"
+>Şablonlardan oluşturma</link
+> bölümüne bakın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-message-insert-text-file">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Metin Dosyası Ekle…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İmleç konumundan başlayarak ileti metnine bir metin dosyası ekler.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-message-insert-recent-text-file">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Son Kullanılan Metin Dosyasını Ekle &gt;</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Son eklenen metin dosyalarının bir listesinden seçim yapmanızı sağlar ve seçilen dosyayı iletinize ekler. Listeyi temizlemek için <guimenuitem
+>Listeyi Temizle</guimenuitem
+> ögesini seçin.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-message-print-preview">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Baskı Ön İzleme</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Bir yazdırma ön izleme penceresi açar ve iletinizi yazdırma için biçimlendirilmiş olarak görüntüler.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-message-print">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>P</keycap
+></keycombo
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guimenuitem
+>Yazdır…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Yazdığınız iletiyi biçimlendirir ve yazdırır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-message-share">
+  <term
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>E-posta Metnini Paylaş… &gt;</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İletinizin başka bir yerde ikinci bir kopyasını oluşturmanızı sağlar. Dört seçenek sağlanır: Nextcloud (açık kaynaklı bir dosya paylaşım uygulaması), Pastebin <ulink url="https://pastebin.com"
+>(ücretsiz kullanılabilen bir web sitesi)</ulink
+>, Bluetooth ve E-posta (başka bir oluşturucu penceresi açar ve geçerli iletiyi o yeni iletiye ek olarak ekler). Bu seçenek, <guilabel
+>Metni Paylaş</guilabel
+> eklentisi etkin değilse kullanılamaz.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-message-close">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>W</keycap
+></keycombo
+></shortcut
+> <guimenu
+>İleti</guimenu
+><guimenuitem
+>Kapat</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Bu oluşturucu penceresini kapatır.</para>
+  <para
+>&nbsp;</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</sect2>
+
+
+<sect2 id="composer-edit-menu">
+<title
+>Düzen Menüsü</title>
+<screenshot>
+<screeninfo
+>Düzen Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="composeredit.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Düzen Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>Düzen Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<para
+>Aradığınız menü ögesi eksikse lütfen &kde; Temelleri El Kitabı’nın <ulink url="help:/fundamentals/menus.html#menus-edit"
+>Düzen Menüsü</ulink
+> bölümüne bakın. Burada listelenen ögeler &kmail; uygulamasına özeldir.</para>
+
+<variablelist>
+<varlistentry id="composer-edit-paste-quotation">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>O</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Düzen</guimenu
+><guimenuitem
+>Alıntı Olarak Yapıştır</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Panodaki metni yapıştırır ve alıntı olarak imler (&ie; her satırın önüne “&gt;” ve bir boşluk gelir).</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-edit-paste-attachment">
+  <term
+><menuchoice
+><guimenu
+>Düzen</guimenu
+><guimenuitem
+>Ek Olarak Yapıştır</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Panoya kopyalanmış bir dosyayı (&eg; &dolphin; dosya yöneticisi kullanılarak) ek olarak yapıştırır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-edit-paste-without-formatting">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>V</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Düzen</guimenu
+><guimenuitem
+>Biçimlendirmesiz Yapıştır</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Panodaki veriyi &HTML; biçimlendirmesi olmadan düz metin olarak yapıştırır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-edit-clean-spaces">
+  <term
+><menuchoice
+><guimenu
+>Düzen</guimenu
+><guimenuitem
+>Boşlukları Temizle</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Bu seçeneğin, yan yana birden çok yeni satır karakterini veya boşluğu tek satır sonu/boşlukla değiştirmesi gerekiyor; ancak sınamalarda görünüşe göre hiçbir şey yapmadı.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-edit-add-quote-characters">
+  <term
+><menuchoice
+><guimenu
+>Düzen</guimenu
+><guimenuitem
+>Alıntı Karakterleri Ekle</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili metnin her satırının başına alıntı göstergesini (varsayılan olarak &gt; ve bir boşluk) ekler. Seçim yapılmamışsa göstergeyi iletideki her satıra ekler.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-edit-remove-quote-characters">
+  <term
+><menuchoice
+><guimenu
+>Düzen</guimenu
+><guimenuitem
+>Alıntı Karakterlerini Kaldır</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili metinden en soldaki alıntı göstergesini kaldırır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-edit-insert-email">
+  <term
+><menuchoice
+><guimenu
+>Düzen</guimenu
+><guimenuitem
+>E-posta Ekle…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Adres defterinizdeki tüm adların bir listesini görüntüler ve (bir seçim yapıp <guibutton
+>Tamam</guibutton
+> düğmesine tıkladıktan sonra) seçilen e-posta adresini imleç konumuna ekler. Bu seçenek, yalnızca <guimenuitem
+>E-posta Ekle</guimenuitem
+> eklentisi yüklendiğinde kullanılabilir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-edit-insert-nbsp">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Space;</keycombo
+></shortcut
+> <guimenu
+>Düzen</guimenu
+><guimenuitem
+>Ayrılamaz Boşluk Ekle</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İmleç konumuna bir ayrılamaz boşluk ekler. Bu seçenek, yalnızca <guimenuitem
+>Ayrılamaz Boşluk Ekle</guimenuitem
+> eklentisi yüklendiğinde kullanılabilir.</para
+></listitem>
+</varlistentry>
+
+<!-- <varlistentry id="composer-edit-uppercase">
+<term
+><menuchoice>
+<guimenu
+>Edit</guimenu>
+<guimenuitem
+>Uppercase</guimenuitem>
+</menuchoice
+></term>
+<listitem
+><para
+>Convert the selected text to uppercase.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-edit-lowercase">
+<term
+><menuchoice>
+<guimenu
+>Edit</guimenu>
+<guimenuitem
+>Lowercase</guimenuitem>
+</menuchoice
+></term>
+<listitem
+><para
+>Convert the selected text to lowercase.</para
+></listitem>
+</varlistentry
+> These options have been consolidated in the "Change Case" plugin. @dcb2021089. -->
+
+<varlistentry id="composer-edit-insert-special-character">
+  <term
+><menuchoice
+><guimenu
+>Düzen</guimenu
+><guimenuitem
+>Özel Karakter Ekle…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İmleç konumuna özel bir karakter eklemenizi sağlar. Çok sayıda Unicode karakteri kullanıma sunulur. Bu seçenek, yalnızca <guimenuitem
+>Özel Karakter Ekle</guimenuitem
+> eklentisi etkinleştirilmişse sağlanır.</para>
+
+  <para
+>Bu menü ögesi 5.17 sürümünde <guimenu
+>Ekle</guimenu
+> menüsüne taşınmıştır. Eklentiyi etkinleştirdiyseniz ve &kmail; yeniden başlatıldığında bu girdi görünmüyorsa <guimenu
+>Ekle</guimenu
+> menüsüne bakın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-edit-change-case">
+  <term
+><menuchoice
+><guimenu
+>Düzen</guimenu
+><guimenuitem
+>BÜYÜK/küçük Harf Değiştir &gt;</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili metnin büyük/küçük harf kullanımını değiştirmenize yardımcı olur. Dört seçenek vardır: <guilabel
+>BÜYÜK Harf</guilabel
+> (seçili karakterleri büyük harf yapar), <guilabel
+>küçük Harf</guilabel
+> (seçili metnin tümünü küçük harfe çevirir), <guilabel
+>Tümce biçimi</guilabel
+> (seçimin ilk harfini büyük, geri kalanını küçük yapar) ve <guilabel
+>Ters Biçim</guilabel
+> (büyük harfleri küçüğe, küçükleri büyüğe dönüştürür). Bu seçenek, yalnızca <guimenuitem
+>BÜYÜK/küçük Harf Değiştir</guimenuitem
+> eklentisi etkinleştirilmişse sağlanır. Değiştirilecek bir metin parçası seçilene kadar bu menü ögesi gri kalır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-edit-zoom">
+  <term
+><menuchoice
+><guimenu
+>Düzen</guimenu
+><guimenuitem
+>Yakınlaştır/Uzaklaştır… &gt;</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Yazmakta olduğunuz iletiyi yakınlaştırmanızı veya uzaklaştırmanızı sağlar. Bu, ileti ön izleme penceresinde <menuchoice
+><guimenu
+>Görünüm</guimenu
+><guisubmenu
+>Yakınlaştır/Uzaklaştır &gt;</guisubmenu
+></menuchoice
+> olarak görünen işlevin aynısıdır. Bu seçenek, <guimenuitem
+>Metni Yakınlaştır/Uzaklaştır</guimenuitem
+> eklentisi yüklenmemişse kullanılamaz.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-edit-variables">
+  <term
+><menuchoice
+><guimenu
+>Düzen</guimenu
+><guimenuitem
+>Değişkenler &gt;</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Adlandırılmış bir alanın içeriğini imleç konumuna eklemenizi sağlar. <guilabel
+>Kime &gt;</guilabel
+>, <guilabel
+>Kimden &gt;</guilabel
+>, <guilabel
+>Kopya &gt;</guilabel
+>, <guilabel
+>Ek &gt;</guilabel
+>, <guilabel
+>Tarih/Saat &gt;</guilabel
+> ve <guilabel
+>Çeşitli &gt;</guilabel
+> (yalnızca bir alt menü ögesi vardır: “Konu”) arasından seçim yapabilirsiniz. Dikkate değer bir tuhaflık vardır: Alt menü seçimlerinde görüntülenen tarih/saat, Oluşturucu penceresinin açıldığı andaki değerde sabitlenir; ancak iletiye gerçekten eklenen değer sistem saatinden alınır.</para>
+  <para
+>&nbsp;</para
+></listitem>
+</varlistentry>
+
+</variablelist>
+
+</sect2>
+
+<sect2 id="composer-view-menu">
+<title
+>Görünüm Menüsü</title>
+<screenshot>
+<screeninfo
+>Görünüm Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="composerview.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Görünüm Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>Görünüm Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<para
+>Bu menü, oluşturucu penceresinde üst bilgi alanlarının ve birkaç başka ögenin görüntülenmesini açıp kapatmanızı sağlar. Seçili ögeler menüde imlenir (onay kutusu renkli olur).</para>
+
+<para
+>Birkaç seçenek vardır:</para>
+
+<itemizedlist>
+  <listitem>
+    <para
+><guimenuitem
+>Tüm Alanlar</guimenuitem
+>. Aşağıdaki altı alanın tümünü görüntüler.</para>
+  </listitem>
+  <listitem>
+    <para
+><guimenuitem
+>Kimlik</guimenuitem
+>. Birden çok kimlik tanımladıysanız bu bir açılır kutu olur.</para>
+  </listitem>
+  <listitem>
+    <para
+><guimenuitem
+>Sözlük</guimenuitem
+>, yazım denetimi için kullanılır. Birden çok sözlük kuruluysa bu bir açılır kutu olur.</para>
+  </listitem>
+  <listitem>
+    <para
+><guimenuitem
+>Gönderilen İletiler Klasörü</guimenuitem
+>. Bu seçenek işaretlendiğinde sağda görünen <guilabel
+>&nbsp;<inlinemediaobject
+><imageobject
+> <imagedata fileref="document-open.png" format="PNG"/></imageobject
+></inlinemediaobject
+>&nbsp;</guilabel
+> düğmesi, bir klasör seçimi iletişim kutusu açar.</para>
+  </listitem>
+  <listitem>
+    <para
+><guimenuitem
+>Posta Taşıması</guimenuitem
+>. Birden çok giden hesap oluşturduysanız bu bir açılır kutu olur.</para>
+  </listitem>
+  <listitem>
+    <para
+><guimenuitem
+>Kimden</guimenuitem
+>. Bu alanın içeriği, kullandığınız Kimliğe bağlı olarak değişebilir.</para>
+  </listitem>
+  <listitem>
+    <para
+><guimenuitem
+>Konu</guimenuitem
+>. İletinizi kısaca açıklamak için bu alanı kullanın.</para>
+  </listitem>
+</itemizedlist>
+
+<para
+><guilabel
+>Kime <inlinemediaobject
+><imageobject
+><imagedata fileref="go-down.png" format="PNG"/></imageobject
+> </inlinemediaobject
+></guilabel
+> açılır kutusu, oluşturucu penceresinin üstünde her zaman bulunur. Gerektiğinde <guilabel
+>Kopya</guilabel
+>, <guilabel
+>Gizli Kopya</guilabel
+> ve <guilabel
+>Yanıt Adresi</guilabel
+> adreslerini seçmek için bunu kullanın. İleti üst bilgileriyle ilgili daha çok ayrıntı için lütfen <link linkend="composer-headers"
+>Oluşturucu: Üst Bilgiler</link
+> bölümüne bakın.</para>
+
+<para
+>&nbsp;</para>
+
+<variablelist>
+<varlistentry id="composer-view-use-fixed-font">
+  <term
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+><guimenuitem
+>Eş Aralıklı Yazı Tipi Kullan</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Düzenlenmekte olan iletiyi görüntülemek için eş aralıklı bir yazı tipi kullanır. Kullanılacak yazı tipi, &kmail; yapılandırma iletişim kutusunun <guilabel
+>Görünüş</guilabel
+> bölümünde yapılandırılabilir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-view-snippets">
+  <term
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+><guimenuitem
+>Kod Parçacıkları</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Oluşturucu penceresinin sağ yanında, parçacıklar kullanmanızı ve oluşturmanızı sağlayan bir sütun görüntüler. Daha fazla bilgi için lütfen <link linkend="setup-text-snippets"
+>Parçacıklar</link
+> bölümüne bakın.</para>
+  <para
+>&nbsp;</para
+></listitem>
+  </varlistentry>
+
+</variablelist>
+
+</sect2>
+
+<sect2 id="composer-options-menu">
+<title
+>Seçenekler Menüsü</title>
+<screenshot>
+<screeninfo
+>Seçenekler Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="composeroptions.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Seçenekler Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>Seçenekler Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<para
+>Bu menü, geçerli iletinin çeşitli seçeneklerini açıp kapatmanızı sağlar. Seçili ögeler menüde imlenir (onay kutusu renkli olur).</para>
+
+<variablelist>
+
+<varlistentry id="composer-options-urgent">
+  <term
+><menuchoice
+><guimenu
+>Seçenekler</guimenu
+><guimenuitem
+>Acil</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İki üst bilgi satırı ekleyerek iletinin önceliğini Acil olarak ayarlar: “X-PRIORITY: 2 (High)” ve “Priority: urgent”. Alıcının e-posta istemcisi bu üst bilgileri desteklemelidir; aksi takdirde bir etkileri olmaz. &kmail; uygulamasının kendisi, gelen iletilerde öncelikleri desteklemez (ancak <link linkend="reader-mark-messages"
+>iletileri</link
+> Önemli olarak imleyebilirsiniz).</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-options-request-mdn">
+  <term
+><menuchoice
+><guimenu
+>Seçenekler</guimenu
+><guimenuitem
+>Silme Bildirimi İste</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Bu seçeneği seçerseniz &kmail;, iletiye bir Disposition-Notification-To: üst bilgi satırı ekler; bu, iletiniz alıcı tarafından indirilip okunduğunda bir e-posta bildirimi alma isteğidir. Bu işlev, alıcının e-posta istemcisi tarafından desteklenmeli ve orada etkinleştirilmiş olmalıdır; aksi takdirde çalışmaz.</para>
+  <para
+>Arka plan bilgisi ve &kmail; uygulamasının, alınan bir Disposition-Notification-To: üst bilgi satırına yanıt olarak gönderdiği okundu bilgilerini özelleştirmenin çeşitli yolları için bkz. <xref linkend="configure-security-reading-mdns"/>.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-options-request-confirm">
+  <term
+><menuchoice
+><guimenu
+>Seçenekler</guimenu
+><guimenuitem
+>Teslim Onayı İste</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Bu seçeneği seçerseniz &kmail;, iletiye bir Return-Receipt-To: üst bilgi satırı ekler; bu, iletiniz e-posta sunucunuz tarafından karşıya yüklenip alıcıya teslim edildiğinde bir e-posta bildirimi alma isteğidir. Bu işlev, giden e-posta sunucunuz tarafından desteklenmelidir; aksi takdirde çalışmaz.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-options-sign-message">
+  <term
+><menuchoice
+><guimenu
+>Seçenekler</guimenu
+><guisubmenu
+>İletiyi İmzala</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>İletiyi <application
+>OpenPGP</application
+> veya bir X.509 sertifikası kullanarak sayısal olarak imzalar. Bu seçenek hakkında daha çok bilgiyi <link linkend="pgp"
+>OpenPGP bölümünde</link
+> bulabilirsiniz.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-options-encrypt-message">
+  <term
+><menuchoice
+><guimenu
+>Seçenekler</guimenu
+><guisubmenu
+>İletiyi Şifrele</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>İletiyi <application
+>OpenPGP</application
+> veya bir X.509 sertifikası kullanarak şifreler. Şifreleme hakkında daha çok bilgiyi <link linkend="pgp"
+>OpenPGP bölümünde</link
+> bulabilirsiniz.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-options-select-crypto-message-format">
+  <term
+><menuchoice
+><guimenu
+>Seçenekler</guimenu
+><guisubmenu
+>Şifrelemeli İleti Biçimi &gt;</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>Bu ileti sayısal olarak imzalanırken ve/veya şifrelenirken kullanılacak şifrelemeli ileti biçimini seçmenizi sağlar. Daha fazla bilgi için lütfen <link linkend="cryptographic-message-formats"
+>Şifrelemeli İleti Biçimleri</link
+> bölümüne bakın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-options-rich-text-editing">
+  <term
+><menuchoice
+><guimenu
+>Seçenekler</guimenu
+><guisubmenu
+>Zengin Metin Düzenleme</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>Zengin Metin (&ie; &HTML;) düzenlemeyi etkinleştirir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-options-encoding">
+  <term
+><menuchoice
+><guimenu
+>Seçenekler</guimenu
+><guisubmenu
+>Kodlama &gt;</guisubmenu
+></menuchoice
+></term>
+  <listitem
+><para
+>Bu iletinin karakter kümesi kodlamasını ayarlar. Seçilen kodlama, giden iletideki bir üst bilgi satırıyla belirtilir. <guilabel
+>Otomatik</guilabel
+> ögesini neredeyse her durumda kullanabilirsiniz; farklı bir kodlamayı elle seçmeniz gerekirse &kmail; sizi bilgilendirir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-options-wordwrap">
+  <term
+><menuchoice
+><guimenu
+>Seçenekler</guimenu
+><guimenuitem
+>Sözcük Kaydırma</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Otomatik sözcük kaydırma özelliğini açıp kapatır. Kaydırılmaması gereken uzun satırlar (&eg; &URL;’ler) yapıştırırken bunu kapatmak isteyebilirsiniz.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-options-automatic-spellchecking">
+  <term
+><menuchoice
+><guimenu
+>Seçenekler</guimenu
+><guimenuitem
+>Kendiliğinden Yazım Denetimi</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Otomatik yazım denetimini açıp kapatır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-options-followup">
+  <term
+><menuchoice
+><guimenu
+>Seçenekler</guimenu
+><guimenuitem
+>Takip Anımsatıcısı Oluştur…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Takviminize bir “Yapılacak” ögesi eklemenizi sağlayan bir iletişim kutusu başlatır. <ulink url="help:/akonadi_followupreminder_agent"
+>Takip Anımsatma Aracısı</ulink
+> eklentisi etkinleştirilmemişse bu öge gri görünür.</para>
+  <para
+>&nbsp;</para
+></listitem>
+</varlistentry>
+
+</variablelist>
+
+</sect2>
+
+
+<sect2 id="composer-attach-menu">
+<title
+>İliştir Menüsü</title>
+<screenshot>
+<screeninfo
+>İliştir Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="composerattachmenu.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>İliştir Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>İliştir Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<para
+>Bu menü, iliştirme seçeneklerini seçmenizi sağlar.</para>
+
+<variablelist>
+
+<varlistentry id="composer-attach-append-signature">
+  <term
+><menuchoice
+><guimenu
+>İliştir</guimenu
+><guimenuitem
+>Alt İmza</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İmzanızı (<quote
+>alt bilgi</quote
+>) iletinin sonuna ekler. İmzanızı yapılandırmayla ilgili ayrıntılar için lütfen <link linkend="configure-identity-signature"
+>Kimlik İmzasını Yapılandırma</link
+> bölümüne bakın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-attach-prepend-signature">
+  <term
+><menuchoice
+><guimenu
+>İliştir</guimenu
+><guimenuitem
+>Üst İmza</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İmzanızı (<quote
+>üst bilgi</quote
+>) iletinin başına ekler.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-attach-cursor-signature">
+  <term
+><menuchoice
+><guimenu
+>İliştir</guimenu
+><guimenuitem
+>İmleç Konumuna İmza Ekle</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İmzanızı geçerli imleç konumuna ekler.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-attach-public-key">
+  <term
+><menuchoice
+><guimenu
+>İliştir</guimenu
+><guimenuitem
+>Genel Anahtar İliştir…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+><guilabel
+>Genel OpenPGP Anahtarı İliştir</guilabel
+> iletişim kutusunu açar. Ayrıntılar için lütfen <link linkend="configure-identity-cryptography-openpgp-sign"
+>Kimlik Şifrelemesini Yapılandırma: OpenPGP İmzalama</link
+> bölümüne bakın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-attach-attach-my-public-key">
+  <term
+><menuchoice
+><guimenu
+>İliştir</guimenu
+><guimenuitem
+>Genel Anahtarımı İliştir</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+><application
+>GnuPG</application
+> genel anahtarınızı veya X.509 sertifikanızı (&ie; geçerli kimliğinizle ilişkili genel anahtarı) iletinize iliştirir.</para>
+  <para
+>&nbsp;</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-attach-file">
+  <term
+><menuchoice
+><guimenu
+>İliştir</guimenu
+><guisubmenu
+>İliştir &gt;</guisubmenu
+> <guimenuitem
+>Dosya İliştir…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Geçerli iletiye bir veya daha çok dosya iliştirir. Ekler varsayılan olarak şifrelenir (ileti şifreliyse). Şifreleme ve ekler hakkında daha fazla bilgi için lütfen <link linkend="cryptographic-message-formats"
+>Şifrelemeli İleti Biçimleri</link
+> bölümüne bakın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-attach-directory">
+  <term
+><menuchoice
+><guimenu
+>İliştir</guimenu
+><guisubmenu
+>İliştir &gt;</guisubmenu
+> <guimenuitem
+>Dizin İliştir…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili Dizini içeren bir ZIP arşivi oluşturur ve arşivi bu iletiye iliştirir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-attach-ownvcard">
+  <term
+><menuchoice
+><guimenu
+>İliştir</guimenu
+><guisubmenu
+>İliştir &gt;</guisubmenu
+> <guimenuitem
+>Kendi vCard’ımı İliştir</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>vCard’ınızı geçerli iletiye iliştirir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-attach-vcard">
+  <term
+><menuchoice
+><guimenu
+>İliştir</guimenu
+><guisubmenu
+>İliştir &gt;</guisubmenu
+> <guimenuitem
+>vCard’lar İliştir…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>&kaddressbook; ile bir veya daha çok kişi seçmenizi (&Ctrl; ve sol tıklama) sağlayan bir iletişim kutusu açar ve ardından seçilenlerin tümünün vCard’larını iliştirir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-attach-clipboard">
+  <term
+><menuchoice
+><guimenu
+>İliştir</guimenu
+><guisubmenu
+>İliştir &gt;</guisubmenu
+> <guimenuitem
+>Panodan Metin İliştir…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Panoda kayıtlı en üstteki öge en az iki bayt içeriyorsa bir dosya adı iletişim kutusu açılır. &kmail;, panodaki metni içeren bir ek oluşturur ve eke seçtiğiniz adı verir.</para>
+  <para
+>&nbsp;</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-attach-remove-attachment">
+  <term
+><menuchoice
+><guimenu
+>İliştir</guimenu
+><guimenuitem
+>Eki Kaldır</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Seçili eki (ana oluşturucu penceresinin altındaki ek alanından seçilir) kaldırır.</para>
+  <note
+><para
+>Bir ek seçilene kadar bu menü ögesi ve sonraki ikisi gri görünür.</para
+></note
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-attach-save-attachment">
+  <term
+><menuchoice
+><guimenu
+>İliştir</guimenu
+><guimenuitem
+>Eki Farklı Kaydet…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Ek penceresinde seçili eki bir dosya olarak kaydeder.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-attach-attachment-properties">
+  <term
+><menuchoice
+><guimenu
+>İliştir</guimenu
+><guimenuitem
+>Ek Özellikleri</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Ek penceresinden seçilen <link linkend="attachments"
+>ekin özelliklerini</link
+> görüntüler. Ayrıca eki imzalamanızı/şifrelemenizi ve diğer bazı özelliklerini (ad, açıklama, &MIME; türü &etc;) değiştirmenizi sağlar.</para>
+  <para
+>&nbsp;</para
+></listitem>
+</varlistentry>
+
+</variablelist>
+
+</sect2>
+
+<sect2 id="composer-tools-menu">
+<title
+>Araçlar Menüsü</title>
+<screenshot>
+<screeninfo
+>Araçlar Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="composertools.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Araçlar Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>Araçlar Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<para
+>Aradığınız menü ögesi eksikse lütfen &kde; Temelleri’ndeki <ulink url="help:/fundamentals/menus.html#menus-tools"
+>Araçlar Menüsü</ulink
+> bölümüne bakın. Burada listelenen ögeler &kmail; uygulamasına özeldir.</para>
+
+<variablelist>
+  <varlistentry id="composer-tools-select-recipients">
+  <term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Alıcıları Seç…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>İçinden seçim yapabileceğiniz, tüm adres defterlerinizin içeriğini barındıran bir <guilabel
+>Alıcı Seç</guilabel
+> iletişim kutusu açar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-tools-addressbook">
+  <term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Adres Defteri…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+><ulink url="help:/kaddressbook"
+>&kaddressbook;</ulink
+> programını başlatır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-tools-save-distribution-list">
+  <term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Dağıtım Listesini Kaydet…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Kişi gruplarını adlandırılmış tek bir öge olarak kaydetmenizi sağlayan bir iletişim kutusu açar. Örneğin, aynı iletiyi bir kulübün tüm üyelerine sıkça gönderiyorsanız çok kullanışlıdır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-tools-autocorrect">
+  <term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Metni Kendiliğinden Düzelt &gt;</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Kendiliğinden düzeltme yapar. İki seçeneğiniz vardır: seçili metni tarayıp kendiliğinden düzeltmek veya <link linkend="configure-composer-autocorrection"
+>kendiliğinden düzeltmeyi</link
+> iletinin tamamına uygulamak. Bu menü ögesi, <guilabel
+>Kendiliğinden Düzeltme</guilabel
+> eklentisi yüklenmemişse bulunmaz ve Oluşturucu yapılandırma sayfasında Kendiliğinden Düzeltme işlevi etkinleştirilmemişse çalışmaz.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-tools-translator">
+  <term
+><menuchoice
+><shortcut
+><keycombo action="simul"
+>&Ctrl;&Alt;<keycap
+>T</keycap
+></keycombo
+></shortcut
+> <guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Çevirmen</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+><link linkend="using-the-translator"
+>Çevirmen penceresini</link
+> açar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-tools-grammarcheck">
+  <term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Dil Bilgisini Denetle (Language Tool)</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Dil bilgisi denetimi penceresini açar ve bulunan hataları vurgulayarak iletinizi inceler. Bu özellik, siz yazdıkça taranan metni sürekli güncellemez; önce iletinizi yazmalı, ardından dil bilgisi denetimini çağırmalısınız. Bu araç, <guilabel
+>Dil Bilgisi Denetimi</guilabel
+> eklentisi etkinleştirilmemişse kullanılamaz. Çevirmen işlevi gibi Dil Bilgisi Denetimi de iletinizi İnternet’teki bir sunucudan (varsayılan sunucu: https://languagetool.org/api/v2) geçirir.</para>
+  <para
+>&nbsp;</para
+></listitem>
+</varlistentry>
+
+</variablelist>
+
+</sect2>
+
+<sect2 id="composer-settings-menu">
+<title
+>Ayarlar Menüsü</title>
+<screenshot>
+<screeninfo
+>Ayarlar Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="composersettings.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Ayarlar Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>Ayarlar Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<para
+>Aradığınız menü ögesi eksikse lütfen &kde; Temelleri’ndeki <ulink url="help:/fundamentals/menus.html#menus-settings"
+>Ayarlar Menüsü</ulink
+> bölümüne bakın. Burada listelenen ögeler &kmail; uygulamasına özeldir.</para>
+
+<variablelist>
+<varlistentry id="composer-settings-toolbars">
+  <term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Gösterilen Araç Çubukları &gt;</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>Hangi araç çubuklarının görüntüleneceğini denetlemenizi sağlar. Üç seçeneğin herhangi bir birleşimini seçebilirsiniz: Ana Araç Çubuğu (<guilabel
+>Gönder</guilabel
+>, <guilabel
+>Kuyruk</guilabel
+>, <guilabel
+>Zengin Metin</guilabel
+> &etc;), HTML Araç Çubuğu (<guilabel
+>Biçem</guilabel
+>, <guilabel
+>Yazı Tipi/Punto</guilabel
+> &etc;) ve Metin Yönü (sağdan sola yazılan bir yazı kullanıyorsanız). HTML Araç Çubuğunun, Ana Araç Çubuğundaki <guibutton
+>Zengin Metin</guibutton
+> düğmesiyle kolayca açılıp kapatılabildiğini unutmayın.</para
+></listitem>
+</varlistentry>
+
+<varlistentry id="composer-settings-spellcheck">
+  <term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Yazım Denetleyicisi…</guimenuitem
+></menuchoice
+></term>
+  <listitem
+><para
+>&kde; yazım denetleyicisi <ulink url="help:/sonnet/"
+>&sonnet;</ulink
+>’i yapılandırmanızı sağlar.</para
+><para
+>&nbsp;</para
+></listitem>
+</varlistentry>
+
+</variablelist>
+</sect2>
+
+<sect2 id="composer-help-menu">
+<title
+>Yardım Menüsü</title>
+<screenshot>
+<screeninfo
+>Yardım Menüsü</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="composerhelp.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Yardım Menüsü</phrase>
+    </textobject>
+    <caption>
+      <para
+>Yardım Menüsü</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<para
+>Bu, tam olarak &kde; Temelleri’ndeki <ulink url="help:/fundamentals/menus.html#menus-help"
+>Yardım Menüsü</ulink
+> gibidir. </para>
+</sect2>
+</sect1>
+
+</chapter>

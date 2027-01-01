@@ -23,7 +23,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-31 01:01+0000\n"
+"POT-Creation-Date: 2027-01-01 01:03+0000\n"
 "PO-Revision-Date: 2026-09-03 16:30+0200\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -329,7 +329,7 @@ msgid "Fixed many IMAP bugs"
 msgstr "Viele IMAP-Fehler beseitigt"
 
 #: aboutdata.cpp:195 collectionpage/collectionmailinglistpage.cpp:79
-#: kmmainwidget.cpp:214 kmmainwidget.cpp:4223 kmreaderwin.cpp:261
+#: kmmainwidget.cpp:214 kmmainwidget.cpp:4260 kmreaderwin.cpp:261
 #: kmsystemtray.cpp:45 kmsystemtray.cpp:74
 #, kde-format
 msgid "KMail"
@@ -1477,7 +1477,7 @@ msgid "Add"
 msgstr "Hinzufügen"
 
 #: configuredialog/configuredialoglistview.cpp:58
-#: identity/identityngpage.cpp:245
+#: identity/identityngpage.cpp:247
 #, kde-format
 msgctxt "@action"
 msgid "Remove"
@@ -1671,7 +1671,7 @@ msgctxt "@title:window for archiving a folder"
 msgid "Archive Folder"
 msgstr "Ordner archivieren"
 
-#: dialog/archivefolderdialog.cpp:63 kmmainwidget.cpp:3690
+#: dialog/archivefolderdialog.cpp:63 kmmainwidget.cpp:3726
 #, kde-format
 msgctxt "@action"
 msgid "Archive"
@@ -1917,7 +1917,7 @@ msgstr "Textdatei e&infügen …"
 msgid "&Insert Recent Text File"
 msgstr "&Kürzlich verwendete Textdatei einfügen"
 
-#: editor/kmcomposerwin.cpp:1329 kmmainwidget.cpp:3015
+#: editor/kmcomposerwin.cpp:1329 kmmainwidget.cpp:3057
 #, kde-format
 msgid "&Address Book"
 msgstr "Adress&buch"
@@ -2977,12 +2977,17 @@ msgctxt "List of message viewer closed"
 msgid "Closed Reader"
 msgstr "Geschlossener Betrachter"
 
-#: historyclosedreader/historyclosedreadermenu.cpp:60
+#: historyclosedreader/historyclosedreadermenu.cpp:47 kmmainwidget.cpp:1461
+#, kde-format
+msgid "No Subject"
+msgstr "Kein Betreff"
+
+#: historyclosedreader/historyclosedreadermenu.cpp:63
 #, kde-format
 msgid "Clear History"
 msgstr "Verlauf leeren"
 
-#: historyclosedreader/historyclosedreadermenu.cpp:78
+#: historyclosedreader/historyclosedreadermenu.cpp:81
 #, kde-format
 msgctxt "@action"
 msgid "Reopen Closed Viewer"
@@ -3745,50 +3750,50 @@ msgctxt "@title:window"
 msgid "Expire Spam Folder"
 msgstr "Spamordner aufräumen"
 
-#: identity/identityngpage.cpp:201
+#: identity/identityngpage.cpp:204
 #, kde-format
 msgid "<qt>Do you really want to remove the identity named <b>%1</b>?</qt>"
 msgstr "<qt>Möchten Sie die Identität <b>%1</b> wirklich entfernen?</qt>"
 
-#: identity/identityngpage.cpp:204
+#: identity/identityngpage.cpp:207
 #, kde-format
 msgid "Do you really want to remove this %1 identity?"
 msgid_plural "Do you really want to remove these %1 identities?"
 msgstr[0] "Möchten Sie diese eine Identität wirklich entfernen?"
 msgstr[1] "Möchten Sie die %1 Identitäten wirklich entfernen?"
 
-#: identity/identityngpage.cpp:207
+#: identity/identityngpage.cpp:210
 #, kde-format
 msgid "Remove Identity"
 msgid_plural "Remove Identities"
 msgstr[0] "Identität entfernen"
 msgstr[1] "Identitäten entfernen"
 
-#: identity/identityngpage.cpp:208
+#: identity/identityngpage.cpp:211
 #, kde-format
 msgctxt "@action:button"
 msgid "&Remove"
 msgstr "&Entfernen"
 
-#: identity/identityngpage.cpp:239
+#: identity/identityngpage.cpp:241
 #, kde-format
 msgctxt "@action"
 msgid "Add…"
 msgstr "Hinzufügen …"
 
-#: identity/identityngpage.cpp:241
+#: identity/identityngpage.cpp:243
 #, kde-format
 msgctxt "@action"
 msgid "Modify…"
 msgstr "Ändern …"
 
-#: identity/identityngpage.cpp:242
+#: identity/identityngpage.cpp:244
 #, kde-format
 msgctxt "@action"
 msgid "Rename"
 msgstr "Umbenennen"
 
-#: identity/identityngpage.cpp:252
+#: identity/identityngpage.cpp:254
 #, kde-format
 msgctxt "@action"
 msgid "Set as Default"
@@ -4125,13 +4130,13 @@ msgctxt "@action:button"
 msgid "Do Not Attach"
 msgstr "Nicht anhängen"
 
-#: job/removecollectionjob.cpp:60
+#: job/removecollectionjob.cpp:73
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Search"
 msgstr "Suche entfernen"
 
-#: job/removecollectionjob.cpp:62
+#: job/removecollectionjob.cpp:75
 #, kde-format
 msgid ""
 "<qt>Are you sure you want to delete the search <b>%1</b>?<br />Any messages "
@@ -4140,26 +4145,26 @@ msgstr ""
 "<qt>Möchten Sie die Suche <b>%1</b> wirklich entfernen?<br />Die gefundenen "
 "Nachrichten bleiben in ihrem Ursprungsordner weiterhin verfügbar.</qt>"
 
-#: job/removecollectionjob.cpp:65
+#: job/removecollectionjob.cpp:78
 #, kde-format
 msgctxt "@action:button Delete search"
 msgid "&Delete"
 msgstr "&Löschen"
 
-#: job/removecollectionjob.cpp:67
+#: job/removecollectionjob.cpp:80
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Folder"
 msgstr "Ordner löschen"
 
-#: job/removecollectionjob.cpp:72
+#: job/removecollectionjob.cpp:85
 #, kde-format
 msgid "<qt>Are you sure you want to delete the empty folder <b>%1</b>?</qt>"
 msgstr ""
 "<qt>Sind Sie sicher, dass Sie den leeren Ordner <b>%1</b> löschen möchten?</"
 "qt>"
 
-#: job/removecollectionjob.cpp:77
+#: job/removecollectionjob.cpp:90
 #, kde-format
 msgid ""
 "<qt>Are you sure you want to delete the empty folder <resource>%1</resource> "
@@ -4173,7 +4178,7 @@ msgstr ""
 "gelöschte Nachrichten nicht in den Papierkorb verschoben, sondern "
 "unwiderruflich gelöscht werden.</p></qt>"
 
-#: job/removecollectionjob.cpp:87
+#: job/removecollectionjob.cpp:100
 #, kde-format
 msgid ""
 "<qt>Are you sure you want to delete the folder <resource>%1</resource>, "
@@ -4185,7 +4190,7 @@ msgstr ""
 "gelöschten Nachrichten nicht in den Papierkorb verschoben, sondern "
 "unwiderruflich gelöscht werden.</p></qt>"
 
-#: job/removecollectionjob.cpp:94
+#: job/removecollectionjob.cpp:107
 #, kde-format
 msgid ""
 "<qt>Are you sure you want to delete the folder <resource>%1</resource> and "
@@ -4198,7 +4203,7 @@ msgstr ""
 "Sie</b>, dass diese gelöschten Nachrichten nicht in den Papierkorb "
 "verschoben, sondern unwiderruflich gelöscht werden.</p></qt>"
 
-#: job/removecollectionjob.cpp:101
+#: job/removecollectionjob.cpp:114
 #, kde-format
 msgctxt "@action:button Delete folder"
 msgid "&Delete"
@@ -4408,7 +4413,7 @@ msgid "F&older"
 msgstr "&Ordner"
 
 #. i18n: ectx: Menu (apply_filters_folder_actions)
-#: kmail_part.rc:135 kmail_part.rc:288 kmmainwidget.cpp:3531 kmmainwin.rc:135
+#: kmail_part.rc:135 kmail_part.rc:288 kmmainwidget.cpp:3567 kmmainwin.rc:135
 #: kmmainwin.rc:290
 #, kde-format
 msgid "Apply Filters on Folder"
@@ -4440,7 +4445,7 @@ msgid "&Forward"
 msgstr "&Weiterleiten"
 
 #. i18n: ectx: Menu (apply_filter_actions)
-#: kmail_part.rc:192 kmmainwidget.cpp:3355 kmmainwin.rc:192
+#: kmail_part.rc:192 kmmainwidget.cpp:3391 kmmainwin.rc:192
 #, kde-format
 msgid "A&pply Filter"
 msgstr "&Filter anwenden"
@@ -4589,12 +4594,12 @@ msgstr ""
 "KMail befindet sich im „Offline-Modus“. Alle Vorgänge, die eine "
 "Netzwerkverbindung erfordern, werden ausgesetzt."
 
-#: kmkernel.cpp:747 kmmainwidget.cpp:2520 kmmainwidget.cpp:2531
+#: kmkernel.cpp:747 kmmainwidget.cpp:2562 kmmainwidget.cpp:2573
 #, kde-format
 msgid "Send Email"
 msgstr "E-Mail senden"
 
-#: kmkernel.cpp:747 kmmainwidget.cpp:2520 kmmainwidget.cpp:2531
+#: kmkernel.cpp:747 kmmainwidget.cpp:2562 kmmainwidget.cpp:2573
 #, kde-format
 msgid "Impossible to send email"
 msgstr "Nachrichten kann nicht versendet werden"
@@ -4798,96 +4803,91 @@ msgctxt "@title:window"
 msgid "Unable to start ImportWizard"
 msgstr "Der Import-Assistent lässt sich nicht starten"
 
-#: kmmainwidget.cpp:323
+#: kmmainwidget.cpp:337
 #, kde-format
 msgid "Another mailer was found on system. Do you want to import data from it?"
 msgstr ""
 "Ein anderes E-Mail-Programm wurde auf Ihrem System gefunden. Möchten Sie "
 "dessen Daten importieren?"
 
-#: kmmainwidget.cpp:326
+#: kmmainwidget.cpp:340
 #, kde-format
 msgctxt "@action:button"
 msgid "Import"
 msgstr "Importieren"
 
-#: kmmainwidget.cpp:327
+#: kmmainwidget.cpp:341
 #, kde-format
 msgctxt "@action:button"
 msgid "Do Not Import"
 msgstr "Nicht importieren"
 
-#: kmmainwidget.cpp:332
+#: kmmainwidget.cpp:346
 #, kde-format
 msgid "Could not start the import wizard. Please check your installation."
 msgstr ""
 "Der Import-Assistent lässt sich nicht starten. Bitte überprüfen Sie die "
 "korrekte Installation."
 
-#: kmmainwidget.cpp:334
+#: kmmainwidget.cpp:348
 #, kde-format
 msgid "Unable to start import wizard"
 msgstr "Der Import-Assistent lässt sich nicht starten"
 
-#: kmmainwidget.cpp:1418
+#: kmmainwidget.cpp:1437
 #, kde-format
 msgctxt "@action"
 msgid "(loading templates…)"
 msgstr "(Vorlagen werden geladen …)"
 
-#: kmmainwidget.cpp:1442
-#, kde-format
-msgid "No Subject"
-msgstr "Kein Betreff"
-
-#: kmmainwidget.cpp:1455
+#: kmmainwidget.cpp:1474
 #, kde-format
 msgid "(no templates)"
 msgstr "(keine Vorlagen)"
 
-#: kmmainwidget.cpp:1506
+#: kmmainwidget.cpp:1525
 #, kde-format
 msgid "This folder does not have any expiry options set"
 msgstr ""
 "Für diesen Ordner wurden noch keine Einstellungen zur Begrenzung der "
 "Aufbewahrungsfrist festgelegt."
 
-#: kmmainwidget.cpp:1512
+#: kmmainwidget.cpp:1531
 #, kde-format
 msgid "<qt>Are you sure you want to expire the folder <b>%1</b>?</qt>"
 msgstr ""
 "<qt>Sind Sie sicher, dass Sie alte Nachrichten aus dem Ordner <b>%1</b> "
 "löschen möchten?</qt>"
 
-#: kmmainwidget.cpp:1513
+#: kmmainwidget.cpp:1532
 #, kde-format
 msgid "Expire Folder"
 msgstr "Alte Nachrichten im Ordner löschen"
 
-#: kmmainwidget.cpp:1513
+#: kmmainwidget.cpp:1532
 #, kde-format
 msgctxt "@action:button"
 msgid "&Expire"
 msgstr "Alte Nachrichten &löschen"
 
-#: kmmainwidget.cpp:1530
+#: kmmainwidget.cpp:1549
 #, kde-format
 msgctxt "@title:window"
 msgid "Empty Trash"
 msgstr "Papierkorb leeren"
 
-#: kmmainwidget.cpp:1530
+#: kmmainwidget.cpp:1549
 #, kde-format
 msgctxt "@title:window"
 msgid "Move to Trash"
 msgstr "In den Papierkorb verschieben"
 
-#: kmmainwidget.cpp:1531
+#: kmmainwidget.cpp:1550
 #, kde-format
 msgid "Are you sure you want to empty the trash folder?"
 msgstr "Möchten Sie den Papierkorb wirklich leeren?"
 
-#: kmmainwidget.cpp:1533
+#: kmmainwidget.cpp:1552
 #, kde-format
 msgid ""
 "<qt>Are you sure you want to move all messages from folder <b>%1</b> to the "
@@ -4896,30 +4896,30 @@ msgstr ""
 "<qt>Möchten Sie alle Nachrichten des Ordners <b>%1</b> in den Papierkorb "
 "verschieben?</qt>"
 
-#: kmmainwidget.cpp:1556
+#: kmmainwidget.cpp:1575
 #, kde-format
 msgid "Moved all messages to the trash"
 msgstr "Alle Nachrichten wurden in den Papierkorb verschoben"
 
-#: kmmainwidget.cpp:1610
+#: kmmainwidget.cpp:1652
 #, kde-format
 msgid "Are you sure you want to expire all old messages?"
 msgstr ""
 "Sollen wirklich alle Nachrichten, deren Aufbewahrungsfrist abgelaufen ist, "
 "gelöscht werden?"
 
-#: kmmainwidget.cpp:1611
+#: kmmainwidget.cpp:1653
 #, kde-format
 msgid "Expire Old Messages?"
 msgstr "Alte Nachrichten löschen?"
 
-#: kmmainwidget.cpp:1612
+#: kmmainwidget.cpp:1654
 #, kde-format
 msgctxt "@action:button"
 msgid "Expire"
 msgstr "Alte Nachrichten löschen"
 
-#: kmmainwidget.cpp:1637
+#: kmmainwidget.cpp:1679
 #, kde-format
 msgid ""
 "Loading external references in html mail will make you more vulnerable to "
@@ -4931,19 +4931,19 @@ msgstr ""
 "dass Ihr System durch aktuelle oder künftige Sicherheitslücken geschädigt "
 "wird."
 
-#: kmmainwidget.cpp:1640 kmmainwidget.cpp:4914
+#: kmmainwidget.cpp:1682 kmmainwidget.cpp:4951
 #, kde-format
 msgctxt "@title:window"
 msgid "Security Warning"
 msgstr "Sicherheitswarnung"
 
-#: kmmainwidget.cpp:1641
+#: kmmainwidget.cpp:1683
 #, kde-format
 msgctxt "@action:button"
 msgid "Load External References"
 msgstr "Externe Referenzen laden"
 
-#: kmmainwidget.cpp:1714
+#: kmmainwidget.cpp:1756
 #, kde-format
 msgid ""
 "<qt>Do you really want to delete the selected message?<br />Once deleted, it "
@@ -4958,143 +4958,143 @@ msgstr[1] ""
 "<qt>Sollen die %1 ausgewählten Nachrichten wirklich gelöscht werden?<br /"
 ">Sie können nicht wiederhergestellt werden.</qt>"
 
-#: kmmainwidget.cpp:1719
+#: kmmainwidget.cpp:1761
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Messages"
 msgstr "Nachrichten löschen"
 
-#: kmmainwidget.cpp:1719
+#: kmmainwidget.cpp:1761
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Message"
 msgstr "Nachricht löschen"
 
-#: kmmainwidget.cpp:1734
+#: kmmainwidget.cpp:1776
 #, kde-format
 msgid "Moving messages…"
 msgstr "Nachrichten werden verschoben …"
 
-#: kmmainwidget.cpp:1736 kmmainwidget.cpp:1929
+#: kmmainwidget.cpp:1778 kmmainwidget.cpp:1971
 #, kde-format
 msgid "Deleting messages…"
 msgstr "Nachrichten werden gelöscht …"
 
-#: kmmainwidget.cpp:1751 kmmainwidget.cpp:1953
+#: kmmainwidget.cpp:1793 kmmainwidget.cpp:1995
 #, kde-format
 msgid "Messages deleted successfully."
 msgstr "Nachrichten erfolgreich gelöscht."
 
-#: kmmainwidget.cpp:1753
+#: kmmainwidget.cpp:1795
 #, kde-format
 msgid "Messages moved successfully."
 msgstr "Das Verschieben der Nachrichten ist abgeschlossen."
 
-#: kmmainwidget.cpp:1758 kmmainwidget.cpp:1966
+#: kmmainwidget.cpp:1800 kmmainwidget.cpp:2008
 #, kde-format
 msgid "Deleting messages failed."
 msgstr "Löschen der Nachrichten fehlgeschlagen."
 
-#: kmmainwidget.cpp:1760 kmmainwidget.cpp:1979
+#: kmmainwidget.cpp:1802 kmmainwidget.cpp:2021
 #, kde-format
 msgid "Deleting messages canceled."
 msgstr "Löschen der Nachrichten abgebrochen."
 
-#: kmmainwidget.cpp:1764
+#: kmmainwidget.cpp:1806
 #, kde-format
 msgid "Moving messages failed."
 msgstr "Verschieben der Nachrichten fehlgeschlagen."
 
-#: kmmainwidget.cpp:1766
+#: kmmainwidget.cpp:1808
 #, kde-format
 msgid "Moving messages canceled."
 msgstr "Verschieben der Nachrichten abgebrochen."
 
-#: kmmainwidget.cpp:1835
+#: kmmainwidget.cpp:1877
 #, kde-format
 msgctxt "@title:window"
 msgid "Move Messages to Folder"
 msgstr "Nachrichten in Ordner verschieben"
 
-#: kmmainwidget.cpp:1860
+#: kmmainwidget.cpp:1902
 #, kde-format
 msgid "Copying messages…"
 msgstr "Nachrichten werden kopiert …"
 
-#: kmmainwidget.cpp:1868
+#: kmmainwidget.cpp:1910
 #, kde-format
 msgid "Messages copied successfully."
 msgstr "Nachrichten erfolgreich kopiert."
 
-#: kmmainwidget.cpp:1871
+#: kmmainwidget.cpp:1913
 #, kde-format
 msgid "Copying messages failed."
 msgstr "Kopieren der Nachrichten fehlgeschlagen."
 
-#: kmmainwidget.cpp:1873
+#: kmmainwidget.cpp:1915
 #, kde-format
 msgid "Copying messages canceled."
 msgstr "Kopieren der Nachrichten abgebrochen."
 
-#: kmmainwidget.cpp:1883
+#: kmmainwidget.cpp:1925
 #, kde-format
 msgctxt "@title:window"
 msgid "Copy Messages to Folder"
 msgstr "Nachrichten in Ordner kopieren"
 
-#: kmmainwidget.cpp:1926
+#: kmmainwidget.cpp:1968
 #, kde-format
 msgid "Moving messages to trash…"
 msgstr "Nachrichten werden in den Papierkorb verschoben …"
 
-#: kmmainwidget.cpp:1933
+#: kmmainwidget.cpp:1975
 #, kde-format
 msgid "Deleting and moving messages to trash…"
 msgstr "Nachrichten werden gelöscht und in den Papierkorb verschoben …"
 
-#: kmmainwidget.cpp:1950
+#: kmmainwidget.cpp:1992
 #, kde-format
 msgid "Messages moved to trash successfully."
 msgstr "Nachrichten wurden erfolgreich in den Papierkorb verschoben."
 
-#: kmmainwidget.cpp:1957
+#: kmmainwidget.cpp:1999
 #, kde-format
 msgid "Messages moved to trash or deleted successfully"
 msgstr ""
 "Das Löschen oder Verschieben der Nachrichten in den Papierkorb ist "
 "abgeschlossen"
 
-#: kmmainwidget.cpp:1963
+#: kmmainwidget.cpp:2005
 #, kde-format
 msgid "Moving messages to trash failed."
 msgstr "Das Verschieben der Nachrichten in den Papierkorb ist fehlgeschlagen."
 
-#: kmmainwidget.cpp:1970
+#: kmmainwidget.cpp:2012
 #, kde-format
 msgid "Deleting or moving messages to trash failed."
 msgstr ""
 "Das Löschen oder Verschieben der Nachrichten in den Papierkorb ist "
 "fehlgeschlagen."
 
-#: kmmainwidget.cpp:1976
+#: kmmainwidget.cpp:2018
 #, kde-format
 msgid "Moving messages to trash canceled."
 msgstr "Das Verschieben der Nachrichten in den Papierkorb wurde abgebrochen."
 
-#: kmmainwidget.cpp:1983
+#: kmmainwidget.cpp:2025
 #, kde-format
 msgid "Deleting or moving messages to trash canceled."
 msgstr ""
 "Das Löschen oder Verschieben der Nachrichten in den Papierkorb wurde "
 "abgebrochen."
 
-#: kmmainwidget.cpp:2260
+#: kmmainwidget.cpp:2302
 #, kde-format
 msgctxt "@title:window"
 msgid "Jump to Folder"
 msgstr "In Ordner wechseln"
 
-#: kmmainwidget.cpp:2453
+#: kmmainwidget.cpp:2495
 #, kde-format
 msgid ""
 "The selected message is encrypted. It's currently not possible to delete "
@@ -5109,7 +5109,7 @@ msgstr[1] ""
 "Die Auswahl enthält nur verschlüsselte Nachrichten, deren Anhänge derzeit "
 "nicht gelöscht weden können."
 
-#: kmmainwidget.cpp:2456
+#: kmmainwidget.cpp:2498
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Attachments from Encrypted Message"
@@ -5117,7 +5117,7 @@ msgid_plural "Delete Attachments from Encrypted Messages"
 msgstr[0] "Anhänge aus der verschlüsselten Nachricht löschen"
 msgstr[1] "Anhänge aus den verschlüsselten Nachrichten löschen"
 
-#: kmmainwidget.cpp:2461
+#: kmmainwidget.cpp:2503
 #, kde-format
 msgid ""
 "<html><p>Do you really want to delete all attachments from the selected "
@@ -5132,7 +5132,7 @@ msgstr[1] ""
 "<qt>Sollen die %1 ausgewählten Nachrichten wirklich gelöscht werden?<br /"
 ">Sie können nicht wiederhergestellt werden.</qt>"
 
-#: kmmainwidget.cpp:2468
+#: kmmainwidget.cpp:2510
 #, kde-format
 msgid ""
 "<html><p>Note that deleting attachments from a cryptographically signed "
@@ -5142,7 +5142,7 @@ msgstr ""
 "kryptographisch signierten Nachrichten deren Signatur ungültig machen.</p></"
 "html>"
 
-#: kmmainwidget.cpp:2473
+#: kmmainwidget.cpp:2515
 #, kde-format
 msgid ""
 "<html><p>It's not currently possible to delete attachments from encrypted "
@@ -5152,474 +5152,474 @@ msgstr ""
 "entfernt werden.<br />Verschlüsselte Nachrichten werden deshalb "
 "ausgeschlossen.</p></html>"
 
-#: kmmainwidget.cpp:2478
+#: kmmainwidget.cpp:2520
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete Attachments"
 msgstr "Anhänge löschen"
 
-#: kmmainwidget.cpp:2507
+#: kmmainwidget.cpp:2549
 #, kde-format
 msgid "Work Offline"
 msgstr "Offline arbeiten"
 
-#: kmmainwidget.cpp:2510
+#: kmmainwidget.cpp:2552
 #, kde-format
 msgid "Work Online"
 msgstr "Online arbeiten"
 
-#: kmmainwidget.cpp:2958
+#: kmmainwidget.cpp:3000
 #, kde-format
 msgid "Save &As…"
 msgstr "Speichern &unter …"
 
-#: kmmainwidget.cpp:2969
+#: kmmainwidget.cpp:3011
 #, kde-format
 msgctxt "@action"
 msgid "&Expire All Folders"
 msgstr "Alte Nachrichten aus allen Ordnern löschen"
 
-#: kmmainwidget.cpp:2974
+#: kmmainwidget.cpp:3016
 #, kde-format
 msgid "Check &Mail"
 msgstr "Na&ch E-Mail sehen"
 
-#: kmmainwidget.cpp:2982
+#: kmmainwidget.cpp:3024
 #, kde-format
 msgid "Check Mail In"
 msgstr "Nach E-Mail sehen in"
 
-#: kmmainwidget.cpp:2987
+#: kmmainwidget.cpp:3029
 #, kde-format
 msgid "Check Mail"
 msgstr "Nach E-Mail sehen"
 
-#: kmmainwidget.cpp:2988
+#: kmmainwidget.cpp:3030
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Check Mail"
 msgstr "Nach E-Mail sehen"
 
-#: kmmainwidget.cpp:2992
+#: kmmainwidget.cpp:3034
 #, kde-format
 msgid "&Send Queued Messages"
 msgstr "&Postausgang versenden"
 
-#: kmmainwidget.cpp:3000
+#: kmmainwidget.cpp:3042
 #, kde-format
 msgid "Online status (unknown)"
 msgstr "Online-Status (unbekannt)"
 
-#: kmmainwidget.cpp:3005
+#: kmmainwidget.cpp:3047
 #, kde-format
 msgid "Send Queued Messages Via"
 msgstr "Postausgang versenden über"
 
-#: kmmainwidget.cpp:3024
+#: kmmainwidget.cpp:3066
 #, kde-format
 msgid "Certificate Manager"
 msgstr "Zertifikatsverwaltung"
 
-#: kmmainwidget.cpp:3034
+#: kmmainwidget.cpp:3076
 #, kde-format
 msgid "&Import Messages…"
 msgstr "Nachrichten &importieren …"
 
-#: kmmainwidget.cpp:3044
+#: kmmainwidget.cpp:3086
 #, kde-format
 msgctxt "@action"
 msgid "&Debug Sieve…"
 msgstr "&Fehlersuche im Sieve-Filter …"
 
-#: kmmainwidget.cpp:3051
+#: kmmainwidget.cpp:3093
 #, kde-format
 msgctxt "@action"
 msgid "Filter &Log Viewer…"
 msgstr "Filter&protokoll anzeigen …"
 
-#: kmmainwidget.cpp:3056
+#: kmmainwidget.cpp:3098
 #, kde-format
 msgctxt "@action"
 msgid "Notification History…"
 msgstr "Benachrichtigungsverlauf …"
 
-#: kmmainwidget.cpp:3061
+#: kmmainwidget.cpp:3103
 #, kde-format
 msgctxt "@action"
 msgid "&Import from another Email Client…"
 msgstr "&Import aus einem anderen E-Mail-Programm …"
 
-#: kmmainwidget.cpp:3066
+#: kmmainwidget.cpp:3108
 #, kde-format
 msgctxt "@action"
 msgid "Edit \"Out of Office\" Replies…"
 msgstr "Abwesenheitsbenachrichtigungen bearbeiten …"
 
-#: kmmainwidget.cpp:3083
+#: kmmainwidget.cpp:3125
 #, kde-format
 msgctxt "@action"
 msgid "Expand All"
 msgstr "Alle aufklappen"
 
-#: kmmainwidget.cpp:3088
+#: kmmainwidget.cpp:3130
 #, kde-format
 msgctxt "@action"
 msgid "Collapse All"
 msgstr "Alle einklappen"
 
-#: kmmainwidget.cpp:3099 util.cpp:189
+#: kmmainwidget.cpp:3141 util.cpp:189
 #, kde-format
 msgctxt "@action Hard delete, bypassing trash"
 msgid "&Delete"
 msgstr "&Löschen"
 
-#: kmmainwidget.cpp:3104
+#: kmmainwidget.cpp:3146
 #, kde-format
 msgctxt "@action"
 msgid "M&ove Thread to Trash"
 msgstr "Gru&ppe in den Papierkorb verschieben"
 
-#: kmmainwidget.cpp:3108
+#: kmmainwidget.cpp:3150
 #, kde-format
 msgid "Move thread to trashcan"
 msgstr "Gruppe in den Papierkorb verschieben"
 
-#: kmmainwidget.cpp:3111 kmmainwidget.cpp:4172
+#: kmmainwidget.cpp:3153 kmmainwidget.cpp:4210
 #, kde-format
 msgid "Delete T&hread"
 msgstr "Gr&uppe löschen"
 
-#: kmmainwidget.cpp:3120 kmmainwidget.cpp:4174
+#: kmmainwidget.cpp:3162 kmmainwidget.cpp:4212
 #, kde-format
 msgid "&Find Messages…"
 msgstr "Nachrichten &suchen …"
 
-#: kmmainwidget.cpp:3126
+#: kmmainwidget.cpp:3168
 #, kde-format
 msgctxt "@action"
 msgid "Select &All Messages"
 msgstr "All&e Nachrichten auswählen"
 
-#: kmmainwidget.cpp:3133
+#: kmmainwidget.cpp:3175
 #, kde-format
 msgctxt "@action"
 msgid "&Mailing List Management…"
 msgstr "Ver&waltung von Mailinglisten …"
 
-#: kmmainwidget.cpp:3141
+#: kmmainwidget.cpp:3183
 #, kde-format
 msgctxt "@action"
 msgid "&Clear Akonadi Cache…"
 msgstr "Akonadi-&Zwischenspeicher leeren …"
 
-#: kmmainwidget.cpp:3146
+#: kmmainwidget.cpp:3188
 #, kde-format
 msgctxt "@action"
 msgid "&Clear Akonadi Cache in This Folder and All its Subfolders"
 msgstr ""
 "Akonadi-&Zwischenspeicher in diesem Ordner und allen Unterordnern leeren"
 
-#: kmmainwidget.cpp:3151
+#: kmmainwidget.cpp:3193
 #, kde-format
 msgid "&Assign Shortcut…"
 msgstr "Kur&zbefehl festlegen …"
 
-#: kmmainwidget.cpp:3169
+#: kmmainwidget.cpp:3211
 #, kde-format
 msgctxt "@action"
 msgid "&Expiration Settings"
 msgstr "Einstellungen für Aufbewahrungs&frist"
 
-#: kmmainwidget.cpp:3194
+#: kmmainwidget.cpp:3230
 #, kde-format
 msgctxt "@action"
 msgid "&Archive Folder…"
 msgstr "Ordner a&rchivieren …"
 
-#: kmmainwidget.cpp:3202
+#: kmmainwidget.cpp:3238
 #, kde-format
 msgctxt "@action"
 msgid "Load E&xternal References"
 msgstr "E&xterne Referenzen laden"
 
-#: kmmainwidget.cpp:3225
+#: kmmainwidget.cpp:3261
 #, kde-format
 msgid "Copy Message To…"
 msgstr "Nachricht kopieren nach …"
 
-#: kmmainwidget.cpp:3227
+#: kmmainwidget.cpp:3263
 #, kde-format
 msgid "Move Message To…"
 msgstr "Nachricht verschieben nach …"
 
-#: kmmainwidget.cpp:3232
+#: kmmainwidget.cpp:3268
 #, kde-format
 msgid "&New Message…"
 msgstr "&Neue Nachricht …"
 
-#: kmmainwidget.cpp:3234
+#: kmmainwidget.cpp:3270
 #, kde-format
 msgctxt "@action:intoolbar New Empty Message"
 msgid "New"
 msgstr "Neu"
 
-#: kmmainwidget.cpp:3242
+#: kmmainwidget.cpp:3278
 #, kde-format
 msgid "Message From &Template"
 msgstr "Neue Nachricht aus &Vorlage"
 
-#: kmmainwidget.cpp:3248
+#: kmmainwidget.cpp:3284
 #, kde-format
 msgid "New Message t&o Mailing-List…"
 msgstr "Ne&ue Nachricht an Mailingliste …"
 
-#: kmmainwidget.cpp:3254
+#: kmmainwidget.cpp:3290
 #, kde-format
 msgid "&Create Filter"
 msgstr "&Filter anlegen"
 
-#: kmmainwidget.cpp:3258
+#: kmmainwidget.cpp:3294
 #, kde-format
 msgctxt "@action"
 msgid "Filter on &Subject…"
 msgstr "Nach &Betreff filtern …"
 
-#: kmmainwidget.cpp:3265
+#: kmmainwidget.cpp:3301
 #, kde-format
 msgctxt "@action"
 msgid "Filter on &From…"
 msgstr "Nach &Absender filtern …"
 
-#: kmmainwidget.cpp:3271
+#: kmmainwidget.cpp:3307
 #, kde-format
 msgctxt "@action"
 msgid "Filter on &To…"
 msgstr "Nach Em&pfänger filtern …"
 
-#: kmmainwidget.cpp:3277
+#: kmmainwidget.cpp:3313
 #, kde-format
 msgctxt "@action"
 msgid "Filter on &Cc…"
 msgstr "Nach &Kopieempfänger filtern …"
 
-#: kmmainwidget.cpp:3291
+#: kmmainwidget.cpp:3327
 #, kde-format
 msgid "Mark &Thread"
 msgstr "&Gruppe markieren"
 
-#: kmmainwidget.cpp:3294
+#: kmmainwidget.cpp:3330
 #, kde-format
 msgid "Mark Thread as &Read"
 msgstr "Gruppe als ge&lesen markieren"
 
-#: kmmainwidget.cpp:3297
+#: kmmainwidget.cpp:3333
 #, kde-format
 msgid "Mark all messages in the selected thread as read"
 msgstr "Alle Nachrichten in dieser Gruppe als gelesen markieren"
 
-#: kmmainwidget.cpp:3300
+#: kmmainwidget.cpp:3336
 #, kde-format
 msgid "Mark Thread as &Unread"
 msgstr "Gruppe als &ungelesen markieren"
 
-#: kmmainwidget.cpp:3303
+#: kmmainwidget.cpp:3339
 #, kde-format
 msgid "Mark all messages in the selected thread as unread"
 msgstr "Alle Nachrichten der ausgewählten Gruppe als ungelesen markieren"
 
-#: kmmainwidget.cpp:3309
+#: kmmainwidget.cpp:3345
 #, kde-format
 msgid "Mark Thread as &Important"
 msgstr "Gruppe als w&ichtig markieren"
 
-#: kmmainwidget.cpp:3312
+#: kmmainwidget.cpp:3348
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove &Important Thread Mark"
 msgstr "Gruppen-Markierung „Wichtig“ entfernen"
 
-#: kmmainwidget.cpp:3315
+#: kmmainwidget.cpp:3351
 #, kde-format
 msgid "Mark Thread as &Action Item"
 msgstr "Gruppe als &Aufgabe markieren"
 
-#: kmmainwidget.cpp:3318
+#: kmmainwidget.cpp:3354
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove &Action Item Thread Mark"
 msgstr "Gruppen-Markierung „Aufgabe“ ent&fernen"
 
-#: kmmainwidget.cpp:3322
+#: kmmainwidget.cpp:3358
 #, kde-format
 msgid "&Watch Thread"
 msgstr "Gruppe über&wachen"
 
-#: kmmainwidget.cpp:3326
+#: kmmainwidget.cpp:3362
 #, kde-format
 msgid "&Ignore Thread"
 msgstr "Gruppe &ignorieren"
 
-#: kmmainwidget.cpp:3334 kmreadermainwin.cpp:492
+#: kmmainwidget.cpp:3370 kmreadermainwin.cpp:492
 #, kde-format
 msgid "Save A&ttachments…"
 msgstr "A&nhänge speichern …"
 
-#: kmmainwidget.cpp:3338
+#: kmmainwidget.cpp:3374
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Delete All Attachments"
 msgstr "Alle Anhänge löschen"
 
-#: kmmainwidget.cpp:3346
+#: kmmainwidget.cpp:3382
 #, kde-format
 msgid "Copy Decrypted To…"
 msgstr "Entschlüsselt kopieren nach …"
 
-#: kmmainwidget.cpp:3350
+#: kmmainwidget.cpp:3386
 #, kde-format
 msgid "Appl&y All Filters"
 msgstr "A&lle Filter anwenden"
 
-#: kmmainwidget.cpp:3359
+#: kmmainwidget.cpp:3395
 #, kde-format
 msgctxt "View->"
 msgid "&Expand Thread / Group"
 msgstr "Gruppe &aufklappen"
 
-#: kmmainwidget.cpp:3362
+#: kmmainwidget.cpp:3398
 #, kde-format
 msgid "Expand the current thread or group"
 msgstr "Aktuelle Gruppe aufklappen"
 
-#: kmmainwidget.cpp:3366
+#: kmmainwidget.cpp:3402
 #, kde-format
 msgctxt "View->"
 msgid "&Collapse Thread / Group"
 msgstr "Gruppe &einklappen"
 
-#: kmmainwidget.cpp:3369
+#: kmmainwidget.cpp:3405
 #, kde-format
 msgid "Collapse the current thread or group"
 msgstr "Aktuelle Gruppe einklappen"
 
-#: kmmainwidget.cpp:3373
+#: kmmainwidget.cpp:3409
 #, kde-format
 msgctxt "View->"
 msgid "Ex&pand All Threads"
 msgstr "Alle Gruppen auf&klappen"
 
-#: kmmainwidget.cpp:3376
+#: kmmainwidget.cpp:3412
 #, kde-format
 msgid "Expand all threads in the current folder"
 msgstr "Alle Gruppen des aktuellen Ordners aufklappen"
 
-#: kmmainwidget.cpp:3380
+#: kmmainwidget.cpp:3416
 #, kde-format
 msgctxt "View->"
 msgid "C&ollapse All Threads"
 msgstr "A&lle Gruppen einklappen"
 
-#: kmmainwidget.cpp:3383
+#: kmmainwidget.cpp:3419
 #, kde-format
 msgid "Collapse all threads in the current folder"
 msgstr "Alle Gruppen des aktuellen Ordners einklappen"
 
-#: kmmainwidget.cpp:3387
+#: kmmainwidget.cpp:3423
 #, kde-format
 msgctxt "@action"
 msgid "&Display Message"
 msgstr "&Nachricht anzeigen"
 
-#: kmmainwidget.cpp:3394
+#: kmmainwidget.cpp:3430
 #, kde-format
 msgctxt "@action"
 msgid "&Next Message"
 msgstr "&Nächste Nachricht"
 
-#: kmmainwidget.cpp:3397
+#: kmmainwidget.cpp:3433
 #, kde-format
 msgid "Go to the next message"
 msgstr "Zur nächsten Nachricht gehen"
 
-#: kmmainwidget.cpp:3401
+#: kmmainwidget.cpp:3437
 #, kde-format
 msgctxt "@action"
 msgid "Next &Unread Message"
 msgstr "Nächste &ungelesene Nachricht"
 
-#: kmmainwidget.cpp:3409
+#: kmmainwidget.cpp:3445
 #, kde-format
 msgctxt "@action:inmenu Goto next unread message"
 msgid "Next"
 msgstr "Nächste"
 
-#: kmmainwidget.cpp:3410
+#: kmmainwidget.cpp:3446
 #, kde-format
 msgid "Go to the next unread message"
 msgstr "Zur nächsten ungelesenen Nachricht gehen"
 
-#: kmmainwidget.cpp:3414
+#: kmmainwidget.cpp:3450
 #, kde-format
 msgctxt "@action"
 msgid "&Previous Message"
 msgstr "&Vorherige Nachricht"
 
-#: kmmainwidget.cpp:3416
+#: kmmainwidget.cpp:3452
 #, kde-format
 msgid "Go to the previous message"
 msgstr "Zur vorherigen Nachricht gehen"
 
-#: kmmainwidget.cpp:3421
+#: kmmainwidget.cpp:3457
 #, kde-format
 msgctxt "@action"
 msgid "Previous Unread &Message"
 msgstr "Vorherige un&gelesene Nachricht"
 
-#: kmmainwidget.cpp:3429
+#: kmmainwidget.cpp:3465
 #, kde-format
 msgctxt "@action:inmenu Goto previous unread message."
 msgid "Previous"
 msgstr "Vorherige"
 
-#: kmmainwidget.cpp:3430
+#: kmmainwidget.cpp:3466
 #, kde-format
 msgid "Go to the previous unread message"
 msgstr "Zur vorherigen ungelesenen Nachricht gehen"
 
-#: kmmainwidget.cpp:3434
+#: kmmainwidget.cpp:3470
 #, kde-format
 msgctxt "@action"
 msgid "Next Unread &Folder"
 msgstr "Nächster ungelesener O&rdner"
 
-#: kmmainwidget.cpp:3440
+#: kmmainwidget.cpp:3476
 #, kde-format
 msgid "Go to the next folder with unread messages"
 msgstr "Zum nächsten Ordner mit ungelesenen Nachrichten gehen"
 
-#: kmmainwidget.cpp:3443
+#: kmmainwidget.cpp:3479
 #, kde-format
 msgctxt "@action"
 msgid "Previous Unread F&older"
 msgstr "Vorheriger ungelesener Or&dner"
 
-#: kmmainwidget.cpp:3449
+#: kmmainwidget.cpp:3485
 #, kde-format
 msgid "Go to the previous folder with unread messages"
 msgstr "Zum vorherigen Ordner mit ungelesenen Nachrichten gehen"
 
-#: kmmainwidget.cpp:3453
+#: kmmainwidget.cpp:3489
 #, kde-format
 msgctxt "Go->"
 msgid "Next Unread &Text"
 msgstr "Nächster ungelesener &Text"
 
-#: kmmainwidget.cpp:3456
+#: kmmainwidget.cpp:3492
 #, kde-format
 msgid "Go to the next unread text"
 msgstr "Zum nächsten ungelesen Text springen"
 
-#: kmmainwidget.cpp:3458
+#: kmmainwidget.cpp:3494
 #, kde-format
 msgid ""
 "Scroll down current message. If at end of current message, go to next unread "
@@ -5628,273 +5628,273 @@ msgstr ""
 "In der aktuellen Nachricht nach unten blättern. Am Ende der aktuellen "
 "Nachricht zur nächsten ungelesenen Nachricht wechseln."
 
-#: kmmainwidget.cpp:3466
+#: kmmainwidget.cpp:3502
 #, kde-format
 msgid "Configure &Filters…"
 msgstr "&Filter einrichten …"
 
-#: kmmainwidget.cpp:3472
+#: kmmainwidget.cpp:3508
 #, kde-format
 msgctxt "@action"
 msgid "Manage &Sieve Scripts…"
 msgstr "„Sieve“-&Skripte verwalten …"
 
-#: kmmainwidget.cpp:3477
+#: kmmainwidget.cpp:3513
 #, kde-format
 msgid "&Add Account…"
 msgstr "Postf&ach hinzufügen …"
 
-#: kmmainwidget.cpp:3482
+#: kmmainwidget.cpp:3518
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "What's new"
 msgstr "Neuigkeiten"
 
-#: kmmainwidget.cpp:3489
+#: kmmainwidget.cpp:3525
 #, kde-format
 msgid "Configure &Notifications…"
 msgstr "&Benachrichtigungen festlegen …"
 
-#: kmmainwidget.cpp:3496
+#: kmmainwidget.cpp:3532
 #, kde-format
 msgid "&Configure KMail…"
 msgstr "KMail ein&richten …"
 
-#: kmmainwidget.cpp:3503
+#: kmmainwidget.cpp:3539
 #, kde-format
 msgctxt "@action"
 msgid "Expire…"
 msgstr "Aufbewahrungsfrist festlegen …"
 
-#: kmmainwidget.cpp:3509
+#: kmmainwidget.cpp:3545
 #, kde-format
 msgid "Add Favorite Folder…"
 msgstr "Bevorzugten Ordner hinzufügen …"
 
-#: kmmainwidget.cpp:3515 kmmainwidget.cpp:3523
+#: kmmainwidget.cpp:3551 kmmainwidget.cpp:3559
 #, kde-format
 msgid "Apply All Filters"
 msgstr "Alle Filter anwenden"
 
-#: kmmainwidget.cpp:3536
+#: kmmainwidget.cpp:3572
 #, kde-format
 msgid "Apply Filters on Folder and All its Subfolders"
 msgstr "Filter auf Ordner und alle Unterordner anwenden"
 
-#: kmmainwidget.cpp:3541
+#: kmmainwidget.cpp:3577
 #, kde-format
 msgid "Import/Export KMail Data…"
 msgstr "KMail-Daten im-/exportieren …"
 
-#: kmmainwidget.cpp:3547
+#: kmmainwidget.cpp:3583
 #, kde-format
 msgid "New AddressBook Contact…"
 msgstr "Neuer Adressbuchkontakt …"
 
-#: kmmainwidget.cpp:3562 kmmainwidget.cpp:4207
+#: kmmainwidget.cpp:3598 kmmainwidget.cpp:4244
 #, kde-format
 msgid "Account &Settings"
 msgstr "Zugang&seinstellungen"
 
-#: kmmainwidget.cpp:3566
+#: kmmainwidget.cpp:3602
 #, kde-format
 msgid "Restart Account"
 msgstr "Postfach neu starten"
 
-#: kmmainwidget.cpp:3583
+#: kmmainwidget.cpp:3619
 #, kde-format
 msgctxt "@action"
 msgid "Copy Message to Folder"
 msgstr "Nachricht in Ordner kopieren"
 
-#: kmmainwidget.cpp:3589
+#: kmmainwidget.cpp:3625
 #, kde-format
 msgid "Jump to Folder…"
 msgstr "In Ordner wechseln …"
 
-#: kmmainwidget.cpp:3595
+#: kmmainwidget.cpp:3631
 #, kde-format
 msgctxt "@action"
 msgid "Abort Current Operation"
 msgstr "Laufenden Vorgang abbrechen"
 
-#: kmmainwidget.cpp:3601
+#: kmmainwidget.cpp:3637
 #, kde-format
 msgctxt "@action"
 msgid "Focus on Next Folder"
 msgstr "Nächsten Ordner aktivieren"
 
-#: kmmainwidget.cpp:3607
+#: kmmainwidget.cpp:3643
 #, kde-format
 msgctxt "@action"
 msgid "Focus on Previous Folder"
 msgstr "Vorherigen Ordner aktivieren"
 
-#: kmmainwidget.cpp:3613
+#: kmmainwidget.cpp:3649
 #, kde-format
 msgctxt "@action"
 msgid "Select Folder with Focus"
 msgstr "Aktivierten Ordner auswählen"
 
-#: kmmainwidget.cpp:3620
+#: kmmainwidget.cpp:3656
 #, kde-format
 msgctxt "@action"
 msgid "Focus on First Folder"
 msgstr "Ersten Ordner aktivieren"
 
-#: kmmainwidget.cpp:3626
+#: kmmainwidget.cpp:3662
 #, kde-format
 msgctxt "@action"
 msgid "Focus on Last Folder"
 msgstr "Letzten Ordner aktivieren"
 
-#: kmmainwidget.cpp:3632
+#: kmmainwidget.cpp:3668
 #, kde-format
 msgctxt "@action"
 msgid "Focus on Next Message"
 msgstr "Nächste Nachricht aktivieren"
 
-#: kmmainwidget.cpp:3638
+#: kmmainwidget.cpp:3674
 #, kde-format
 msgctxt "@action"
 msgid "Focus on Previous Message"
 msgstr "Vorherige Nachricht aktivieren"
 
-#: kmmainwidget.cpp:3644
+#: kmmainwidget.cpp:3680
 #, kde-format
 msgctxt "@action"
 msgid "Select First Message"
 msgstr "Erste Nachrichten auswählen"
 
-#: kmmainwidget.cpp:3650
+#: kmmainwidget.cpp:3686
 #, kde-format
 msgctxt "@action"
 msgid "Select Last Message"
 msgstr "Letzte Nachrichten auswählen"
 
-#: kmmainwidget.cpp:3656
+#: kmmainwidget.cpp:3692
 #, kde-format
 msgctxt "@action"
 msgid "Select Message with Focus"
 msgstr "Aktivierte Nachricht auswählen"
 
-#: kmmainwidget.cpp:3663
+#: kmmainwidget.cpp:3699
 #, kde-format
 msgctxt "@action"
 msgid "Set Focus to Quick Search"
 msgstr "Fokus auf die Schnellsuche einstellen"
 
-#: kmmainwidget.cpp:3671
+#: kmmainwidget.cpp:3707
 #, kde-format
 msgctxt "@action"
 msgid "Extend Selection to Previous Message"
 msgstr "Auswahl auf vorherige Nachricht ausweiten"
 
-#: kmmainwidget.cpp:3677
+#: kmmainwidget.cpp:3713
 #, kde-format
 msgctxt "@action"
 msgid "Extend Selection to Next Message"
 msgstr "Auswahl auf nächste Nachricht ausweiten"
 
-#: kmmainwidget.cpp:3684
+#: kmmainwidget.cpp:3720
 #, kde-format
 msgctxt "@action"
 msgid "Move Message to Folder"
 msgstr "Nachricht in Ordner verschieben"
 
-#: kmmainwidget.cpp:3694
+#: kmmainwidget.cpp:3730
 #, kde-format
 msgctxt "@action"
 msgid "Mark All Messages As Read in This Folder and All its Subfolder"
 msgstr ""
 "Alle Nachrichten in diesem und allen Unterordnern als gelesen markieren"
 
-#: kmmainwidget.cpp:3699
+#: kmmainwidget.cpp:3735
 #, kde-format
 msgctxt "@action"
 msgid "Remove Duplicates in This Folder and All its Subfolder"
 msgstr "Doppelte Nachrichten in diesem Ordner und allen Unterordnern entfernen"
 
-#: kmmainwidget.cpp:3705
+#: kmmainwidget.cpp:3741
 #, kde-format
 msgctxt "@action"
 msgid "Previous Selected Folder"
 msgstr "Vorheriger ausgewählter Ordner"
 
-#: kmmainwidget.cpp:3712
+#: kmmainwidget.cpp:3748
 #, kde-format
 msgctxt "@action"
 msgid "Next Selected Folder"
 msgstr "Nächster ausgewählter Ordner"
 
-#: kmmainwidget.cpp:3741
+#: kmmainwidget.cpp:3777
 #, kde-format
 msgctxt "@title:window"
 msgid "Add Favorite Folder"
 msgstr "Bevorzugten Ordner hinzufügen"
 
-#: kmmainwidget.cpp:4160
+#: kmmainwidget.cpp:4198
 #, kde-format
 msgid "&Delete Search"
 msgstr "Suche e&ntfernen"
 
-#: kmmainwidget.cpp:4172
+#: kmmainwidget.cpp:4210
 #, kde-format
 msgid "M&ove Thread to Trash"
 msgstr "Gru&ppe in den Papierkorb verschieben"
 
-#: kmmainwidget.cpp:4174
+#: kmmainwidget.cpp:4212
 #, kde-format
 msgid "Edit Search…"
 msgstr "Suche bearbeiten …"
 
-#: kmmainwidget.cpp:4205
+#: kmmainwidget.cpp:4242
 #, kde-format
 msgid "Configure Unified Mailbox"
 msgstr "Einheitliche Postfächer einrichten"
 
-#: kmmainwidget.cpp:4216
+#: kmmainwidget.cpp:4253
 #, kde-format
 msgid "E&mpty Trash"
 msgstr "Papierkorb lee&ren"
 
-#: kmmainwidget.cpp:4216
+#: kmmainwidget.cpp:4253
 #, kde-format
 msgid "&Move All Messages to Trash"
 msgstr "Alle Nachrichten in den &Papierkorb verschieben"
 
-#: kmmainwidget.cpp:4264
+#: kmmainwidget.cpp:4301
 #, kde-format
 msgid "&Undo"
 msgstr "&Rückgängig"
 
-#: kmmainwidget.cpp:4266
+#: kmmainwidget.cpp:4303
 #, kde-format
 msgid "&Undo: \"%1\""
 msgstr "&Rückgängig: „%1“"
 
-#: kmmainwidget.cpp:4276
+#: kmmainwidget.cpp:4313
 #, kde-format
 msgid "&Redo"
 msgstr "&Wiederherstellen"
 
-#: kmmainwidget.cpp:4278
+#: kmmainwidget.cpp:4315
 #, kde-format
 msgid "&Redo: \"%1\""
 msgstr "&Wiederherstellen: „%1“"
 
-#: kmmainwidget.cpp:4335
+#: kmmainwidget.cpp:4372
 #, kde-format
 msgid "Filter %1"
 msgstr "Filter „%1“"
 
-#: kmmainwidget.cpp:4903
+#: kmmainwidget.cpp:4940
 #, kde-format
 msgctxt "Show shortcut for focus quick search. Don't change it"
 msgid "Search… <%1>"
 msgstr "Suchen … <%1>"
 
-#: kmmainwidget.cpp:4911
+#: kmmainwidget.cpp:4948
 #, kde-format
 msgid ""
 "Use of HTML in mail will make you more vulnerable to \"spam\" and may "
@@ -5905,13 +5905,13 @@ msgstr ""
 "„Spam“) und erhöht die Wahrscheinlichkeit, dass Ihr System durch aktuelle "
 "oder künftige Sicherheitslücken geschädigt wird."
 
-#: kmmainwidget.cpp:4915
+#: kmmainwidget.cpp:4952
 #, kde-format
 msgctxt "@action:button"
 msgid "Use HTML"
 msgstr "HTML verwenden"
 
-#: kmmainwidget.cpp:5066
+#: kmmainwidget.cpp:5103
 #, kde-format
 msgid ""
 "You have more than one email account set up.\n"
@@ -5928,41 +5928,41 @@ msgstr ""
 "oder\n"
 "die Funktion vollständig in den Modul-Einstellungen von KMail deaktivieren."
 
-#: kmmainwidget.cpp:5069
+#: kmmainwidget.cpp:5106
 #, kde-format
 msgid "Enable Unified Mailboxes?"
 msgstr "Einheitliche Postfächer aktivieren?"
 
-#: kmmainwidget.cpp:5070
+#: kmmainwidget.cpp:5107
 #, kde-format
 msgctxt "@action:button"
 msgid "Enable Unified Mailboxes"
 msgstr "Einheitliche Postfächer aktivieren"
 
-#: kmmainwidget.cpp:5071
+#: kmmainwidget.cpp:5108
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#: kmmainwidget.cpp:5105
+#: kmmainwidget.cpp:5142
 #, kde-format
 msgid "Do you want to restart Akonadi?"
 msgstr "Möchten Sie Akonadi neu starten?"
 
-#: kmmainwidget.cpp:5106
+#: kmmainwidget.cpp:5143
 #, kde-format
 msgctxt "@title:window"
 msgid "Restart Akonadi"
 msgstr "Akonadi neu starten"
 
-#: kmmainwidget.cpp:5107
+#: kmmainwidget.cpp:5144
 #, kde-format
 msgctxt "@action:button"
 msgid "Restart"
 msgstr "Neu starten"
 
-#: kmmainwidget.cpp:5114
+#: kmmainwidget.cpp:5151
 #, kde-format
 msgid "Akonadi restarted."
 msgstr "Akonadi neu gestartet."

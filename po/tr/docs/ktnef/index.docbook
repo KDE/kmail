@@ -1,0 +1,173 @@
+<?xml version="1.0" ?>
+<!DOCTYPE article PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN" "dtd/kdedbx45.dtd" [
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE"
+> <!-- change language only here -->
+]>
+
+<article id="ktnef" lang="&language;">
+
+<articleinfo id="ktnefinfo">
+<title
+>TNEF Dosyası Görüntüleyicisi El Kitabı</title>
+
+<authorgroup>
+<author
+><firstname
+>Michael</firstname
+> <surname
+>Goffioul</surname
+> <affiliation
+> <address
+><email
+>kde-print@kde.org</email
+></address>
+</affiliation>
+</author>
+
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+
+</authorgroup>
+
+<copyright>
+<year
+>2000</year>
+<holder
+>&Michael.Goffioul;</holder>
+</copyright>
+<copyright>
+<year
+>2012</year>
+<holder
+>Allen Winter</holder>
+</copyright>
+
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<date
+>2016‒07‒27</date>
+<releaseinfo
+>5.3.40 (Uygulamalar 16.08)</releaseinfo>
+
+<abstract
+><para
+>TNEF Dosyası Görüntüleyicisi, <ulink url="https://en.wikipedia.org/wiki/TNEF"
+>TNEF</ulink
+> posta ekleri için bir uygulamadır.</para
+></abstract>
+
+<keywordset>
+<keyword
+>E-posta</keyword>
+<keyword
+>TNEF</keyword>
+
+</keywordset>
+
+</articleinfo>
+
+<sect1 id="introduction">
+	<title
+>Giriş</title>
+
+	<para
+>TNEF Dosyası Görüntüleyicisi, TNEF biçimini kullanan posta eklerini kolayca işlemenizi sağlar. Bu ekler genellikle <trademark class="registered"
+>Microsoft</trademark
+> posta sunucularından gelen iletilerde bulunur ve asıl eklerin yanı sıra posta özelliklerini de içerir.</para>
+		<para
+>TNEF biçimindeki bir ekin adı çoğunlukla <filename
+>winmail.dat</filename
+> veya <filename
+>win.dat</filename
+> olur.</para>
+<screenshot>
+<screeninfo
+>TNEF Ana Penceresi</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="mainwindow.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>TNEF Ana Penceresi</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+
+	<para
+>Bu izlence programı, bu ekler üzerinde çeşitli işlemler yapılmasını sağlar:</para>
+	<itemizedlist>
+		<listitem
+><para
+>Ekleri ilişkili uygulamalarla görüntüleme/açma.</para
+></listitem>
+		<listitem
+><para
+>Asıl ekleri çıkarma</para
+></listitem>
+		<listitem
+><para
+>İleti özelliklerini görüntüleme (TNEF/MAPI)</para
+></listitem>
+		<listitem
+><para
+>İletinin biçimlendirilmiş metnini (RTF biçiminde) görüntüleme/çıkarma</para
+></listitem>
+	</itemizedlist>
+
+<para
+>&kmail;, bir TNEF ekinin içeriğini kendiliğinden gösterir. Bağlam menüsündeki eylemlerle ekleri açabilir veya kaydedebilirsiniz.</para>
+<screenshot>
+<screeninfo
+>&kmail; içinde TNEF eki</screeninfo>
+<mediaobject>
+<imageobject>
+<imagedata fileref="winmail_dat.png" format="PNG"/>
+</imageobject>
+<textobject>
+<phrase
+>&kmail; içinde TNEF eki</phrase>
+</textobject>
+</mediaobject>
+</screenshot>
+
+</sect1>
+
+<sect1 id="credits">
+	<title
+>Emeği Geçenler ve Lisans</title>
+
+	<para
+>TNEF Dosyası Görüntüleyicisi (KTnef)</para>
+
+	<para
+>Program telif hakkı 2000 &Michael.Goffioul; <email
+>kde-print@kde.org</email
+>.</para>
+	<para
+>Program telif hakkı 2012 Allen Winter <email
+>winter@kde.org</email
+>.</para>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </sect1>
+
+</article>

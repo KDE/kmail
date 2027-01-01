@@ -1,0 +1,5317 @@
+<chapter id="configure">
+
+<chapterinfo>
+<authorgroup>
+  <author
+>&Daniel.Naber; &Daniel.Naber.mail; </author>
+  <author
+>&David.Rugge; &David.Rugge.mail; </author>
+  <author
+>&Marc.Mutz; &Marc.Mutz.mail; </author>
+  <author
+>&Michel.Boyer; &Michel.Boyer.mail; </author>
+  <author
+>&Laurent.Montel; &Laurent.Montel.mail; </author>
+  <author
+>&Scarlett.Clark; &Scarlett.Clark.mail; </author>
+  <author
+>&David.Bryant; &David.Bryant.mail; </author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<date
+>2021‒02‒13</date>
+<releaseinfo
+>5.14.2 (Uygulamalar 20.04.2)</releaseinfo>
+</chapterinfo>
+
+<title
+>&kmail; Uygulamasını Yapılandır</title>
+
+<sect1 id="configure-generalinfo">
+<title
+>Genel Bilgiler</title>
+
+<screenshot>
+<screeninfo
+>&kmail; Uygulamasını Yapılandır İletişim Kutusu</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="configure.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kmail; Uygulamasını Yapılandır İletişim Kutusu</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kmail; Uygulamasını Yapılandır İletişim Kutusu</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<para
+>&kmail; yapılandırma penceresi, &kmail; uygulamasını yapılandırmanızı sağlar. Ona <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+><inlinemediaobject
+> <imageobject
+><imagedata fileref="configurebutton.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> &kmail; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+> ile ulaşabilirsiniz</para>
+<para
+>İletişim kutusunun altında birkaç düğme vardır.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="system-help.png"
+format="PNG"/></imageobject
+></inlinemediaobject
+> Yardım</guibutton
+></term>
+<listitem
+><para
+>&kmail; El Kitabı’nı (bu kılavuz) ilgili sayfasında açar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="edit-undo.png"
+format="PNG"/></imageobject
+></inlinemediaobject
+> Sıfırla</guibutton
+></term>
+<listitem
+><para
+>Ayarları son kaydettiğinizden bu yana yaptığınız tüm değişiklikleri sıfırlar.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guibutton
+>Varsayılanlar</guibutton
+></term>
+<listitem
+><para
+>Geçerli sayfadaki yapılandırma seçeneklerini varsayılan değerlerine sıfırlar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="dialog-ok-apply.png"
+format="PNG"/></imageobject
+></inlinemediaobject
+> Tamam</guibutton
+></term>
+<listitem
+><para
+>Ayarları kaydeder ve yapılandırma iletişim kutusunu kapatır.</para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="dialog-ok-apply.png"
+format="PNG"/></imageobject
+></inlinemediaobject
+> Uygula</guibutton
+></term>
+<listitem
+><para
+>Ayarları, yapılandırma iletişim kutusunu kapatmadan kaydeder.</para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="dialog-cancel.png"
+format="PNG"/></imageobject
+></inlinemediaobject
+> İptal</guibutton
+></term>
+<listitem
+><para
+>Yapılandırma iletişim kutusunu, yaptığınız değişiklikleri kaydetmeden kapatır.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Yapılandırma iletişim kutusu altı alt kümeye ayrılmıştır; bunların her biri, soldaki listedeki simgelerden biriyle temsil edilir. Bu alt kümeler aşağıda ayrıntılı olarak açıklanmıştır. </para>
+</sect1>
+
+<sect1 id="configure-identity">
+<title
+>Hesaplar Sayfası</title>
+
+<para
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+><inlinemediaobject
+> <imageobject
+><imagedata fileref="configurebutton.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> &kmail; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+> seçildiğinde <guilabel
+>Hesaplar</guilabel
+> sayfası kendiliğinden görüntülenir. Dört sekme vardır: <guilabel
+>Kimlikler</guilabel
+>, <guilabel
+>Alım</guilabel
+>, <guilabel
+>Gönderim</guilabel
+> ve <guilabel
+>LDAP Sunucusu</guilabel
+>. (<guilabel
+>Kimlikler</guilabel
+> sekmesi, yukarıdaki <link linkend="configure-generalinfo"
+>&kmail; Uygulamasını Yapılandır</link
+> bölümünde gösterilmiştir.)</para>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<sect2 id="configure-identities-tab">
+<title
+>Kimlikler Sekmesi</title>
+
+<para
+><guilabel
+>Kimlikler</guilabel
+> sekmesine kısa bir girişi <link linkend="getting-started"
+>Başlarken</link
+> bölümünde bulabilirsiniz.</para>
+
+<para
+>Bu sayfa bir veya daha çok <emphasis
+>Kimlik</emphasis
+>, &ie; bir ad, bir e-posta adresi ve bazı başka ayarlardan oluşan birleşimler oluşturmanızı sağlar. Örneğin, iş iletişimi için bir kimlik ve kişisel kullanım için başka bir kimlik oluşturabilirsiniz. Birden çok e-posta adresiniz varsa her adres için bir kimlik oluşturabilirsiniz. Böylece yeni bir ileti yazarken uygun kimliği seçebilirsiniz.</para>
+
+<para
+>Bu iletişim kutusu, bir kimlik listesinden ve bunları yönetmeye yarayan düğmelerden oluşur. İlk kurulumdan sonra liste her zaman en az bir kimlik gösterir; bu, <guilabel
+>Varsayılan</guilabel
+> kimliktir. Kimlik listesine yeni bir kimlik eklemek için <guibutton
+>Ekle…</guibutton
+> düğmesine tıklayın.</para>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+<sect2 id="configure-identity-newidentitydialog">
+<title
+>Yeni Kimlik İletişim Kutusu</title>
+<screenshot>
+<screeninfo
+>Yeni Kimlik İletişim Kutusu</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="newidentity.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Yeni Kimlik İletişim Kutusu</phrase>
+    </textobject>
+    <caption>
+      <para
+>Yeni Kimlik İletişim Kutusu</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<para
+><guilabel
+>Yeni Kimlik</guilabel
+> düzenleme alanına yeni kimlik için bir ad girin. Bu ad, kimlik listesinde gösterilir.</para>
+
+<para
+>Üç seçim düğmesinden birini işaretleyerek yeni kimliğin nasıl ilklendirileceğini seçebilirsiniz.</para>
+
+<variablelist>
+
+<varlistentry>
+<term
+><guilabel
+>Boş alanlarla birlikte</guilabel
+></term>
+<listitem>
+<para
+>Yeni kimliğin tüm alanları temizlenir veya standart değerlerle önceden ayarlanır.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Sistem Ayarları değerlerini kullan</guilabel
+></term>
+<listitem>
+<para
+>Varsayılan kimliğinizin değerlerini kullanır.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Var olan kimliği çoğalt</guilabel
+></term>
+<listitem>
+<para
+>Var olan bir kimliğin tüm alanlarını kopyalar. Hangi kimlikten kopyalanacağını, <guilabel
+>Var olan kimlikler</guilabel
+> açılır kutusundan ilgili girdiyi seçerek belirleyebilirsiniz.</para>
+</listitem>
+</varlistentry>
+
+</variablelist>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+<sect2 id="configure-identity-general">
+<title
+>Genel</title>
+<screenshot>
+<screeninfo
+>Kimlik: Genel</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="identitygeneral.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Kimlik: Genel</phrase>
+    </textobject>
+    <caption>
+      <para
+>Kimlik: Genel</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<para
+><guilabel
+>Genel</guilabel
+> sekmesi, seçili kimlik için bazı temel ayarları belirtmenizi sağlar.</para>
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Adınız</guilabel
+></term>
+<listitem>
+<para
+>Buraya tam adınızı girin (bazen <emphasis
+>görünen ad</emphasis
+> da denir). Bu alan zorunlu olmasa da buraya adınızı girmelisiniz.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Kurum</guilabel
+></term>
+<listitem>
+<para
+>Buraya kurumunuzu girin. Bu alan isteğe bağlıdır.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>E-posta adresi</guilabel
+></term>
+<listitem>
+<para
+>Buraya e-posta adresinizi girin, &ie; <userinput
+>ayse@example.com</userinput
+> gibi bir şey.</para>
+<example>
+<title
+>E-posta adresi</title>
+<para
+>Bu durumda adresiniz <replaceable
+>Ayşe Kullanıcı &lt;ayse@example.com&gt;</replaceable
+> ise <guilabel
+>Adınız</guilabel
+> alanına <userinput
+>Ayşe Kullanıcı</userinput
+>, <guilabel
+>E-posta adresi</guilabel
+> alanına ise <userinput
+>ayse@example.com</userinput
+> girmelisiniz.</para
+></example>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>E-posta armaları</guilabel
+></term>
+<listitem>
+<para
+>Bu alan, (farklı bir kimliği temsil etmek yerine) yine bu kimliğe ait olan arma adreslerini içerir. Birden çok arma tanımlayabilirsiniz. Başka bir arma eklemek için <guilabel
+>E-posta armaları</guilabel
+> alanına bir e-posta adresi girin ve <guibutton
+>&plus; Ekle</guibutton
+> düğmesine tıklayın</para>
+<example>
+<title
+>E-posta armaları</title>
+<para
+>Birincil adres: ad.soyad@example.org</para>
+<para
+>Armalar: ad@example.org ve soyad@example.org</para>
+</example>
+</listitem>
+</varlistentry>
+</variablelist>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+<sect2 id="configure-identity-cryptography">
+<title
+>Şifreleme</title>
+<screenshot>
+<screeninfo
+>Kimlik: Şifreleme</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="identitycryptography.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Kimlik: Şifreleme</phrase>
+    </textobject>
+    <caption>
+      <para
+>Kimlik: Şifreleme</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<para
+><guilabel
+>Şifreleme</guilabel
+> sekmesi, bu kimlikle ilişkili &openpgp; ve/veya &smime; anahtarlarını belirtmenizi ve kullanılacak tercih edilen (şifrelemeli) ileti biçimini seçmenizi sağlar.</para>
+
+ <variablelist>
+<varlistentry id="configure-identity-cryptography-openpgp-sign">
+<term
+><guilabel
+>OpenPGP imzalama anahtarı</guilabel
+></term>
+<listitem>
+<para
+>Burada, bu kimlik geçerliyken yazılan iletileri imzalamak için bir &openpgp; anahtarı seçebilirsiniz. Kısalık için, seçili anahtarların yalnızca kısa anahtar kimliği gösterilir. Ögenin üzerine gelindiğinde bir araç ipucunda daha çok bilgi görüntülenir. Var olan bir anahtarı seçmek için açılır listeyi kullanın. Yeni bir genel/özel anahtar çifti oluşturmak isterseniz <guilabel
+>Yeni bir anahtar çifti oluştur</guilabel
+> ögesini seçin.</para>
+</listitem
+></varlistentry>
+
+<varlistentry id="configure-identity-cryptography-openpgp-encrypt">
+<term
+><guilabel
+>OpenPGP şifreleme anahtarı</guilabel
+></term>
+<listitem
+><para
+>Burada, bu kimlik ve <xref linkend="configure-security-composing-encrypt-to-self"/> geçerliyken iletileri şifrelemek için bir &openpgp; anahtarı seçebilirsiniz. Bu anahtar, <xref linkend="composer-attach-attach-my-public-key"/> işlevi için de kullanılır.</para>
+</listitem
+></varlistentry>
+
+<varlistentry id="configure-identity-cryptography-smime-sign">
+<term
+><guilabel
+>&smime; imzalama sertifikası:</guilabel
+></term>
+<listitem>
+<para
+>Burada, bu kimlik geçerliyken yazılan iletileri imzalamak için kullanılan bir x.509 sertifikası seçebilirsiniz. &kmail;, x.509 sertifikası üretemez. Bunlar, sertifika yetkilileri tarafından verilir. Anahtarlığınıza böyle bir sertifika eklediyseniz &kmail; onu içe aktarıp kullanabilir.</para>
+</listitem
+></varlistentry>
+
+<varlistentry id="configure-identity-cryptography-smime-encrypt">
+<term
+><guilabel
+>&smime; şifreleme sertifikası:</guilabel
+></term>
+<listitem>
+<para
+>Burada, bu kimlik ve <xref linkend="configure-security-composing-encrypt-to-self"/> geçerliyken iletileri şifrelemek için bir x.509 sertifikası seçebilirsiniz.</para>
+</listitem
+></varlistentry>
+
+<varlistentry id="configure-identity-cryptography-preferred-format">
+<term
+><guilabel
+>Tercih edilen biçim</guilabel
+></term>
+<listitem>
+<para
+>Burada, bu kimlikle kullanılacak varsayılan şifrelemeli ileti biçimini seçebilirsiniz. &kmail; tarafından desteklenen dört biçimden birini seçebilir veya seçeneği önerilen varsayılan <guilabel
+>Herhangi biri</guilabel
+> ayarında bırakabilirsiniz; bu, belirttiğiniz her alıcı için doğru biçimi seçer ve iletinin, bazıları bir x.509 sertifikasıyla, diğerleri ise bir &openpgp; anahtarıyla imzalanmış ve/veya şifrelenmiş birden çok kopyasını oluşturabilir.</para>
+</listitem
+></varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>İletileri kendiliğinden imzala:</guilabel
+></term>
+<listitem
+><para
+>Bu kutunun işaretlenmesi, <guilabel
+>Oluşturucu</guilabel
+> penceresinde elle geçersiz kılınmadığı sürece &kmail; uygulamasının bu kimlikle yazılan iletilere sayısal imzanızı eklemesini sağlar.</para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>İletileri kendiliğinden şifrele:</guilabel
+></term>
+<listitem
+><para
+>Bu kutunun işaretlenmesi, şifrelemenin olanaklı olduğu her durumda &kmail; uygulamasının bu kimlikle yazılan iletileri şifrelemesini sağlar (<guilabel
+>Oluşturucu</guilabel
+> penceresinde geçersiz kılınmadığı sürece).</para
+></listitem>
+</varlistentry>
+</variablelist>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+<sect2 id="configure-identity-advanced">
+<title
+>Gelişmiş</title>
+
+<screenshot>
+<screeninfo
+>Kimlik: Gelişmiş</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="identitiesadvanced.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Kimlik: Gelişmiş</phrase>
+    </textobject>
+    <caption>
+      <para
+>Kimlik: Gelişmiş</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<para
+><guilabel
+>Gelişmiş</guilabel
+> sekmesi, düzenlemekte olduğunuz kimlik için seyrek kullanılan bazı ayarları belirtmenizi sağlar.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Yanıt adresi</guilabel
+></term>
+<listitem>
+<para
+>İletilerinize verilen yanıtların gönderilmesi gereken adresi girin. Bu alana yalnızca olağan adresinizden (<link linkend="configure-identity-general"
+><guilabel
+>Genel</guilabel
+> sekmesindeki</link
+> <guilabel
+>Ad</guilabel
+> ve <guilabel
+>E-posta adresi</guilabel
+> alanlarıyla belirtilir) farklıysa gereksinim duyarsınız; çünkü yanıtlar zaten varsayılan olarak gönderenin adresine gider.</para>
+<para
+>Bu alan, postanıza verilen yanıtların olağan e-posta adresinizden başka bir yere gitmesini istiyorsanız kullanışlıdır; &eg; bu kimliği, yanıt alamayan bir e-posta adresinden ileti göndermek için kullanıyorsanız.</para>
+<note
+><para
+>Bazı posta listeleri, (yanıtların kişiler yerine listeye gitmesini sağlamak için) bu üst bilgi alanının üzerine kendi gönderi adreslerini yazar. Bu nedenle bu alanın güvenilirliği sınırlıdır ve dikkatli kullanılmalıdır.</para
+></note>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Kopya adresleri</guilabel
+></term>
+<listitem>
+<para
+>İsteğe bağlı olarak, iletilerinizin kopyalarının gönderileceği bir veya daha çok adresi virgüllerle ayırarak girin. Bu kimlikle bir ileti yazdığınızda <guilabel
+>Kopya</guilabel
+> alanı bu adreslerle doldurulur.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Gizli kopya adresleri</guilabel
+></term>
+<listitem>
+<para
+>İsteğe bağlı olarak, iletilerinizin gizli kopyalarının gönderileceği adresleri virgüllerle ayırarak girin. Bu kimlikle bir ileti yazdığınızda <guilabel
+>Gizli Kopya</guilabel
+> alanı bu adreslerle doldurulur. Tanımladığınız her kimlik için aynı adrese gizli kopya göndermek istiyorsanız <link linkend="configure-composer-headers"
+><guilabel
+>Oluşturucu</guilabel
+> alt kümesinin <guilabel
+>Üst Bilgiler</guilabel
+> sekmesine</link
+> bakın (özel bir BCC üst bilgisi oluşturun).</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Sözlük</guilabel
+></term>
+<listitem>
+<para
+>Geçerli kimlik için varsayılan sözlüğü seçin.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Gönderilen klasörü</guilabel
+></term>
+<listitem>
+<para
+>Bu kimlikten gönderildikten sonra iletilerin kaydedileceği klasörü seçin. &IMAP; kullanıcıları bunu bir &IMAP; klasörü olarak değiştirmeyi düşünmelidir; böylece gönderilen postaları yerel bir klasör yerine bir sunucuda depolanır ve gönderilen iletilere farklı bir konumdan erişebilirler.</para>
+<tip
+><para
+>Giden iletilere uygulanan bir <link linkend="filters"
+>ileti süzgeci</link
+> oluşturarak gönderilen iletilerin nereye dosyalanacağını daha ayrıntılı biçimde denetleyebilirsiniz.</para
+></tip>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Taslaklar klasörü</guilabel
+></term>
+<listitem>
+<para
+>Bu kimlik kullanılırken taslakların kaydedileceği klasörü seçin. &IMAP; kullanıcıları bunu bir &IMAP; klasörü olarak değiştirmeyi düşünmelidir; böylece taslakları yerel bir klasör yerine bir sunucuda depolanır ve taslakları üzerinde farklı bir konumdan kolayca çalışmayı sürdürebilirler.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Şablon klasörü</guilabel
+></term>
+<listitem>
+<para
+>Bu kimlik kullanılırken şablonların kaydedileceği klasörü seçin. Şablonlar hakkında daha fazla bilgi için lütfen <link linkend="new-compose-from-templates"
+>Şablonlardan oluşturma</link
+> bölümüne bakın.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Giden e-posta hesabı</guilabel
+></term>
+<listitem>
+<para
+>Bu kimlikten ileti gönderirken kullanılacak farklı bir &SMTP;/&Sendmail;/&Microsoft; Exchange sunucusu belirtin.</para>
+<note
+><para
+>Giden posta sunucularını listeden seçebilmeniz için önce onları yapılandırmanız gerekir. Bunu, <link linkend="configure-accounts"
+><guilabel
+>Hesaplar</guilabel
+> sayfasının</link
+> <link linkend="configure-accounts-sending"
+><guilabel
+>Gönderim</guilabel
+> sekmesinden</link
+> yapabilirsiniz.</para
+></note>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>İletiye vCard’ımı iliştir</guilabel
+></term>
+<listitem>
+<para
+>Bu kimlikten gönderilen her iletiye bir vCard dosyası iliştirmek istiyorsanız bu seçeneği seçin. Kısa bir iletişim kutusu görüntülenir.</para>
+    <variablelist>
+        <varlistentry>
+        <term
+><guilabel
+>Boş alanlarla birlikte</guilabel
+></term>
+        <listitem
+><para
+>Bu seçenek, tıpkı <ulink url="help:/kaddressbook/editing-contact-data.html"
+>&kaddressbook; Kişi Verisi Ekleme</ulink
+> iletişim kutusu gibi bir iletişim kutusu açar. Adınızı, e-posta adresinizi &etc; girin ve ardından yeni bir vCard oluşturmak için <guilabel
+>Tamam</guilabel
+> düğmesine tıklayın.</para
+></listitem>
+        </varlistentry>
+        <varlistentry>
+        <term
+><guilabel
+>Var olan vCard’dan</guilabel
+></term>
+        <listitem
+><para
+>Bu seçenek, bir .vcf dosyası seçmenizi sağlayan bir dizinlere göz atma iletişim kutusu açar. (İpucu: Burada kullanılabilecek bir vCard dosyasını dışa aktarmak için &kaddressbook; uygulamasını kullanın.)</para
+></listitem>
+        </varlistentry>
+        <varlistentry>
+        <term
+><guilabel
+>Var olan vCard’ı çoğalt</guilabel
+></term>
+        <listitem
+><para
+>Bu seçenek, hâlihazırda tanımlanmış diğer tüm kimliklerin bir açılır listesini açar; böylece bunlardan biriyle ilişkili vCard’ı seçebilirsiniz.</para
+></listitem>
+        </varlistentry>
+    </variablelist>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Kendiliğinden düzeltme dili</guilabel
+></term>
+<listitem>
+<para
+>Bu kimliği kullanırken isteğe bağlı kendiliğinden düzeltme aracıyla ilişkilendirilecek dili seçmek için açılır listeyi kullanın.</para>
+</listitem
+><!-- FIXME Need a link to "Plugins" section -->
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Varsayılan alan</guilabel
+></term>
+<listitem>
+<para
+>Bu alan, varsayılan olarak (/etc içindeki) <filename
+>hostnames</filename
+> dosyasında bulunan değerle doldurulur. <guilabel
+>Oluşturucu</guilabel
+>, belirttiğiniz tümüyle yerel e-posta adreslerine bu alan adını ekler. Bu özellik öncelikle bir &Sendmail; ortamında kullanışlıdır.</para>
+<example>
+<title
+>Varsayılan alan</title>
+<para
+>Varsayılan alan <userinput
+>kde.org</userinput
+> olarak, “Kime:” adresi <userinput
+>foo</userinput
+> olarak ayarlanmış olsun.</para>
+<para
+><guilabel
+>Oluşturucu</guilabel
+>, iletiyi foo@kde.org adresine gönderir.</para>
+</example>
+</listitem>
+</varlistentry>
+</variablelist>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+<sect2 id="configure-identity-templates">
+<title
+>Şablonlar</title>
+<screenshot>
+<screeninfo
+>Kimlik: Şablonlar</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="identitytemplate.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Kimlik: Şablonlar</phrase>
+    </textobject>
+    <caption>
+      <para
+>Kimlik: Şablonlar</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<para
+>Burada bu kimliğin yeni iletiler oluştururken, birine yanıt verirken veya iletileri satır içi iletirken kullanacağı özel şablonlar oluşturabilir ve yönetebilirsiniz. İleti şablonları, değiştirme komutlarını destekler. Bunları doğrudan yazabilir veya <guimenu
+>Komut Ekle <inlinemediaobject
+> <imageobject
+><imagedata fileref="go-down.png" format="PNG"/></imageobject
+></inlinemediaobject
+></guimenu
+> menüsünden seçebilirsiniz. Üç tür komut sağlanır.</para>
+
+<variablelist>
+    <varlistentry>
+        <term
+><guilabel
+>Asıl İleti &gt;</guilabel
+> / <guilabel
+>Geçerli İleti &gt;</guilabel
+></term>
+        <listitem
+><para
+>Bu komutlar, yanıtladığınız veya ilettiğiniz iletiden bilgi ayıklar ve bu bilgileri oluşturma penceresine ekler.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+        <term
+><guilabel
+>Dış Programlarla İşle &gt;</guilabel
+></term>
+        <listitem
+><para
+>Bu komutlar, yanıt verdiğiniz iletiyi bir dış programdan geçirir ve ardından çıktıyı &kmail; oluşturma penceresine ekler.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+        <term
+><guilabel
+>Çeşitli &gt;</guilabel
+></term>
+        <listitem
+><para
+>Bu komutlar, yazım denetleyicisinin kullanacağı sözlüğü seçmek veya bir metin dosyasının içeriğini oluşturma penceresine eklemek gibi işlevler yerine getirir.</para
+></listitem>
+    </varlistentry>
+</variablelist>
+
+<para
+><guilabel
+>Alıntı göstergesi</guilabel
+> alanı, varsayılan alıntı göstergesi karakteri olan “&gt;” imini geçersiz kılmanızı sağlar. <guibutton
+>Global Şablonları Kopyala</guibutton
+> düğmesi, burada tanımlanan tüm özel şablonları &kmail; varsayılanlarına sıfırlar. (Aynı sonucu, bu iletişim kutusunun sol üstündeki <guilabel
+>Bu kimlik için özel ileti şablonları kullan</guilabel
+> onay kutusunun seçimini kaldırarak da elde edebilirsiniz.)</para>
+
+<para
+>Burada belirtilen şablonlar kimliğe özeldir. Global şablonları geçersiz kılarlar; ancak belirtilmişlerse klasöre özel şablonlar tarafından geçersiz kılınabilirler.</para>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+<sect2 id="configure-identity-signature">
+<title
+>İmza</title>
+<screenshot>
+<screeninfo
+>Kimlik: İmza</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="identitysignature.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Kimlik: İmza</phrase>
+    </textobject>
+    <caption>
+      <para
+>Kimlik: İmza</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<para
+>Bu sekme, bu kimlikten gönderilen her iletiye eklenecek bir imza (bazen <quote
+>alt bilgi</quote
+> veya <quote
+>yasal uyarı</quote
+> da denir) belirtmenizi sağlar.</para>
+<note
+><para
+>Bu tür imzanın, <link linkend="configure-identity-cryptography"
+>Şifreleme</link
+> bölümünde ele alınan (sayısal) imzalarla hiçbir ilgisi yoktur. Buna imza demek biraz kafa karıştırıcıdır; ancak terim başka her yerde hâlihazırda kullanıldığından biz de bu adlandırmayı koruyoruz. Yalnızca bu “imzaların” ve sayısal imzaların tümüyle farklı iki şey olduğunu unutmayın.</para
+></note>
+
+<para
+>Bu kimlik kullanılırken &kmail; uygulamasının bir imza eklemesini istiyorsanız <guilabel
+>İmzayı etkinleştir</guilabel
+> seçeneğini işaretleyin. İmzanın her yeni iletiye <emphasis
+>kendiliğinden</emphasis
+> eklenmesi için <guilabel
+>Oluşturucu</guilabel
+> yapılandırma sayfasındaki <guilabel
+>Otomatik olarak imza ekle</guilabel
+> seçeneğini de seçmelisiniz.</para>
+
+<para
+>&kmail;, imza metnini çeşitli kaynaklardan alabilir. Varsayılan <guilabel
+>Aşağıdaki Alandan</guilabel
+> seçeneğidir. İmzanızı metin kutusuna girmeniz yeterlidir. Zengin metin kullanmak istiyorsanız sol alttaki <guilabel
+>&HTML; kullan</guilabel
+> onay kutusunu seçin. Bir biçimlendirme araç çubuğu görüntülenir.</para>
+
+<para
+>Unix’teki geleneksel yöntem, metni ev klasörünüzdeki <filename
+>.signature</filename
+> adlı bir dosyadan okumaktır. Bu dosya birkaç program arasında paylaşılabilir; böylece kullandığınız her e-posta programında aynı imza görünür. Bunun için <guilabel
+>İmza metnini şuradan al</guilabel
+> açılır menüsünden <guilabel
+>Dosya</guilabel
+> ögesini seçin. Dosyayı düzenlemek isterseniz <guilabel
+>Dosyayı Düzenle</guilabel
+> düğmesine tıklayın.</para>
+
+<para
+>&kmail;, imza metnini bir komutun çıktısından da okuyabilir. Her yeni ileti için rastgele seçilen bir imza oluşturmak üzere <command
+>fortune</command
+> gibi programlar kullanabilirsiniz. Programın <acronym
+>stdout</acronym
+> üzerine yazdığı her şey yakalanır ve imza metni olarak kullanılır. Metni bir komutun çıktısından okumak için <guilabel
+>Komut Çıktısı</guilabel
+> seçeneğini seçin. Komutu (tam yoluyla) <guilabel
+>Komutu belirt</guilabel
+> düzenleme alanına girin.</para>
+
+<note
+><para
+>İnternet’te imzalar, geleneksel olarak ileti gövdesinden yalnızca üç karakter (<quote
+>-- </quote
+>: tire, tire, boşluk) içeren bir satırla ayrılır. <guilabel
+>Oluşturucu</guilabel
+> yapılandırmasında <guilabel
+>İmzanın önüne ayraç ekle</guilabel
+> seçeneği ayarlanmışsa &kmail; bu satırı imza metninin başına kendiliğinden ekler (hâlihazırda yoksa).</para
+></note>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+<sect2 id="configure-identity-pictures">
+<title
+>Resim</title>
+<screenshot>
+<screeninfo
+>Kimlik: Resim</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="identitypicture.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Kimlik: Resim</phrase>
+    </textobject>
+    <caption>
+      <para
+>Kimlik: Resim</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<para
+>&kmail;, her iletiyle birlikte küçük (48 × 48 piksel), düşük nitelikli, tek renkli bir resim gönderebilir. Örneğin, bu sizin bir resminiz veya bir glif olabilir. Resim, (destekleniyorsa) alıcının posta istemcisinde gösterilir.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Her ileti ile resim gönder</guilabel
+></term>
+<listitem>
+<para
+>&kmail; uygulamasının, bu kimlikle yazılan iletilere X-Face üst bilgisi denen bir üst bilgi eklemesini istiyorsanız bu kutuyu işaretleyin. X-Face, bazı posta istemcilerinin görüntüleyebildiği küçük (48 × 48 piksel), siyah beyaz bir görseldir.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Resmi şuradan al:</guilabel
+></term>
+<listitem>
+<para
+>Bu açılır liste, bir görsel seçmek için iki yol sunar.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Dış Kaynak <inlinemediaobject
+><imageobject
+><imagedata fileref="go-down.png" format="PNG"/></imageobject
+></inlinemediaobject
+></guilabel
+> (varsayılan)</term>
+<listitem>
+<variablelist>
+<varlistentry>
+<term
+><guibutton
+>Dosya Seç…</guibutton
+></term>
+<listitem>
+<para
+>Resmin oluşturulacağı görsel dosyasını seçmek için bu düğmeyi kullanın. Kare veya kareye yakın, yüksek karşıtlıklı bir görsel kullanın. Açık renkli bir arka plan, sonucun daha iyi olmasına yardımcı olur.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guibutton
+>Adres Defterinden Ayarla</guibutton
+></term>
+<listitem>
+<para
+>Bu düğmeyi, kendi adres defteri girdinizde ayarladığınız resmin küçültülmüş bir sürümünü oluşturmak için kullanabilirsiniz.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Aşağıdaki Alandan</guilabel
+></term>
+<listitem>
+<para
+>Bu seçeneği, istediğiniz bir X-Face dizgesini girmek için kullanın. Örnekler şu adreste bulunabilir: <ulink url="https://ace.home.xs4all.nl/X-Faces/"
+>https://ace.home.xs4all.nl/X-Faces/</ulink
+> </para>
+</listitem>
+</varlistentry>
+</variablelist>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+</sect1>
+
+<sect1 id="configure-accounts">
+<title
+>E-posta Hesapları</title>
+
+<para
+>Gönderim ve alım hesaplarına kısa bir girişi <link linkend="setting-up-your-account"
+>Hesabınızı Ayarlama</link
+> bölümünde bulabilirsiniz.</para>
+
+<para
+>Bu sayfa bir veya daha çok (gelen ve giden) <emphasis
+>hesap</emphasis
+>, &ie; posta sunucuları, oturum açma bilgileri ve diğer ayarlardan oluşan birleşimler oluşturmanızı sağlar. Genellikle bir giden (ileti göndermek için) ve bir gelen (iletileri almak için) hesap oluşturursunuz. Ancak istediğiniz sayıda hesap oluşturabilir ve her birini farklı bir <link linkend="configure-identity"
+>kimliğe</link
+> atayabilirsiniz. Bunun yerine yalnızca bir kimlik ayarlayıp her ileti yazışınızda hangi hesabın kullanılacağına da karar verebilirsiniz. Bu sayfa ayrıca bir veya daha çok <acronym
+>LDAP</acronym
+> (Lightweight Directory Access Protocol) sunucusu ayarlamanızı da sağlar.</para>
+
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<sect2 id="configure-accounts-receiving">
+<title
+>Alınıyor</title>
+<screenshot>
+<screeninfo
+>Alım Hesabı</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="accounts-receiving.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Alım Hesabı</phrase>
+    </textobject>
+    <caption>
+      <para
+>Alım Hesabı Sekmesi</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<para
+>Temel bilgiler için bkz. <link linkend="receiving-mail"
+>Hesabınızı Ayarlama: Alım</link
+>.</para>
+
+<para
+>Sağdaki düğme sütunu, yeni bir hesap için <guibutton
+>Ekle…</guibutton
+>, var olan bir hesap için <guibutton
+>Değiştir</guibutton
+> veya <guilabel
+>Kaldır</guilabel
+> işlemlerini yapmanızı sağlar. Varsayılan olarak bulunan <guilabel
+>Yerel Klasörler</guilabel
+> girdisini değiştirmemeli veya kaldırmamalısınız. <guilabel
+>Yeniden Başlat</guilabel
+> düğmesi, programın yeniden başlatılmasını benzetir.</para>
+
+<para
+><guibutton
+>Hesap Sırasını Özelleştir…</guibutton
+> düğmesi, oluşturduğunuz IMAP hesaplarını ve <guilabel
+>Yerel Klasörler</guilabel
+> ile ilişkili hesap grubunu listede yukarı veya aşağı taşımanızı sağlayan bir iletişim kutusu açar.</para>
+
+<para
+>Her hesabın <guilabel
+>Alım Seçenekleri</guilabel
+> açılır menüsü, &kmail; uygulamasının başlatıldıktan hemen sonra yeni posta olup olmadığını denetleyip denetlemeyeceğini belirtmenizi sağlar. <guilabel
+>Elle posta denetimini etkinleştir</guilabel
+> ve <guilabel
+>&kmail; kapatılırken çevrim dışına geç</guilabel
+> seçeneklerini de seçebilirsiniz. </para>
+
+<para
+><guilabel
+>Ayrıntılı yeni ileti bildirimi</guilabel
+> etkinse ve bir iletişim kutusuyla bilgilendirilmeyi seçtiyseniz &kmail;, her klasör için yeni ileti sayısını gösterir. Ses çalma veya konuşma sentezleme gibi daha gelişmiş bildirim seçenekleri <guibutton
+>Diğer Eylemler</guibutton
+> düğmesiyle kullanılabilir.</para>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+<sect2 id="configure-accounts-sending">
+<title
+>Gönderiliyor</title>
+<screenshot>
+<screeninfo
+>Gönderim Hesabı</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="accounts-sending.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Gönderim Hesabı</phrase>
+    </textobject>
+    <caption>
+      <para
+>Gönderim Hesabı Sekmesi</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<para
+><guilabel
+>Gönderim</guilabel
+> sekmesi, yeni giden posta sunucuları tanımlamanızı ve gönderdiğiniz tüm iletileri etkileyen bazı seçenekleri ayarlamanızı sağlar.</para>
+
+<para
+>Temel bilgiler için bkz. <link linkend="sending-mail"
+>Hesabınızı Ayarlama: Gönderim</link
+>.</para>
+
+<para
+><guibutton
+>Ekle…</guibutton
+> veya <guibutton
+>Değiştir…</guibutton
+> düğmesine tıkladığınızda sırasıyla <guilabel
+>Giden Hesabı Oluştur</guilabel
+> veya <guilabel
+>Hesabı yapılandır</guilabel
+> iletişim kutusu açılır. &Sendmail; veya benzer programlarla göndermek için bir ad ve &Sendmail; programının konumunu belirtebilirsiniz. &SMTP; için sunucunun <guilabel
+>Ad</guilabel
+>, <guilabel
+>Giden e-posta sunucusu</guilabel
+> ve <guilabel
+>Kapı</guilabel
+> alanlarını belirtmeniz gerekir. <guilabel
+>Sunucu kimlik doğrulaması gerektiriyor</guilabel
+> seçeneği, <guilabel
+>Kullanıcı adı</guilabel
+> ve <guilabel
+>Parola</guilabel
+> alanlarını etkinleştirir. Güvenlik ayarlarından emin değilseniz <guilabel
+>Gelişmiş</guilabel
+> sekmesindeki <guibutton
+>Kendiliğinden Algıla</guibutton
+> düğmesini kullanarak &kmail; uygulamasının en iyi ayarları sınamasını sağlamalısınız.</para>
+
+<para
+><guilabel
+>Göndermeden önce</guilabel
+> bölümünde <guilabel
+>Eylemi onayla</guilabel
+> seçeneği, her ileti gönderişinizde bir onay kutusu açar; <guilabel
+>Yazımı denetle</guilabel
+> seçeneği ise ileti gönderilmeden önce yazım denetleyicisini çağırır.</para>
+
+<para
+><guilabel
+>Giden Kutusu’ndaki iletileri gönder</guilabel
+> seçeneği, kuyruktaki iletilerin, &ie; giden kutusu klasöründe gönderilmeyi bekleyen iletilerin ne zaman gönderileceğini belirtmenizi sağlar. Üç seçenek arasından seçim yapabilirsiniz.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Hiçbir zaman kendiliğinden gönderme <inlinemediaobject
+><imageobject
+><imagedata
+fileref="go-down.png" format="PNG"/></imageobject
+></inlinemediaobject
+></guilabel
+></term>
+<listitem
+><para
+>Kuyruktaki iletiler, yalnızca <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Kuyruktaki İletileri Gönder</guimenuitem
+></menuchoice
+> ögesini seçerseniz gönderilir.</para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Elle e-posta denetiminde gönder</guilabel
+></term>
+<listitem
+><para
+>Kuyruktaki iletiler, &eg; <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Postayı Denetle</guimenuitem
+></menuchoice
+> ile yeni posta olup olmadığını elle denetledikten sonra gönderilir. Elbette kuyruktaki iletileri <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Kuyruktaki İletileri Gönder</guimenuitem
+></menuchoice
+> ile elle de gönderebilirsiniz.</para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Tüm ileti denetimlerinde</guilabel
+></term>
+<listitem
+><para
+>Kuyruktaki iletiler, yeni posta için yapılan her denetimden sonra, &ie; hem otomatik hem de elle yapılan posta denetimlerinden sonra gönderilir. Elbette kuyruktaki iletileri <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Kuyruktaki İletileri Gönder</guimenuitem
+></menuchoice
+> ile elle de gönderebilirsiniz.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+><guilabel
+>Varsayılan gönderme yöntemi</guilabel
+>, bir ileti gönderildiğinde ne olacağını tanımlamanızı sağlar. <guilabel
+>Şimdi Gönder</guilabel
+> seçiliyse ileti hemen posta sunucusuna gönderilir. <guilabel
+>Sonra Gönder</guilabel
+> seçiliyse ileti, <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Kuyruktaki İletileri Gönder</guimenuitem
+></menuchoice
+> komutuyla veya yukarıdaki <guilabel
+>Giden Kutusu’ndaki iletileri gönder</guilabel
+> için seçilen ayara bağlı olarak postanızı denetlediğinizde kendiliğinden, sonra gönderilmek üzere giden kutusunda kuyruğa alınır.</para>
+
+<para
+><guilabel
+>Göndermeyi Geri Al’ı etkinleştir</guilabel
+> onay kutusu, posta gönderimini iptal edebileceğiniz bir zaman aralığı (10 ile 50 saniye arasında) belirtmenizi sağlar. İletiniz kuyruğa alınır ve bildirim alanında küçük bir <guibutton
+>Göndermeyi Geri Al</guibutton
+> düğmesi görünür. İletinin gönderilmesini durdurmak için düğmeye (zamanında) tıklayın.</para>
+
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+<sect2 id="configure-ldap-servers">
+<title
+>LDAP Sunucuları</title>
+<screenshot>
+<screeninfo
+>LDAP Sunucuları</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="accounts-ldap.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>LDAP Sunucuları</phrase>
+    </textobject>
+    <caption>
+      <para
+>LDAP Sunucuları Sekmesi</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<para
+>Erişmek istediğiniz LDAP sunucularını yapılandırmak için bu iletişim kutusunu kullanın. Daha çok ayrıntı için lütfen <ulink url="help:/kaddressbook/configure-ldap-server.html"
+>&kaddressbook; Eki</ulink
+>’ne başvurun.</para>
+</sect2>
+
+</sect1>
+
+<sect1 id="configure-appearance">
+<title
+>Görünüş Sayfası</title>
+
+<para
+>Görünüş sayfası; renk şemaları, yazı tipi seçimi ve hatta ana penceredeki ileti listesinin fiziksel düzeni de içinde olmak üzere &kmail; grafik kullanıcı arayüzünün pek çok yönünü ayarlamanızı sağlar.</para>
+
+<!-- <sect2 id="configure-appearance-message-window"
+> -->
+<sect2 id="configure-appearance-general">
+<title
+>Genel</title>
+
+<screenshot>
+<screeninfo
+>Görünüş: Genel</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="appearancegeneral.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Görünüş: Genel</phrase>
+    </textobject>
+    <caption>
+      <para
+>Görünüş (Genel) Sekmesi</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<para
+><guilabel
+>Yanıtlama ve iletme sonrası ileti penceresini kapat</guilabel
+> seçeneği etkinse &kmail;, (yanıtlamak veya iletiyi iletmek için) bir oluşturucu penceresi açıldığında ayrı ileti penceresini kapatır. <guilabel
+>Erişim düğmesini etkinleştir</guilabel
+> varsayılan olarak seçilidir. Erişim düğmeleri, bağlantıları izlemek gibi normalde fareyle yapılan işlevler için klavyeyi kullanmanızı sağlar. Daha fazla bilgi için bkz. <ulink url="help:/konqueror/accesskeys.html"
+>Erişim düğmeleri</ulink
+>.</para>
+
+<!-- <para
+><guilabel
+>Show HTML status bar</guilabel
+> activates a bar at the left side of the reader
+pane that tells you if a message is &HTML; or not. This is important because
+&HTML; messages might imitate the look of a signed and encrypted message, so
+you should be aware of the fact that you are reading an &HTML; message. The &HTML;
+status bar itself cannot be influenced by the &HTML; code of the message.</para>
+
+<para
+>Enable <guilabel
+>Replace smileys by emoticons</guilabel
+> if you want smileys
+like <userinput
+>:-)</userinput
+> appearing in the message text to be
+replaced by emoticons (small pictures) such as
+<inlinemediaobject
+><imageobject>
+<imagedata fileref="smile.png" format="PNG"/></imageobject>
+</inlinemediaobject
+>.</para
+> --><!-- No longer on the General tab. -->
+
+<para
+>Alıntılanan metni (bir yanıtta) daha küçük yazı tipiyle göstermek için <guilabel
+>Alıntılanan metnin yazı tipi puntosunu azalt</guilabel
+> seçeneğini etkinleştirin. <guilabel
+>Aktarılan metni genişlet/daralt işaretlerini göster</guilabel
+> seçeneği, her alıntılanan metin parçasının yanında küçük araç takımları görüntüler. Bunlar, belirli bir düzeyin ötesindeki iç içe alıntıları göstermenizi (+) veya gizlemenizi (−) sağlar. Bu, kimsenin önceki yazılanları silmediği uzun süren e-posta yazışmalarında kullanışlıdır.</para>
+
+<!-- <para
+><guilabel
+>Fallback character encoding</guilabel
+>:
+Some emails, especially those generated automatically, do not specify the
+character encoding which needs to be used to properly display them. In such
+cases a fallback character encoding will be used, which you can configure
+here. Set it to the character encoding most commonly used in your part of
+the world. As a default the encoding configured for the whole system is used.</para
+> -->
+
+<para
+><guilabel
+>Karakter kodlamasının üzerine yaz</guilabel
+> seçeneğini varsayılan <guilabel
+>Kendiliğinden</guilabel
+> değerinden değiştirmek, &MIME; üst bilgileri ne derse desin tüm iletiler için belirtilen kodlamanın kullanılmasını zorlar. <guilabel
+>En küçük yazı tipi puntosu</guilabel
+> seçeneği, &kmail; tarafından kullanılacak en küçük yazı tipini denetlemenizi sağlar. Çok küçük yazı tiplerini okumakta zorlanıyorsanız bunu daha yüksek bir değere ayarlayın.</para>
+
+<para
+><guilabel
+>Sistem Tepsisi</guilabel
+>, &kmail; uygulamasının &kde; görev çubuğu/paneliyle etkileşimini denetlemek için üç yol sağlar. <guilabel
+>Sistem tepsisi simgesini etkinleştir</guilabel
+> seçiliyse sistem tepsisi alanında küçük bir simge (<inlinemediaobject
+><imageobject
+><imagedata fileref="mail-mark-unread.png" format="PNG"/></imageobject
+></inlinemediaobject
+>) görüntülenir. <guilabel
+>Tepsiye küçültülmüş olarak başlat</guilabel
+> etkinse &kmail; başlatıldığında yalnızca bu simge görünür. <guilabel
+>Sistem tepsisinde okunmamış e-postaları göster</guilabel
+> seçilirse şu andaki okunmamış ileti sayısı, &kmail; görev çubuğu düğmesinde görünür.</para>
+
+<para
+>Simge görünürken &kmail; ana penceresini, simgeye veya pencerenin kapat düğmesine tıklayarak gizleyebilirsiniz. Simgeye tıklamak, &kmail; ana penceresini yeniden görünür yapar. Simgeye &RMB; ile tıklarsanız bir bağlam menüsü görüntülenir. Yeni posta olup olmadığını denetleyebilir, yeni bir ileti oluşturabilir veya &kmail; uygulamasından çıkabilirsiniz. Okunmamış ileti varsa <guilabel
+>Yeni İletiler Şurada: &gt;</guilabel
+> girdisi, okunmamış ileti içeren klasörlerin bir listesiyle birlikte görüntülenir. Bu klasörlerden birini seçtiğinizde klasör, &kmail; ana penceresinde açılır. </para>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+<sect2 id="configure-appearance-fonts">
+<title
+>Yazı Tipleri</title>
+
+<screenshot>
+<screeninfo
+>Görünüş: Yazı Tipleri</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="appearancefonts.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Görünüş: Genel</phrase>
+    </textobject>
+    <caption>
+      <para
+>Görünüş (Yazı Tipleri) Sekmesi</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+
+<para
+>Bu bölüm, &kmail; tarafından kullanılan yazı tiplerini uyarlamanızı sağlar. İletişim kutusunu etkinleştirmek için <guilabel
+>Özel yazı tipi kullan</guilabel
+> seçeneğini seçin. Uygulama yeri: <guilabel
+>İleti Gövdesi</guilabel
+>, okuyucu bölmesinin yazı tipini ayarlar. <guilabel
+>Oluşturucu</guilabel
+> seçeneği, yeni düz metin iletilerinin yazılırken gösterileceği yazı tipini ayarlar. <guilabel
+>İleti Listesi</guilabel
+>, ileti listesini görüntülemek için kullanılan yazı tipini değiştirir. Okunmamış, Önemli ve Eylem Ögesi ileti listesi girdileri için özel yazı tipleri de seçebilirsiniz. <guilabel
+>Yazıcı Çıktısı</guilabel
+>, yazdırırken kullanılan yazı tipini değiştirir. <guilabel
+>Eş Aralıklı Yazı Tipi</guilabel
+>, bazı &HTML; iletilerinin görüntülenmesini etkiler.</para>
+
+<para
+><guilabel
+>Yalnızca eş aralıklı yazı tiplerini göster</guilabel
+>, kullanılabilir yazı tiplerinin sayısını kısıtlar. Bu seçenek geçerliyken yalnızca eş aralıklı yazı tiplerinin adları görüntülenir.</para>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+<sect2 id="configure-appearance-colors">
+<title
+>Renkler</title>
+
+<screenshot>
+<screeninfo
+>Görünüş: Renkler</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="appearancecolors.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Görünüş: Renkler</phrase>
+    </textobject>
+    <caption>
+      <para
+>Görünüş (Renkler) Sekmesi</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<para
+>Bu bölüm, liste kutusundaki bir girdiye çift tıklayarak birkaç şeyin rengini değiştirmenizi sağlar. Bu özelliği etkinleştirmek için <guilabel
+>Özel renk kullan</guilabel
+> seçeneğini seçin. Gönderenin &HTML; iletilerinde seçtiği renk şemasını korumak için <guilabel
+>Özgün HTML iletisindeki renkleri değiştirme</guilabel
+> seçeneğini seçin.</para>
+
+<para
+><guilabel
+>Çoklu yanıtlarda renkler arasında geçiş yap</guilabel
+>, üçüncü alıntı düzeyine ulaşıldıktan sonra alıntı renklendirmesini birinci düzeyden yeniden başlatır. <guilabel
+>Alıntılanan metin</guilabel
+> renklerinin yalnızca ileti okuyucusunda çalıştığını, oluşturucuda çalışmadığını unutmayın. Kotasına (&IMAP; sunucularında kullanılan alan payı) yaklaşan klasörlerin farklı bir renkte görüntülenmesini istiyorsanız eşik olarak bir yüzde değeri belirtebilirsiniz.</para>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+<sect2 id="configure-appearance-layout">
+<title
+>Yerleşim</title>
+<screenshot>
+  <screeninfo
+>Varsayılan Yerleşim</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="appearancelayout.png" format="PNG"/>
+      </imageobject>
+      <textobject>
+        <phrase
+>Varsayılan Yerleşim</phrase>
+      </textobject>
+      <caption>
+        <para
+>Görünüş (Yerleşim) Sekmesi</para>
+      </caption>
+    </mediaobject>
+  </screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<para
+>Bu sekme, &kmail; ana penceresinin yerleşimini yapılandırmanızı sağlar.</para>
+<para
+><guilabel
+>Klasör listesi</guilabel
+> bölümünde, pencerenin tüm yüksekliğini kullanan <guilabel
+>Uzun klasör listesi</guilabel
+> (varsayılan seçenek) ile <guilabel
+>Kısa klasör listesi</guilabel
+> arasında seçim yapabilirsiniz. <guilabel
+>Kısa</guilabel
+> seçeneğiyle birlikte <guilabel
+>İleti ön izleme bölümünü ileti listesinin altında göster</guilabel
+> ögesini seçtiyseniz ileti listesi ve klasör listesi yatay bir şerit kaplar, ileti ön izleme bölmesi ise pencerenin alt bölümünün tamamını kullanır. <guilabel
+>İleti ön izleme bölümünü ileti listesinin yanında göster</guilabel
+> ögesini seçtiyseniz klasör listesi ve ileti listesi dikey bir şerit kaplar, ileti ön izleme bölmesi ise sağda yer alır.</para>
+
+<para
+>Klasör listesinin üstünde küçük bir metin kutusu oluşturmak için <guilabel
+>Tez klasör arama alanını göster</guilabel
+> ögesini seçin. Bu kutuya bir şey yazdığınızda yalnızca adları girdiğiniz karakterlerle eşleşen klasörler görünür. Tüm klasörlerinizi görüntülemek için kutuyu temizleyin.</para>
+
+<para
+><guilabel
+>Sık kullanılan klasörler görünümünü göster</guilabel
+> bölümü, sık kullanılan klasörlerinizin nasıl görüntüleneceğini değiştirmenizi sağlar. <guilabel
+>Simge olarak</guilabel
+> çok yer kaplar; bu nedenle birkaç sık kullanılan klasörünüz varsa <guilabel
+>Liste olarak</guilabel
+> seçeneğini deneyebilirsiniz. Sık kullanılan klasörler sizin için önemli değilse <guilabel
+>Asla</guilabel
+> ögesini seçerek bu özelliği tümüyle devre dışı bırakabilirsiniz.</para>
+
+<para
+>Varsayılan olarak açık olan <guilabel
+>Klasör araç ipuçları</guilabel
+>, fare imleciyle bir klasörün üzerine gelindiğinde ek bilgileri (toplam ileti sayısı, okunmamış iletiler ve depolama boyutu) görüntüler. Bu özelliği devre dışı bırakmak için <guilabel
+>Asla</guilabel
+> ögesini seçin.</para>
+
+<para
+><guilabel
+>İleti ön izleme paneli</guilabel
+> bölümünde, ileti ön izleme bölmesinin ileti listesine göre nerede görünmesini istediğinizi seçebilirsiniz. Bunun yerine bölmeyi tümüyle kaldırabilir ve seçili iletileri görüntülemek için yalnızca tam ekran okuyucuyu kullanabilirsiniz (&Enter; düğmesine basın).</para>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+<sect2 id="configure-appearance-message-list">
+<title
+>İleti Listesi</title>
+
+<screenshot>
+<screeninfo
+>Görünüş: İleti Listesi</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="appearancelist.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Görünüş: İleti Listesi</phrase>
+    </textobject>
+    <caption>
+      <para
+>Görünüş (İleti Listesi) Sekmesi</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<para
+>İleti Listesi bölmesinin görünüşünü değiştirmek için bu iletişim kutusunu kullanın.</para>
+<para
+><guilabel
+>İleti ve grup başlıkları için ipuçlarını göster</guilabel
+> seçeneğini seçerseniz fare imleci bir ileti listesi ögesinin üzerine geldiğinde her iletinin (veya görünüm kipine bağlı olarak grubun) kısa bir özetini görürsünüz.</para>
+
+<para
+><guilabel
+>Varsayılan toplama</guilabel
+> ve <guilabel
+>Varsayılan tema</guilabel
+>, <guilabel
+>Klasör Özellikleri</guilabel
+> iletişim kutusu kullanılarak her klasör için ayrı ayrı geçersiz kılınabilir. <guibutton
+>Yapılandır</guibutton
+> düğmesine tıklamak, önceden yapılandırılmış toplama biçimlerini/temaları özelleştirebileceğiniz bir pencere açar; bu yolla kendi şemalarınızı oluşturabilirsiniz.</para>
+
+<para
+>Sekiz toplama kipi ve üç tema önceden yapılandırılmıştır.</para>
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Varsayılan toplama</guilabel
+> (açılır liste)</term>
+<listitem>
+<variablelist>
+<varlistentry>
+<term
+>Tarihe göre etkinlik, düz</term>
+<listitem
+><para
+>Bu görünüm, gün gün oluşturulan gruplar kullanır. İletiler konulara ayrılmaz. Örneğin, <quote
+>Bugün</quote
+> grubunda yalnızca bugün gelen tüm iletileri bulursunuz. Gruplar varsayılan olarak ters zaman sırasıyla görüntülenir ve “Bugün”, “Dün”, ardından haftanın önceki beş günü ve sonra aa/gg/yy olarak etiketlenir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+>Tarihe göre etkinlik, konulara ayrılmış</term>
+<listitem
+><para
+>Bu görünüm, gün gün oluşturulan gruplar kullanır. İletiler konulara ayrılır. Örneğin, <quote
+>Bugün</quote
+> grubunda bugün gelen tüm iletileri ve bugün etkin olan tüm konuları bulursunuz. “Tarihe göre etkinlik, düz” ile aynı gruplandırmayı kullanır.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+>Geçerli etkinlik, düz</term>
+<listitem
+><para
+>Bu görünüm, akıllı tarih erimi grupları kullanır. İletiler konulara ayrılmaz. Örneğin, <quote
+>Bugün</quote
+> grubunda yalnızca bugün gelen tüm iletileri bulursunuz. Gruplar varsayılan olarak ters zaman sırasıyla görüntülenir: “Bugün”, “Dün”, haftanın önceki beş günü, “Geçen Hafta”, “İki Hafta Önce” ve ardından ay ay.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+>Geçerli etkinlik, konulara ayrılmış </term>
+<listitem
+><para
+>Bu görünüm, akıllı tarih erimi grupları kullanır. İletiler konulara ayrılır. Örneğin, <quote
+>Bugün</quote
+> grubunda bugün gelen tüm iletileri ve bugün etkin olan tüm konuları bulursunuz. Bunun dışında “Geçerli etkinlik, düz” ile aynıdır.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+>Düz tarih görünümü</term>
+<listitem
+><para
+>Bu, tarihe göre sıralanmış yalın, eski usul bir ileti listesidir. Grup ve konu yoktur.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+>Gönderenler/Alıcılar, düz</term>
+<listitem
+><para
+>Bu görünüm, iletileri gönderenlere veya alıcılara göre gruplar (klasör türüne bağlı olarak). Gönderenleri (veya alıcıları) <menuchoice
+><guimenu
+>Klasörler</guimenu
+> <guimenuitem
+>Klasör Özellikleri</guimenuitem
+></menuchoice
+> iletişim kutusunda (“Görünüm” sekmesi, <guilabel
+>Sütunu Göster</guilabel
+>) belirtebilirsiniz. İletiler konulara ayrılmaz.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+>Standart e-posta listesi</term>
+<listitem
+><para
+>Bu, yalın, eski usul bir e-posta listesi görünümüdür: Grup yoktur, konulara ayırma yoğundur ve sıralama her konunun başladığı tarihe göredir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+>Konu başlatıcılar</term>
+<listitem
+><para
+>Bu görünüm, iletileri konulara göre düzenler ve ardından konuları, başlatan kullanıcıya göre gruplar.</para
+></listitem>
+</varlistentry>
+<varlistentry id="customize-aggregation-theme">
+    <term
+><guibutton
+>Yapılandır…</guibutton
+> düğmesi</term>
+<listitem>
+<!-- <screenshot>
+  <screeninfo
+>Customize Message Aggregation Modes</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="aggregationtheme.png" format="PNG"/>
+      </imageobject>
+      <textobject>
+        <phrase
+>Customize Message Aggregation Modes</phrase>
+      </textobject>
+      <caption>
+        <para
+>Customize Message Aggregation Modes</para>
+      </caption>
+    </mediaobject>
+    </screenshot
+> -->
+
+<para
+>Özel bir toplama teması oluşturmak için <guibutton
+>Yapılandır…</guibutton
+> düğmesine tıklayın. Oluşturmak istediğinize benzer bir toplama biçimi seçin ve <guibutton
+>Toplama Biçimini Kopyala</guibutton
+> ögesine tıklayın. Benzeri yoksa <guibutton
+>Yeni Toplama Biçimi</guibutton
+> düğmesine tıklayın. <guilabel
+>Genel</guilabel
+> sekmesi, <guilabel
+>Ad</guilabel
+> ve <guilabel
+>Açıklama</guilabel
+> alanlarını değiştirmenizi sağlar. <guilabel
+>Gruplar ve Konular</guilabel
+> sekmesi, toplama biçiminizi özelleştirmek üzere çeşitli ögeleri yapılandırmanızı sağlar.</para>
+<itemizedlist>
+<listitem
+><para
+><guilabel
+>Gruplandırma</guilabel
+>; tarihler, gönderen/alıcı veya hiçbiri arasından seçim yapmanızı sağlar. Akıllı seçeneklerle &kmail;, birbiriyle ilgili e-postaları bir arada gruplar. </para
+></listitem>
+<listitem
+><para
+><guilabel
+>Grup genişletme politikası</guilabel
+>, &kmail; uygulamasının gruplanmış e-postaları kendiliğinden genişletip genişletmeyeceğini ayarlamanızı sağlar. </para
+></listitem>
+<listitem
+><para
+><guilabel
+>Konulara ayırma</guilabel
+>, &kmail; uygulamasının kusursuz konulara ayırmayı belirlemek için başvuruları ve konuyu içerip içermeyeceğine karar vermenizi sağlar. Konulara ayırmayı tümüyle de kapatabilirsiniz. </para
+></listitem>
+<listitem
+><para
+><guilabel
+>Konuyu başlatan</guilabel
+>, konunun başını değiştirmenizi sağlar: en yeni ileti veya ilk ileti. </para
+></listitem>
+<listitem
+><para
+><guilabel
+>Konuyu genişletme politikası</guilabel
+>, &kmail; uygulamasının bir konunun genişletilip genişletilmeyeceğini nasıl belirlediğini değiştirmenizi sağlar. </para
+></listitem>
+</itemizedlist>
+<para
+><guilabel
+>Gelişmiş</guilabel
+> sekmesi, <guilabel
+>Görünümü doldurma stratejisi</guilabel
+> ögesini değiştirmenizi sağlar. Yavaş bir bağlantınız varsa “Hızı yeğle” seçeneğini seçin. “Etkileşim”, önce tüm geçerli yazışmalarınızı gösterir. “Toplu” kipi hiçbir sıralama yapmaz.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+</listitem>
+</varlistentry>
+</variablelist>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Varsayılan tema</guilabel
+> (açılır liste)</term>
+<listitem>
+<variablelist>
+<varlistentry>
+<term
+>Klasik</term>
+<listitem
+><para
+>Basit, geriye uyumlu ve tek satır kullanan bir tema</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+>Akıllı</term>
+<listitem
+><para
+>Akıllı, çok satırlı ve çok ögeli bir tema</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+>Tıklanabilir durum ile akıllı</term>
+<listitem
+><para
+>Tıklanabilir durum sütunu olan akıllı, çok satırlı ve çok ögeli bir tema</para
+></listitem>
+</varlistentry>
+<varlistentry id="customize-messagelist-theme">
+    <term
+><guibutton
+>Yapılandır…</guibutton
+> düğmesi</term>
+<listitem>
+<!-- <screenshot>
+  <screeninfo
+>Customize Message List Theme</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="messagelisttheme.png" format="PNG"/>
+      </imageobject>
+      <textobject>
+        <phrase
+>Customize Message List Theme</phrase>
+      </textobject>
+      <caption>
+        <para
+>Customize Message List Theme</para>
+      </caption>
+    </mediaobject>
+    </screenshot
+> -->
+
+<para
+>Özel bir ileti listesi teması oluşturmak için <guibutton
+>Yapılandır…</guibutton
+> düğmesine tıklayın. Oluşturmak istediğinize benzer bir tema seçin ve <guibutton
+>Temayı Klonla</guibutton
+> ögesine tıklayın. Benzeri yoksa <guibutton
+>Yeni Tema</guibutton
+> düğmesine tıklayın. <guilabel
+>Genel</guilabel
+> sekmesi, <guilabel
+>Ad</guilabel
+> ve <guilabel
+>Açıklama</guilabel
+> alanlarını değiştirmenizi sağlar.</para>
+
+<para
+><guilabel
+>Görünüş</guilabel
+> sekmesi, görünen sütunları ve durum ögelerini yapılandırmanızı sağlar. Bir sütun eklemek için sütun çubuğuna sağ tıklayın ve <guilabel
+>Sütun Ekle</guilabel
+> ögesini seçin. Sütuna bir ad verin, ardından sütunun neyi temsil edeceğini <guilabel
+>Başlığa tıklamak iletileri sıralar</guilabel
+> açılır listesinden seçin. <guilabel
+>Varsayılan olarak görünür</guilabel
+> kendiliğinden işaretlenir. Sütunun yalnızca tıklanabilir sıralama çubuğunun bağlam menüsünde bulunmasını istiyorsanız işaretini kaldırın. Uygun etiketi <guilabel
+>İçerik Ögeleri</guilabel
+> bölümünden sütun çubuğunun altındaki sütun görünüm kutusuna sürükleyin; &eg; bir boyut sütunu eklemeyi seçtiyseniz Boyut etiketini Boyut sütununun altına sürüklersiniz. İstediğiniz tüm sütunları elde edene kadar bunu sürdürün. Sütun ögelerinin yazı tipini ve rengini, görünüm alanının &RMB; menüsünden değiştirebilirsiniz. Sütunları, sütun çubuğundaki &RMB; menüsüyle taşıyın, silin ve yeniden boyutlandırın.</para>
+
+<para
+><guilabel
+>Gelişmiş</guilabel
+> sekmesi, üst bilgileri göstermenizi sağlar. Durum simgelerinin boyutunu da değiştirebilirsiniz.</para>
+</listitem
+></varlistentry>
+</variablelist>
+</listitem
+></varlistentry>
+</variablelist>
+
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<para
+><guilabel
+>Tarih gösterimi</guilabel
+> bölümünde üç tarih biçiminden birini seçebilir (veya kendinizinkini oluşturabilirsiniz). <guilabel
+>Standart biçim</guilabel
+>, haftanın gününü ve tarihi gösterir. <guilabel
+>Yerelleştirilmiş biçim</guilabel
+> daha kısadır ve haftanın gününü içermez. <guilabel
+>Akıllı biçim</guilabel
+>; bugün, dün &etc; olarak gösterir. <guilabel
+>Özel</guilabel
+> bir tarih biçimi oluşturmak istiyorsanız <guilabel
+>Özel biçim bilgisi</guilabel
+> ögesine tıklayın ve yönergeleri izleyin.</para>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+</sect2>
+
+
+<sect2 id="configure-message-tags">
+    <title
+>İleti Künyeleri</title>
+
+<screenshot>
+<screeninfo
+>Görünüş: Künyeler</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="appearancetags.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Görünüş: Künyeler</phrase>
+    </textobject>
+    <caption>
+      <para
+>Görünüş (Künyeler) Sekmesi</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+><!-- add whitespace -->
+<para
+>&kmail;, iletileri imlemek için varsayılan olarak çeşitli yollar sunar (Önemli/Eylem Ögesi/Doğum Günü); bunlara <menuchoice
+><guimenu
+>İleti</guimenu
+> <guisubmenu
+>İletiyi İmle &gt;</guisubmenu
+></menuchoice
+> alt menüsünden erişilebilir. İletileri kategorilere ayırmanıza yardımcı olacak ek künyeler de tanımlayabilirsiniz.</para>
+
+<para
+>Özel künyenize ad vermek için <guilabel
+>Kullanılabilir Künyeler</guilabel
+> girdi alanını kullanın. Bu adı listeye eklemek için <guibutton
+>&nbsp;&plus;&nbsp;</guibutton
+> düğmesini, bir künyeyi kaldırmak için <guibutton
+>&nbsp;&minus;&nbsp;</guibutton
+> düğmesini kullanın. (“Doğum Günü” künyesi yerleşiktir ve kaldırılamaz.) Listedeki ögeleri sıralamak için yukarı ve aşağı ok düğmelerini kullanın.</para>
+
+<para
+><guilabel
+>Künye Ayarları</guilabel
+> iletişim kutusunu etkinleştirmek için listedeki bir ögeyi vurgulayın. Altı seçenekten herhangi birini veya tümünü seçebilirsiniz.</para>
+
+<variablelist>
+    <varlistentry>
+        <term
+><guilabel
+>Metin rengini değiştir:</guilabel
+></term>
+        <listitem
+><para
+>Künyeli ileti listesi girdilerini farklı bir renkte görüntülemek için bu seçeneği seçin. Bu seçeneği seçtiğinizde bir renk paleti sunulur. Hazır bir renk seçin veya daha çok esneklik için “Özel…” ögesini seçin.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+        <term
+><guilabel
+>Arka plan rengini değiştir:</guilabel
+></term>
+        <listitem
+><para
+>Künyeli ileti listesi girdilerinin arka plan rengini değiştirmek için bu seçeneği seçin.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+        <term
+><guilabel
+>Yazı tipini değiştir:</guilabel
+></term>
+        <listitem
+><para
+>Kalın veya <emphasis
+>italik</emphasis
+> bir yazı tipi seçebilirsiniz.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+        <term
+><guilabel
+>İleti künyesi simgesi:</guilabel
+></term>
+        <listitem
+><para
+>Bir simge seçimi iletişim kutusu açmak için bu düğmeye tıklayın. Simge, künyeli ileti listesi girdilerinde görüntülenir.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+        <term
+><guilabel
+>Kısayol</guilabel
+></term>
+        <listitem
+><para
+>Bu künyeyi seçili iletilerle ilişkilendirecek bir klavye kısayolu oluşturmak için bu düğmeyi kullanın.</para
+></listitem>
+    </varlistentry>
+
+    <varlistentry>
+        <term
+><guilabel
+>Araç çubuğu düğmesini etkinleştir:</guilabel
+></term>
+        <listitem
+><para
+>&kmail; araç çubuğuna yeni bir düğme eklemek için bu seçeneği seçin. Düğmeye tıklamak, seçili iletiyi künyeler.</para
+></listitem>
+    </varlistentry>
+</variablelist>
+
+<para
+>Burada tanımlanan tüm künyeler, <menuchoice
+> <guimenu
+>İleti</guimenu
+><guisubmenu
+>İletiyi İmle &gt;</guisubmenu
+></menuchoice
+> alt menüsünde kendiliğinden yeni seçenekler olarak görünür.</para>
+</sect2>
+
+</sect1>
+
+<sect1 id="configure-composer">
+    <title
+>Oluşturucu Sayfası </title>
+
+    <para
+><guilabel
+>Oluşturucu</guilabel
+> kullanımının açıklaması için <link linkend="the-composer-window"
+>bu sayfayı</link
+> okuyun. <guilabel
+>Oluşturucu</guilabel
+> davranışına nasıl ince ayar yapılacağı hakkında daha çok bilgi edinmek için okumayı sürdürün. </para>
+
+    <sect2 id="configure-composer-general">
+      <title
+>Genel </title>
+
+    <screenshot>
+    <screeninfo
+>Oluşturucu: Genel</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="composergeneral.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Oluşturucu: Genel</phrase>
+        </textobject>
+        <caption>
+          <para
+>Oluşturucu (Genel) Sekmesi</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <para
+>Bu iletişim kutusu, &kmail; uygulamasının imzaları ele alış biçimini ayarlamanızı sağlar. Ayrıca bazı biçimlendirme özelliklerini denetlemenize, bazı otomatik tamamlama seçeneklerini ayarlamanıza ve &kmail; kendiliğinden kaydetme özelliğine ince ayar yapmanıza izin verir. </para>
+
+    <variablelist>
+	<varlistentry id="configure-composer-general-append-signature">
+	  <term>
+	    <guilabel
+>Otomatik olarak imza ekle</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse <link linkend="configure-identity-signature"
+>kimlik sayfasında</link
+> tanımlanan imzanız, oluşturduğunuz her iletinin (&ie; yeni iletiler, yanıtlar &etc;) sonuna kendiliğinden eklenir. </para>
+	  </listitem>
+	</varlistentry>
+	<varlistentry>
+	  <term>
+	    <guilabel
+>Alıntılanan metnin üzerine imza ekle</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse &kmail;, imzanızı oluşturucu penceresinin altına değil üstüne ekler. </para>
+	  </listitem>
+	</varlistentry>
+    <varlistentry>
+	  <term>
+	    <guilabel
+>İmzanın önüne ayraç ekle</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse ve imzanız böyle başlamıyorsa &kmail;, imzanızın önüne “-- ” (tire tire boşluk) ekler. (Bu ayraç satırı, <emphasis
+>fiilî</emphasis
+> bir internet standardıdır.) </para>
+	  </listitem>
+	</varlistentry>
+    <varlistentry>
+	  <term>
+	    <guilabel
+>Yanıtlarken imzayı kaldır</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse bir yanıt yazdığınızda &kmail;, imzayı özgün iletiden kaldırır. Elbette imzayı seçmediyseniz ve <guilabel
+>Yalnızca seçili metni alıntıla…</guilabel
+> seçeneği işaretliyse &kmail;, bu ayara bakmadan imzayı atlar. </para>
+	  </listitem>
+	</varlistentry>
+    <varlistentry id="configure-composer-general-quote-selection-only">
+    <term>
+      <guilabel
+>Yanıtlarken yalnızca seçili metni alıntıla</guilabel>
+    </term>
+    <listitem>
+      <para
+>İşaretliyse &kmail;, yanıtlarken iletinin tamamı yerine yalnızca ileti penceresinde seçili metni alıntılar. Böylece yalnızca gerçekten yanıtladığınız paragrafları alıntılayan yanıtlar hızla oluşturulabilir. Bu seçenek işaretliyken hiçbir şey seçmezseniz &kmail;, iletinin tamamını alıntılar. </para>
+    </listitem>
+  </varlistentry>
+  <varlistentry id="configure-composer-general-smart-quoting">
+	  <term>
+	    <guilabel
+>Akıllı alıntılama kullan</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse &kmail; uzun satırları böler; ancak alıntılamayı doğru tutmaya çalışır (&ie; <quote
+>&gt;</quote
+> her zaman satırın başında olur). </para>
+	  </listitem>
+	</varlistentry>
+    <varlistentry>
+    <term>
+      <guilabel
+>Sözcüğü şu sütunda kaydır:</guilabel>
+    </term>
+    <listitem>
+      <para
+>İşaretliyse sözcük kaydırma seçeneği (oluşturucu penceresinde <menuchoice
+> <guimenu
+>Seçenekler</guimenu
+><guimenuitem
+>Sözcük Kaydırma</guimenuitem
+> </menuchoice
+>) kendiliğinden seçilir. En büyük satır uzunluğunu ayarlamak için döndürme kutusunu kullanın. </para>
+    </listitem>
+    </varlistentry>
+    <varlistentry>
+    <term>
+      <guilabel
+>Özgün ileti ile aynı görsel biçimi kullanarak yanıtla veya ilet (düz metin veya HTML)</guilabel>
+    </term>
+    <listitem>
+      <para
+>İşaretliyse yanıtladığınız ileti bir &HTML; &MIME; üst bilgisi içerdiğinde &kmail;, zengin metin düzenleme araç çubuğunu her zaman etkinleştirir. Bu seçenek seçili değilse oluşturucu, araç çubuğunun önceki oturumdaki durumunu korur. </para>
+    </listitem>
+    </varlistentry>
+    <varlistentry>
+	  <term>
+	    <guilabel
+>&HTML; iletisinin düz metin sürümünü iyileştir</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse &kmail;, &HTML; olarak yazılan her iletinin düz metin sürümüne dipnotlar ekler. Bu düz metin dipnotları, iletinin &HTML; sürümünde bağlantı etiketi olarak kodlanan kaynaklara götüren tıklanabilir bağlantılardır. </para>
+	  </listitem>
+	</varlistentry>
+	<varlistentry id="configure-composer-general-auto-request-mdns">
+	  <term>
+	    <guilabel
+>İleti durumu bildirimlerini kendiliğinden iste</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse <xref linkend="composer-options-request-mdn"/> varsayılan olarak <emphasis
+>açık</emphasis
+> olur. Bu seçeneği yalnızca ne yaptığınızı biliyorsanız işaretleyin. &mdn;, pek çok kişi tarafından can sıkıcı bulunur (veya doğrudan yok sayılır). Bunları yalnızca gerekli olduğunda istemek daha iyidir. </para>
+	  </listitem>
+    </varlistentry>
+	<varlistentry>
+	  <term>
+	    <guilabel
+>Otomatik tamamlama için indekslenmiş adresleri kullan</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse &kmail;, kayıtlı tüm iletilerinizdeki adresleri otomatik tamamlama hedefleri listesine katar (&eg; Kime: girdi alanına yazmaya başladığınızda). Bunlar “Verilerinizde bulunan kişiler” olarak görünür. Bunu kapatırsanız listede yalnızca eşleşen &kaddressbook; girdileri ve “Son Kullanılan Adresler” görünür. Listede görüntülenen öge sayısını sınırlamak için döndürme kutusunu kullanın. </para>
+	  </listitem>
+	</varlistentry>
+    <varlistentry>
+	  <term>
+	    <guilabel
+>Otomatik tamamlama için son kullanılan adresleri kullan</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse &kmail;, son zamanlarda kullanılan adresleri otomatik tamamlama hedefleri listesine katar (&eg; Kopya: girdi alanına yazmaya başladığınızda). Bunlar “Son Kullanılan Adresler” olarak görünür. Bunu kapatırsanız listede yalnızca eşleşen &kaddressbook; girdileri ve “Verilerinizde bulunan kişiler” görünür. “Son kullanılan” sayılacak öge sayısını sınırlamak için döndürme kutusunu kullanın. </para>
+	  </listitem>
+	</varlistentry>
+    <varlistentry>
+	  <term
+><guibutton
+>Tamamlamayı Yapılandır…</guibutton
+> düğmesi </term>
+	  <listitem>
+	    <para
+>Otomatik tamamlama yapılandırma iletişim kutusunu açmak için bu düğmeye tıklayın. Ögelerin görünme sırasını ayarlayabilir, “son kullanılan” adresleri ekleyip kaldırabilir ve hiçbir zaman otomatik tamamlama hedefi olarak görünmemesi gereken adreslerin bir kara listesini oluşturabilirsiniz. Bu iletişim kutusunun, örneğin oluşturucunun “Kime:” alanında &RMB; tıklanarak açılan bağlam menüsünden de çağrılabileceğini unutmayın. </para>
+	  </listitem>
+	</varlistentry>
+	<varlistentry id="configure-composer-general-autosave-interval">
+	  <term>
+	    <guilabel
+>Kendiliğinden kayıt aralığı</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>Oluşturucu penceresindeki metnin bir yedek kopyası varsayılan olarak düzenli aralıklarla oluşturulur. Bu seçenek, ne sıklıkla yedek kopya oluşturulacağını belirtmenizi sağlar. “Kendiliğinden kaydetme yok” ögesini seçerek kendiliğinden kaydetmeyi devre dışı bırakabilirsiniz. </para>
+	  </listitem>
+	</varlistentry>
+    </variablelist>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="configure-composer-standard-templates">
+    <title
+>Standart Şablonlar</title>
+    <screenshot>
+    <screeninfo
+>Oluşturucu: Standart Şablonlar</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="composerstandard.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Oluşturucu: Standart Şablonlar</phrase>
+        </textobject>
+        <caption>
+          <para
+>Oluşturucu (Standart Şablonlar) Sekmesi</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <para
+>Burada, yeni bir ileti oluşturduğunuzda, bir yanıt yazdığınızda veya bir iletiyi ilettiğinizde kullanılan varsayılan ileti şablonlarını düzenleyebilirsiniz. İleti şablonları değiştirme komutlarını destekler; bunları doğrudan yazabilir veya <guimenu
+>Komut Ekle</guimenu
+> menüsünden seçebilirsiniz. Bunlar global (varsayılan) şablonlardır. Kimliğe veya klasöre özel şablonlar belirtilmişse onlar tarafından geçersiz kılınabilirler. Çoğu kişi standart varsayılan şablonlardan memnundur. Ancak varsayılanlara ince ayar yapmak isterseniz yeri burasıdır. </para>
+
+    <para
+>Şablon yapılandırmasının daha ayrıntılı bir açıklaması için lütfen <link linkend="configure-identity-templates"
+>Kimlikler bölümüne</link
+> başvurun. </para>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="configure-composer-custom-templates">
+    <title
+>Özel Şablonlar</title>
+    <screenshot>
+    <screeninfo
+>Oluşturucu: Özel Şablonlar</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="composercustom.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Oluşturucu: Özel Şablonlar</phrase>
+        </textobject>
+        <caption>
+          <para
+>Oluşturucu (Özel Şablonlar) Sekmesi</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <para
+>Burada, bir yanıt yazdığınızda veya bir iletiyi ilettiğinizde kullanılacak özel ileti şablonları ekleyebilir, düzenleyebilir ve silebilirsiniz. Özel şablonu oluşturmak için adını girdi kutusuna yazın ve <guiicon
+>+</guiicon
+> düğmesine basın. Daha hızlı işlem yapmak için şablona bir klavye birleşimi bağlayabilirsiniz. </para>
+    <!-- To and CC field--><!-- I tested this, and I can't get it to work. David Bryant -->
+
+    <para
+>İleti şablonları değiştirme komutlarını destekler; bunları doğrudan yazabilir veya <guimenu
+>Komut Ekle</guimenu
+> menüsünden seçebilirsiniz. </para>
+
+    <para
+>Dört tür özel şablon vardır: <guilabel
+>Yanıtla</guilabel
+>, <guilabel
+>Tümünü Yanıtla</guilabel
+>, <guilabel
+>İlet</guilabel
+> için kullanılanlar ve her türlü işlem için kullanılabilen <guilabel
+>Evrensel</guilabel
+>. <guilabel
+>Evrensel</guilabel
+> şablonlara klavye kısayolu bağlayamazsınız. </para>
+
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="configure-composer-subject">
+    <title
+>Konu</title>
+    <screenshot>
+    <screeninfo
+>Oluşturucu: Konu</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="composersubject.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Oluşturucu: Konu</phrase>
+        </textobject>
+        <caption>
+          <para
+>Oluşturucu (Konu) Sekmesi</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <para
+>Bu bölüm, <quote
+>Yanıtla</quote
+> ve <quote
+>İlet</quote
+> için bir ön ek listesi içerir. Standart ön eklerden farklı ön ekler kullanan iletiler alıyorsanız &kmail; uygulamasının tanıması için bunları bu listeye ekleyebilirsiniz. Böylece &kmail;, iletileri sıralarken (ve bir yanıtın veya iletilen bir iletinin konusunu ayarlarken) alışılmadık ön ekleri yok sayar ve isteğe bağlı olarak bunları sırasıyla <quote
+>Re:</quote
+> veya <quote
+>Fwd:</quote
+> ile değiştirir. </para>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="configure-composer-charset">
+    <title
+>Karakter Kümesi</title>
+    <screenshot>
+    <screeninfo
+>Oluşturucu: Karakter Kümesi</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="composercharset.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Oluşturucu: Karakter Kümesi</phrase>
+        </textobject>
+        <caption>
+          <para
+>Oluşturucu (Karakter Kümesi) Sekmesi</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <para
+>Burada kendi iletileriniz için kullanılan varsayılan karakter kümelerini yönetebilirsiniz. Gönderdiğiniz her ileti, listenin başından başlayarak, listelenen karakter kümelerinden biriyle yazılıp yazılmadığına bakılarak denetlenir. Yazılmışsa o karakter kümesi kullanılır. Yazılmamışsa <menuchoice
+><guimenu
+>Seçenekler</guimenu
+><guisubmenu
+>Kodlamayı Ayarla</guisubmenu
+></menuchoice
+> yoluyla bir karakter kümesi seçmeniz gerektiğini söyleyen bir iletişim kutusu görüntülenir. </para>
+
+    <para
+><guilabel
+>Yanıtlarken veya iletirken özgün karakter kümesini koru (olanaklıysa)</guilabel
+> ögesini seçerseniz artık o küme kullanılarak gösterilemeyen karakterler olmadığı sürece özgün iletinin karakter kümesi korunur. </para>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="configure-composer-headers">
+    <title
+>Üst Bilgiler</title>
+    <screenshot>
+    <screeninfo
+>Oluşturucu: Üst Bilgiler</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="composerheaders.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Oluşturucu: Üst Bilgiler</phrase>
+        </textobject>
+        <caption>
+          <para
+>Oluşturucu (Üst Bilgiler) Sekmesi</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <para
+>&kmail; uygulamasının özel bir son ekle Message-Id üretmesini istiyorsanız <guilabel
+>Özel ileti kimliği son eki kullan</guilabel
+> onay kutusunu işaretleyin. İstediğiniz son eki <guilabel
+>Özel ileti kimliği son eki</guilabel
+> alanına girin. Lütfen belirttiğiniz son ekin (web evreninde) benzersiz olduğundan emin olun. Benzersizliği sağlamanın en kolay yolu, varsa kendi alan adınızı kullanmaktır. <guilabel
+>Özel ileti kimliği son eki kullan</guilabel
+> ögesini işaretlemezseniz &kmail;, Message-Id’nin tamamını kendiliğinden üretir. Bunun ne olduğunu bilmiyorsanız bu seçeneği seçmeyin. </para>
+
+    <para
+><guilabel
+>Özel MIME üst bilgi alanları tanımla</guilabel
+> listesi, &kmail; uygulamasının giden iletilerinde kullanacağı üst bilgileri ayarlar. Hem yeni alanlar oluşturabilir hem de var olanların üzerine yazabilirsiniz. Bu özellik yalnızca uzmanlar için kullanışlıdır. </para>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="configure-composer-attachments">
+    <title
+>Ekler</title>
+    <screenshot>
+    <screeninfo
+>Oluşturucu: Ekler</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="composerattach.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Oluşturucu: Ekler</phrase>
+        </textobject>
+        <caption>
+          <para
+>Oluşturucu (Ekler) Sekmesi</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <para
+><application
+>&Microsoft; Outlook</application
+> veya <application
+>&Microsoft; Outlook Express</application
+> kullanıcılarına, dosya adlarında İngilizce olmayan karakterler bulunan ekler göndermeniz gerekiyorsa <guilabel
+>Outlook uyumlu ek adlandırma</guilabel
+> seçeneğini işaretlemek isteyebilirsiniz. Bu durumda &kmail;, ek adlarını <application
+>&Microsoft; Outlook</application
+> tarafından anlaşılan standart dışı bir biçimde kodlar. </para>
+
+    <para
+>Bu seçeneği seçtiğinizde &kmail;, e-posta standartlarına uymayan iletiler oluşturur ve bunun sonucunda iletileriniz standartlara uyan posta istemcileri tarafından anlaşılmayabilir. Bu nedenle zorunlu olmadıkça bu seçeneği etkinleştirmemelisiniz. </para>
+
+    <para
+>İleti metni, bir ek eklemek istediğinizi gösterebilecek belirli sözcükler içerdiği hâlde eksiz bir ileti göndermek üzereyken &kmail; uygulamasının sizi uyarmasını istiyorsanız <guilabel
+>Eksik eklerin algılanmasını etkinleştir</guilabel
+> onay kutusunu işaretleyin. Anahtar sözcüklerin listesi değiştirilebilir. </para>
+
+    <para
+>Gönderdiğiniz eklerin boyutunu sınırlamak için <guilabel
+>En büyük ek boyutu</guilabel
+> döndürme kutusunu kullanın. Belirtilen sınırdan büyük bir dosya iliştirmeye çalışırsanız &kmail; bir hata iletisi gösterir ve dosyayı iliştirmez. Bunun toplam değil, tek tek dosyalar için bir sınır olduğunu unutmayın. Ayrıca dosya boyutu, gerekiyorsa yapılan base 64 kodlamasına dönüştürmeden önce denetlenir. </para>
+
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="configure-composer-autocorrection">
+    <title
+>Kendiliğinden Düzeltme</title>
+    <screenshot>
+    <screeninfo
+>Oluşturucu: Kendiliğinden Düzeltme</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="composercorrect.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Oluşturucu: Kendiliğinden Düzeltme</phrase>
+        </textobject>
+        <caption>
+          <para
+>Oluşturucu (Kendiliğinden Düzeltme) Sekmesi</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <para
+>Yaygın yazım hatalarının kendiliğinden düzeltilmesini etkinleştirmek için <guilabel
+>Kendiliğinden Düzeltmeyi Etkinleştir</guilabel
+> seçeneğini seçin. Dilinizi seçmek için açılır listeyi kullanın. Ayarları, <guibutton
+>İçe Aktar… <inlinemediaobject
+> <imageobject
+><imagedata fileref="go-down.png" format="PNG"/></imageobject
+> </inlinemediaobject
+></guibutton
+> düğmesiyle <application
+>LibreOffice</application
+>’ten veya başka bir &kmail;/&calligra; kurulumundan içe aktarabilirsiniz. Ayarlarınızı başka bir kurulum veya uygulama için kaydetmeniz gerekiyorsa <guibutton
+>Dışa Aktar…</guibutton
+> düğmesini kullanın. </para>
+
+    <para>
+      <variablelist
+><title
+>Kendiliğinden Düzeltme Seçenekleri</title>
+        <varlistentry>
+             <term
+><guilabel
+>Yalın Kendiliğinden Düzeltme</guilabel
+></term>
+             <listitem>
+               <para
+>Bu, &kmail; uygulamasını çeşitli yaygın yazım hatalarını kendiliğinden düzeltecek biçimde yapılandırmanızı sağlar. İstediğiniz kendiliğinden düzeltme özelliklerinin yanındaki kutuları işaretleyin. </para>
+             </listitem>
+           </varlistentry>
+           <varlistentry>
+             <term
+><guilabel
+>Özel Tırnaklar</guilabel
+></term>
+             <listitem>
+               <para
+>Uygun kutuyu işaretleyerek çift veya tek tırnakları “akıllı” tırnaklarla değiştirebilirsiniz. İlgili seçeneği seçerek Fransızca metinlerde belirli noktalama imlerinin önüne bölünmez boşluk da ekleyebilirsiniz. </para>
+             </listitem>
+           </varlistentry>
+           <varlistentry>
+             <term
+><guilabel
+>Gelişmiş Kendiliğinden Düzeltme</guilabel
+></term>
+             <listitem>
+               <para
+>Bu seçeneği seçerek sözcüklerin kendiliğinden değiştirilmesini özelleştirebilirsiniz. Kendiliğinden değiştirilecek özel bir dizge girmek için değiştirilecek sözcüğü <guilabel
+>Bul</guilabel
+> kutusuna, yerine geçecek sözcüğü <guilabel
+>Değiştir</guilabel
+> kutusuna girin ve ardından <guibutton
+>Ekle</guibutton
+> düğmesine tıklayın. Listeden özel bir sözcüğü kaldırmak için o girdiyi vurgulayın ve <guibutton
+>Kaldır</guibutton
+> ögesine tıklayın. </para>
+             </listitem>
+           </varlistentry>
+           <varlistentry>
+             <term
+><guilabel
+>İstisnalar</guilabel
+></term>
+             <listitem>
+               <para
+>Bu iletişim kutusu, &kmail; uygulamasına bazı noktaları (tümce sonu) ve iki büyük harfi (&eg; &kmail;) yok saymasını söyleyebileceğiniz kural dışı durumlar oluşturmanızı sağlar. Kural dışı durumu girin ve <guibutton
+>Ekle</guibutton
+> düğmesine tıklayın. Kural dışı durumu kaldırmak için dizgeyi vurgulayın ve <guibutton
+>Kaldır</guibutton
+> ögesine tıklayın. </para>
+             </listitem>
+           </varlistentry>
+        </variablelist>
+    </para>
+
+    <para
+>Tüm kendiliğinden düzeltme seçimlerinizi yaptıktan sonra <guibutton
+>Uygula</guibutton
+> veya <guibutton
+>Tamam</guibutton
+> düğmesine tıklayın. </para>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="configure-resize-image">
+    <title
+>Görseli Kendiliğinden Boyutlandır</title>
+    <screenshot>
+    <screeninfo
+>Oluşturucu: Kendiliğinden Boyutlandır</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="composerresize.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Oluşturucu: Kendiliğinden Boyutlandır</phrase>
+        </textobject>
+        <caption>
+          <para
+>Oluşturucu (Görseli Kendiliğinden Boyutlandır) Sekmesi</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <para
+>Bazı durumlarda (&eg; sunucu sınırları nedeniyle) &kmail; uygulamasının giden e-postalardaki görsel eklerini kendiliğinden yeniden boyutlandırmasını isteyebilirsiniz. Bunun için <guilabel
+>Görselleri otomatik boyutlandır</guilabel
+> ögesini seçin. Bu özelliğe eşlik eden birkaç seçenek vardır. </para>
+
+    <variablelist>
+     <varlistentry
+><term
+><guilabel
+>Genel</guilabel
+></term>
+       <listitem>
+         <para
+>“Genel” altında üç seçenek vardır. Tüm görsellerin en-boy oranını korumak istiyorsanız <guilabel
+>Oranı koru</guilabel
+> ögesini seçin. &kmail;, varsayılan olarak yeniden boyutlandırmadan önce bunu isteyip istemediğinizi sorar. Programın görselleri sormadan yeniden boyutlandırmasını istiyorsanız <guilabel
+>Boyutlandırmadan önce sor</guilabel
+> ögesinin seçimini kaldırın. &kmail;, yeniden boyutlandırılan görseli varsayılan olarak <acronym
+>JPG</acronym
+> biçiminde gönderir. Bu tür görsellerin <acronym
+>PNG</acronym
+> biçiminde gönderilmesini yeğliyorsanız <guilabel
+>Biçimlendirmeye geri dön</guilabel
+> açılır kutusundan onu seçin. </para>
+       </listitem>
+     </varlistentry>
+     <varlistentry
+><term
+><guilabel
+>Görsel</guilabel
+></term>
+       <listitem>
+         <para
+>E-posta sağlayıcısının sınırları nedeniyle yalnızca belirli bir boyuttaki görsel dosyalarını alabilen bir yakınınız olduğunu varsayalım. Görselin küçültüleceği boyutu seçmek için <guilabel
+>Görseli en küçük boyuta sınırlandır</guilabel
+> seçeneğini kullanabilir ve kişinin e-posta adresini <guilabel
+>Alıcılar</guilabel
+> sekmesindeki süzgeçlere girebilirsiniz. (<guilabel
+>Alıcılar</guilabel
+> sekmesi aşağıda daha ayrıntılı olarak ele alınmaktadır.) Özel bir boyuta gereksiniminiz varsa genişlik ve yükseklik açılır kutularından son seçenek olan <guilabel
+>Özel</guilabel
+> ögesini seçin ve metin kutusuna bir piksel sayısı girin. <guilabel
+>Görseli en küçük boyuta genişlet</guilabel
+> ögesini seçerek görselleri büyütebilirsiniz de. Son seçenek, belirtilen dosya boyutundan küçük görsellerin yeniden boyutlandırılmasını atlamanızı sağlar. </para>
+       </listitem>
+     </varlistentry>
+
+     <varlistentry
+><term
+><guilabel
+>Dosya adı</guilabel
+></term>
+       <listitem>
+
+           <variablelist>
+           <varlistentry
+><term
+><guilabel
+>Kaynak süzgeci</guilabel
+></term>
+             <listitem>
+               <para
+>Yeniden boyutlandırmanın dosya adına göre yapılmasını istiyorsanız burada uygun süzgeci seçin. Yöneticinize her gün birden çok görsel göndermeniz gerektiğini ve yöneticinizin bunların hepsinin aynı boyutta olmasını istediğini varsayalım. İş görsellerinize is1, is2 &etc; adlarını verebilir, ardından <guilabel
+>Adı, aşağıdaki dizgilerden birini içeren tüm dosyaları dâhil et</guilabel
+> ögesini seçip <guilabel
+>Dizgi:</guilabel
+> metin kutusuna “is” girebilirsiniz. Aynı yolla, <guilabel
+>Adı, aşağıdaki dizgilerden birini içeren tüm dosyaları dışla</guilabel
+> ögesini seçerek dosyaları dışlayabilirsiniz de. Varsayılan davranış, süzme yapılmamasıdır. </para>
+             </listitem>
+           </varlistentry>
+           <varlistentry
+><term
+><guilabel
+>Görsel biçimi</guilabel
+></term>
+             <listitem>
+               <para
+>Görselin yeniden boyutlandırılacağı belirli bir biçimi ayarlamak için <guilabel
+>Bu biçimlerden biri olan tüm görselleri boyutlandır</guilabel
+> ögesini seçin. </para>
+               <itemizedlist>
+                 <listitem>
+                   <para
+>Bu seçenek etkinleştirildiğinde <guibutton
+>Biçim Seç…</guibutton
+> düğmesine tıklamalı ve ardından iletişim kutusundan bir biçim seçmelisiniz. </para>
+                 </listitem>
+               </itemizedlist>
+             </listitem>
+           </varlistentry>
+           <varlistentry
+><term
+><guilabel
+>Boyutlandırılan dosya adı</guilabel
+></term>
+             <listitem>
+               <para
+>Yeniden boyutlandırılan görsellerinizin belirli bir dizgiyle yeniden adlandırılmasını istiyorsanız <guilabel
+>Boyutlandırılan görselleri şu dizgiyle yeniden adlandır:</guilabel
+> ögesini seçin. Dizgiyi metin kutusuna girin. Şunları kullanabilirsiniz: <simplelist>
+                 <member
+>%t geçerli saati ayarla</member>
+                 <member
+>%d geçerli tarihi ayarla</member>
+                 <member
+>%n özgün dosya adı</member>
+                 <member
+>%e özgün uzantı</member>
+                 <member
+>%x yeni uzantı</member>
+               </simplelist>
+               </para>
+             </listitem>
+           </varlistentry>
+         </variablelist>
+
+         </listitem>
+       </varlistentry>
+
+       <varlistentry
+><term
+><guilabel
+>Alıcılar</guilabel
+></term>
+         <listitem>
+           <para
+>Bu sekmede, yeniden boyutlandırılmış görseller alması gereken alıcıları belirtirsiniz. Birden çok girdiye mi yoksa yalnızca birine mi gereksiniminiz olduğuna karar vermeli ve e-posta adreslerini, birden çok öge varsa ayraç olarak <quote
+>;</quote
+> kullanarak metin kutusuna girmelisiniz. Görsellerin yeniden boyutlandırılmaması gereken belirli alıcılar da belirtebilirsiniz. Varsayılan, süzme yapılmamasıdır. </para>
+         </listitem>
+       </varlistentry>
+    </variablelist>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+</sect1>
+
+<sect1 id="configure-security">
+  <title
+>Güvenlik Sayfası</title>
+
+  <para
+>Güvenlik yapılandırma iletişim kutusu, belirli zengin metin (&HTML;) seçeneklerine ince ayar yapmanızı sağlar. Ayrıca şifreleme ve şifre çözme özelliklerini denetlemenizi, bazı yerleşik oltalama karşıtı mantıkları ayarlamanızı ve ileti durumu bildirimi isteklerinin (alındı bildirimi de denir) nasıl ele alınacağını belirtmenizi sağlar. Bu iletişim kutusunun virüslere karşı güvenlik önlemleriyle bir ilgisi <emphasis
+>olmadığını</emphasis
+> unutmayın. Virüslere karşı güvenlik istiyorsanız <link linkend="the-anti-virus-wizard"
+>&kmail; Kullanımı: Virüsten Koruma Sihirbazı</link
+> bölümüne bakın. </para>
+
+  <sect2 id="configure-security-reading">
+    <title
+>Okuma</title>
+
+    <screenshot>
+    <screeninfo
+>Güvenlik: Okuma</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="securityreading.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Güvenlik: Okuma</phrase>
+        </textobject>
+        <caption>
+          <para
+>Güvenlik (Okuma) Sekmesi</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <para
+>Bu sekmede, iletileri okuma biçiminizi etkileyen güvenlik seçeneklerini yapılandırabilirsiniz.</para>
+
+      <variablelist>
+        <varlistentry id="configure-security-reading-prefer-html">
+	  <term
+><guilabel
+>Düz metin yerine HTML’yi tercih et</guilabel
+></term>
+	  <listitem>
+            <para
+>&kmail;, varsayılan olarak &HTML; iletilerini düz metin olarak gösterir. İletilerin kendiliğinden &HTML; biçimlendirmesi ve yerleşimiyle görüntülenmesini yeğliyorsanız bu seçeneği seçin. Ancak &HTML; ile ilgili güvenlik sorunları ortaya çıkabileceğinden bu seçeneği kapalı bırakmanızı öneririz. </para>
+            <para
+>Ön izleme bölmesinin sol yanındaki düz ileti/HTML iletisi geçiş çubuğuna tıklayarak iletileri yine de kolayca &HTML; biçiminde görüntüleyebilirsiniz. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-security-reading-external-references">
+	  <term
+><guilabel
+>Dış kaynakların İnternet’ten yüklenmesine izin ver</guilabel
+></term>
+	  <listitem>
+            <para
+>İşaretliyse bir &HTML; iletisini görüntülediğinizde &kmail;; dış görselleri, stil sayfalarını &etc; İnternet’ten yükleyebilir. Bu seçeneği kapalı bırakmanızı kesinlikle öneririz (&HTML; etkinleştirilene kadar bir etkisi olmasa da). </para>
+            <para
+>İstenmeyen posta gönderenler, iletilerine dış başvurular ekleyerek iletilerine ne zaman baktığınızı, konumunuzu ve web sunucularında günlüğe kaydedilebilecek pek çok başka bilgiyi algılayabilir. Bu seçeneğin &Java; veya JavaScript üzerinde bir etkisi olmadığını unutmayın; çünkü bunlar &kmail; tarafından hiç desteklenmez. </para>
+	  </listitem>
+	</varlistentry>
+
+	<!--http://www.aegiap.eu/kdeblog/2013/04/news-in-kdepim-4-11-scam-detection/-->
+    <varlistentry id="configure-security-email-scams">
+      <term
+><guilabel
+>Okunan ileti e-posta dolandırıcılığı olduğunda bildir</guilabel
+></term>
+      <listitem>
+            <para
+>E-posta yaygınlaştıkça e-posta dolandırıcılığı da çoğaldı. E-posta dolandırıcılıkları, gerçekte kişisel bilgilerinizi isteyen kötü amaçlı web sitelerine bağlantı verdikleri hâlde yasal şirketlerden geliyormuş gibi gösterilen e-postalar içerebilir. Bu, kimlik hırsızlığına ve daha kötüsüne yol açabilir. &kmail;, varsayılan olarak iletileri yaygın dolandırıcılıklara karşı çözümler ve bir iletinin dolandırıcılık olduğundan kuşkulanıyorsa sizi bilgilendirir. Bu özelliği etkin tutmanızı öneririz. Bu uyarıları devre dışı bırakmak isterseniz <guilabel
+>Okunan ileti e-posta dolandırıcılığı olduğunda bildir</guilabel
+> ögesinin işaretini kaldırın. </para>
+            <para
+>Yasal e-postalar imleniyorsa (&eg; güvendiğiniz arkadaşlarınızdan gelenler) <guibutton
+>Ekle…</guibutton
+> düğmesine tıklayıp açılan iletişim kutusuna bir adres girerek onların e-posta adreslerini <guilabel
+>Beyaz liste</guilabel
+> bölümüne ekleyebilirsiniz. Şu anda beyaz listeye yalnızca tam e-posta adreslerinin eklenebildiğini lütfen unutmayın. </para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term
+><guilabel
+>Google Sahtecilik Sistemi’yle URL’yi denetle</guilabel
+></term>
+          <listitem>
+            <para
+>Bir iletiye URL’ler gömülü olduğunda &kmail; uygulamasını Google’ın kuşkulu oltalama web siteleri veri tabanına danışmaya ve bir eşleşme bulunduğunda sizi uyarmaya zorlamak için bu seçeneği seçin. </para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term
+><guilabel
+>E-postaları izleyen URL’ler için tara</guilabel
+></term>
+          <listitem>
+            <para
+>&kmail;, varsayılan olarak &HTML; iletilerine gömülü URL’leri kendiliğinden denetler ve bunlardan biri sizi izlemeye çalışıyor gibi görünüyorsa sizi uyarır. </para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term
+><guilabel
+>Şifrelenmiş iletileri gösterirken şifrelemeyi açmaya çalış</guilabel
+></term>
+          <listitem>
+            <para
+>&kmail;, varsayılan olarak şifrelenmiş iletileri görüntülediğinizde şifrelerini kendiliğinden çözmeyi dener. Bunu elle yapmayı yeğliyorsanız bu seçeneğin seçimini kaldırın. </para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+	      <term
+><guilabel
+>Anahtarları ve sertifikaları kendiliğinden içe aktar</guilabel
+></term>
+	      <listitem>
+	        <para
+>İşaretliyse &kmail;, &openpgp; anahtarları içeren ekleri yerel anahtarlığınıza, &smime; anahtarları içeren ekleri ise yerel anahtar kutunuza kendiliğinden içe aktarır. </para>
+	        <note>
+	          <para
+>&smime; imzalarını doğrulamak, her zaman içerilen sertifikaların içe aktarılmasını gerektirir. Bu seçenek onu etkilemez. Ayrıca bunun &gpg; uygulamasının, bilinmeyen anahtarları bir anahtar sunucusundan içe aktarmayı denediği <option
+>auto-key-retrieve</option
+> özelliğiyle de ilgisi yoktur; bu özellik &gpg; uygulamasına aittir. </para>
+	        </note>
+	      </listitem>
+	    </varlistentry>
+      </variablelist>
+      <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="configure-message-disposition-notifications">
+        <title
+>İleti Durumu Bildirimleri</title>
+        <screenshot>
+          <screeninfo
+>Güvenlik: MDN’ler</screeninfo>
+            <mediaobject>
+              <imageobject>
+                <imagedata fileref="securitymdn.png" format="PNG"/>
+              </imageobject>
+              <textobject>
+                <phrase
+>Güvenlik: MDN’ler</phrase>
+              </textobject>
+              <caption>
+                <para
+>Güvenlik (İleti Durumu Bildirimleri) Sekmesi</para>
+              </caption>
+            </mediaobject>
+          </screenshot>
+          <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+        <variablelist>
+          <varlistentry id="configure-security-reading-mdns">
+	      <term>
+	        <guilabel
+>İleti Okundu Bildirimleri</guilabel>
+	      </term>
+	      <listitem>
+	        <para
+>&mdn;, yaygın olarak <quote
+>okundu bilgisi</quote
+> denen şeyin genelleştirilmiş biçimidir. İletinin yazarı bir durum bildirimi gönderilmesini ister ve alıcının e-posta programı, yazarın iletisine ne olduğunu öğrenebileceği bir yanıt üretir. Yaygın durum türleri arasında <quote
+>görüntülendi</quote
+> (&ie; okundu), <quote
+>silindi</quote
+> ve <quote
+>sevk edildi</quote
+> (&ie; iletildi) bulunur. </para>
+	        <para
+>&kmail; uygulamasının ne <emphasis
+>zaman</emphasis
+> &mdn; göndereceğini denetlemek için (<guilabel
+>Gönderme kuralı</guilabel
+> olarak listelenen) şu seçenekler kullanılabilir. </para>
+	        <variablelist>
+	          <varlistentry>
+		    <term
+><guilabel
+>Yok Say</guilabel
+> (önerilir) </term>
+		    <listitem>
+		      <para
+>Durum bildirimi isteklerini yok sayar. Hiçbir zaman kendiliğinden &mdn; gönderilmez. </para>
+		    </listitem>
+          </varlistentry>
+
+	      <varlistentry>
+		    <term>
+		      <guilabel
+>Sor</guilabel>
+		    </term>
+		    <listitem>
+		      <para
+>İstekleri yalnızca kullanıcıdan izin aldıktan sonra yanıtlar. Bu yolla, seçili iletiler için &mdn; gönderirken başkaları için reddedebilir veya yok sayabilirsiniz. </para>
+		    </listitem>
+	      </varlistentry>
+
+	      <varlistentry>
+		    <term>
+		      <guilabel
+>Reddet</guilabel>
+		    </term>
+		    <listitem>
+		      <para
+>Her zaman bir <quote
+>reddedildi</quote
+> bildirimi gönderir. Bu, her zaman &mdn; göndermekten yalnızca <emphasis
+>biraz</emphasis
+> daha iyidir. Yazar yine de iletiyle ilgili bir işlem yapıldığını bilir; yalnızca silinip silinmediğini, okunup okunmadığını &etc; bilemez. </para>
+		    </listitem>
+	      </varlistentry>
+
+	      <varlistentry>
+		    <term>
+		      <guilabel
+>Her zaman gönder</guilabel>
+		    </term>
+		    <listitem>
+		      <para
+>İstenen durum bildirimini her zaman gönderir. Bu, iletinin yazarının, iletiyle ne zaman işlem yapıldığını ve ayrıca ona ne olduğunu (görüntülendi, silindi &etc;) öğrenmesi demektir. Bu seçenek kesinlikle önerilmez; ancak &eg; müşteri ilişkileri yönetimi gibi gizliliğin sorun olmadığı yerlerde anlamlı olduğundan kullanıma sunulmuştur. </para>
+		    </listitem>
+	      </varlistentry>
+	    </variablelist>
+
+	    <para
+>Emin değilseniz bir süre <guilabel
+>Sor</guilabel
+> ile deneme yapın. Ardından &kmail; sorularını can sıkıcı bulursanız <guilabel
+>Yok Say</guilabel
+> ögesine geçin. </para>
+        <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+	    <para
+>&kmail; uygulamasının özgün iletinin ne <emphasis
+>kadarını</emphasis
+> &mdn; ile geri göndereceğini denetlemek için (<guilabel
+>Özgün iletiden alıntı yap</guilabel
+> olarak listelenen) şu seçenekler kullanılabilir. </para>
+
+	    <variablelist>
+	      <varlistentry>
+		    <term>
+		      <guilabel
+>Hiçbir şey</guilabel>
+		    </term>
+		    <listitem>
+		      <para
+>&mdn; yanıtına, zorunlu ileti kimliği ve özgün alıcı dışında iletinin hiçbir parçası katılmaz. Bu, gönderenin bu &mdn; bildiriminin hangi ileti için üretildiğini benzersiz biçimde belirlemesine yetecek kadar bilgiyi korur. </para>
+		    </listitem>
+	      </varlistentry>
+
+	      <varlistentry>
+            <term>
+              <guilabel
+>Tüm ileti</guilabel>
+            </term>
+            <listitem>
+              <para
+>İletinin tamamını durum bildirimine iliştirir. Bu genellikle gereksizdir. Yalnızca ileti üst bilgilerinden çıkarılamayacak değerli bir bilgi eklemez; ancak insanların iletinin (yalnızca üst bilgilerini değil) içeriğini daha önce gönderdikleriyle ilişkilendirmesi çok daha kolay olduğundan bazen bunda ısrar edilir. </para>
+            </listitem>
+	      </varlistentry>
+
+	      <varlistentry>
+            <term>
+              <guilabel
+>Yalnızca üst bilgiler</guilabel>
+            </term>
+            <listitem>
+              <para
+>Durum bildirimine yalnızca üst bilgileri iliştirir. Bu, genellikle hem insanların (konuya göre) hem de bilgisayarların (ileti kimliğine göre) &mdn; ile özgün iletiyi kolayca ilişkilendirmesine yeter. </para>
+              </listitem>
+	      </varlistentry>
+	    </variablelist>
+
+	    <para
+>Emin değilseniz bu seçeneği varsayılan değerinde (hiçbir şey) bırakın. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry>
+	  <term>
+	    <guilabel
+>Şifreli bir ileti için herhangi bir okundu yanıtı gönderme</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>Bu seçenek, ileti (kısmen veya tümüyle) şifreliyse &mdn; gönderimini engeller. Bu, iletinin şifresini çözüp çözemediğinizi anlamak için &kmail; &mdn; özelliğini bir <emphasis
+>kâhin</emphasis
+> gibi kullanma girişimlerini boşa çıkarır. </para>
+	    <para
+>Aslına bakılırsa bu seçeneğe gerek yoktur; çünkü &kmail;, iletinin şifresi başarıyla çözülsün veya çözülmesin &mdn; gönderir (durum bildirimi isteği, iletinin şifrelenmemiş bölümündedir). Ancak bu, güvenlik bilincine sahip kullanıcıya bir seçim sunar: istendiğinde göndermek (seçenek işaretsiz) veya hiçbir zaman göndermemek (seçenek işaretli). </para>
+	    <para
+>Emin değilseniz bu seçeneği işaretli bırakın (varsayılan değer). </para>
+	  </listitem>
+	</varlistentry>
+    </variablelist>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="configure-security-composing">
+      <title
+>Oluşturma</title>
+        <screenshot>
+        <screeninfo
+>Güvenlik: Oluşturma</screeninfo>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="securitycomposing.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase
+>Güvenlik: Oluşturma</phrase>
+            </textobject>
+            <caption>
+              <para
+>Güvenlik (Oluşturma) Sekmesi</para>
+            </caption>
+          </mediaobject>
+        </screenshot>
+        <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+      <para
+>Bu sekmede, ileti oluşturmayla ilgili güvenlik seçeneklerini yapılandırabilirsiniz. </para>
+
+      <variablelist>
+
+	<varlistentry id="configure-security-composing-automatically-sign">
+	  <term>
+	    <guilabel
+>İletileri kendiliğinden imzala</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse oluşturucudaki <xref linkend="composer-options-sign-message"/> seçeneği varsayılan olarak <emphasis
+>açık</emphasis
+> olur. </para>
+	    <para
+>Ancak yine de ileti başına açıp kapatabilirsiniz. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-security-composing-encrypt-to-self">
+	  <term>
+	    <guilabel
+>E-postaları şifrelerken her zaman kendi kimliğimin sertifikasıyla da şifrele</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse alıcılar için şifrelenen her ileti ayrıca sizin için de şifrelenir. </para>
+	    <warning>
+	      <para
+>Bu seçeneğin işaretini kaldırırsanız kendi yazdığınız ve başkaları için şifrelenen iletilerin şifresini artık çözemeyebilirsiniz. </para>
+	    </warning>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-security-composing-store-sent-encrypted">
+	  <term>
+	    <guilabel
+>Gönderilen iletileri şifreli olarak depola</guilabel>
+	      <footnote>
+	      <para
+>Bu seçenek, bazen (yanıltıcı biçimde) <quote
+>yalnızca aktarım</quote
+> şifrelemesi denen bir posta şifrelemesi kullanım kipini etkinleştirir. Bu çalışma kipinde ileti şifrelemesi, ileti hedefine ulaşır ulaşmaz kaldırılır. Şifreleme yalnızca ileti yoldayken sürer. </para>
+	      <para
+>Bu tür bir işlevin posta <emphasis
+>istemcisi</emphasis
+> (<acronym
+>MUA</acronym
+>) düzeyinde değil, posta <emphasis
+>sunucusu</emphasis
+> (<acronym
+>MTA</acronym
+>) düzeyinde bulunması gerektiğinden &kmail; bu kipi gönülsüzce destekler. Bu nedenle gelecekteki &kmail; sürümleri bu seçeneğin desteğini bırakabilir. </para>
+	    </footnote>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse iletiler, <guilabel
+>Gönderilen</guilabel
+> klasörünüzde tam gönderdiğiniz gibi depolanır (&ie; şifrelenmişlerse o biçimde de depolanırlar). </para>
+	    <para
+>İşaretsizse iletiler şifreli gönderilmiş olsalar bile <guilabel
+>Gönderilen</guilabel
+> klasörünüzde <emphasis
+>her zaman</emphasis
+> şifrelenmemiş olarak depolanır. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-security-composing-show-encryption-key">
+	  <term>
+	    <guilabel
+>Onay için şifreleme anahtarlarını her zaman göster</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse bir iletiyi her şifreleyişinizde, her alıcı için kullanılacak şifreleme anahtarlarını sunan bir iletişim kutusu görüntülenir. Böylece anahtar seçimini gözden geçirebilir, değiştirebilir ve şifreleme işlemini onaylayabilir veya iptal edebilirsiniz. Şifreleme sürecini daha saydam yaptığından bu seçeneği işaretli tutmanızı öneririz. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-security-composing-opportunistic-encryption">
+	  <term>
+	    <guilabel
+>Olanaklı olduğunda iletileri kendiliğinden şifrele</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+><quote
+>Fırsatçı şifreleme</quote
+> de denir. İşaretliyse &kmail;, özellikle şifreleme <emphasis
+>istemediğinizde</emphasis
+> bile alıcıları (&openpgp; veya &smime;) anahtarlarla eşleştirmeyi dener. Tüm alıcılar için kullanılabilir anahtarlar bulunursa &kmail;, iletiyi şifrelemek isteyip istemediğinizi sorar. </para>
+	    <para
+>Şifrelemenin kullanımını gerçekten kolaylaştırdığından bunu açmanız önemle önerilir. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-security-composing-never-sign-encrypt-drafts">
+	  <term>
+	    <guilabel
+>Taslak olarak kaydederken hiçbir zaman imzalama/şifreleme</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse &kmail;, yalnızca <guilabel
+>Taslaklar</guilabel
+> klasörüne kaydedilen iletileri imzalamayı ve/veya şifrelemeyi denemez. Bu daha kullanışlıdır ve taslaklar klasörü güvenli olduğu sürece önemli bir güvenlik kaybına yol açmaz. <guilabel
+>Taslaklar</guilabel
+> klasörü sunucuda bulunuyorsa &IMAP; kullanıcıları bu seçeneği kapatmak isteyebilir. </para>
+	  </listitem>
+	</varlistentry>
+
+      </variablelist>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="configure-security-warnings">
+      <title
+>Çeşitli</title>
+        <screenshot>
+        <screeninfo
+>Güvenlik: Çeşitli</screeninfo>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="securitymisc.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase
+>Güvenlik: Çeşitli</phrase>
+            </textobject>
+            <caption>
+              <para
+>Güvenlik (Çeşitli) Sekmesi</para>
+            </caption>
+          </mediaobject>
+        </screenshot>
+        <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+
+      <para
+>Bu sekmede, güvenlikle ilgili uyarıları açıp kapatabilirsiniz. </para>
+
+      <variablelist>
+
+	<varlistentry id="configure-security-warnings-warn-send-unsigned">
+	  <term>
+	    <guilabel
+>İmzasız ileti gönderilmeye çalışıldığında uyar</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse bir ileti herhangi bir nedenle sayısal olarak imzalanmadan gönderilecekse &kmail; bir uyarı gösterir. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-security-warnings-warn-send-unencrypted">
+	  <term>
+	    <guilabel
+>Şifrelenmemiş ileti gönderilmeye çalışıldığında uyar</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse bir ileti herhangi bir nedenle şifrelenmeden gönderilecekse &kmail; bir uyarı gösterir. </para>
+	    <note>
+	      <para
+>Giden tüm iletileri imzalamak yaygındır; ancak şifrelemek değildir. Bu nedenle kuruluşunuzun şifrelenmemiş ileti göndermeme ilkesi yoksa bu seçeneği kapalı tutmak ve şifreli ileti <emphasis
+>gönderebilecekken</emphasis
+> istemediğiniz durumlarda sizi uyarması için <link linkend="configure-security-composing-opportunistic-encryption"
+>fırsatçı şifrelemeye</link
+> güvenmek iyi bir düşünce olabilir. </para>
+	    </note>
+	  </listitem>
+	</varlistentry>
+
+	<!-- <varlistentry id="configure-security-warnings-warn-receiver-email-not-in-cert">
+	  <term>
+	    <guilabel
+>Warn if receiver's email address is not in certificate</guilabel>
+	  </term>
+	  <listitem>
+	    <para>
+	      If checked, &kmail; will emit a warning if an &smime;
+	      certificate or &openpgp; key will be used for a recipient
+	      whose email address is not listed in the email addresses
+	      stored in the certificate.
+	    </para>
+	    <para>
+	      Situations in which this warning will trigger include
+	      when configuring your per-identity &openpgp; keys or
+	      &smime; certificates, when encrypting, and when verifying
+	      signatures, if the signature was made with a certificate
+	      that does not include the email address of the sender.
+	    </para>
+	  </listitem>
+    </varlistentry
+> --> <!-- This option is no longer provided. @dcb2020340. -->
+
+	<varlistentry id="configure-security-warnings-warn-near-expire">
+	  <term>
+	    <guilabel
+>Sertifikaların/anahtarların süresi yakında dolacaksa uyar</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse süresi yakında dolacak bir &smime; sertifikası veya &openpgp; anahtarı kullanıldığında &kmail; uyarır. </para>
+	    <para
+>Anahtar/sertifika süresi dolmadan ne kadar önce uyarılacağı, imzalama ve şifreleme anahtarları için ayrı ayrı, ayrıca (&smime; durumunda) son kullanıcı sertifikaları, ara <acronym
+>CA</acronym
+> sertifikaları ve kök sertifikalar için ayrı ayrı yapılandırılabilir. </para>
+	  </listitem>
+	</varlistentry>
+
+    <varlistentry>
+	  <term>
+	    <guibutton
+>GnuPG Ayarları…</guibutton>
+	  </term>
+	  <listitem>
+	    <para
+>&kmail; ile Gnu Privacy Guard programı &gpg; arasındaki etkileşimleri yapılandıran kapsamlı bir iletişim kutusu açmak için bu düğmeye tıklayın. &gpg;, burada belgelenemeyecek kadar karmaşıktır. Ayrıntılar için <ulink url="https://www.gnupg.org/docs.html#guides"
+>&GNU; Gizlilik El Kitabı</ulink
+>’na başvurmalısınız. Bir şifreleme uzmanı değilseniz büyük olasılıkla buradaki varsayılan ayarları kabul etmeniz gerekir. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-security-warnings-reenable-all-warnings">
+	  <term>
+	    <guilabel
+>Tüm “Yeniden Sorma” Uyarılarını Yeniden Etkinleştir</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>Yukarıda açıklanan ana uyarıların dışında, her biri kendisini yeniden göstermeme seçeneği içeren pek çok uyarı ve bilgi iletisi vardır. Bu iletileri bastırdıktan sonra yeniden etkinleştirmek isterseniz bunu bu düğmeye basarak yapabilirsiniz. <footnote
+> <para
+>Bu, &kmail; için bu tür uyarıların <emphasis
+>tümünü</emphasis
+> yeniden etkinleştirir. Hangi uyarıların gösterileceğinin daha ayrıntılı seçilmesine izin vermek pek anlamlı değildir; çünkü bir sonraki görünüşlerinde onları bastırma seçeneğini yeniden işaretleyebilirsiniz. </para>
+        </footnote>
+	    </para>
+	  </listitem>
+	</varlistentry>
+
+      </variablelist>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="configure-security-smime-validation">
+      <!-- copy of section configuration-smime-validation from kleopatra docbook
+      keep in sync, both apps have the same page in settings-->
+      <title
+>&smime; Doğrulaması</title>
+        <screenshot>
+        <screeninfo
+>Güvenlik: &smime; Doğrulaması</screeninfo>
+          <mediaobject>
+            <imageobject>
+              <imagedata fileref="securitysmime.png" format="PNG"/>
+            </imageobject>
+            <textobject>
+              <phrase
+>Güvenlik: &smime; Doğrulaması</phrase>
+            </textobject>
+            <caption>
+              <para
+>Güvenlik (&smime; Doğrulaması) Sekmesi</para>
+            </caption>
+          </mediaobject>
+        </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+      <para
+>Bu sekme, &gpgsm; <ulink url="https://linux.die.net/man/1/gpgsm"
+>devingen arka uç yapılandırması iletişim kutusundan</ulink
+> seçilmiş girdiler içerir. Bu seçeneklerin daha ayrıntılı bir açıklaması için lütfen &gpgsm; kılavuzuna başvurun. </para>
+
+      <variablelist>
+
+	<varlistentry id="configure-smime-validation-certificate-crls">
+	  <term>
+	    <guilabel
+>Sertifikaları CRL’ler kullanarak doğrula</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>İşaretliyse &smime; sertifikaları, Sertifika İptal Listeleri (<acronym
+>CRLs</acronym
+>) kullanılarak doğrulanır. Bu, varsayılan yapılandırma seçeneğidir. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-smime-validation-certificate-ocps">
+	  <term>
+	    <guilabel
+>Sertifikaları çevrim içi doğrula (OCSP)</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>Bu seçenek seçiliyse &smime; sertifikaları, Çevrim İçi Sertifika Durumu Protokolü (<acronym
+>OCSP</acronym
+>) kullanılarak doğrulanır. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-smime-online-certificate-responder-url">
+	  <term>
+	    <guilabel
+>OCSP yanıtlayıcı &URL;’si:</guilabel>
+          </term>
+         <listitem>
+	      <para
+>Sertifikaların çevrim içi doğrulanması için sunucunun adresini girin. Bu &URL; genellikle <emphasis
+>https://</emphasis
+> ile başlar. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-smime-online-certificate-responder-signature">
+	  <term>
+	    <guilabel
+>OCSP yanıtlayıcı imzası</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>Kullanılacak &smime; anahtarını seçin veya değiştirip girin. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-smime-online-certificate-responder-ignore">
+	  <term>
+	    <guilabel
+>Sertifikaların hizmet &URL;’lerini yok say</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>OCSP kullanılarak yapılan çevrim içi doğrulamayı atlamak için bu seçeneği işaretleyin. Bu seçenek, <emphasis
+>dirmngr &gt;= 0.9.0</emphasis
+> gerektirir. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-smime-certificate-validation-policies">
+	  <term>
+	    <guilabel
+>Sertifika politikalarını denetleme</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+><guilabel
+>GnuPG</guilabel
+>, bir sertifika politikasına izin verilip verilmediğini denetlemek için varsayılan olarak <filename
+>~/.gnupg/policies.txt</filename
+> dosyasını kullanır. Bu seçenek seçiliyse bu tür politikalar denetlenmez. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-smime-certificate-validation-consult-crls">
+	  <term>
+	    <guilabel
+>Hiçbir zaman CRL’ye danışma</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>Bu seçenek işaretliyse &smime; sertifikalarını doğrulamak için hiçbir zaman Sertifika İptal Listeleri kullanılmaz. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-smime-certificate-validation-fetch-issuer">
+	  <term>
+	    <guilabel
+>Eksik yayıncı sertifikalarını getir</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>Eksik yayıncı sertifikalarının gerektiğinde alınmasını istiyorsanız bu seçeneği işaretleyin. Bu, <acronym
+>CRLs</acronym
+> ve <acronym
+>OCSP</acronym
+> doğrulama yöntemlerinin her ikisi için de geçerlidir. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-smime-certificate-http-requests">
+	  <term>
+	    <guilabel
+>Hiçbir &HTTP; isteğini gerçekleştirme</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>&smime; için &HTTP; kullanımını tümüyle devre dışı bırakır. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-smime-certificate-http-ignore-distribution-point">
+	  <term>
+	    <guilabel
+>Sertifikaların &HTTP; CRL dağıtım noktalarını yok say</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>Bir CRL konumu aranırken <quote
+>sınanacak</quote
+> sertifika genellikle CRL Dağıtım Noktası (<acronym
+>DP</acronym
+>) girdileri içerir; bunlar, &URL;’ye erişme yolunu açıklayan &URL;’lerdir. Bulunan ilk <acronym
+>DP</acronym
+> girdisi kullanılır. Bu seçenekle, uygun bir <acronym
+>DP</acronym
+> aranırken &HTTP; şemasını kullanan tüm girdiler yok sayılır. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-smime-certificate-http-proxy">
+	  <term>
+	    <guilabel
+>Sistem &HTTP; vekilini kullan</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>Bu seçenek seçiliyse &HTTP; istekleri için sağda gösterilen &HTTP; vekilinin değeri (<varname
+>http_proxy</varname
+> ortam değişkeninden gelir) kullanılır. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-smime-certificate-http-requests-proxy">
+	  <term>
+	    <guilabel
+>&HTTP; istekleri için bu vekili kullan</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>Buraya, &smime; ile ilgili tüm &HTTP; istekleri için kullanılacak &HTTP; vekilinizin konumunu girin. Söz dizimi <quote
+>makine:kapı</quote
+> biçimindedir; örneğin, <emphasis
+>myproxy.nowhere.com:3128</emphasis
+>. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-smime-certificate-ldap-requests">
+	  <term>
+	    <guilabel
+>Hiçbir LDAP isteğini gerçekleştirme</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>&smime; için LDAP kullanımını tümüyle devre dışı bırakır. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-smime-certificate-ldap-distribution-point">
+	  <term>
+	    <guilabel
+>Sertifikaların LDAP CRL dağıtım noktalarını yok say</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>Bir <acronym
+>CRL</acronym
+> konumu aranırken <quote
+>sınanacak</quote
+> sertifika genellikle CRL Dağıtım Noktası (<acronym
+>DP</acronym
+>) girdileri içerir; bunlar, &URL;’ye erişme yolunu açıklayan &URL;’lerdir. Bulunan ilk <acronym
+>DP</acronym
+> girdisi kullanılır. Bu seçenekle, uygun bir <acronym
+>DP</acronym
+> aranırken <acronym
+>LDAP</acronym
+> şemasını kullanan tüm girdiler yok sayılır. </para>
+	  </listitem>
+	</varlistentry>
+
+	<varlistentry id="configure-smime-certificate-ldap-proxy-host">
+	  <term>
+	    <guilabel
+>LDAP istekleri için birincil makine</guilabel>
+	  </term>
+	  <listitem>
+	    <para
+>Buraya bir <acronym
+>LDAP</acronym
+> sunucusu girmek, tüm <acronym
+>LDAP</acronym
+> isteklerinin önce o sunucuya gitmesini sağlar. Daha açık bir deyişle bu ayar, bir <acronym
+>LDAP</acronym
+> &URL;’sinde belirtilen makine ve kapı bölümünü geçersiz kılar ve &URL;’de makine ve kapı atlanmışsa da kullanılır. Diğer <acronym
+>LDAP</acronym
+> sunucuları, yalnızca <emphasis
+>vekil</emphasis
+> bağlantısı kurulamazsa kullanılır. Söz dizimi <acronym
+>HOST</acronym
+> veya <acronym
+>HOST:PORT</acronym
+> biçimindedir. <acronym
+>PORT</acronym
+> atlanırsa <quote
+>389 numaralı kapı</quote
+> (standart <acronym
+>LDAP</acronym
+> kapısı) kullanılır. </para>
+	  </listitem>
+	</varlistentry>
+
+    </variablelist>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+</sect1
+> <!-- configure-security -->
+
+<sect1 id="configure-misc">
+<title
+>Çeşitli Sayfası</title>
+
+  <sect2 id="configure-misc-folders">
+    <title
+>Klasörler</title>
+    <screenshot>
+      <screeninfo
+>Çeşitli: Klasörler</screeninfo>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="miscfolders.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Çeşitli: Klasörler</phrase>
+          </textobject>
+          <caption>
+            <para
+>Çeşitli (Klasörler) Sekmesi</para>
+          </caption>
+        </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+  <variablelist>
+
+    <!--varlistentry>
+      <term
+><guilabel
+>Ask for confirmation before moving all messages to trash</guilabel
+></term>
+      <listitem>
+        <para>
+          Enable this option if you want to be asked for confirmation whenever
+          you use <menuchoice
+><guimenu
+>Folder</guimenu
+><guimenuitem
+>Move All to Trash</guimenuitem
+></menuchoice
+>.
+        </para>
+      </listitem>
+      </varlistentry--><!-- Option has been removed @dcb2020311 -->
+
+    <varlistentry>
+      <term
+><guilabel
+>Önemli iletileri süre dolumuna dâhil etme</guilabel
+></term>
+      <listitem>
+        <para
+>Önemli iletilerin hiçbir zaman kendiliğinden silinmemesi gerekiyorsa bu seçeneği etkinleştirin. </para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry id="configure-misc-folders-go-unread">
+      <term
+><guilabel
+>Okunmamış iletileri ararken</guilabel
+></term>
+      <listitem>
+        <para
+>Bu seçenek, sonraki veya önceki okunmamış iletiye gitme kısayollarından birine (&eg; <keycap
+>Boşluk</keycap
+>) bastığınızda ne olacağını denetler. Seçili iletinin altında okunmamış ileti olmadığı hâlde &kmail; uygulamasından bir sonraki okunmamış iletiye gitmesini isterseniz aşağıdakiler olur. <itemizedlist>
+              <listitem>
+                <para
+><guilabel
+>Döngüye girme</guilabel
+> seçiliyse hiçbir şey olmaz. </para>
+              </listitem>
+              <listitem>
+                <para
+><guilabel
+>Geçerli klasörde döngüye gir</guilabel
+> seçiliyse &kmail;, geçerli klasörün başından başlayarak okunmamış bir ileti arar. Bulunamazsa hiçbir şey olmaz. </para>
+              </listitem>
+              <listitem>
+                <para
+><guilabel
+>Tüm klasörlerde döngüye gir</guilabel
+> seçiliyse &kmail; önce geçerli klasörde başka bir okunmamış ileti arar. Bulunamazsa &kmail;, okunmamış ileti içeren bir sonraki klasörü arar. </para>
+              </listitem>
+            </itemizedlist>
+        </para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term
+><guilabel
+>Bir klasöre girerken</guilabel
+></term>
+      <listitem>
+        <para
+>Bu seçenek, bir klasörü açtığınızda ne olacağını denetler. <itemizedlist>
+              <listitem>
+                <para
+><guilabel
+>İlk okunmamış iletiye atla</guilabel
+> seçiliyse &kmail;, okunmamış olarak imlenmiş bulduğu ilk iletiyi seçer. </para>
+              </listitem>
+              <listitem>
+                <para
+><guilabel
+>Son seçilen iletiye atla</guilabel
+> seçiliyse &kmail;, klasör en son açıldığında seçili olan iletiyi seçer. </para>
+              </listitem>
+              <listitem>
+                <para
+><guilabel
+>En yeni iletiye atla</guilabel
+> seçiliyse &kmail;, en yeni iletiyi seçer. </para>
+              </listitem>
+              <listitem>
+                <para
+><guilabel
+>En eski iletiye atla</guilabel
+> seçiliyse &kmail;, en eski iletiyi seçer. </para>
+              </listitem>
+            </itemizedlist>
+
+        </para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term
+><guilabel
+>Seçili iletiyi şundan sonra okundu olarak imle…</guilabel
+></term>
+      <listitem>
+        <para
+><guilabel
+>Yeni</guilabel
+> veya <guilabel
+>Okunmamış</guilabel
+> bir ileti seçtiğinizde &kmail;, bu kadar saniye sonra iletinin durumunu <guilabel
+>Okundu</guilabel
+> olarak değiştirir. Bu seçeneği devre dışı bırakırsanız iletiler, siz elle (<guilabel
+>Klasör</guilabel
+> menüsünden) değiştirene kadar <guilabel
+>Yeni</guilabel
+> veya <guilabel
+>Okunmamış</guilabel
+> durumunu korur. </para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term
+><guilabel
+>İletileri başka bir klasöre sürükledikten sonra eylem sor</guilabel
+></term>
+      <listitem>
+        <para
+>Bir iletiyi farklı bir klasöre sürüklediğinizde küçük bir açılır menü, iletiyi taşımak mı yoksa kopyalamak mı istediğinizi sorar. Bu seçeneği devre dışı bırakırsanız ileti, açılır menü gösterilmeden hemen taşınır. </para>
+      </listitem>
+    </varlistentry>
+
+<!-- not in kmail 2.0.96 varlistentry>
+<term
+><guilabel
+>By default, message folders on disk are...</guilabel
+></term>
+<listitem>
+<para
+>Here you can set the default <link linkend="folders-format"
+>folder format</link>
+that is used when you create a new folder.</para>
+</listitem>
+</varlistentry-->
+
+    <varlistentry>
+      <term
+><guilabel
+>Başlangıçta bu klasörü aç</guilabel
+></term>
+      <listitem>
+        <para
+>Burada, &kmail; başlatıldığında seçilmesi gereken klasörü ayarlayabilirsiniz. Yalnızca &IMAP; klasörleri kullanıyorsanız bunu &IMAP; gelen kutusu klasörünüz olarak ayarlamak isteyebilirsiniz. Böyle yaparsanız klasör listesindeki yerel klasörleri daraltabilirsiniz ve &kmail; başladığında daraltılmış olarak kalırlar. </para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term
+><guilabel
+>Uygulamadan çıkarken yerel çöp klasörünü boşalt</guilabel
+></term>
+      <listitem>
+        <para
+>Bu seçenek seçiliyse &kmail; uygulamasından çıktığınızda çöp klasöründeki iletiler temizlenir. </para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term
+><guilabel
+>İletilerin onay olmadan silinmesine izin ver</guilabel
+></term>
+      <listitem>
+        <para
+>&kmail; uygulamasının varsayılan davranışı, bir ileti silinirken onay istemektir. Bu doğrulama adımını atlamak isterseniz bu seçeneği seçin. (<guilabel
+>Sil</guilabel
+> işlevine &kmail; menülerinden erişilemediğini unutmayın. Ancak <menuchoice
+> <guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Araç Çubuklarını Yapılandır…</guimenuitem
+></menuchoice
+> iletişim kutusuyla araç çubuğuna bir <guibutton
+>Sil</guibutton
+> düğmesi ekleyebilirsiniz.) </para>
+      </listitem>
+    </varlistentry>
+
+  </variablelist>
+  <para
+>&nbsp;</para
+><!-- add whitespace -->
+  </sect2>
+
+  <sect2 id="configure-misc-invitation">
+    <title
+>Davetler</title>
+    <screenshot>
+      <screeninfo
+>Çeşitli: Davet</screeninfo>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="miscinvite.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Çeşitli: Davet</phrase>
+          </textobject>
+          <caption>
+            <para
+>Çeşitli (Davet) Sekmesi</para>
+          </caption>
+        </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <variablelist>
+
+      <varlistentry>
+        <term
+><guilabel
+>Yanıtlar yanıtlanırken Kimden:/Kime: başlıklarını parçala</guilabel
+></term>
+        <listitem>
+          <para
+><application
+>&Microsoft; Outlook</application
+> uygulamasının bir davete verdiğiniz yanıtı anlamasını sağlamak için bu seçeneği etkinleştirin. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Davetiyeleri e-postanın gövdesine ekleyerek yolla</guilabel
+></term>
+        <listitem>
+          <para
+>Davetler genellikle bir iletiye ek olarak gönderilir. Bu seçenek etkinleştirildiğinde davetler iletinin gövdesinde gönderilir. Bu, <application
+>&Microsoft; Outlook</application
+>’a davet ve yanıt gönderirken gereklidir. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Exchange uyumlu davet adlandırması</guilabel
+></term>
+        <listitem>
+          <para
+><application
+>&Microsoft; Outlook</application
+>, bir &Microsoft; Exchange sunucusuyla birlikte kullanıldığında standartlara uyan ortak çalışma e-postalarını anlamakta sorun yaşar. Ortak çalışma davetlerini &Microsoft; Exchange’in çözebileceği bir biçimde göndermek için bu seçeneği etkinleştirin. Davet, <filename
+>ical.ics</filename
+> adlı bir ek olarak gönderilir. </para>
+        </listitem>
+      </varlistentry>
+
+<!--varlistentry>
+<term
+><guilabel
+>Outlook compatible invitation reply comments</guilabel
+></term>
+<listitem>
+<para
+>When the user provides comments when responding to invitations, send the comment in a way that <application
+>&Microsoft; Outlook</application
+> understands. If this option is not enabled, the response comments will not be seen in Outlook.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Show invitation update differences in the Outlook style</guilabel
+></term>
+<listitem>
+<para
+>When viewing updated invitations, this option enables the differences between the previous
+and current invitations to be displayed in a way very much like <application
+>&Microsoft; Outlook</application
+>.
+This is the default. The user can turn this option off if they want to see the invitation
+  update differences shown in the <quote
+>classic</quote
+> &kmail; style.
+</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Automatic invitation sending</guilabel
+></term>
+<listitem>
+<para
+>When this is checked, you will not see the mail composer window. Instead,
+all invitation mails are sent automatically. If you want to see the mail
+before sending it, you can uncheck this option. However, be aware that the
+text in the composer window is in iCalendar syntax, and you should not try
+modifying it by hand.</para>
+</listitem>
+</varlistentry--><!-- These options are no longer available. @dcb2020342-->
+
+      <varlistentry>
+        <term
+><guilabel
+>Yanıt gönderildikten sonra davet e-postalarını sil</guilabel
+></term>
+        <listitem>
+          <para
+>Bu seçenek işaretliyse yanıtlanan davetler, yanıt gönderilir gönderilmez Çöp klasörüne taşınır. </para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+  <para
+>&nbsp;</para
+><!-- add whitespace -->
+  </sect2>
+
+  <sect2 id="configure-misc-printing">
+    <title
+>Yazdırma</title>
+    <screenshot>
+      <screeninfo
+>Çeşitli: Yazdırma</screeninfo>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="miscprint.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Çeşitli: Yazdırma</phrase>
+          </textobject>
+          <caption>
+            <para
+>Çeşitli (Yazdırma) Sekmesi</para>
+          </caption>
+        </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <para
+>Bu iletişim kutusu, <menuchoice
+> <guimenu
+>Dosya</guimenu
+><guimenuitem
+>Yazdır</guimenuitem
+> </menuchoice
+> işlevinin çalışma biçimine ince ayar yapmanıza yardımcı olur. </para>
+
+    <variablelist>
+
+      <varlistentry>
+        <term
+><guilabel
+>Yalnızca seçili metni yazdır</guilabel
+></term>
+        <listitem>
+          <para
+>Bir iletinin yalnızca seçili bölümünün yazdırılmasına izin vermek için bu seçeneği etkinleştirin. Varsayılan değer bu özelliği devre dışı bırakır; bu nedenle varsayılan olarak iletinin tamamı yazdırılır. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Alıntılanan metni genişlet/daralt işareti ayarlarına uy</guilabel
+></term>
+        <listitem>
+          <para
+>Bu seçenek, <link linkend="configure-appearance-general"
+>Görünüş/Genel</link
+> sekmesindeki <guilabel
+>Aktarılan metni genişlet/daralt işaretlerini göster</guilabel
+> özelliğiyle etkileşmek üzere tasarlanmıştır; ancak şu anda düzgün çalışmamaktadır. Başka bir deyişle burada bir hata var. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Arka plan rengini ve görsellerini yazdır</guilabel
+></term>
+        <listitem>
+          <para
+>Önceki seçenekte olduğu gibi burada da bir hata vardır; bu nedenle &kmail;, bu seçenek nasıl ayarlanırsa ayarlansın görselleri her zaman yazdırır. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Her zaman şifreleme/imzalama ayrıntılarını göster</guilabel
+></term>
+        <listitem>
+          <para
+>&kmail; uygulamasının şifrelenmiş ve/veya sayısal olarak imzalanmış iletilerin şifreleme ayrıntılarını yazdırmasını sağlamak için bu seçeneği etkinleştirin. </para>
+        </listitem>
+      </varlistentry>
+
+  </variablelist>
+  </sect2>
+
+</sect1>
+
+<sect1 id="configure-plugins">
+    <title
+>Eklentiler Sayfası</title>
+
+    <para
+>&kmail;, her kullanıcı için kullanışlı olmayabilecek çok sayıda özel işlev içerir. Bu özel işlevlerden birini veya daha çoğunu “eklentiler” yapılandırma sayfasından seçebilirsiniz. Belirli bir işlevi istemiyorsanız veya ona gereksiniminiz yoksa ilişkili eklenti modülünün seçimini kaldırarak zamandan ve depolama alanından tasarruf edebilirsiniz. </para>
+
+    <para
+>Pek çok Linux dağıtımında bu eklentilerin çoğu, temel &kmail; paketinde bulunmaz. Eklenti işlevselliğinin tamamını elde etmek için “kdepim-addons” (veya benzeri) adlı paketi kurduğunuzdan emin olun. </para>
+
+    <para
+>&kmail; yapılandırma sayfasında eklentinin adını vurgulayarak belirli bir eklentinin ne yaptığı konusunda kabaca bir fikir edinebilirsiniz. Bu durumda iletişim kutusunun sağ yanında o eklentinin işlevinin kısa bir açıklaması görünür. </para>
+
+    <para
+>&kmail; içinde şu anda (2021) kullanılabilen çeşitli eklentiler aşağıda listelenmiştir. “Varsayılan” eklentiler kümesinin, belgelendirmenin bu sürümünde başvuru olarak kullanılan openSUSE &kmail; sürümüne (5.14.2) dayandığını unutmayın. Sisteminizdeki gerçek varsayılanlar farklı olabilir; bunlar dağıtıma bağlıdır. </para>
+
+    <para
+>Zaman zaman yeni işlevler eklendiğinden bu liste zamanla uzayabilir. Karşınızdaki eklenti aşağıda listelenmemiş olsa bile eklenti yapısını yöneten, güvenebileceğiniz iki genel kural vardır. </para>
+
+    <para
+>1. Eklentinin yapılandırılabilir değişkenleri varsa eklenti adının yanında görünen <guibutton
+>&nbsp;<inlinemediaobject
+> <imageobject
+><imagedata fileref="configurebutton.png" format="PNG"/></imageobject
+> </inlinemediaobject
+>&nbsp;</guibutton
+> düğmesine tıklayarak o eklentinin yapılandırma iletişim kutusunu açabilirsiniz. </para>
+
+    <para
+>2. Bir eklenti seçildiğinde veya seçimi kaldırıldığında istenen değişikliklerin etkili olması için &kmail; yeniden başlatılmalıdır. </para>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <sect2 id="configure-plugins-akonadi">
+    <title
+>Akonadi ve Göndermeden Önce Denetle</title>
+    <screenshot>
+      <screeninfo
+>Eklentiler: 1. Resim</screeninfo>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="plugin01.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Eklentiler: 1. Resim</phrase>
+          </textobject>
+          <caption>
+            <para
+>Eklentiler: Akonadi &amp; Göndermeden Önce Denetle</para>
+          </caption>
+        </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <variablelist>
+
+      <varlistentry>
+        <term
+><guilabel
+>Posta Arşivleme Aracısı</guilabel
+></term>
+        <listitem>
+          <para
+>Otomatik arşivlemeyi etkinleştirmek için bu seçeneği seçin. Ayrıntılı bilgi için <ulink url="help:/akonadi_archivemail_agent"
+>Posta Arşivleme Aracısı</ulink
+> belgelendirmesine bakın. Bu el kitabının <link linkend="archiving"
+>Arşivleme</link
+> bölümünü de okumak isteyebilirsiniz. Bu eklenti varsayılan olarak etkindir. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Takip anımsatma aracısı</guilabel
+></term>
+        <listitem>
+          <para
+>Takip anımsatıcılarını etkinleştirmek için bu seçeneği seçin. Ek bilgi için <ulink url="help:/akonadi_followupreminder_agent"
+>Takip Anımsatma Aracısı</ulink
+> belgelendirmesine bakın. Bu eklenti varsayılan olarak etkindir. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Yeni E-posta Bildirimi</guilabel
+></term>
+        <listitem>
+          <para
+>Yeni e-posta bildirimlerini etkinleştirmek için bu seçeneği seçin. “Standart” bildirim iletisinde görüntülenecek alanları uyarlayabilirsiniz. Ayrıca ses sinyalleri (seslendirilen metin, önceden kaydedilmiş sesler) seçebilir, günlük dosyası girdileri oluşturabilirsiniz &etc; Bu eklenti varsayılan olarak etkindir. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Sonra gönder aracısı</guilabel
+></term>
+        <listitem>
+          <para
+>Gecikmeli gönderimi etkinleştirmek için bu seçeneği seçin. Ek bilgi için <ulink url="help:/akonadi_sendlater_agent"
+>Sonra Gönder Aracısı</ulink
+> belgelendirmesine bakın. Bu eklenti varsayılan olarak etkindir. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Birleşik Posta Kutusu Aracısı</guilabel
+></term>
+        <listitem>
+          <para
+>Bir “birleşik” posta kutuları kümesi oluşturmak için bu seçeneği seçin. &kmail; bunlardan üçünü kendiliğinden oluşturur: Gelen Kutusu, Taslaklar ve Gönderilen. Hem bir Yerel Klasörler gelen kutusu hem de bir veya daha çok &IMAP; gelen kutusu hedefi tanımladıysanız &kmail;, tüm bu gelen kutusu dosyalarını birleştirilmiş tek bir sanal Gelen Kutusu klasörü olarak görüntüler. Yapılandırma iletişim kutusunu kullanarak ek sanal posta kutuları oluşturabilir ve her birini uygun gördüğünüz gibi uyarlayabilirsiniz. Bu eklenti varsayılan olarak devre dışıdır. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Kişileri kendiliğinden ekle</guilabel
+></term>
+        <listitem>
+          <para
+>Yeni bir kişiye e-posta gönderdiğinizde yeni adresleri adres defterlerinizden birine eklemek için bu seçeneği seçin. Adres defterlerini kimliklerle ilişkilendirmek için yapılandırma iletişim kutusunu kullanın. Bu eklenti varsayılan olarak devre dışıdır. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Göndermeden Önce Denetle</guilabel
+></term>
+        <listitem>
+          <para
+>Bir iletiyi gerçekten göndermeden önce birkaç kural uygulamak için bu seçeneği seçin. Bu eklenti varsayılan olarak etkindir ve iletinin birden çok kopyasını aynı kişiye göndermeye çalıştığınızda sizi kendiliğinden bilgilendirir. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Adresi Onayla</guilabel
+></term>
+        <listitem>
+          <para
+>Giden iletilerde adres elemesini etkinleştirmek için bu seçeneği seçin. Tanımlı her kimlik için bir beyaz liste ve/veya kara liste tanımlamak üzere yapılandırma iletişim kutusunu kullanın. Bu eklenti varsayılan olarak devre dışıdır. </para>
+        </listitem>
+      </varlistentry>
+
+    </variablelist>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="configure-plugins-composer">
+    <title
+>Oluşturucu/Düzenleyici</title>
+    <screenshot>
+      <screeninfo
+>Eklentiler: 2. Resim</screeninfo>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="plugin02.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Eklentiler: 2. Resim</phrase>
+          </textobject>
+          <caption>
+            <para
+>Oluşturucu &amp; Düzenleyici</para>
+          </caption>
+        </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <variablelist>
+
+      <varlistentry>
+        <term
+><guilabel
+>Dış Düzenleyiciyi Aç</guilabel
+></term>
+        <listitem>
+          <para
+>Oluşturucuyu, başladığında bir dış metin düzenleyicisi açmaya zorlamak için bu seçeneği seçin. Çağrılacak düzenleyiciyi belirtmek için bu eklentinin yapılandırma iletişim kutusunu kullanın. Bu eklenti varsayılan olarak devre dışıdır. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Kendiliğinden Düzeltme</guilabel
+></term>
+        <listitem>
+          <para
+>Oluşturucuya <menuchoice
+><guimenu
+>Araçlar</guimenu
+> <guimenuitem
+>Metni Kendiliğinden Düzelt &gt;</guimenuitem
+></menuchoice
+> işlevini eklemek için bu seçeneği seçin. Bu eklenti varsayılan olarak devre dışıdır ve görünüşe göre hâlâ yapım aşamasındadır. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>BÜYÜK/küçük Harf Değiştir</guilabel
+></term>
+        <listitem>
+          <para
+>Oluşturucuya <menuchoice
+><guimenu
+>Düzen</guimenu
+> <guimenuitem
+>BÜYÜK/küçük Harf Değiştir &gt;</guimenuitem
+></menuchoice
+> işlevini eklemek için bu seçeneği seçin. Bu eklenti varsayılan olarak devre dışıdır. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>E-posta Ekle</guilabel
+></term>
+        <listitem>
+          <para
+>Oluşturucuya <menuchoice
+><guimenu
+>Düzen</guimenu
+> <guimenuitem
+>E-posta Ekle…</guimenuitem
+></menuchoice
+> işlevini eklemek için bu seçeneği seçin. Bu, bir adres defterinden seçilen e-posta adresini, yalnızca imleci götürüp &LMB; ile tıklayarak iletinizin gövdesine eklemenizi sağlar. Bu eklenti varsayılan olarak devre dışıdır. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Ayrılamaz Boşluk Ekle</guilabel
+></term>
+        <listitem>
+          <para
+>Oluşturucuya <menuchoice
+><guimenu
+>Düzen</guimenu
+> <guimenuitem
+>Ayrılamaz Boşluk Ekle</guimenuitem
+></menuchoice
+> işlevini eklemek için bu seçeneği seçin. Bu eklenti varsayılan olarak devre dışıdır. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Kısa URL Ekle</guilabel
+></term>
+        <listitem>
+          <para
+>Henüz pek de işlevsel olmayan küçük bir kod parçası eklemek için bu seçeneği seçin. Bu eklenti hâlâ yapım aşamasındadır ve varsayılan olarak devre dışıdır. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Özel Karakter Ekle</guilabel
+></term>
+        <listitem>
+          <para
+>Oluşturucuya <menuchoice
+><guimenu
+>Düzen</guimenu
+> <guimenuitem
+>Özel Karakter Ekle…</guimenuitem
+></menuchoice
+> işlevini eklemek için bu seçeneği seçin. Bu eklenti varsayılan olarak etkindir. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Tez Metin</guilabel
+></term>
+        <listitem>
+          <para
+>Oluşturucuya <menuchoice
+><guimenu
+>Görünüm</guimenu
+> <guimenuitem
+>Kod Parçacıkları</guimenuitem
+></menuchoice
+> özelliğini eklemek için bu seçeneği seçin. Bu eklenti varsayılan olarak etkindir. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Metni Paylaş</guilabel
+></term>
+        <listitem>
+          <para
+>Oluşturucuya <menuchoice
+><guimenu
+>İleti</guimenu
+> <guimenuitem
+>E-posta Metnini Paylaş &gt;</guimenuitem
+></menuchoice
+> işlevini eklemek için bu seçeneği seçin. Dört seçenek sunulur: Nextcloud, Pastebin, Bluetooth ve E-posta (ikinci bir oluşturucu penceresi açar). Bu eklenti varsayılan olarak devre dışıdır. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Metni Yakınlaştır/Uzaklaştır</guilabel
+></term>
+        <listitem>
+          <para
+>Oluşturucuya <menuchoice
+><guimenu
+>Düzen</guimenu
+> <guimenuitem
+>Yakınlaştır/Uzaklaştır… &gt;</guimenuitem
+></menuchoice
+> işlevini eklemek için bu seçeneği seçin. Bu eklenti varsayılan olarak devre dışıdır. </para>
+        </listitem>
+      </varlistentry>
+
+    </variablelist>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="configure-plugins-grammar">
+    <title
+>Dil Bilgisi Denetimi/Üst Bilgi Biçimleri</title>
+    <screenshot>
+      <screeninfo
+>Eklentiler: 3. Resim</screeninfo>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="plugin03.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Eklentiler: 3. Resim</phrase>
+          </textobject>
+          <caption>
+            <para
+>Dil Bilgisi Denetleyicileri &amp; Üst Bilgi Biçimleri</para>
+          </caption>
+        </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <variablelist>
+
+      <varlistentry>
+        <term
+><guilabel
+>Fransızca Dil Bilgisi Denetleyicisi</guilabel
+></term>
+        <listitem>
+          <para
+>Oluşturucu penceresine <menuchoice
+><guimenu
+>Araçlar</guimenu
+> <guimenuitem
+>Dil Bilgisini Denetle (Grammalecte)</guimenuitem
+></menuchoice
+> seçeneğini eklemek için bu seçeneği seçin. Bu seçenek özeldir ve yalnızca Fransızca içindir. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Dil Bilgisi Denetleyicisi (Language Tool)</guilabel
+></term>
+        <listitem>
+          <para
+>Oluşturucu penceresine <menuchoice
+><guimenu
+>Araçlar</guimenu
+> <guimenuitem
+>Dil Bilgisini Denetle (Language Tool)</guimenuitem
+></menuchoice
+> seçeneğini eklemek için bu seçeneği seçin. Bu, pek çok farklı dilde dil bilgisi denetimini destekleyen çok amaçlı bir araçtır. </para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <para
+>Aşağıdaki altı eklenti, <guimenu
+>Görünüm</guimenu
+> menüsünden hangi üst bilgi biçimlerinin seçilebileceğine karar vermenizi sağlar. Daha fazla bilgi için “&kmail; Kullanımı” bölümündeki <link linkend="the-preview-pane-headers"
+>çeşitli üst bilgi görünümlerinin açıklamasına</link
+> bakın. </para>
+
+    <variablelist>
+
+      <varlistentry>
+        <term
+><guilabel
+>Kısa Üst Bilgi Biçimi</guilabel
+></term>
+        <listitem>
+          <para
+>“Kısa” üst bilgilerin görüntülenmesini etkinleştirmek için bu seçeneği seçin. Bu eklenti varsayılan olarak etkindir. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Varsayılan Grantlee Üst Bilgi Biçimi</guilabel
+></term>
+        <listitem>
+          <para
+>“KMail 5.2” üst bilgilerinin görüntülenmesini etkinleştirmek için bu seçeneği seçin. Bu eklenti varsayılan olarak etkindir. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Süslü Üst Bilgi Biçimi</guilabel
+></term>
+        <listitem>
+          <para
+>“Süslü” üst bilgilerin görüntülenmesini etkinleştirmek için bu seçeneği seçin. Bu eklenti varsayılan olarak etkindir. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Grantlee Üst Bilgi Biçimi</guilabel
+></term>
+        <listitem>
+          <para
+>“Sevimli” üst bilgilerin görüntülenmesini etkinleştirmek için bu seçeneği seçin. Bu eklenti varsayılan olarak etkindir. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Uzun Üst Bilgi Biçimi</guilabel
+></term>
+        <listitem>
+          <para
+>“Uzun” üst bilgilerin görüntülenmesini etkinleştirmek için bu seçeneği seçin. Bu eklenti varsayılan olarak devre dışıdır. (Uzun üst bilgiler standart üst bilgilere benzer; ancak “Reply-to” gibi daha az yaygın bazı üst bilgileri de varsa görüntüler.) </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Standartlar Üst Bilgi Biçimi</guilabel
+></term>
+        <listitem>
+          <para
+>“Standart” üst bilgilerin görüntülenmesini etkinleştirmek için bu seçeneği seçin. Bu eklenti varsayılan olarak devre dışıdır. (Standart üst bilgiler, Süslü üst bilgilerle aynıdır; ancak gölgeli arka planı yoktur.) </para>
+        </listitem>
+      </varlistentry>
+
+    </variablelist>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="configure-plugins-misc">
+    <title
+>İleti Görüntüleyicisi/Çeşitli</title>
+    <screenshot>
+      <screeninfo
+>Eklentiler: 4. Resim</screeninfo>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="plugin04.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Eklentiler: 4. Resim</phrase>
+          </textobject>
+          <caption>
+            <para
+>İleti Görüntüleyicisi &amp; Çeşitli</para>
+          </caption>
+        </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <para
+>Sonraki altı eklentinin tümü, yalnızca bir araç çubuğu düğmesiyle çağrılabilen özel işlevler sağlar. Bu eklentilerden birini seçtikten veya devre dışı bıraktıktan sonra bu işlevlerle ilişkili araç çubuğu düğmelerini eklemek veya kaldırmak için <menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+><inlinemediaobject
+><imageobject
+><imagedata fileref="configurebutton.png" format="PNG"/></imageobject
+></inlinemediaobject
+> Araç Çubuklarını Yapılandır… </guimenuitem
+> </menuchoice
+> iletişim kutusunu kullanın. </para>
+
+    <variablelist>
+
+      <varlistentry>
+        <term
+><guilabel
+>Etkinlik Oluştur</guilabel
+></term>
+        <listitem>
+          <para
+>Bir &kmail; iletisini görüntülerken takvim etkinliği oluşturulmasına izin vermek için bu seçeneği seçin. Bu eklenti varsayılan olarak devre dışıdır. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Not Oluştur</guilabel
+></term>
+        <listitem>
+          <para
+>Bir &kmail; iletisini görüntülerken &kontact; notu oluşturulmasına izin vermek için bu seçeneği seçin. Bu eklenti varsayılan olarak devre dışıdır. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Yapılacak Ögesi Oluştur</guilabel
+></term>
+        <listitem>
+          <para
+>Bir &kmail; iletisini görüntülerken &korganizer; içinde yapılacak ögesi oluşturulmasına izin vermek için bu seçeneği seçin. Bu eklenti varsayılan olarak devre dışıdır. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>URL Genişlet</guilabel
+></term>
+        <listitem>
+          <para
+>“URL Genişlet” işlevini etkinleştirmek için bu seçeneği seçin. Bu eklenti varsayılan olarak etkindir. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Dış betik</guilabel
+></term>
+        <listitem>
+          <para
+>Araç çubuğundan yürütülebilir bir komut çağrılmasına izin vermek için bu seçeneği seçin. Yürütülebilir dosyayı seçmek ve ona bir ad vermek için ilişkili yapılandırma iletişim kutusunu kullanın. Seçtiğiniz ad sonradan araç çubuğuna bir düğme olarak eklenebilir; böylece betiği istediğiniz zaman çağırabilirsiniz. Bu eklenti varsayılan olarak devre dışıdır. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Çevirmen</guilabel
+></term>
+        <listitem>
+          <para
+><link linkend="using-the-translator"
+>Çevirmen işlevi</link
+>, oluşturucuda varsayılan olarak kullanılabilir. Çevirmeni ileti ön izleme penceresinde kullanılabilir yapmak için bu eklentiyi (araç çubuğu yoluyla) kullanın. Bu eklenti varsayılan olarak etkindir. </para>
+        </listitem>
+      </varlistentry>
+
+    </variablelist>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <para
+>Sonraki dört öge gerçekte eklenti değildir; yerleşik &kmail; işlevleridir. Bunların her biri, işlev adının yanında görünen <guibutton
+>&nbsp;<inlinemediaobject
+><imageobject
+> <imagedata fileref="configurebutton.png" format="PNG"/></imageobject
+> </inlinemediaobject
+>&nbsp;</guibutton
+> düğmesi kullanılarak ayrı ayrı yapılandırılabilir. Bu yapılandırma değişkenlerinin etkili olması için yeniden başlatmaya gerek yoktur. </para>
+
+    <variablelist>
+
+      <varlistentry>
+        <term
+><guilabel
+>DKIM Denetleyicisi</guilabel
+></term>
+        <listitem>
+          <para
+>Bu iletişim kutusu, DomainKeys Identified Mail (DKIM) işlemesini denetlemenizi sağlar. DKIM, belirli bir iletinin, geldiğini öne sürdüğü internet alan adından kaynaklandığı konusunda size güvence verebilen bir şifreleme protokolüdür. Gönderen DKIM’i düzgünce ayarladıysa ve burada DKIM etkinse ileti ön izleme penceresinin altındaki durum çubuğunda bir “DKIM geçerli” iletisi ve bazen iletiyi imzalayan varlığın adını görürsünüz. </para>
+          <note
+><para
+>Bu seçeneği etkinleştirirseniz “Kayıt Anahtarını Kaydet” etiketli döndürme kutusundaki varsayılan değeri (“Hiçbir şey”) başka bir değerle değiştirdiğinizden emin olun. Bu değişken “Hiçbir şey” olarak ayarlıysa DKIM Denetleyicisi doğru çalışmaz. </para
+></note>
+          <para
+>&nbsp;</para
+><!-- add whitespace -->
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Çöp Klasörünün Süresini Geçir</guilabel
+></term>
+        <listitem>
+          <para
+>Çöp klasörlerinizin süre dolumu ölçütlerini ayarlamak için bu yapılandırma iletişim kutusunu kullanın. Daha fazla bilgi için <link linkend="folders-properties-expiry"
+>“Klasör Özellikleri”</link
+> belgelendirmesine bakın. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Klasör Ayarları</guilabel
+></term>
+        <listitem>
+          <para
+>Birkaç farklı klasör için özel klasör özelliklerini aynı anda ayarlamak üzere bu yapılandırma iletişim kutusunu kullanın. Değiştirilecek klasörleri soldaki, tüm klasörlerinizin ağaç görünümünden; ayarlanacak özellikleri ise <link linkend="folders-properties-window"
+>“Klasör Özellikleri”</link
+> iletişim kutusunun Genel, Görünüm, Şablonlar ve Süre Dolumu sekmelerinden seçebilirsiniz. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Gravatar</guilabel
+></term>
+        <listitem>
+          <para
+>Gravatar (Globally Recognized Avatar) desteğini etkinleştirmek veya devre dışı bırakmak için bu yapılandırma iletişim kutusunu kullanın. </para>
+        </listitem>
+      </varlistentry>
+
+    </variablelist>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="configure-plugins-tools">
+        <title
+>Araçlar</title>
+
+    <screenshot>
+      <screeninfo
+>Eklentiler: 5. Resim</screeninfo>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="plugin05.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>Eklentiler: 5. Resim</phrase>
+          </textobject>
+          <caption>
+            <para
+>Araçlar &amp; Web İşletkesi</para>
+          </caption>
+        </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <variablelist>
+
+      <varlistentry>
+        <term
+><guilabel
+>Antispam</guilabel
+></term>
+        <listitem>
+          <para
+><guimenu
+>Araçlar</guimenu
+> menüsüne <link linkend="the-anti-spam-wizard"
+>Antispam Sihirbazı</link
+>’nı eklemek için bu seçeneği seçin. Bu eklenti varsayılan olarak devre dışıdır. Antispam yazılımını kurduktan sonra bu eklentinin güvenle devre dışı bırakılabileceğini unutmayın; eklenti yalnızca antispam yazılımını kurmak için gereklidir, çalıştırmak için değil. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Antivirüs</guilabel
+></term>
+        <listitem>
+          <para
+><guimenu
+>Araçlar</guimenu
+> menüsüne <link linkend="the-anti-virus-wizard"
+>Virüsten Koruma Sihirbazı</link
+>’nı eklemek için bu seçeneği seçin. Bu eklenti varsayılan olarak devre dışıdır. Virüsten koruma yazılımını kurduktan sonra bu eklentinin güvenle devre dışı bırakılabileceğini unutmayın; eklenti yalnızca virüsten koruma yazılımını kurmak için gereklidir, çalıştırmak için değil. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Uzman Eklenti</guilabel
+></term>
+        <listitem>
+          <para
+>İleti ön izleme penceresine <menuchoice
+><guimenu
+>İleti</guimenu
+> <guimenuitem
+>İleti Yapısını Göster Ctrl+Alt+D</guimenuitem
+></menuchoice
+> işlevini eklemek için bu seçeneği seçin. Bu eklenti varsayılan olarak etkindir. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Etkinlikleri Günlükle</guilabel
+></term>
+        <listitem>
+          <para
+>Varsayılan olarak devre dışı olan Etkinlik Günlüğü işlevini etkinleştirmek için bu seçeneği seçin. Bu eklenti, <guilabel
+>Araçlar</guilabel
+> menüsüne yeni bir <guilabel
+>Etkinlikleri Günlükle</guilabel
+> girdisi ekler. Öncelikle program geliştiricilerinin kullanımı içindir; varsayılan günlük işlevi çok bilgi sağlamaz (çoğu “olay” için yalnızca bir zaman damgası ve “Hazır”). </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>Reklâm Engelleme</guilabel
+></term>
+        <listitem>
+          <para
+>&kmail; uygulamasına <ulink url="https://adblockplus.org"
+>Adblock Plus</ulink
+> süzgeçlerini eklemek için bu seçeneği seçin. Bu eklentiyi etkinleştirmeyi seçerseniz gerçekten istediğiniz süzgeçleri elde etmek için yapılandırma dosyasına ince ayar yapmakla epey zaman harcamaya hazır olun. Bu eklenti varsayılan olarak devre dışıdır. </para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term
+><guilabel
+>İzleme</guilabel
+></term>
+        <listitem>
+          <para
+>Bir &HTML; iletisi uzak içerik indirmek istediğinde &kmail; uygulamasını uzak sunucuya bir “İzleme” (Do Not Track) isteği göndermeye zorlamak için bu seçeneği seçin. “İzleme” isteğinin etkisi, isteği alan web sunucusunun benimsediği ilkeye bağlıdır. Bazı siteler buna uyar, bazıları uymaz. </para>
+          <para
+>Reklâmcıların gözü her yerdedir. &HTML; kodlu iletiler çoğunlukla, gerçekte kılık değiştirmiş bir izleme &URL;’si olan 0 × 0 veya 1 × 1 piksellik bir “görsel” (“izleme pikseli” de denir) içerir. &kmail;, bir web sunucusundan görsel verisi alırken iletiye gömülü &URL;’leri kullanmak zorundadır; sunucu, &URL;’ye gömülü bilgileri kullanarak iletiyi açtığınızı &etc; anlayabilir. </para>
+          <para
+>Bir “İzleme” isteği göndermek gizliliğinizi biraz artırabilir. Ancak izleme piksellerinden kaçınmanın tek kesin yolu, &HTML; iletilerinde kodlanmış uzak görselleri hiçbir zaman indirmemektir. Bu eklenti varsayılan olarak etkindir. </para>
+        </listitem>
+      </varlistentry>
+
+    </variablelist>
+    </sect2>
+
+</sect1>
+
+<sect1 id="configure-non-gui-options">
+<title
+>Kullanıcı arayüzünde bulunmayan seçenekler</title>
+<para
+>Yapılandırma iletişim kutusunda sunulan seçeneklerin dışında, bazı seçenekler yalnızca doğrudan &kmail; yapılandırma dosyasından veya KIOSK yoluyla (&eg; &konsole; içine girilerek) ayarlanabilir. <quote
+>Gizli</quote
+> denen bu yapılandırma seçenekleri, normal &kmail; Ayarlar iletişim kutusuyla değiştirilemez; bir metin düzenleyicisi veya <command
+>kwriteconfig</command
+> programı kullanılarak yapılandırma dosyasında değişiklik yapılmalıdır. Yapılandırma dosyası [Bölüm Adı] biçiminde yazılır ve izleyen satırlar değişkenler ile onların ayarlarıdır. Yapılandırma dosyasını elle düzenliyorsanız değişkenleri eklemeden önce [Bölüm Adı] eklemeniz gerekir. <userinput
+>--group</userinput
+> anahtarını kullandığınız sürece <command
+>kwriteconfig</command
+> bölümü sizin yerinize ekler. </para>
+
+<para
+>&kmail; yapılandırma dosyasının adı <filename
+>kmail2rc</filename
+> dosyasıdır ve ev dizininizde bulunabilir. Konum, işletim sisteminize veya dağıtımınıza göre değişebilir; ancak her zaman <userinput
+><command
+>kf5-config --path config --locate kmail2rc</command
+></userinput
+> komutu çalıştırılarak bulunabilir. Bu bölümün geri kalanında yapılandırma dosyasının <filename
+>/path/to/kmail2rc</filename
+> konumunda bulunduğunu varsayın. </para>
+
+<warning
+><para
+>Bu seçenekleri değiştirirken yapılandırma dosyasını düzenlemeden önce &kmail; uygulamasından çıktığınızdan emin olun. &kmail; uygulamasını ancak yapılandırma dosyasındaki değişiklikleri yaptıktan <emphasis
+>ve kaydettikten</emphasis
+> sonra yeniden başlatın. </para
+></warning>
+
+<variablelist>
+
+<varlistentry>
+<term
+><guilabel
+>SendMDNsWithEmptySender</guilabel
+></term>
+<listitem>
+<para
+>İleti Durumu Bildirimlerini boş bir gönderen dizgesiyle gönderir. Bazı sunucular bu tür iletileri reddedecek biçimde yapılandırılmış olabilir; bu nedenle MDN gönderirken sorun yaşıyorsanız bu seçeneğin false olarak ayarlandığından emin olun. Bu özelliği etkinleştirmek için <quote
+>[MDN]</quote
+> bölümüne şunu ekleyin:</para>
+<itemizedlist>
+<listitem
+><para
+>Yapılandırma dosyası:</para>
+<programlisting
+>SendMDNsWithEmptySender=true</programlisting
+></listitem>
+  <listitem
+><para
+><command
+>kwriteconfig</command
+></para>
+  <para
+><prompt
+>&percnt;</prompt
+> <userinput
+><command
+>kwriteconfig</command
+> <option
+>--file <replaceable
+>/path/to/kmail2rc</replaceable
+> --group MDN --key SendMDNsWithEmptySender true</option
+></userinput
+> </para>
+</listitem>
+</itemizedlist>
+<note
+><para
+>Varsayılan <quote
+>false</quote
+> ayarı aslına bakılırsa internet standartlarına aykırıdır; ancak sunucuların &kmail; tarafından üretilen MDN’leri istenmeyen posta sanarak reddetmesini önlemek gibi pratik nedenlerle böyle ayarlanmıştır.</para
+></note>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>CloseDespiteSystemTray</guilabel
+></term>
+<listitem>
+<para
+>Bu seçenek, normalde uygulamanın çalışmayı sürdürmesini sağlayacak bir sistem tepsisi simgesi yapılandırılmış olsa bile uygulamayı tümüyle kapanacak biçimde yapılandırmanızı sağlar. Özelliği etkinleştirmek için <quote
+>[General]</quote
+> bölümüne şunu ekleyin: </para>
+<itemizedlist>
+<listitem
+><para
+>Yapılandırma dosyası:</para>
+<programlisting
+>CloseDespiteSystemTray=true</programlisting
+></listitem>
+<listitem
+><para
+><command
+>kwriteconfig</command
+></para>
+<para
+><prompt
+>&percnt;</prompt
+> <userinput
+><command
+>kwriteconfig</command
+> <option
+>--file <replaceable
+>/path/to/kmail2rc</replaceable
+> --group General --key CloseDespiteSystemTray true</option
+></userinput
+> </para
+></listitem>
+</itemizedlist>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>disregardUmask</guilabel
+></term>
+<listitem>
+<para
+>1.9’dan önceki sürümlerde &kmail;, tüm ekleri diske 600 olarak ayarlanmış izinlerle kaydederdi &mdash; dosya yalnızca sahibi tarafından okunup yazılabilirdi. Kullanıcı geri bildirimleri üzerine bu, &kmail; 1.9 sürümünde yapılandırılabilir duruma getirildi ve varsayılanlar, dosyalar diske kaydedilirken kullanıcı hesabında ayarlanan umask değerine uyacak biçimde değiştirildi. Bu özelliği etkinleştirmek için <quote
+>[General]</quote
+> bölümüne şunu ekleyin: </para>
+<itemizedlist>
+<listitem
+><para
+>Yapılandırma dosyası:</para>
+<programlisting
+>disregardUmask=true</programlisting
+></listitem>
+<listitem
+><para
+><command
+>kwriteconfig</command
+></para>
+<para
+><prompt
+>&percnt;</prompt
+> <userinput
+><command
+>kwriteconfig</command
+> <option
+>--file <replaceable
+>/path/to/kmail2rc</replaceable
+> --group General --key disregardUmask true</option
+></userinput
+> </para
+></listitem>
+</itemizedlist>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>CheckOutOfOfficeOnStartup</guilabel
+></term>
+<listitem>
+<para
+>Bu seçenek etkinleştirildiğinde &kmail;, her başlangıçta etkin bir ofis dışında yanıtının yapılandırılıp yapılandırılmadığını denetler ve yapılandırılmışsa bir uyarı gösterir. Özelliği devre dışı bırakmak için <quote
+>[OutOfOffice]</quote
+> bölümüne şunu ekleyin: </para>
+<itemizedlist>
+<listitem
+><para
+>Yapılandırma dosyası:</para>
+<programlisting
+>CheckOutOfOfficeOnStartup=false</programlisting
+></listitem>
+<listitem
+><para
+><command
+>kwriteconfig</command
+></para>
+<para
+><prompt
+>&percnt;</prompt
+> <userinput
+><command
+>kwriteconfig</command
+> <option
+>--file <replaceable
+>/path/to/kmail2rc</replaceable
+> --group OutOfOffice --key CheckOutOfOfficeOnStartup false</option
+></userinput
+> </para
+></listitem>
+</itemizedlist>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>AllowOutOfOfficeSettings</guilabel
+></term>
+<listitem>
+<para
+>Kullanıcıların kendi ofis dışında betiklerini sunucuya karşıya yükleyebilmesini istemiyorsanız <quote
+>[OutOfOffice]</quote
+> bölümüne şunu ekleyebilirsiniz: </para>
+<itemizedlist>
+<listitem
+><para
+>Yapılandırma dosyası:</para>
+<programlisting
+>AllowOutOfOfficeSettings=false</programlisting
+></listitem>
+<listitem
+><para
+><command
+>kwriteconfig</command
+></para>
+<para
+><prompt
+>&percnt;</prompt
+> <userinput
+><command
+>kwriteconfig</command
+> <option
+>--file <replaceable
+>/path/to/kmail2rc</replaceable
+> --group OutOfOffice --key AllowOutOfOfficeSettings false</option
+></userinput
+> </para
+></listitem>
+</itemizedlist>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>AllowOutOfOfficeUploadButNoSettings</guilabel
+></term>
+<listitem>
+<para
+>Kullanıcılarınızın kendi ofis dışında betiklerini karşıya yüklemesine izin vermek; ancak yanıt verilecek alan adını ve istenmeyen postaya yanıt verme ayarını değiştirebilmelerini istemiyorsanız <quote
+>[OutOfOffice]</quote
+> bölümüne şunu ekleyebilirsiniz: </para>
+<itemizedlist>
+<listitem
+><para
+>Yapılandırma dosyası:</para>
+<programlisting
+>AllowOutOfOfficeUploadButNoSettings=true</programlisting
+></listitem>
+<listitem
+><para
+><command
+>kwriteconfig</command
+></para>
+<para
+><prompt
+>&percnt;</prompt
+> <userinput
+><command
+>kwriteconfig</command
+> <option
+>--file <replaceable
+>/path/to/kmail2rc</replaceable
+> --group OutOfOffice --key AllowOutOfOfficeUploadButNoSettings true</option
+></userinput
+> </para
+></listitem>
+</itemizedlist>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>OutOfOfficeDomain</guilabel
+></term>
+<listitem>
+<para
+>Kullanıcı, tatil (ofis dışında) betiklerini düzenlerken bu tür yanıtların gönderimini sınırlamak üzere bir alan adı belirtebilir. İlgili düğmeyle ofis dışında yapılandırma iletişim kutusuna varsayılanları uygulamak, kullanıcı değiştirmişse bu alan adını geri yükler. Bu ayarı varsayılan bir değerle önceden yüklemek için <quote
+>[OutOfOffice]</quote
+> bölümüne şunu ekleyin:</para>
+<itemizedlist>
+<listitem
+><para
+>Yapılandırma dosyası:</para>
+<programlisting
+>OutOfOfficeDomain=myMailDomain.test</programlisting
+></listitem>
+<listitem
+><para
+><command
+>kwriteconfig</command
+></para>
+<para
+><prompt
+>&percnt;</prompt
+> <userinput
+><command
+>kwriteconfig</command
+> <option
+>--file <replaceable
+>/path/to/kmail2rc</replaceable
+> --group OutOfOffice --key OutOfOfficeDomain myMailDomain.test</option
+></userinput
+> </para
+></listitem>
+</itemizedlist>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>OutOfOfficeReactToSpam</guilabel
+></term>
+<listitem>
+<para
+>Varsayılan olarak, istenmeyen posta olarak imlenmiş iletilere ofis dışında yanıtı gönderilmez. Bu davranışı geçersiz kılmak için [OutOfOffice] bölümüne şunu ekleyin:</para>
+<itemizedlist>
+<listitem
+><para
+>Yapılandırma dosyası:</para>
+<programlisting
+>OutOfOfficeReactToSpam=true</programlisting
+></listitem>
+<listitem
+><para
+><command
+>kwriteconfig</command
+></para>
+<para
+><prompt
+>&percnt;</prompt
+> <userinput
+><command
+>kwriteconfig</command
+> <option
+>--file <replaceable
+>/kmail2rc/yolu</replaceable
+> --group OutOfOffice --key OutOfOfficeReactToSpam true</option
+></userinput
+> </para
+></listitem>
+</itemizedlist>
+</listitem>
+</varlistentry>
+</variablelist>
+</sect1>
+
+</chapter>

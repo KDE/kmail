@@ -1,0 +1,622 @@
+<chapter id="credits-and-licenses">
+
+<chapterinfo>
+<authorgroup>
+<author
+>&Daniel.Naber; &Daniel.Naber.mail; </author>
+<author
+>&David.Rugge; &David.Rugge.mail; </author>
+<author
+>&Scarlett.Clark; &Scarlett.Clark.mail; </author>
+<author
+>&David.Bryant; &David.Bryant.mail; </author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+<date
+>2021‒09‒10</date>
+<releaseinfo
+>5.14.2 (Uygulamalar 20.04.2)</releaseinfo>
+</chapterinfo>
+
+<title
+>Emeği Geçenler ve Lisans</title>
+
+<para
+>&kmail;: Telif hakkı &kmail; geliştiricileri, 1997–2021</para
+>&underGPL; &underFDL; <sect1 id="team">
+<title
+>Program Geliştirme Takımı</title>
+<!-- please keep in sync with the authors list in the "Help ==
+> About KMail" widget. -->
+<!-- Refer to program module aboutdata.cpp and git log history when revising this section. -->
+
+<para
+>&kmail; uygulamasını ilk olarak oluşturan ve onu 1997’deki doğumundan <emphasis
+>yaklaşık</emphasis
+> 2005’e kadar süren erken çocukluğu boyunca büyüten, en çok övgüyü hak eden kişiler bunlardır. &kmail; uygulamasının ebeveynleri sayılabilirler. İçlerinden birkaçı bugün hâlâ projeye kod ve hata düzeltmeleriyle katkıda bulunuyor.</para>
+
+<itemizedlist>
+<listitem
+><para
+>Laurent Montel (montel at kde org): Bakımcı</para
+></listitem>
+<listitem
+><para
+>Ingo Klöcker (kloecker at kde org): Eski bakımcı, hâlâ etkin</para
+></listitem>
+<listitem
+><para
+>Thomas McGuire (mcguire at kde org): Eski bakımcı</para
+></listitem>
+<listitem
+><para
+>Don Sanders (sanders at kde org): Eski ortak bakımcı</para
+></listitem>
+<listitem
+><para
+>Stefan Taferner (taferner at kde org): Özgün yazar</para
+></listitem>
+<listitem
+><para
+>Michael Häckel (haeckel at kde org): Eski bakımcı</para
+></listitem>
+<listitem
+><para
+>Till Adam (till at adam-lilienthal de): Eski çekirdek geliştirici</para
+></listitem>
+<listitem
+><para
+>Volker Krause (vkrause at adam-lilienthal de): Çekirdek geliştirici</para
+></listitem>
+<listitem
+><para
+>Carsten Burghardt (burghardt at kde org): Eski çekirdek geliştirici</para
+></listitem>
+<listitem
+><para
+>Marc Mutz (mutz at kde org): Eski çekirdek geliştirici</para
+></listitem>
+<listitem
+><para
+>Daniel Naber (daniel naber at t-online de): Belgelendirme</para
+></listitem>
+<listitem
+><para
+>Zack Rusin (zack at kde org): Eski çekirdek geliştirici</para
+></listitem>
+<listitem
+><para
+>Toyohiro Asukai (toyohiro at ksmplus com): Japonca desteği</para
+></listitem>
+<listitem
+><para
+>Waldo Bastian (bastian at kde org): Çok sayıda teknik düzeltme</para
+></listitem>
+<listitem
+><para
+>Ryan Breen (ryan at ryanbreen com): Sistem tepsisi bildirimi</para
+></listitem>
+<listitem
+><para
+>Steven Brown (swbrown at ucsd edu): PGP yaması</para
+></listitem>
+<listitem
+><para
+>Matthias Kalle Dalheimer (kalle at kde org): Şifreleme desteği</para
+></listitem>
+<listitem
+><para
+>Matt Douhan (matt at fruitsalad org): İyileştirilmiş iç program belgelendirmesi</para
+></listitem>
+<listitem
+><para
+>Cristi Dumitrescu (cristid at chip ro)</para
+></listitem>
+<listitem
+><para
+>David Faure (faure at kde org): Büyük katkıda bulunan, hâlâ etkin</para
+></listitem>
+<listitem
+><para
+>Philippe Fremy (pfremy at chez com)</para
+></listitem>
+<listitem
+><para
+>Kurt Granroth (granroth at kde org): maildir desteğini ekledi</para
+></listitem>
+<listitem
+><para
+>Andreas Gungl (a gungl at gmx de): PGP 6 desteği ve şifreleme desteğinde ek iyileştirmeler</para
+></listitem>
+<listitem
+><para
+>Steffen Hansen (hansen at kde org)</para
+></listitem>
+<listitem
+><para
+>Igor Janssen (rm at linux ru net)</para
+></listitem>
+<listitem
+><para
+>Matt Johnston (matt at caifex org)</para
+></listitem>
+<listitem
+><para
+>Christer Kaivo-oja (whizkid at telia com)</para
+></listitem>
+<listitem
+><para
+>Lars Knoll (knoll at kde org): Özgün şifreleme desteği, PGP 2 ve PGP 5 desteği</para
+></listitem>
+<listitem
+><para
+>J. Nick Koston (bdraco at darkorb net): GnuPG desteği</para
+></listitem>
+<listitem
+><para
+>Stephan Kulow (coolo at kde org): Büyük katkıda bulunan</para
+></listitem>
+<listitem
+><para
+>Guillaume Laurent (glaurent at telegraph-road org)</para
+></listitem>
+<listitem
+><para
+>Sam Magnuson (sam at trolltech com)</para
+></listitem>
+<listitem
+><para
+>Matt Newell (newellm at proaxis com)</para
+></listitem>
+<listitem
+><para
+>Denis Perchine (dyp at perchine com)</para
+></listitem>
+<listitem
+><para
+>Samuel Penn (sam at bifrost demon co uk)</para
+></listitem>
+<listitem
+><para
+>Carsten Pfeiffer (pfeiffer at kde org): Çeşitli hata düzeltmeleri</para
+></listitem>
+<listitem
+><para
+>Sven Radej (radej at kde org): İyileştirilmiş eşzamansız süreçler</para
+></listitem>
+<listitem
+><para
+>Mark Roberts (mark at taurine demon co uk)</para
+></listitem>
+<listitem
+><para
+>Wolfgang Rohdewald (wrohdewald at dplanet ch)</para
+></listitem>
+<listitem
+><para
+>Espen Sand (espen at kde org): İyileştirilmiş yapılandırma iletişim kutuları</para
+></listitem>
+<listitem
+><para
+>Aaron J. Seigo (aseigo at olympusproject org): Teknik düzeltmeler; not/takvim tümleştirmesi</para
+></listitem>
+<listitem
+><para
+>George Staikos (staikos at kde org): Kodun verimliliğini ve tutarlılığını iyileştirme</para
+></listitem>
+<listitem
+><para
+>Szymon Stefanek (pragma at kvirc net): Yeni ileti listesi ve yeni klasör ağacı</para
+></listitem>
+<listitem
+><para
+>Jason Stephenson (panda at mis net)</para
+></listitem>
+<listitem
+><para
+>Jacek Stolarczyk (jacek at mer chemia polsl gliwice pl)</para
+></listitem>
+<listitem
+><para
+>Roberto S. Teixeira (maragato at kde org)</para
+></listitem>
+<listitem
+><para
+>Bo Thorsen (bo at sonofthor dk): Pek çok değerli katkı</para
+></listitem>
+<listitem
+><para
+>Ronen Tzur (rtzur at shani net)</para
+></listitem>
+<listitem
+><para
+>Mario Weilguni (mweilguni at sime com)</para
+></listitem>
+<listitem
+><para
+>Wynn Wilkes (wynnw at calderasystems com)</para
+></listitem>
+<listitem
+><para
+>Robert D. Williams (rwilliams at kde org)</para
+></listitem>
+<listitem
+><para
+>Markus Wübben (markus wuebben at kde org): Pek çok hatayı giderdi</para
+></listitem>
+<listitem
+><para
+>Karl-Heinz Zimmer (khz at kde org): Büyük katkıda bulunan</para
+></listitem>
+</itemizedlist>
+
+</sect1>
+
+<sect1 id="credits">
+<title
+>Emeği Geçenler: İlk Günler</title>
+
+<para
+>Bunlar, program henüz oldukça gençken oluşturulmasına yardım eden kişilerdir. Onları, &kmail; uygulamasına yaşam hakkında önemli dersler öğreten ve çocuk anne babasının evinden uzaklaştığında ona göz kulak olan cana yakın komşular olarak düşünün.</para>
+
+<itemizedlist>
+<listitem
+><para
+>Sam Abed (earlgreykde at pop netspace net au): Gülümseme ==
+> duygu simgesi işleme</para
+></listitem>
+<listitem
+><para
+>Joern Ahrens (joern ahrens at kdemail net): “İletiyi şu olarak imle” açılır menüsünü iyileştirdi</para
+></listitem>
+<listitem
+><para
+>Tom Albers (toma at kde org): Bugzilla bakımı</para
+></listitem>
+<listitem
+><para
+>Jaime Torres Amate (jtamate at gmail com): Yürütme hızı iyileştirmeleri</para
+></listitem>
+<listitem
+><para
+>Albert Cervera Areny (albertca at hotpop com): Eklerin isteğe bağlı sıkıştırılması</para
+></listitem>
+<listitem
+><para
+>Jonathan Armond (jon armond at gmail com)</para
+></listitem>
+<listitem
+><para
+>Patrick Audley (unknown): Süslü üst bilgilere istenmeyen posta durumunu ekledi</para
+></listitem>
+<listitem
+><para
+>Benjamin Azan (b azan at free fr): Yapılacak durumu işlemeyi gerçekledi</para
+></listitem>
+<listitem
+><para
+>Davide Bettio (davide bettio at kdemail net): Hata düzeltmeleri, kod temizliği</para
+></listitem>
+<listitem
+><para
+>Pradeepto Bhattacharya (pradeepto at kde org): LDAP desteği, bakım</para
+></listitem>
+<listitem
+><para
+>Bruno Bigras (bigras bruno at gmail com)</para
+></listitem>
+<listitem
+><para
+>Bertjan Broeksema (broeksema at kde org): Akonadi’ye büyük katkıda bulunan</para
+></listitem>
+<listitem
+><para
+>David Bryant (davidbryant at gvtc com): Belgelendirme, hâlâ etkin</para
+></listitem>
+<listitem
+><para
+>Albert Astals Cid (aacid at kde org): Önemli katkıda bulunan, hâlâ etkin</para
+></listitem>
+<listitem
+><para
+>Frederick Emmott (fred87 at users sf net): Virüsten koruma desteği</para
+></listitem>
+<listitem
+><para
+>Christophe Giboudeaux (christophe at krop fr): Büyük katkıda bulunan, hâlâ etkin</para
+></listitem>
+<listitem
+><para
+>Sandro Giessl (sgiessl at gmail com): Araç takımı biçemlerini düzeltti</para
+></listitem>
+<listitem
+><para
+>Olivier Goffart (ogoffart at kde org): Hata düzeltmeleri</para
+></listitem>
+<listitem
+><para
+>Severin Greimel (greimel-kde at fs-pw uni-muenchen de): Çeşitli yamalar</para
+></listitem>
+<listitem
+><para
+>Shaheed Haque (shaheedhaque at gmail com): Hata düzeltmeleri</para
+></listitem>
+<listitem
+><para
+>Ingo Heeskens (ingo at fivemile org): Tüm bir klasör için dış başvuru yüklemesini etkinleştirme</para
+></listitem>
+<listitem
+><para
+>Kurt Hindenburg (kurt hindenburg at gmail com): Tüm bir konuyu silme</para
+></listitem>
+<listitem
+><para
+>Heiko Hund (heiko at ist eigentlich net): POP süzgeçleri</para
+></listitem>
+<listitem
+><para
+>Torsten Kasch (tk at genetik uni-bielefeld de): Solaris çökmesi yaması</para
+></listitem>
+<listitem
+><para
+>Jason 'vanRijn' Kasper (vr at movingparts net): Yeni/okunmamış/önemli iletiler için yazı tipi seçimi</para
+></listitem>
+<listitem
+><para
+>Martijn Klingens (klingens at kde org): Tez Arama klavye gezinmesini düzeltti</para
+></listitem>
+<listitem
+><para
+>Christoph Klünter (chris at inferno nadir org): Adres defterinden oluşturucuya sürükleyip bırakmayı düzeltti</para
+></listitem>
+<listitem
+><para
+>Martin Koller (kollix at aon at): Önemli katkıda bulunan</para
+></listitem>
+<listitem
+><para
+>Tobias König (tokoe at kde org): Büyük katkıda bulunan</para
+></listitem>
+<listitem
+><para
+>Nikolai Kosjar (nikolai kosjar at qt io)</para
+></listitem>
+<listitem
+><para
+>Francois Kritzinger (unknown): Yapılandırma iletişim kutusunu iyileştirdi</para
+></listitem>
+<listitem
+><para
+>Danny Kukawka (danny kukawka at bisect de): İyileştirilmiş ileti içe aktarma</para
+></listitem>
+<listitem
+><para
+>Roger Larsson (roger larsson at norran net): Durum çubuğu iletisine ayrıntı ekledi</para
+></listitem>
+<listitem
+><para
+>Michael Leupold (lemma at confuego org)</para
+></listitem>
+<listitem
+><para
+>Thiago Macieira (thiago at kde org)</para
+></listitem>
+<listitem
+><para
+>Andras Mantia (amantia at kde org)</para
+></listitem>
+<listitem
+><para
+>Jonathan Marten (jjm at keelhaul me uk)</para
+></listitem>
+<listitem
+><para
+>Sergio Luis Martins (iamsergio at gmail com)</para
+></listitem>
+<listitem
+><para
+>Jeffrey McGee (jeffreym at cs tamu edu): Pencere yeniden boyutlandırma sorunu yaması</para
+></listitem>
+<listitem
+><para
+>Thomas Moenicke (tm at php-qt org)</para
+></listitem>
+<listitem
+><para
+>Dirk Müller (mueller at kde org): qt-cast eniyilemesi; QUrl() düzeltmesi</para
+></listitem>
+<listitem
+><para
+>Torgny Nyblom (nyblom at kde org): Önemli katkıda bulunan</para
+></listitem>
+<listitem
+><para
+>OpenUsability (contact at openusability org): Kullanılabilirlik sınamaları ve iyileştirmeler</para
+></listitem>
+<listitem
+><para
+>Mario Teijeiro Otero (emeteo at escomposlinux org)</para
+></listitem>
+<listitem
+><para
+>Kevin Ottens (ervin at kde org)</para
+></listitem>
+<listitem
+><para
+>Simon Perreault (nomis80 at nomis80 org): Oluşturucu yapılandırması yaması</para
+></listitem>
+<listitem
+><para
+>Jakob Petsovits (jpetso at gmx at)</para
+></listitem>
+<listitem
+><para
+>Romain Pokrzywka (romain at kdab net)</para
+></listitem>
+<listitem
+><para
+>Bernhard Reiter (bernhard at intevation de): Ägypten ve Kroupware proje yönetimi</para
+></listitem>
+<listitem
+><para
+>Darío Andrés Rodríguez (andresbajotierra at gmail com)</para
+></listitem>
+<listitem
+><para
+>Edwin Schepers (yez at familieschepers nl): İyileştirilmiş &HTML; desteği</para
+></listitem>
+<listitem
+><para
+>Jakob Schröter (cvsci at camaya net): X-Face desteği</para
+></listitem>
+<listitem
+><para
+>Cornelius Schumacher (schumacher at kde org): Büyük katkıda bulunan</para
+></listitem>
+<listitem
+><para
+>Jan Simonson (jan at simonson pp se): PGP 6 desteğinin beta sınaması</para
+></listitem>
+<listitem
+><para
+>Paul Sprakes (kdecvs at sprakes co uk): Hata düzeltmeleri, bağlam menülerini temizleme</para
+></listitem>
+<listitem
+><para
+>Jarosław Staniek (staniek at kde org): MS Windows® uyarlaması</para
+></listitem>
+<listitem
+><para
+>Will Stephenson (wstephenson at kde org): Anlık iletileşme durum göstergesi</para
+></listitem>
+<listitem
+><para
+>Hasso Tepper (hasso at kde org): Alıcılar düzenleyicisinin yerleşimini iyileştirme</para
+></listitem>
+<listitem
+><para
+>Frank Thieme (frank at fthieme net): Hata düzeltmeleri</para
+></listitem>
+<listitem
+><para
+>Patrick S. Vogt (patrick vogt at unibas ch): “Aktarım tamamlandı” durum iletileri için zaman damgası</para
+></listitem>
+<listitem
+><para
+>Jan-Oliver Wagner (jan at intevation de): Ägypten ve Kroupware proje yönetimi</para
+></listitem>
+<listitem
+><para
+>Wolfgang Westphal (wolfgang westphal at gmx de): Adres başına birden çok şifreleme anahtarı</para
+></listitem>
+<listitem
+><para
+>Allen Winter (winter at kde org): Büyük katkıda bulunan, hâlâ etkin</para
+></listitem>
+<listitem
+><para
+>Urs Wolfer (uwolfer at kde org): İyileştirilmiş simge/görsel işleme</para
+></listitem>
+<listitem
+><para
+>Thorsten Zachmann (t zachmann at zagge de): POP süzgeçleri</para
+></listitem>
+<listitem
+><para
+>Thomas Zander (zander at kde org): Pek çok &IMAP; hatasını düzeltti</para
+></listitem>
+
+</itemizedlist>
+
+</sect1>
+
+<sect1 id="documentation">
+<title
+>Belgelendirme</title>
+
+<para
+>&kmail; 5.14.2 güncellemesi: &David.Bryant; &David.Bryant.mail;.</para>
+
+<para
+>&kmail; 4.11 güncellemesi: &Laurent.Montel; &Laurent.Montel.mail; ve &Scarlett.Clark; &Scarlett.Clark.mail;.</para>
+
+<para
+>&kmail; 1.7 güncellemesi: &Ingo.Kloecker; &Ingo.Kloecker.mail; ve &Marc.Mutz; &Marc.Mutz.mail;. Antispam Sihirbazı bölümü: &Andreas.Gungl; &Andreas.Gungl.mail;. Süzgeç günlüğü bölümü: &Andreas.Gungl; &Andreas.Gungl.mail; ve &Brad.Hards; &Brad.Hards.mail;. Ek değişiklikler: &Daniel.Naber; &Daniel.Naber.mail;.</para>
+
+<para
+>&kmail; 1.2–1.5 güncellemesi: &Daniel.Naber; &Daniel.Naber.mail;; <application
+>OpenPGP</application
+> bölümü: &Andreas.Gungl; &Andreas.Gungl.mail; ve &Ingo.Kloecker; &Ingo.Kloecker.mail;; ileti süzgeci bölümü: &Marc.Mutz; &Marc.Mutz.mail;; indirme süzgeci bölümü: &Thorsten.Zachmann; &Thorsten.Zachmann.mail;. Diğer bölümlere çeşitli &kmail; geliştiricileri katkıda bulunmuştur.</para>
+
+<para
+>&kmail; 1.0 belgelendirmesi: &David.Rugge; &David.Rugge.mail;. Özgün belgelendirme: &Bernd.Johannes.Wuebben; &Bernd.Johannes.Wuebben.mail;, Robert Williams <email
+>rwilliams@kde.org</email
+> (Düzenleyen).</para>
+
+<para
+><application
+>Mutt</application
+> belgelendirmesindeki farklı &UNIX; posta biçimleriyle ilgili mükemmel açıklaması için Michael Elkins’e <email
+>me@cs.hmc.edu</email
+> teşekkürler.</para>
+
+<para
+>Diğer e-posta istemcilerinin posta kutularını &kmail; ile kullanma konusunda yönergeler sağladıkları için şu kişilere teşekkürler:</para>
+
+<itemizedlist>
+<listitem
+><para
+>Nik Gaffney <email
+>nik@f0.am</email
+> (<application
+>Mailsmith</application
+>)</para
+></listitem>
+<listitem
+><para
+>David McMillen <email
+>mcmillen@math.bu.edu</email
+> ve Mendel Mobach <email
+>mendel@mobach.nl</email
+> (&Netscape; mail)</para
+></listitem>
+<listitem
+><para
+>Ed Shapard <email
+>shapard@bigfoot.com</email
+> (<application
+>Pegasus</application
+> Mail)</para
+></listitem>
+<listitem
+><para
+>Ray Muir <email
+>rjmuir@ibm.net</email
+> (Forte <application
+>Agent</application
+>)</para
+></listitem>
+</itemizedlist>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> 
+
+</sect1>
+</chapter>
