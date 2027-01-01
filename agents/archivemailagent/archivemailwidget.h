@@ -61,5 +61,3 @@ private:
     bool mChanged = false;
     Ui::ArchiveMailWidget mWidget;
 };
-
-AKONADI_AGENTCONFIG_FACTORY(ArchiveMailAgentConfigFactory, "archivemailagentconfig.json", ArchiveMailWidget)

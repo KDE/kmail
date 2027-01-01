@@ -109,17 +109,17 @@ install(
 install(FILES archivemailagent.desktop DESTINATION "${KDE_INSTALL_DATAROOTDIR}/akonadi/agents")
 install(FILES akonadi_archivemail_agent.notifyrc DESTINATION ${KDE_INSTALL_KNOTIFYRCDIR})
 
-if(BUILD_TESTING)
-    add_subdirectory(autotests)
-endif()
+########## Widgets, shared by the configuration plugin and the tests ##########
 
-########## Configuration ##############
-
-kcoreaddons_add_plugin(archivemailagentconfig
-    INSTALL_NAMESPACE pim6/akonadi/config
+add_library(archivemailagentwidgets STATIC)
+set_target_properties(
+    archivemailagentwidgets
+    PROPERTIES
+        POSITION_INDEPENDENT_CODE
+            ON
 )
 target_sources(
-    archivemailagentconfig
+    archivemailagentwidgets
     PRIVATE
         addarchivemaildialog.cpp
         addarchivemaildialog.h
@@ -137,7 +137,29 @@ target_sources(
         widgets/unitcombobox.h
 )
 target_link_libraries(
+    archivemailagentwidgets
+    PUBLIC
+        archivemailagent
+        KPim6::AkonadiCore
+        KF6::I18n
+)
+if(ENABLE_PCH)
+    target_precompile_headers(archivemailagentwidgets REUSE_FROM archivemailagent)
+endif()
+
+if(BUILD_TESTING)
+    add_subdirectory(autotests)
+endif()
+
+########## Configuration ##############
+
+kcoreaddons_add_plugin(archivemailagentconfig
+    INSTALL_NAMESPACE pim6/akonadi/config
+)
+target_sources(archivemailagentconfig PRIVATE archivemailagentconfig.cpp)
+target_link_libraries(
     archivemailagentconfig
+    archivemailagentwidgets
     archivemailagent
     KPim6::AkonadiCore
     KF6::I18n
