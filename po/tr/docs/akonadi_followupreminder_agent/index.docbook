@@ -1,0 +1,166 @@
+<?xml version="1.0" ?>
+<!DOCTYPE article PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN"
+"dtd/kdedbx45.dtd" [
+  <!ENTITY i18n-followupreminderagent "<application
+>Takip Anımsatma Aracısı</application
+>">
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE">
+]>
+
+<article id="followupreminder" lang="&language;">
+<articleinfo>
+<title
+>&i18n-followupreminderagent; El Kitabı</title>
+<authorgroup>
+<author
+><personname
+> <firstname
+>Laurent</firstname
+> <surname
+>Montel</surname
+> </personname
+> &Laurent.Montel.mail; </author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2014</year>
+<holder
+>&Laurent.Montel;</holder>
+</copyright>
+
+<date
+>2019‒09‒21</date>
+<releaseinfo
+>5.13 (Uygulamalar 19.12)</releaseinfo>
+
+</articleinfo>
+
+<sect1 id="introduction">
+<title
+>Giriş</title>
+
+<para
+>&i18n-followupreminderagent;, posta takibini anımsatan bir Akonadi aracısıdır </para>
+
+<sect2 id="using-kapp">
+<title
+>&i18n-followupreminderagent; Kullanımı</title>
+
+<para
+>Geçerli e-postanızı belirli bir tarihte takip etmek üzere bir anımsatıcı oluşturmanızı sağlayan bir iletişim kutusu açmak için &kmail; oluşturucu penceresinde <menuchoice
+><guimenu
+>Seçenekler</guimenu
+><guimenuitem
+>Takip Anımsatıcısı Oluştur</guimenuitem
+></menuchoice
+> ögesini kullanın.</para>
+
+<screenshot>
+<screeninfo
+>&i18n-followupreminderagent; İletişim Kutusu</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="add-followup-reminder.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&i18n-followupreminderagent; İletişim Kutusu</phrase>
+    </textobject>
+    <caption>
+      <para
+>&i18n-followupreminderagent; İletişim Kutusu</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+
+<para
+>Tarihi &kde; takvim araç takımından seçmek için <guilabel
+>Tarih</guilabel
+> alanının karşısındaki aşağı ok düğmesine basın. Anımsatıcı için kullanılacak takviminizi <guilabel
+>Yapılacakları buraya kaydet</guilabel
+> açılır listesinden seçmek de olanaklıdır.</para>
+<para
+>Zamanladığınız anımsatıcıları kaldırmak için &kmail; içinde <menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>&kmail; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+> ögesini kullanın, <guilabel
+>Eklentiler</guilabel
+> sayfasını seçin ve <guilabel
+>Takip anımsatma aracısı</guilabel
+> ögesinin karşısındaki yapılandırma düğmesine basın. Ardından bir anımsatıcı ögesine &RMB; ile tıklandığında açılan bağlam menüsünden <guimenuitem
+>Sil</guimenuitem
+> eylemini seçin. </para>
+
+<screenshot>
+<screeninfo
+>&i18n-followupreminderagent; Yapılandırması</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="followupreminder-configure.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&i18n-followupreminderagent; Yapılandırması</phrase>
+    </textobject>
+    <caption>
+      <para
+>&i18n-followupreminderagent; Yapılandırması</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+
+</sect2>
+
+<sect2 id="credits">
+
+<title
+>Emeği Geçenler ve Lisans</title>
+
+<para
+>&i18n-followupreminderagent;</para>
+<para
+>Program telif hakkı 2014–2019 &Laurent.Montel; &Laurent.Montel.mail; </para>
+<para
+>Belgelendirme telif hakkı &copy; 2014–2019 &Laurent.Montel; &Laurent.Montel.mail; </para>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </sect2>
+
+</sect1>
+
+</article>
+<!--
+Local Variables:
+mode: xml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+
+vim:tabstop=2:shiftwidth=2:expandtab
+kate: space-indent on; indent-width 2; tab-width 2; indent-mode none;
+-->

@@ -1,0 +1,229 @@
+<?xml version="1.0" ?>
+<!DOCTYPE article PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN"
+"dtd/kdedbx45.dtd" [
+  <!ENTITY i18n-archivemailagent "<application
+>Posta Arşivleme Aracısı</application
+>">
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE">
+]>
+
+<article id="archivemailagent" lang="&language;">
+
+<articleinfo id="archivemailagentinfo">
+
+<title
+>&i18n-archivemailagent; El Kitabı</title>
+
+<authorgroup>
+<author
+><personname
+> <firstname
+>Laurent</firstname
+> <surname
+>Montel</surname
+> </personname
+> <email
+>montel@kde.org</email
+> </author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2013</year>
+<holder
+>Laurent Montel</holder>
+</copyright>
+
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<date
+>2019‒09‒21</date>
+<releaseinfo
+>5.13 (Uygulamalar 19.12)</releaseinfo>
+</articleinfo>
+
+<sect1 id="introduction">
+<title
+>Giriş</title>
+
+<para
+>&i18n-archivemailagent;, posta klasörlerini kendiliğinden arşivlemeyi sağlayan bir Akonadi aracısıdır. </para>
+
+<sect2 id="using-kapp">
+<title
+>&i18n-archivemailagent; Kullanımı</title>
+
+<!-- keep in sync with kmail/menus.docbook reader-tools-configure-automatic-archiving"-->
+<para
+>Posta klasörlerinin otomatik arşivlenmesini ayarlayacağınız bir iletişim kutusu açmak için &kmail; okuyucu penceresinde <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Kendiliğinden Arşivlemeyi Yapılandır…</guimenuitem
+> </menuchoice
+><action
+> ögesini kullanın.</action
+> </para>
+
+<!-- keep in sync with kmail/using.docbook auto-archive -->
+<para
+>Bu, e-postanızı yedeklemenize yardımcı olabilecek güçlü bir araçtır. Kullanmak için <guibutton
+>Ekle…</guibutton
+> düğmesine tıklayın; <guilabel
+>E-posta Arşivi Ekle</guilabel
+> iletişim kutusu açılır.</para>
+
+<screenshot>
+<screeninfo
+>E-posta Arşivi Ekle iletişim kutusu</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="add-archive-mail.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>E-posta Arşivi Ekle iletişim kutusu</phrase>
+    </textobject>
+    <caption>
+      <para
+>E-posta Arşivi Ekle iletişim kutusu</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+
+<itemizedlist>
+<listitem
+><para
+>Önce arşivlemek istediğiniz klasörü seçin.</para
+></listitem>
+<listitem
+><para
+>Kaydetmek istediğiniz biçimi açılır listeden seçin; &eg; <literal role="extension"
+>.tar.bz2</literal
+>. Arşiv dosyasının adı; <userinput
+>Archive_</userinput
+> ön ekinden, seçili klasörün &kmail; klasör listesindeki yolundan, <userinput
+>yıl-ay-gün</userinput
+> biçimindeki tarihten ve seçilen dosya uzantısından oluşur; &eg; <filename
+>Archive_Local Folder_inbox_2019-09-03.tar.bz2</filename
+>. </para
+></listitem>
+<listitem
+><para
+>Varsayılan olarak <guilabel
+>Tüm alt klasörleri arşivle</guilabel
+> etkindir. Yalnızca üst klasörün arşivlenmesini istiyorsanız bunun işaretini kaldırın.</para
+></listitem>
+<listitem
+><para
+>Arşivinizi kaydetmek istediğiniz konumu yazabilir veya klasörü seçmek için <guibutton
+>Dosya penceresini aç</guibutton
+> düğmesine tıklayabilirsiniz.</para
+></listitem>
+<listitem
+><para
+>Ne sıklıkla yedeklemek istediğinizi <guilabel
+>Her birini yedekle</guilabel
+> ögesinin yanındaki açılır menülerden seçin.</para
+></listitem>
+<listitem
+><para
+>Disk alanınız kısıtlıysa <guilabel
+>En çok arşiv sayısı</guilabel
+> için bir sınır ayarlamak isteyebilirsiniz:</para
+></listitem>
+</itemizedlist>
+<para
+>Bir arşiv işi eklediyseniz veya değiştirdiyseniz iletişim kutusu kapatıldıktan sonra iş kendiliğinden yürütülür. </para>
+
+<para
+>Hâlihazırda posta arşivleme işleri eklediyseniz <guilabel
+>Posta Arşivleme Aracısını Yapılandır</guilabel
+> iletişim kutusu bunları listeler ve değiştirmenizi sağlar. </para>
+<screenshot>
+<screeninfo
+>Posta Arşivleme Aracısını Yapılandır</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="configure-archive-mail-agent.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Posta Arşivleme Aracısını Yapılandır</phrase>
+    </textobject>
+    <caption>
+      <para
+>Posta Arşivleme Aracısını Yapılandır</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>Bir işin arşivlenmesini etkinleştirmek veya devre dışı bırakmak için listedeki her girdinin solundaki onay kutusunu kullanabilirsiniz. </para>
+<para
+>Bu yapılandırma iletişim kutusuna sonradan herhangi bir zamanda erişmek için &kmail; ana penceresinde <menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>&kmail; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+> ögesini kullanın, <guilabel
+>Eklentiler</guilabel
+> sayfasını seçin ve <guilabel
+>Posta Arşivleme Aracısı</guilabel
+> ögesinin karşısındaki yapılandırma düğmesine basın. </para>
+<para
+>Bir arşiv işine &RMB; ile tıklandığında açılan bağlam menüsünü kullanarak arşivlerin bulunduğu klasörü açabilir veya arşiv işini hemen başlatabilirsiniz. Bu, aynı gün daha önce oluşturulmuş bir arşivin üzerine bildirimde bulunmadan yazar. </para>
+
+</sect2>
+
+<sect2 id="credits">
+
+<title
+>Emeği Geçenler ve Lisans</title>
+
+<para
+>&i18n-archivemailagent;</para>
+<para
+>Program telif hakkı 2013–2019 Laurent Montel montel@kde.org </para>
+<para
+>Belgelendirme telif hakkı &copy; 2013–2019 Laurent Montel montel@kde.org </para>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </sect2>
+
+</sect1>
+
+</article>
+
+<!--
+Local Variables:
+mode: xml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+
+vim:tabstop=2:shiftwidth=2:expandtab
+kate: space-indent on; indent-width 2; tab-width 2; indent-mode none;
+-->

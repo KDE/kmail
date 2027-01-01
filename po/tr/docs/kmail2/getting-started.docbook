@@ -1,0 +1,822 @@
+<chapter id="getting-started">
+
+<chapterinfo>
+<authorgroup>
+<author
+>&Daniel.Naber; &Daniel.Naber.mail; </author>
+<author
+>&David.Rugge; &David.Rugge.mail; </author>
+<author
+><firstname
+>Michel</firstname
+> <surname
+>Boyer de la Giroday</surname
+> <email
+>michel@klaralvdalens-datakonsult.se</email
+> </author>
+<author
+>&Scarlett.Clark; &Scarlett.Clark.mail; </author>
+<author
+>&David.Bryant; &David.Bryant.mail; </author>
+
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<date
+>2020‒08‒18</date>
+<releaseinfo
+>5.14.2 (Uygulamalar 20.04.2)</releaseinfo>
+</chapterinfo>
+
+
+<title
+>Başlangıç</title>
+
+<para
+>Bu, hemen çalışmaya başlayabilmeniz için &kmail; uygulamasına ve kullanımına kısa bir giriştir. Daha derinlemesine bilgi için <link linkend="using-kmail"
+>&kmail; Kullanımı</link
+> bölümüne bakın.</para>
+
+<sect1 id="account-wizard">
+<title
+>Hesap Sihirbazı</title>
+
+<para
+>&kmail; uygulamasını ilk kez çalıştırdığınızda sizi Hesap Sihirbazı karşılar.</para>
+<note
+><para
+>Hesap sihirbazını herhangi bir anda yeniden çalıştırmanız gerekirse onu <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Hesap Ekle</guimenuitem
+></menuchoice
+> altında bulabilirsiniz.</para
+></note>
+<para
+>Sihirbaz, bir e-posta hesabı oluşturma sürecinde size yol gösterir. Ekranlarınız, sihirbazın kendi başına ne kadarını belirleyebildiğine bağlı olarak değişir. Bu sihirbazı kullanırken karşılaşacağınız ekranların bir özeti aşağıdadır.</para>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+
+<procedure id="procedure-add-an-email-account">
+  <step id="Provide-personal-data">
+    <para
+>Sihirbazın ilk ekranı <guilabel
+>Kişisel verileri sağlayın</guilabel
+> ekranıdır. Temel hesap bilgilerinizi sorar: <guilabel
+>Tam ad</guilabel
+>, <guilabel
+>E-posta adresi</guilabel
+> ve <guilabel
+>Parola</guilabel
+>. Varsayılan olarak <guilabel
+>Sağlayıcı ayarlarını İnternet’te bul</guilabel
+> seçeneği işaretlidir; bu nedenle sihirbaz, gerekli bilgileri e-posta sunucusundan almaya çalışır. Uzman bir kullanıcıysanız ve gelişmiş bir yapılandırma ayarlamak istiyorsanız bu seçeneğin işaretini kaldırın. Bitirdiğinizde <guibutton
+>Sonraki</guibutton
+> düğmesine tıklayın.</para>
+
+    <screenshot>
+    <screeninfo
+>Hesap Sihirbazı</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="accountwizard.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Hesap Sihirbazı</phrase>
+        </textobject>
+        <caption>
+        <para
+>“Kişisel verileri sağlayın” iletişim kutusu</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+
+    <note
+><para
+>GMail hesapları &IMAP; kullanmalıdır. GMail hesabınız için 2 adımlı doğrulamayı etkinleştirdiyseniz ilk hesap kurulumunun bir parçası olarak Google’dan bir doğrulama kodu almanız gerekir. Google, &IMAP; bağlantınızı tümüyle güvenilir olarak imlediğinden &kmail; hesabı oluşturulduktan sonra 2 adımlı doğrulama yapmanız gerekmez.</para
+></note>
+
+    <para
+>&nbsp;</para
+> <!-- whitespace -->
+  </step>
+  <step id="GPG-security">
+
+    <para
+>Sonraki ekran, postanız için şifreleme anahtarlarını ayarlamanıza yardımcı olur.</para>
+
+    <screenshot>
+    <screeninfo
+>Hesap Sihirbazı 2</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="accountwizard2.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Hesap Sihirbazı 2</phrase>
+        </textobject>
+        <caption>
+        <para
+>Şifreleme seçenekleri iletişim kutusu</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+
+    <para
+>İletişiminizi GnuPG ile güvence altına almak istiyorsanız yeni bir anahtar üretip onu herkese açık bir anahtar sunucusunda yayımlayabilir veya var olan bir anahtarı içe aktarabilirsiniz. Yeni bir anahtar çifti üretmeye karar verirseniz onu üretmek için kullanılan parolayı unutmayın. Anahtarı her kullanmak istediğinizde o parolaya gereksiniminiz olur. </para>
+    <para
+>&kmail;, posta gönderirken isteğe bağlı olarak alıcılarınızın şifreleme anahtarlarını arar ve bir anahtar bulunabilirse iletiyi şifreler. &kmail; ayrıca postanızı şifreleme yoluyla imzalayabilir; böylece her alıcı, iletinizin değiştirilmediğini doğrulayabilir. </para>
+    <para
+>&nbsp;</para
+> <!-- whitespace -->
+  </step>
+
+  <step id="Select-account-type">
+    <para
+>Sihirbaz hesap türünü başarıyla belirlediyse bir <guilabel
+>Kurulum tamamlandı</guilabel
+> ekranı görünür. &kmail; tarafından oluşturulan ayarları görüntülemek için <guibutton
+>Ayrıntılar…</guibutton
+> düğmesine tıklayın. Hesabı ayarlamak, sihirbazı tamamlamak ve pencereyi kapatmak için <guibutton
+>Bitir</guibutton
+> düğmesine tıklayın. </para>
+
+    <screenshot>
+    <screeninfo
+>Hesap Sihirbazı 3</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="accountwizard3.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Hesap Sihirbazı 2</phrase>
+        </textobject>
+        <caption>
+        <para
+>Hesap türü seçimi iletişim kutusu</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+
+    <para
+>Sihirbaz hesap türünüzü belirleyemezse <guilabel
+>Hesap Türü Seç</guilabel
+> ekranı görünür. Listeden hesap türünüzü seçin (bilmiyorsanız e-posta sağlayıcınızla iletişime geçmeniz gerekir). Hesap türünüz listelenmiyorsa <guibutton
+>İnternette daha çoğuna bak</guibutton
+> düğmesine tıklayın. Hesap türünüz seçildikten sonra <guibutton
+>Sonraki</guibutton
+> düğmesine tıklayın; <guilabel
+>Kişisel Ayarlar</guilabel
+> ekranı sunulur. </para>
+    <para
+>&nbsp;</para
+> <!-- whitespace -->
+  </step>
+
+  <step id="Personal-settings">
+
+    <para
+>Sihirbaz, internet’te arama yaparak e-posta sunucunuzu bulamadıysa <guibutton
+>Kişisel Ayarlar</guibutton
+> ekranı görünür.</para>
+
+    <screenshot>
+    <screeninfo
+>Hesap Sihirbazı 4</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="accountwizard4.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Hesap Sihirbazı 2</phrase>
+        </textobject>
+        <caption>
+        <para
+>“Kişisel Ayarlar” iletişim kutusu</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+
+    <para
+>Tüm bu bilgileri doğru girdiğinizden emin olun. İletilerinize internet bağlantınız yokken de erişebilmek istiyorsanız <guilabel
+>Çevrim dışı kullanım için tüm iletileri indir</guilabel
+> ögesini seçin (yalnızca &IMAP;). Bitirdiğinizde <guibutton
+>Sonraki</guibutton
+> düğmesine tıklayın. <guilabel
+>Kurulum tamamlandı</guilabel
+> ekranı görünür.</para>
+
+    <para
+>Hesabınız artık ayarlanmıştır; sihirbazı tamamlayıp pencereyi kapatmak için <guibutton
+>Bitir</guibutton
+> düğmesine, hesap ayarlarını gözden geçirmek için <guibutton
+>Ayrıntılar…</guibutton
+> düğmesine tıklayabilirsiniz.</para>
+    <para
+>&nbsp;</para
+> <!-- whitespace -->
+  </step>
+</procedure>
+
+  <para
+>Bir hesabı elle oluşturmak istiyorsanız lütfen bu bölümü okumayı sürdürün. Aksi takdirde güvenle <link linkend="testing-your-setup"
+>Kurulumunuzu Sınama</link
+> bölümüne atlayabilirsiniz.</para>
+
+</sect1>
+
+<sect1 id="manual-configuration-quickstart">
+  <title
+>Elle Yapılandırma için Hızlı Başlangıç</title>
+  <screenshot>
+    <screeninfo
+>Yapılandırma ekranı</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="configure.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Yapılandırma ekranı</phrase>
+        </textobject>
+        <caption>
+        <para
+>&kmail; ana yapılandırma ekranı</para>
+        </caption>
+      </mediaobject>
+  </screenshot>
+  <para
+>&nbsp;</para
+> <!-- whitespace -->
+
+  <para
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+><inlinemediaobject
+><imageobject
+><imagedata fileref="configurebutton.png" format="PNG"/></imageobject
+></inlinemediaobject
+>&kmail; Uygulamasını Yapılandır…</guisubmenu
+></menuchoice
+> penceresi altı bölümden oluşur: <guilabel
+>Hesaplar</guilabel
+>, <guilabel
+>Görünüş</guilabel
+>, <guilabel
+>Oluşturucu</guilabel
+>, <guilabel
+>Güvenlik</guilabel
+>, <guilabel
+>Çeşitli</guilabel
+> ve <guilabel
+>Eklentiler</guilabel
+>. </para>
+
+  <para
+>İleti gönderip almaya başlamak için yalnızca <guilabel
+>Hesaplar</guilabel
+> sayfasındaki bazı ayarları değiştirmeniz gerekir. Yeni bir posta hesabı ayarlamak için atmanız gereken adımların kısa bir özeti aşağıdadır. Daha ayrıntılı bir açıklama için lütfen <link linkend="configure-generalinfo"
+> &kmail; Uygulamasını Yapılandırma</link
+> bölümünü okuyun.</para>
+  <para
+>&nbsp;</para
+> <!-- whitespace -->
+
+  <sect2 id="setting-your-identity">
+    <title
+>Kimliğinizi Ayarlama </title>
+
+    <para
+>Yeni bir kimlik oluşturmak için <guilabel
+>Hesaplar</guilabel
+> sayfasının <guilabel
+>Kimlikler</guilabel
+> sekmesindeki <guilabel
+>Ekle…</guilabel
+> düğmesine tıklayın. Küçük bir açılır pencere görünür.</para>
+
+    <screenshot>
+    <screeninfo
+>Yeni kimlik iletişim kutusu</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="newidentity.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Yeni kimlik iletişim kutusu</phrase>
+        </textobject>
+        <caption>
+        <para
+>Yeni bir kimlik ekleme</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+
+    <para
+>Burada bazı seçenekleriniz vardır. Yeni kimliğe bir ad verin ve kullanılabilir seçeneklerden birini (“Boş alanlarla birlikte” veya “Sistem Ayarları değerlerini kullan”) seçin. Ardından <guilabel
+>Tamam</guilabel
+> düğmesine tıklayın. Kimlik yapılandırma ekranı görünür.</para>
+    <para
+>&nbsp;</para
+> <!-- whitespace -->
+
+    <screenshot>
+    <screeninfo
+>Yeni kimlik iletişim kutusunun devamı</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="newidentity2.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Yeni kimlik iletişim kutusunun devamı</phrase>
+        </textobject>
+        <caption>
+        <para
+>Yeni kimliği yapılandırma</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+> <!-- whitespace -->
+
+    <para
+><guilabel
+>Genel</guilabel
+> sekmesindeki ayarlar oldukça açıktır. <guilabel
+>Adınız</guilabel
+> alanını tam adınızla (&eg; <userinput
+>Ayşe Yılmaz</userinput
+>), <guilabel
+>Kurum</guilabel
+> alanını (isteğe bağlı) uygun bilgiyle doldurun. Ardından <guilabel
+>E-posta adresi</guilabel
+> alanını e-posta adresinizle (&eg; <userinput
+>ayse@example.net</userinput
+>) doldurun. </para>
+    <para
+><application
+>PGP</application
+> veya <application
+>GnuPG</application
+> kullanıyorsanız &openpgp; anahtarlarınızı ve/veya &smime; sertifikalarınızı <link linkend="configure-identity-cryptography"
+><guilabel
+>Şifreleme</guilabel
+></link
+> sekmesinde ayarlayabilirsiniz. </para>
+    <para
+><guilabel
+>Gelişmiş</guilabel
+> ve <guilabel
+>Şablonlar</guilabel
+> sekmeleri, bu kimlikten giden iletilerin nasıl biçimlendirileceğini ve işleneceğini uyarlamak için kullanılabilir. Daha ayrıntılı yönergeler için bkz. <link linkend="configure-generalinfo"
+>&kmail; Uygulamasını Yapılandırma</link
+>. </para>
+    <para
+>İsteğe bağlı olarak <guilabel
+>İmza</guilabel
+> sekmesine gidip imzanızı girin. Bu, tüm iletilerinize kendiliğinden eklenecek kısa bir metindir. <emphasis
+>Sayısal imzalarla</emphasis
+> bir ilgisi yoktur. <guilabel
+>Resim</guilabel
+> sekmesinden, giden iletilerin üst bilgilerine küçük bir kişisel avatar da eklemek isteyebilirsiniz. </para>
+    <para
+>&nbsp;</para
+> <!-- whitespace -->
+
+  </sect2>
+
+<sect2 id="setting-up-your-account">
+  <title
+>Hesabınızı Ayarlama</title>
+
+  <para
+><guilabel
+>Hesaplar</guilabel
+> sayfası, &kmail; uygulamasına e-posta iletilerinizi nasıl göndereceğini ve alacağını söyleyen ayarları da içerir. Bu ayarların pek çoğu, sisteminizin kurulum biçimine ve posta sunucunuzun bulunduğu ağın türüne bağlı olarak büyük ölçüde değişebilir. Hangi ayarı seçeceğinizi veya bir alana ne yazacağınızı bilmiyorsanız <acronym
+>ISP</acronym
+> (internet hizmet sağlayıcınız) veya sistem yöneticinize danışın.</para>
+</sect2>
+
+<sect2 id="sending-mail">
+  <title
+>İleti Gönderme</title>
+  <para
+>Giden posta hesabı oluşturmanın bir yolu şöyledir.</para>
+
+  <screenshot>
+    <screeninfo
+>Giden hesap seçenekleri</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="sending.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Giden hesap seçenekleri</phrase>
+        </textobject>
+        <caption>
+        <para
+>Bir giden e-posta hesabı türü seçme</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+> <!-- whitespace -->
+
+
+  <para
+><guilabel
+>Gönderim</guilabel
+> sekmesindeki <guibutton
+>Ekle…</guibutton
+> düğmesine tıkladığınızda bu ekran görünür. Bilgisayarınız İnternet’e doğrudan bağlıysa büyük olasılıkla &SMTP; seçmek istersiniz. &Sendmail; veya &Microsoft; <acronym
+>EWS</acronym
+> kullanmanız gerekiyorsa lütfen <link linkend="configure-accounts-sending"
+>Yapılandırma</link
+> bölümüne başvurun. Hangi türde giden hesap seçerseniz seçin “Bunu varsayılan giden hesap yap” etiketli kutuyu işaretleyin. (Birden çok e-posta hesabınız varsa bunu sonradan kolayca değiştirebilirsiniz.)</para>
+
+  <para
+><guilabel
+>&SMTP;</guilabel
+> seçeneğini seçip <guibutton
+>✓ Oluştur ve Yapılandır</guibutton
+> düğmesine tıkladığınızda aşağıdaki yapılandırma ekranı görünür.</para>
+  <para
+>&nbsp;</para
+> <!-- whitespace -->
+
+  <screenshot>
+    <screeninfo
+>Gönderim yapılandırma iletişim kutusu</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="sending2.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Gönderim yapılandırma iletişim kutusu</phrase>
+        </textobject>
+        <caption>
+        <para
+>Bir &SMTP; hesabını yapılandırma</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+> <!-- whitespace -->
+
+  <para
+>En azından bir e-posta sunucusu &URI;’si sağlamalısınız. E-posta hizmetiniz ileti göndermeden önce kimlik doğrulaması gerektiriyorsa “Sunucu kimlik doğrulaması gerektiriyor” kutusunu işaretleyin ve e-posta adresinizi ve parolanızı girin. &kmail; uygulamasının parolanızı anımsamasını istiyorsanız “SMTP parolasını depola” kutusunu işaretleyin. Henüz bir cüzdan oluşturmadıysanız bir parola sağlamanız istenir.</para>
+
+  <para
+><guilabel
+>Gelişmiş</guilabel
+> sekmesini seçip <guibutton
+>Kendiliğinden Algıla</guibutton
+> düğmesine tıklayarak SMTP sunucusu bağlantısının çalıştığını doğrulayın. &kmail;, doğru ayarlar (şifreleme, kapı numarası ve kimlik doğrulama yöntemi) için &SMTP; sunucunuzu sorgular. Uygun ayarlar algılandıktan sonra giden hesap kullanıma hazırdır. (&SMTP; bağlantısı ek ince ayar gerektiriyorsa lütfen <link linkend="configure-accounts-sending"
+>Yapılandırma</link
+> bölümüne başvurun.)</para>
+  <para
+>&nbsp;</para
+> <!-- whitespace -->
+
+</sect2>
+
+<sect2 id="receiving-mail">
+  <title
+>İleti Alma</title>
+
+  <para
+>Birincil &kmail; klasöründeki <guilabel
+>Yerel Klasörler</guilabel
+> (gelen kutusu, giden kutusu, gönderilen, çöp, taslaklar ve şablonlar) varsayılan olarak bu sekmede önceden tanımlıdır. Açılır kutuyu kullanarak bu klasörlerin <guilabel
+>Alım Seçenekleri</guilabel
+> ögesini ayarlayabilirsiniz. (&kmail; uygulamasının, iletileri sabit diskinizde depolamak için Maildir biçimini kullandığını unutmayın: Her ileti ayrı bir dosya olarak depolanır. Birincil &kmail; dizininin tam konumu, kurduğunuz &Linux; dağıtımına bağlıdır; ancak büyük olasılıkla ~/.local/share/ içinde bir yerdedir.)</para>
+
+  <para
+>Posta alabileceğiniz bir hesap ayarlamak için <guilabel
+>Alım</guilabel
+> sekmesindeki <guibutton
+>Ekle…</guibutton
+> düğmesine basın. Açılır listeden “Özel Hesap…” ögesini seçin. Ardından hesap türü sorulur. Çoğu kullanıcı <guilabel
+>POP3 E-posta Sunucusu</guilabel
+> veya <guilabel
+>IMAP E-posta Sunucusu</guilabel
+> ögesini seçer. Yerel bir posta kutusu dosyası (<guilabel
+>Mbox</guilabel
+>) kullanmak istiyorsanız lütfen <link linkend="faq-file-locking"
+>dosya kilitlemeyle ilgili SSS</link
+> maddesine bakın.</para>
+
+  <screenshot>
+    <screeninfo
+>Alım yapılandırma iletişim kutusu</screeninfo>
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="receiving.png" format="PNG"/>
+        </imageobject>
+        <textobject>
+          <phrase
+>Alım yapılandırma iletişim kutusu</phrase>
+        </textobject>
+        <caption>
+        <para
+>Bir &IMAP; hesabını yapılandırma</para>
+        </caption>
+      </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+> <!-- whitespace -->
+
+  <para
+>&POP3; veya &IMAP; seçtiyseniz hesap ayarları penceresi görünür. Önce hesabınıza ad vermek için <guilabel
+>Hesap adı</guilabel
+> alanını doldurun. İstediğiniz adı seçebilirsiniz. <guilabel
+>Kullanıcı adı</guilabel
+>, <guilabel
+>Parola</guilabel
+> ve <guilabel
+>Gelen e-posta sunucusu</guilabel
+> (veya <guilabel
+>IMAP sunucusu</guilabel
+>) alanları, <acronym
+>ISP</acronym
+> sağlayıcınızdan veya sistem yöneticinizden aldığınız uygun bilgilerle doldurulmalıdır. &kmail; uygulamasının yeni iletileri kendiliğinden denetlemesini istiyorsanız <guilabel
+>Aralıklı e-posta denetimini etkinleştir</guilabel
+> kutusunu işaretleyin ve istediğiniz zaman aralığını ayarlayın.</para>
+
+  <para
+>Ardından <guilabel
+>Gelişmiş</guilabel
+> sekmesine ve <guibutton
+>Kendiliğinden Algıla</guibutton
+> düğmesine tıklayın. &kmail;, bu hesap için doğru ayarları (şifreleme, kapı numarası ve kimlik doğrulama yöntemi) belirlemek üzere gelen ileti sunucunuzu sorgular.</para>
+
+  <sect3 id="receiving-mail-imap">
+    <title
+>Yalnızca IMAP ile ilgili seçenekler</title>
+
+    <para
+><guilabel
+>Gelişmiş</guilabel
+> yapılandırma sekmesinde <guilabel
+>Klasörleri kendiliğinden sıkıştır</guilabel
+> ögesini işaretlerseniz &kmail;, sildiğiniz iletileri o klasörden ayrılır ayrılmaz sunucudan kaldırır. Aksi takdirde iletiler yalnızca silinmiş olarak imlenir ve klasörleri elle sıkıştırmak size kalır.</para>
+
+  </sect3>
+
+
+  <sect3 id="receiving-mail-pop3">
+    <title
+>Yalnızca POP3 ile ilgili seçenekler</title>
+
+    <para
+>İndirdikten sonra iletilerinizi sunucuda bırakmak istiyorsanız <guilabel
+>Gelişmiş</guilabel
+> yapılandırma sekmesinde <guilabel
+>Alınan iletileri sunucuda bırak</guilabel
+> ögesini seçin. Eski iletilerin indirildikten sonra ne kadar tutulacağını belirtmenin yedi yolu vardır: süresiz (hiçbir seçeneği seçmeyin) veya gün sayısı/ileti sayısı/sunucu tarafındaki gelen kutusunun en büyük boyutu (birini, ikisini veya üçünü birden seçin). Bu kutu işaretlenmezse indirme tamamlandıktan sonra tüm iletiler uzak sunucudan hemen silinir.</para>
+
+    <para
+>Sunucunuz destekliyorsa <guilabel
+>Gelişmiş</guilabel
+> sekmesinde <guilabel
+>E-postaları daha hızlı indirmek için veriyolu kullan</guilabel
+> ögesini de seçebilirsiniz. Güvenli çalıştığından emin olmak için bunu sınayın.</para>
+
+    <para
+><guilabel
+>Gelen</guilabel
+> klasörü, gelen iletiler için varsayılan klasördür. Bunu bir nedenle değiştirmek isterseniz <guilabel
+>Hedef Klasör</guilabel
+> ile yapabilirsiniz. Ancak büyük olasılıkla istediğiniz şey bir <link linkend="filters"
+>süzgeçtir</link
+>.</para>
+
+    <para
+><guilabel
+>Ön komut</guilabel
+> ile, &kmail; uygulamasının postayı almadan önce yürütmesi gereken bir program belirtebilirsiniz. Lütfen tam yolu belirtin (<quote
+>~</quote
+> kullanmayın) ve program geri dönene kadar &kmail; uygulamasının sürdürmeyeceğini unutmayın.</para>
+
+  </sect3>
+
+  <sect3 id="receiving-mail-imap-pop3">
+    <title
+>Hem IMAP hem de POP3 için seçenekler</title>
+
+    <para
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Postayı Denetle</guimenuitem
+></menuchoice
+> ögesini her çağırışınızda bu hesabı denetlemek istiyorsanız <guilabel
+>Alım</guilabel
+> sekmesinde, <guilabel
+>Alım Seçenekleri</guilabel
+> altında <guilabel
+>Elle posta denetimini etkinleştir</guilabel
+> ögesini seçin. Bu seçeneği seçmeseniz bile <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Şurada Posta Denetle &gt; </guimenuitem
+></menuchoice
+> ile bu hesapta yeni ileti olup olmadığını denetleyebilirsiniz.</para>
+
+    <para
+>&kmail;, <guilabel
+>SSL/TLS</guilabel
+> ve <guilabel
+>STARTTLS</guilabel
+> yoluyla şifrelemeyi destekler (kullanılabiliyorsa <guilabel
+>SSL/TLS</guilabel
+> yeğlenmelidir).</para>
+
+    <para
+>&kmail;, dokuz kimlik doğrulama yöntemini destekler:</para>
+
+    <itemizedlist>
+      <listitem
+><para
+><guilabel
+>Düz metin</guilabel
+>, </para
+></listitem>
+      <listitem
+><para
+><guilabel
+>PLAIN</guilabel
+>, </para
+></listitem>
+      <listitem
+><para
+><guilabel
+>LOGIN</guilabel
+>, </para
+></listitem>
+      <listitem
+><para
+><guilabel
+>CRAM-MD5</guilabel
+> (<guilabel
+>DIGEST-MD5</guilabel
+> kullanılamıyorsa önerilir),</para
+></listitem>
+      <listitem
+><para
+><guilabel
+>DIGEST-MD5</guilabel
+> (önerilir),</para
+></listitem>
+      <listitem
+><para
+><guilabel
+>NTLM</guilabel
+>,</para
+></listitem>
+      <listitem
+><para
+><guilabel
+>GSSAPINTLM</guilabel
+>,</para
+></listitem>
+      <listitem
+><para
+><guilabel
+>APOP (Anonim olarak da bilinir)</guilabel
+> ve </para
+></listitem>
+      <listitem
+><para
+><guilabel
+>Gmail</guilabel
+>.</para
+></listitem>
+    </itemizedlist>
+
+    <para
+><guilabel
+>DIGEST-MD5</guilabel
+>, <guilabel
+>CRAM-MD5</guilabel
+> ve <guilabel
+>APOP</guilabel
+> kendi başlarına güvenlidir. Diğer seçenekler, yalnızca <guilabel
+>SSL</guilabel
+> veya <guilabel
+>TLS</guilabel
+> ile birlikte kullanıldığında güvenlidir. <guilabel
+>Düz metin</guilabel
+> seçeneğini yalnızca sunucunuz diğer kimlik doğrulama yöntemlerinin hiçbirini desteklemiyorsa kullanmalısınız. <guilabel
+>Anonim</guilabel
+>, &IMAP; üzerinde desteklenir; ancak <guilabel
+>APOP</guilabel
+> desteklenmez. <guilabel
+>Gmail</guilabel
+> kimlik doğrulaması, yalnızca Google’ın GMail hizmetini kullanan &IMAP; hesapları için kullanılabilir.</para>
+
+    <para
+>Sunucunuzun desteklediği en güvenli ayarları kendiliğinden seçmek için <guilabel
+>Gelişmiş</guilabel
+> sekmesindeki <guibutton
+>Kendiliğinden Algıla</guibutton
+> düğmesini kullanın.</para>
+
+    <para
+>Artık posta almaya hazırsınız. &IMAP; için &kmail; ana penceresindeki klasör ağacında klasörlerinizi açmanız yeterlidir. &kmail; ardından sunucunuza bağlanır ve bulduğu iletileri görüntüler. POP3 için <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Postayı Denetle</guimenuitem
+></menuchoice
+> ögesini kullanın.</para>
+
+  </sect3>
+</sect2>
+
+<sect2 id="testing-your-setup">
+  <title
+>Kurulumunuzu Sınama</title>
+
+  <para
+>Önce, yapılandırmanızı sınamak için kendinize bir ileti göndermelisiniz. İleti göndermek için <keycombo action="simul"
+>&Ctrl;<keycap
+>N</keycap
+></keycombo
+> düğmelerine basın, <guiicon
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-message-new.png" format="PNG"/></imageobject
+></inlinemediaobject
+>&nbsp;Yeni</guiicon
+> düğmesini seçin veya <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Yeni İleti…</guimenuitem
+></menuchoice
+> menü ögesini seçin. <link linkend="the-composer-window"
+>Oluşturucu penceresi</link
+> görünür. <guilabel
+>Kime</guilabel
+> alanını e-posta adresinizle doldurun ve <guilabel
+>Konu</guilabel
+> alanına bir şey yazın. İletiyi <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>İletiyi Gönder</guimenuitem
+> </menuchoice
+> ögesini seçerek gönderin.</para>
+
+  <para
+>E-postanızı denetlemek için <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Postayı Denetle</guimenuitem
+></menuchoice
+> ögesini seçin. Ana pencerenin sağ alt köşesinde bir ilerleme çubuğu, kaç iletinin indirildiğini gösterir. Az önce gönderdiğiniz iletiyi aldıysanız tebrikler! Ancak kurulumunuzu sınarken hata iletileri alırsanız ağ bağlantınızın çalıştığından emin olun ve <menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>&kmail; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+> içindeki ayarlarınızı yeniden denetleyin.</para>
+
+</sect2>
+</sect1>
+
+</chapter>

@@ -1,0 +1,4275 @@
+<chapter id="using-kmail">
+
+<chapterinfo>
+<authorgroup>
+<author
+>&Daniel.Naber; &Daniel.Naber.mail; </author>
+<author
+>&Scarlett.Clark; &Scarlett.Clark.mail; </author>
+<author
+>&David.Bryant; &David.Bryant.mail; </author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<date
+>2020‒09‒12</date>
+<releaseinfo
+>5.14.2 (Uygulamalar 20.04.2)</releaseinfo>
+</chapterinfo>
+
+<title
+>&kmail; Kullanımı</title>
+
+<sect1 id="the-mail-reader-window">
+<title
+>Ana Pencere</title>
+
+<para
+>Ana pencere, &kmail; başlatıldığında görünen penceredir. Varsayılan olarak üç bölmeye ayrılmıştır:</para>
+
+<variablelist>
+<varlistentry>
+<term
+>Klasör Listesi (solda)</term>
+<listitem>
+  <screenshot>
+<screeninfo
+>Klasör Bölmesi</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="folder-example.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Klasör Bölmesi</phrase>
+    </textobject>
+    <caption>
+      <para
+>Klasör Listesi</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+
+<para
+>Bu bölme, ileti klasörlerinizin (diğer e-posta programları bunlara posta kutusu diyebilir) listesini içerir. Bir klasör seçmek için üzerine tıklamanız yeterlidir. Klasördeki iletilerin üst bilgileri İleti Listesi bölmesinde görünür. Klasör listesi, ekranın sol yanının yalnızca küçük bir bölümünü kaplayan kısa bir görünümde ve ekranın sol yanının tamamını kaplayan (ve daha çok klasör gösterebilen) uzun bir görünümde görüntülenebilir. <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>&kmail; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+> iletişim kutusundaki <guilabel
+>Görünüş</guilabel
+>/<guilabel
+>Yerleşim</guilabel
+> sekmesini kullanarak bu iki görünüm arasında geçiş yapabilirsiniz. Klasör bölmesinin üst kısmı, sık kullandığınız klasörlere tez bağlantılar sağlar. Klasörleri buraya sürükleyip bırakın veya &RMB; bağlam menüsündeki <guimenuitem
+>Sık Kullanılan Klasörü Ekle</guimenuitem
+> ögesiyle ekleyin. Klasörlerle ilgili daha çok ayrıntı için lütfen <link linkend="folders"
+>Klasörler Bölümüne</link
+> bakın.</para>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+>İleti Listesi (varsayılan olarak sağ üstte)</term>
+<listitem>
+<screenshot>
+<screeninfo
+>İleti Listesi</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="message.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>İleti Listesi</phrase>
+    </textobject>
+    <caption>
+      <para
+>İleti Listesi (Akıllı Tema)</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+<para
+>Bu bölme, seçili klasördeki iletilerin üst bilgilerini (Konu, Gönderen ve Tarih) listeler. İleti Listesindeki bir ögeye tıklamak o iletiyi seçer ve Ön İzleme bölmesinde görüntüler; iletilere tıklarken &Ctrl; (veya &Shift;) düğmesini basılı tutarak birden çok ileti de seçebilirsiniz.</para>
+
+<para
+><menuchoice
+><guimenu
+>Görünüm</guimenu
+><guimenuitem
+>İleti Listesi</guimenuitem
+> <guimenuitem
+>Tema</guimenuitem
+></menuchoice
+> ögesini seçerek ileti listenizin görünüşünü değiştirin. Burada birkaç seçeneğiniz vardır. </para>
+<itemizedlist>
+  <listitem
+><para
+><guilabel
+>Klasik</guilabel
+>: Tıklanabilir sıralama sütunları olan, geriye uyumlu, yalın bir tek satır.</para
+></listitem>
+  <listitem
+><para
+><guilabel
+>Akıllı</guilabel
+>: Durum simgeleri olan ve sıralama sütunları olmayan, çok satırlı, çok ögeli akıllı bir liste.</para
+></listitem>
+  <listitem
+><para
+><guilabel
+>Tıklanabilir durum ile akıllı</guilabel
+>: Tıklanabilir durum simgeleri olan, çok satırlı, çok ögeli akıllı bir liste.</para
+></listitem>
+  <listitem
+><para
+><guilabel
+>Yapılandır…</guilabel
+>: Kendi İleti Listesi Temanızı özelleştirmenizi sağlar (&eg; tıklanabilir sıralama çubuğuna sütun ekleme veya çubuktan sütun kaldırma).</para
+></listitem>
+</itemizedlist>
+<para
+>Klasik temayı seçtiyseniz sıralamak istediğiniz sütuna tıklayarak iletileri sıralayabilirsiniz; aynı sütuna yeniden tıklarsanız sıralama düzeni artan/azalan arasında değişir. Liste üst bilgisine &RMB; ile tıklamak, listedeki birkaç sütunu göstermenizi veya gizlemenizi sağlayan bir açılır menü gösterir. Sıralama çubuğunda görünen sütunları özelleştirebilirsiniz; ayrıntılar için bkz. <link linkend="customize-messagelist-theme"
+>İleti Listesinin Görünüşünü Yapılandırma</link
+>. </para>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+</listitem>
+</varlistentry>
+<varlistentry id="using-message-preview-pane">
+<term
+>Ön İzleme Bölmesi (varsayılan olarak sağ altta)</term>
+<listitem>
+<screenshot>
+<screeninfo
+>İleti Ön İzleme Bölmesi</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="preview.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>İleti Ön İzleme Bölmesi</phrase>
+    </textobject>
+    <caption>
+      <para
+>Ön İzleme Paneli</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+<anchor id="the-preview-pane-headers"/>
+<para
+>Bu bölme, seçili iletiyi görüntüler. Ön İzleme bölmesini ayarlamanın bazı yolları şunlardır.</para>
+<para
+>Ön İzleme bölmesinin üstünde ileti üst bilgileri görüntülenir. Birkaç görüntüleme seçeneği vardır. <menuchoice
+><guimenu
+>Görünüm</guimenu
+><guisubmenu
+>Üst Bilgiler</guisubmenu
+></menuchoice
+> ögesine gidin ve beğendiğiniz birini bulana kadar deneyin!</para>
+<itemizedlist id="using-header-options">
+  <listitem
+><para
+><guilabel
+>Ayrıntılı Başlıklar</guilabel
+>: İstenmeyen posta durumu/ek bildirimi olan renkli üst bilgi.</para
+></listitem>
+  <listitem
+><para
+><guilabel
+>Özet Başlıklar</guilabel
+>: Başlık ve ayraç içinde Kimden, (varsa) Kopya ve tarih.</para
+></listitem>
+  <listitem
+><para
+><guilabel
+>&kmail; 5.2</guilabel
+>: Bir avatar (varsa) ile birlikte ayrı satırlarda Başlık, Kimden, Kime, (varsa) Kopya ve istenmeyen posta durumu/ekler.</para
+></listitem>
+  <listitem
+><para
+><guilabel
+>Yeni Temalar İndir…</guilabel
+>: Diğer &kmail; kullanıcılarının oluşturduğu özel temaları indirmenizi sağlar.</para
+></listitem>
+</itemizedlist>
+<para
+>Düz metin ile &HTML; arasında geçiş yapmak için bölmenin solundaki çubuğa tıklayın (yalnızca ileti her iki biçimde de kodlanmışsa). Çubuktaki metin, hangi görünümde olduğunuzu bildirir. &HTML; biçimini düz metne yeğliyorsanız <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>&kmail; Uygulamasını Yapılandır…</guimenuitem
+><guisubmenu
+>Güvenlik</guisubmenu
+></menuchoice
+> iletişim kutusu, HTML’yi varsayılan ileti görüntüleme seçeneği olarak seçmenizi sağlar.</para>
+<para
+>İletilerinizde eklerin görünme biçimini değiştirmek isterseniz <menuchoice
+><guimenu
+>Görünüm</guimenu
+> <guisubmenu
+>Ekler</guisubmenu
+></menuchoice
+> ögesine gidin. Seçenekleriniz şunlardır.</para>
+<itemizedlist id="using-attachment-view-options">
+  <listitem
+><para
+><guimenuitem
+>Simge olarak</guimenuitem
+>: Tüm ekler, iletinin altında simge olarak görünür.</para
+></listitem>
+  <listitem
+><para
+><guimenuitem
+>Akıllı</guimenuitem
+>: İleti, satır içinde görüntülenmelerini önermediği sürece ekleri simge olarak gösterir. Yazdığınız iletilerde belirli eklerin satır içinde gösterilmesini, <link linkend="the-composer-window"
+>oluşturucu penceresinde</link
+> ekin özellikler iletişim kutusundan <guilabel
+>Kendiliğinden görüntülemeyi öner</guilabel
+> ögesini seçerek önerebilirsiniz.</para
+></listitem>
+  <listitem
+><para
+><guimenuitem
+>Satır İçi</guimenuitem
+>: Eklerin içeriğini iletinin altında gösterir. Görüntülenemeyen ekler, &eg; sıkıştırılmış dosyalar, yine simge olarak gösterilir.</para
+></listitem>
+  <listitem
+><para
+><guimenuitem
+>Gizle</guimenuitem
+>: Ekleri göstermez.</para
+></listitem>
+  <listitem
+><para
+><guimenuitem
+>Yalnızca Başlıkta</guimenuitem
+>: Satır içi görüntülemeyi engeller; ancak ekleri ileti üst bilgileriyle birlikte listeler.</para
+></listitem>
+</itemizedlist>
+<para
+>Üst bilgi temaları, ek görünümleri ve düz metin/&HTML; tercihleri arasındaki etkileşimler oldukça karmaşıktır. Örneğin, düz metin bir iletiye bir HTML dosyası iliştirirseniz gerçekte öyle olmasa bile &kmail;, büyük olasılıkla iletinizi iki farklı biçimde kodlanmış olarak yorumlar. Benzer biçimde, ekler için “Gizle” seçeneğini seçmiş olsanız bile &HTML; iletileri gömülü görselleri görüntüleyebilir.</para>
+
+<para
+>Her iletinin yapısı, <keycombo action="simul"
+>&Ctrl;&Alt;<keycap
+>D</keycap
+></keycombo
+> düğmelerine basılarak görüntülenebilir. Bu, ön izleme bölmesinin altında bir ileti yapısı görüntüleyicisi açar. Aynı üç düğmeye basarak ileti yapısı görüntüleyicisini kapatın.</para>
+
+<para
+>İletide &PgUp; ve &PgDn; düğmelerini kullanarak sayfa sayfa veya &Up; ve &Down; düğmelerini kullanarak satır satır gezinebilirsiniz; fareyi kullanmak zorunda kalmadan iletileriniz arasında geçiş yapmak için <link linkend="keyboard-shortcuts"
+>klavye kısayollarını</link
+> da kullanabilirsiniz.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+</sect1>
+
+<sect1 id="keyboard-shortcuts">
+<title
+>Klavye Kısayolları</title>
+
+<para
+>Ana pencerede varsayılan olarak aşağıdaki klavye kısayolları desteklenir. Pek çok “evrensel” kısayolun (&eg; seçili metni panoya kopyalamak için <keycombo action="simul"
+>&Ctrl;<keycap
+>C</keycap
+></keycombo
+> veya “Bul” iletişim kutusunu açmak için <keycombo action="simul"
+>&Ctrl;<keycap
+>F</keycap
+></keycombo
+>) &kmail; tarafından tanındığını; ancak burada belgelendirilmediğini unutmayın.</para>
+
+<informaltable>
+<tgroup cols="2">
+<thead>
+<row>
+<entry
+>Klavye Kısayolu</entry>
+<entry
+>Eylem</entry>
+</row>
+</thead>
+<tbody>
+<row>
+<entry
+>&Space;</entry>
+<entry
+>Geçerli iletide aşağı kaydır.</entry>
+</row>
+<row>
+<entry
+><keycap
+>→</keycap
+> veya <keycap
+>N</keycap
+></entry>
+<entry
+>Geçerli klasördeki bir sonraki iletiye git ve ileti ön izlemesini görüntüle.</entry>
+</row>
+<row>
+<entry
+><keycap
+>←</keycap
+> veya <keycap
+>P</keycap
+></entry>
+<entry
+>Geçerli klasördeki bir önceki iletiye git ve ileti ön izlemesini görüntüle.</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Ctrl;&Home;</keycombo
+></entry>
+<entry
+>Geçerli klasördeki ilk iletiye git ve ileti ön izlemesini görüntüle.</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Ctrl;&End;</keycombo
+></entry>
+<entry
+>Geçerli klasördeki son iletiye git ve ileti ön izlemesini görüntüle.</entry>
+</row>
+<row>
+<entry
+><keycap
+>+</keycap
+></entry>
+<entry
+>Geçerli klasördeki bir sonraki okunmamış iletiye git.</entry>
+</row>
+<row>
+<entry
+><keycap
+>-</keycap
+></entry>
+<entry
+>Geçerli klasördeki bir önceki okunmamış iletiye git.</entry>
+</row>
+<row>
+<entry
+><keycap
+>C</keycap
+></entry>
+<entry
+>Bu iletiyi başka bir klasöre kopyala.</entry>
+</row>
+<row>
+<entry
+><keycap
+>M</keycap
+></entry>
+<entry
+>Bu iletiyi başka bir klasöre taşı.</entry>
+</row>
+<row>
+<entry
+><keycap
+>A</keycap
+></entry>
+<entry
+>Bu iletinin tüm alıcılarını yanıtla (alıntılayarak).</entry>
+</row>
+<row>
+<entry
+><keycap
+>R</keycap
+></entry>
+<entry
+>Göndereni alıntılayarak yanıtla.</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Shift;<keycap
+>R</keycap
+></keycombo
+></entry>
+<entry
+>Göndereni hiçbir şey alıntılamadan yanıtla.</entry>
+</row>
+<row>
+<entry
+><keycap
+>S</keycap
+></entry>
+<entry
+>İleti arama iletişim kutusunu aç.</entry>
+</row>
+<row>
+<entry
+><keycap
+>T</keycap
+></entry>
+<entry
+>Bu iletiyi oluşturucu penceresinde aç.</entry>
+</row>
+<row>
+<entry
+>&Enter;</entry>
+<entry
+>Seçili iletiyi tam ekran ileti görüntüleyicide görüntüle.</entry>
+</row>
+<row>
+<entry
+><keycap
+>V</keycap
+></entry>
+<entry
+>Ham iletiyi, üst bilgileriyle birlikte bir metin dosyası olarak görüntüle.</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Ctrl;<keycap
+>L</keycap
+></keycombo
+></entry>
+<entry
+>Sunucularda yeni ileti olup olmadığını denetle.</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Ctrl;<keycap
+>N</keycap
+></keycombo
+></entry>
+<entry
+>Yeni bir ileti yazmak için oluşturucu penceresini aç.</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Ctrl;<keycap
+>+</keycap
+></keycombo
+></entry>
+<entry
+>Geçerli iletiyi %​20’lik artışlarla yakınlaştır.</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Ctrl;<keycap
+>-</keycap
+></keycombo
+></entry>
+<entry
+>Geçerli iletiyi %​20’lik artışlarla uzaklaştır.</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Ctrl;<keycap
+>0</keycap
+></keycombo
+></entry>
+<entry
+>İletinin yakınlaştırma çarpanını %​100 (tam boyut) olarak sıfırla.</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Ctrl;&Alt;<keycap
+>D</keycap
+></keycombo
+></entry>
+<entry
+>İleti yapısının görüntülenmesini aç/kapat (ileti ön izleme bölmesinin altında).</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>O</keycap
+></keycombo
+></entry>
+<entry
+>Sekme araç çubuğunu oluştur (ileti listesinin üzerinde görünür).</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Ctrl;&Shift;<keycap
+>W</keycap
+></keycombo
+></entry>
+<entry
+>Etkin sekmeyi sekme araç çubuğundan kaldır.</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Alt;<keycap
+>↑</keycap
+></keycombo
+></entry>
+<entry
+>Klasör listesindeki bir önceki klasöre git (klasör listesi odaklanmışsa).</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Alt;<keycap
+>↓</keycap
+></keycombo
+></entry>
+<entry
+>Klasör listesindeki bir sonraki klasöre git (klasör listesi odaklanmışsa).</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Ctrl;&Home;</keycombo
+></entry>
+<entry
+>İlk klasöre odaklan. Klasöre gerçekten girmek için <keycombo action="simul"
+>&Ctrl;&Space;</keycombo
+> kullanın.</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Ctrl;&End;</keycombo
+></entry>
+<entry
+>Son klasöre odaklan. Klasöre gerçekten girmek için <keycombo action="simul"
+>&Ctrl;&Space;</keycombo
+> kullanın.</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Ctrl;&Space;</keycombo
+></entry>
+<entry
+>Odaklanılmış klasöre, &ie; <keycombo action="simul"
+>&Ctrl;&Home;</keycombo
+> veya <keycombo action="simul"
+>&Ctrl;&End;</keycombo
+> kullanarak gittiğiniz klasöre gir.</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Shift;<keycap
+>H</keycap
+></keycombo
+></entry>
+<entry
+>Düz metin ile &HTML; arasında geçiş yap (<guilabel
+>Ayarlar</guilabel
+> iletişim kutusunda &HTML; tercih edilmediyse).</entry>
+</row>
+<row>
+<entry
+><keycombo action="simul"
+>&Shift;<keycap
+>←</keycap
+></keycombo
+> &amp; <keycombo action="simul"
+>&Shift;<keycap
+>→</keycap
+></keycombo
+></entry>
+<entry
+>Geçerli iletiden başlayarak ileti listesindeki iletileri sırayla seç.</entry>
+</row>
+</tbody>
+</tgroup>
+</informaltable>
+
+<para
+>Daha çok klavye kısayolu için <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Kısayolları Yapılandır…</guimenuitem
+></menuchoice
+> iletişim kutusuna bakın. Varsayılanlardan memnun değilseniz onları değiştirebilirsiniz!</para>
+
+<para
+>İki fare eyleminden burada söz etmek gerekir. Birincisi, &Ctrl; düğmesine basıp &LMB; ile seçerek, bir kerede işlenecek (&eg; kopyalanacak, silinecek veya taşınacak) bitişik olmayan birden çok ileti seçebilirsiniz. İkincisi, ileti listesindeki bir ögeye çift tıklayarak bir iletiyi dış pencerede açabilirsiniz. İleti giden kutusu, taslaklar veya şablonlar klasöründeyse bir oluşturucu penceresinde açılır. Aksi takdirde &kmail; ana penceresinin klasör ve ileti listeleri olmayan, menüleri daha kısa bir biçimi olan dış ileti görüntüleyiciyle açılır.</para>
+
+</sect1>
+
+<sect1 id="the-composer-window">
+<title
+>Oluşturucu Penceresi</title>
+<screenshot>
+<screeninfo
+>Oluşturucu Penceresi</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="composer-window.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Oluşturucu Penceresi</phrase>
+    </textobject>
+    <caption>
+      <para
+>&HTML; oluşturma kipinde Oluşturucu Penceresi.</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+<para
+>Oluşturucu penceresi yeni iletiler yazmak, yanıtlar oluşturmak ve iletileri iletmek için kullanılır. Birkaç yolla açılabilir. İleti oluşturmak için çeşitli seçenekler aşağıdadır.</para>
+<sect2 id="composing-a-message">
+<title
+>İleti Oluşturma</title>
+<variablelist>
+  <varlistentry id="compose-new-message"
+><term
+>Yeni İleti…</term>
+  <listitem>
+  <para
+>Yeni İleti oluşturucu penceresi dört farklı yolla çağrılabilir:</para>
+      <itemizedlist>
+        <listitem>
+          <para
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>Yeni</guisubmenu
+><guimenuitem
+>Yeni İleti…</guimenuitem
+></menuchoice
+></para>
+        </listitem>
+        <listitem>
+          <para
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Yeni İleti…</guimenuitem
+></menuchoice
+></para>
+        </listitem>
+        <listitem>
+          <para
+>Ana araç çubuğundaki <guiicon
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-message-new.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> Yeni</guiicon
+> simgesiyle.</para>
+        </listitem>
+        <listitem>
+          <para
+><keycombo action="simul"
+>&Ctrl;<keycap
+>N</keycap
+></keycombo
+> klavye kısayoluyla.</para>
+        </listitem>
+      </itemizedlist>
+      <para
+>İletinizi yazmak için oluşturucu penceresindeki uygun alanları doldurun. Hangi üst bilgi alanlarının görüntüleneceğini seçmek için <guimenu
+>Görünüm</guimenu
+> menüsünü kullanın. Yaptığınız her seçim, yeni bir oluşturucu penceresi açtığınızda varsayılan olarak kalır. Şu ögeler kullanılabilir.</para>
+      <itemizedlist id="composer-headers">
+        <listitem>
+          <para
+><guimenuitem
+>Kimlik</guimenuitem
+> açılır kutusu, kullanılacak kimliği seçmenizi sağlar.</para>
+        </listitem>
+        <listitem>
+          <para
+><guimenuitem
+>Sözlük</guimenuitem
+> açılır kutusu, yazım denetimi için bir sözlük seçmenizi sağlar.</para>
+        </listitem>
+        <listitem>
+          <para
+><guimenuitem
+>Gönderilen İletiler Klasörü</guimenuitem
+>, bu iletinin gönderdiğinizde yerel bir kopyasının nereye kaydedileceğini belirtmenizi sağlar.</para>
+        </listitem>
+        <listitem>
+          <para
+><guimenuitem
+>Posta Taşıması</guimenuitem
+>, bir giden posta sunucusu seçmenizi sağlar.</para>
+        </listitem>
+        <listitem>
+          <para
+>Geleneksel Kimden:, Kime: ve Konu: alanları. (Yanıt Adresi: alanı, yalnızca <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+>&kmail; Uygulamasını Yapılandır…</guisubmenu
+> <guisubmenu
+>Hesaplar</guisubmenu
+><guimenuitem
+>Kimlikler</guimenuitem
+></menuchoice
+> iletişim kutusunun <guilabel
+>Gelişmiş</guilabel
+> sekmesinde başka bir <guilabel
+>Yanıtla</guilabel
+> adresi belirttiyseniz görünür.)</para>
+        </listitem>
+        <listitem>
+          <para
+><guimenuitem
+>Eş Aralıklı Yazı Tipi Kullan</guimenuitem
+>, eş aralıklı yazı tiplerini açıp kapatır.</para>
+        </listitem>
+        <listitem>
+          <para
+><guimenuitem
+>Kod Parçacıkları</guimenuitem
+>, sık kullandığınız metin parçalarını kaydedebileceğiniz parçacıklar penceresini görüntüler.</para>
+        </listitem>
+      </itemizedlist>
+
+<para
+>Alıcıları seçmenize yardımcı olacak çeşitli kısayollar vardır. <guilabel
+>Kime</guilabel
+>, <guilabel
+>Kopya</guilabel
+> ve <guilabel
+>Gizli Kopya</guilabel
+> alanlarının yanındaki <guibutton
+>Seç…</guibutton
+> düğmesi, bu iletiyi alacak bir veya daha çok kişiyi seçebilmeniz için &kaddressbook; içinden bir liste açar.</para>
+
+<para
+>Alternatif olarak <guilabel
+>Kime</guilabel
+>/<guilabel
+>Kopya</guilabel
+>/<guilabel
+>Gizli Kopya</guilabel
+> alanlarından birine bir adres yazmaya başladığınızda, son kullanılan benzer adresleri ve &kaddressbook; içindeki yakın eşleşen adresleri öneren bir açılır pencere görünür; bu otomatik pencereyi beğenmiyorsanız yazdığınız alanda &RMB; ile tıklayıp farklı bir <guilabel
+>Metin Tamamlama &gt;</guilabel
+> kipi seçerek devre dışı bırakabilirsiniz. Bu bağlam menüsünü, önerilen tamamlamaların görünme sırasına ince ayar yapmak için de kullanabilirsiniz (<guilabel
+>Tamamlamayı Yapılandır…</guilabel
+> ile).</para>
+
+<para
+>Alanlardan birine birden çok alıcı eklemek istediğinizde adresleri birbirinden ayırmak için virgül kullanın. Sistem yapılandırmanıza bağlı olarak yerel kullanıcılar için bile tam adresleri (&ie; <userinput
+>kullanici@example.com</userinput
+>) belirtmeniz gerekebilir.</para>
+
+<para
+>İletinizi bitirdiğinizde hemen göndermek için <guiicon
+><inlinemediaobject
+><imageobject
+> <imagedata fileref="mail-send.png" format="PNG"/></imageobject
+></inlinemediaobject
+> Gönder</guiicon
+> simgesine, giden kutusuna koymak için <guiicon
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-queue.png" format="PNG"/></imageobject
+> </inlinemediaobject
+> Kuyruk</guiicon
+> simgesine tıklayın. İletiniz henüz bitmediyse sonradan düzenlemek üzere kaydetmek için <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Taslak Olarak Kaydet</guimenuitem
+></menuchoice
+> ögesini seçin. İletinizi yazdırmak istiyorsanız ön izlemek için <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Baskı Ön İzleme</guimenuitem
+></menuchoice
+>, yazdırmak için <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Yazdır</guimenuitem
+></menuchoice
+> ögesini seçin.</para>
+  <para id="send-later"
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Sonra Gönder</guimenuitem
+></menuchoice
+>, e-postalarınızı belirli bir tarih ve saatte gönderilecek biçimde zamanlamanızı sağlar. Ayrıntılar için lütfen <ulink url="help:/akonadi_sendlater_agent"
+>Sonra Gönder Aracısı</ulink
+> belgesine bakın.</para>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+</listitem>
+</varlistentry>
+<varlistentry id="new-compose-from-templates">
+    <term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guisubmenu
+>Yeni</guisubmenu
+><guisubmenu
+>Şablondan İleti</guisubmenu
+> <guimenuitem
+><replaceable
+>Süper Şablonum</replaceable
+></guimenuitem
+></menuchoice
+></term>
+  <listitem>
+    <para
+>Bir şablondan yeni ileti oluşturmak, gelecekteki yeni iletiler için şablon olarak kullanmak istediğiniz bir şaheser yarattığınızda kullanışlıdır. <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Şablon Olarak Kaydet</guimenuitem
+></menuchoice
+> ögesini seçin; bu, yeni şablonunuzu <guilabel
+>Şablonlar</guilabel
+> klasörüne yerleştirir. Şablonu bu klasörden seçerek istediğiniz zaman gözden geçirebilirsiniz. Bir oluşturucu penceresinde açmak için şablonun adına çift tıklayın (veya <keycap
+>T</keycap
+> kısayol düğmesine basın). Şablonu, yukarıda gösterildiği gibi <guimenu
+>Dosya</guimenu
+> menüsünden de seçebilirsiniz.</para>
+  <para
+>&nbsp;</para
+> <!-- whitespace -->
+  </listitem>
+</varlistentry>
+</variablelist>
+</sect2>
+
+<sect2 id="encrypt-sign">
+<title
+>İletileri İmzalama ve Şifreleme</title>
+
+<para
+><link linkend="pgp-encrypt-your-messages"
+>Şifrelenmiş</link
+> veya <link linkend="pgp-sign-your-messages"
+>sayısal olarak imzalanmış</link
+> bir ileti göndermek istiyorsanız araç çubuğundaki <guiicon
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-edit.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> İmzala</guiicon
+> ve/veya <guiicon
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-decrypt.png" format="PNG"/></imageobject
+></inlinemediaobject
+> Şifrele</guiicon
+> simgesini seçin. İletiyi şifrelemek için kullanılacak biçimi seçmek üzere <menuchoice
+><guimenuitem
+>Seçenekler</guimenuitem
+><guisubmenu
+>Şifrelemeli İleti Biçimi &gt;</guisubmenu
+></menuchoice
+> açılır listesini kullanın. (<guilabel
+>Seçenekler</guilabel
+> menüsü de iletiyi imzalamanızı/şifrelemenizi sağlar.) Beş biçimlendirme seçeneğinden birini seçebilirsiniz. </para>
+
+<variablelist id="cryptographic-message-formats">
+<varlistentry>
+<term
+><guilabel
+>Herhangi biri</guilabel
+></term>
+<listitem>
+<para
+>&kmail;, iletinin tüm alıcılarının anladığı bir biçim kullanır. Her alıcının yeğlediği biçim, <ulink url="help:/kaddressbook"
+>&kaddressbook;</ulink
+> ile belirtilebilir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Satır içi OpenPGP (kullanımdan kalktı)</guilabel
+></term>
+<listitem>
+<para
+>Bu biçim kullanımdan kalkmıştır; ancak geriye uyumluluk için desteklenmektedir. Bu biçimi kullanırsanız yalnızca ileti metni imzalanır ve/veya şifrelenir. <emphasis
+>Ekler imzalanmaz ve şifrelenmez.</emphasis
+> &HTML; iletileri bu biçimle imzalanamaz. Bu biçimi yalnızca gerektiğinde, &ie; daha gelişmiş biçimleri işleyemeyen e-posta istemcileri kullanan kişilere ileti gönderiyorsanız kullanmalısınız.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>OpenPGP/&MIME;</guilabel
+></term>
+<listitem>
+<para
+>Bu biçim, satır içi OpenPGP biçiminin ardılıdır. Bu biçimi kullanırsanız ileti metni ve tüm ekler (en azından varsayılan olarak) imzalanır ve/veya şifrelenir. OpenPGP şifrelemesi kullanıyorsanız önerilen biçim budur.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>S/&MIME;</guilabel
+></term>
+<listitem>
+<para
+>Bu biçim, OpenPGP/&MIME; için alternatif bir biçimdir. Bu biçimi kullanırsanız ileti metni ve tüm ekler (en azından varsayılan olarak) imzalanır ve/veya şifrelenir. Bu biçim çoğunlukla şirketler tarafından kullanılır. PGP/GPG anahtarına değil, bir x.509 sertifikasına dayanır.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>S/&MIME; opak</guilabel
+></term>
+<listitem>
+<para
+>Bu biçim, S/&MIME; biçiminin bir türevidir. İletiyi, ekleri ve sayısal imzayı tek bir &MIME; nesnesinde topladığından işlemciyi yoğun kullanır ve yalnızca gerektiğinde kullanılmalıdır.</para
+></listitem>
+</varlistentry>
+</variablelist>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+</sect2>
+
+<sect2 id="html-mails">
+<title
+>&HTML; İletileri Oluşturma</title>
+
+<para
+>&HTML; iletilerinin çoğunlukla can sıkıcı bulunduğunu unutmayın; bu nedenle &HTML; iletilerini ölçülü kullanmalısınız. Özellikle, &HTML; iletilerine açıkça izin verilmediği sürece posta listesi alıcılarına hiçbir zaman &HTML; iletileri göndermemelisiniz.</para>
+
+<para
+>&HTML; iletileri oluşturmak için önce biçimleme araçlarını etkinleştirmelisiniz. Bunu yapmak için <menuchoice
+><guimenu
+>Seçenekler</guimenu
+></menuchoice
+> menüsünde <guimenuitem
+>Zengin Metin Düzenleme</guimenuitem
+> ögesini etkinleştirin veya &kmail; araç çubuğundaki <guiicon
+><inlinemediaobject
+><imageobject
+><imagedata fileref="preferences-desktop-font.png" format="PNG"/></imageobject
+></inlinemediaobject
+> Zengin Metin</guiicon
+> simgesine tıklayın. Birkaç biçimlendirme aracı içeren ek bir araç çubuğu görünür. &HTML; araç çubuğuyla standart metin veya madde imli/numaralandırılmış listeler seçebilirsiniz. (Madde imli/numaralandırılmış listelerin biçemini denetlemek için araç çubuğunun sol kenarındaki <guilabel
+>Yok <inlinemediaobject
+><imageobject
+> <imagedata fileref="go-down.png" format="PNG"/></imageobject
+></inlinemediaobject
+></guilabel
+> açılır listesini kullanın.) Yazı tipi ailesini, yazı tipi boyutunu, yazı tipi biçemini (kalın, italik, altı çizili veya üstü çizili) ve metin/arka plan rengini de denetleyebilirsiniz. Ayrıca metnin hizalamasını (sola hizalı, ortalanmış, sağa hizalı veya iki yana yaslanmış) belirtebilir ve çapa etiketleri (bağlantılar), yatay çizgiler, görseller, tablolar ve keyfî &HTML; kodu ekleyebilirsiniz (ancak bazı daha gelişmiş &HTML; etiketleri için destek henüz tam değildir).</para>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+</sect2>
+
+<sect2 id="attachments">
+<title
+>Ek Ekleme</title>
+
+<para
+>Aşağıdaki yöntemlerden herhangi birini kullanarak iletinize dosya iliştirebilirsiniz.</para>
+
+<itemizedlist>
+<listitem>
+<para
+>Dosya seçmek için <menuchoice
+><guimenu
+>İliştir</guimenu
+><guisubmenu
+>İliştir &gt;</guisubmenu
+></menuchoice
+> açılır listesini ve ardından gelen iletişim kutusunu kullanın;</para>
+</listitem>
+<listitem>
+<para
+><guiicon
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-attachment.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> İliştir </guiicon
+> simgesine tıklayın ve iliştirmek istediğiniz dosyayı seçin;</para>
+</listitem>
+<listitem>
+<para
+>Masaüstünden veya başka bir klasörden bir dosyayı oluşturucu penceresine sürükleyin;</para>
+</listitem>
+<listitem>
+<para
+>&kmail; ileti listesinden bir iletiyi oluşturucu penceresine sürükleyin – o ileti ek olarak iliştirilir;</para>
+</listitem>
+<listitem>
+<para
+><menuchoice
+><guimenu
+>İliştir</guimenu
+></menuchoice
+> menüsündeki ek seçeneklerden birini seçin veya</para>
+</listitem>
+<listitem>
+<para
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+><inlinemediaobject
+><imageobject
+> <imagedata fileref="document-open.png" format="PNG"/></imageobject
+></inlinemediaobject
+> Metin Dosyası Ekle…</guimenuitem
+></menuchoice
+> veya <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-open.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> Son Kullanılan Metin Dosyasını Ekle &gt;</guimenuitem
+></menuchoice
+> ögesini seçin.</para>
+</listitem>
+</itemizedlist>
+
+<para
+>İletinize bir dosya iliştirildikten sonra dosya, oluşturucu penceresinin altındaki ekler bölmesinde görünür. Her ek üzerinde &RMB; ile <guimenuitem
+>Görüntüle</guimenuitem
+>, <guimenuitem
+>Aç</guimenuitem
+>, <guimenuitem
+>Düzenle</guimenuitem
+>, <guimenuitem
+>Yeniden Yükle</guimenuitem
+>, <guimenuitem
+>Farklı Kaydet…</guimenuitem
+> veya <guimenuitem
+>Kaldır</guimenuitem
+> eylemlerini kullanabilirsiniz. (Bu bağlam menüsü, ekin dosya türüne bağlı olarak biraz değişir.) İletiye iliştirilen her dosya için birkaç seçenek (Sıkıştır/Şifrele/İmzala/Otomatik Görüntülemeyi Öner) açılıp kapatılabilir.</para>
+
+<para
+><guilabel
+>Ek Özellikleri</guilabel
+> iletişim kutusunu açmak için bağlam menüsündeki <guimenuitem
+>Özellikler</guimenuitem
+> ögesini kullanın. İlk alan ekin &MIME; türünü içerir. <guilabel
+>Ad</guilabel
+> alanı gibi o da kendiliğinden uygun bir değerle doldurulur. Bazen &MIME; türü yanlış olabilir. O zaman herhangi bir &MIME; türü yazabilir veya yaygın &MIME; türleri listesinden seçim yapabilirsiniz. Kodlama seçenekleri listesinden dosyanız için bir kodlama yöntemi de seçebilirsiniz (normalde varsayılan değer sorunsuz çalışır). Alıcıya bu ekin otomatik (satır içi) görüntülenmesini önermek istiyorsanız <guilabel
+>Kendiliğinden görüntülemeyi öner</guilabel
+> seçeneğini işaretleyin. Bunun çalışıp çalışmaması, alıcının e-posta istemcisine ve ayarlarına bağlıdır.</para>
+
+<para
+><menuchoice
+><guimenu
+>İliştir</guimenu
+></menuchoice
+> menüsündeki uygun seçenekleri seçerek iletiye genel şifreleme anahtarları da iliştirebilirsiniz. <application
+>GnuPG</application
+> anahtarları ve x.509 sertifikaları (genellikle) dosya ekleri olarak işlenir.</para>
+
+</sect2>
+
+<sect2 id="checking-the-spelling-of-your-message">
+<title
+>İletinizin Yazımını Denetleme</title>
+
+<para
+>&kmail;, iletinizin yazımını kendiliğinden denetleyebilir ve bilinmeyen sözcüklerin altını kırmızıyla çizebilir. Pek çok bilinmeyen sözcük varsa &kmail; denetimini devre dışı bırakır. Denetlerken kullanılan dili seçmek için <menuchoice
+><guimenu
+>Görünüm</guimenu
+> <guimenuitem
+>Sözlük</guimenuitem
+></menuchoice
+> ögesini seçin. Otomatik yazım denetimini <menuchoice
+><guimenu
+>Seçenekler</guimenu
+></menuchoice
+> menüsünden devre dışı bırakabilirsiniz.</para>
+<para
+>Farklı dillerde e-posta yazmanız gerekiyorsa menüdeki <menuchoice
+><guimenu
+>Görünüm</guimenu
+> <guimenuitem
+>Sözlük</guimenuitem
+></menuchoice
+> ögesiyle <guilabel
+>Sözlük</guilabel
+> açılır kutusunu etkinleştirin. Bu açılır kutu, yazım denetleyicisinin dilini tek fare tıklamasıyla değiştirmenizi sağlar. </para>
+<para
+>İletinizin yazımını bir iletişim kutusuyla denetlemek için <menuchoice
+><guimenu
+>Araçlar</guimenu
+> <guimenuitem
+>Yazım Denetimi…</guimenuitem
+></menuchoice
+> ögesini seçin. &kmail;, yazımı denetlemek için &sonnet; kullanır; &sonnet;; <application
+>Aspell</application
+>, <application
+>Hspell</application
+>, <application
+>Enchant</application
+> ve <application
+>HUNSPELL</application
+> yazım denetimi programlarının &kde; ön ucudur. Yazım denetleyicisini <menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>Yazım Denetleyicisi…</guimenuitem
+></menuchoice
+> ile yapılandırmanız gerekebileceğini unutmayın.</para>
+
+</sect2>
+
+<sect2 id="setup-text-snippets">
+<title
+>Metin Parçacıkları Aracını Ayarlama</title>
+<para
+>Oluşturucu penceresinde düzenleme yaparken sık kullandığınız metin parçalarını parçacık olarak ekleyebilirsiniz. E-posta parçacıklarını yapılandırmak için menü çubuğundan <menuchoice
+> <guimenu
+>Görünüm</guimenu
+> <guimenuitem
+>Kod Parçacıkları</guimenuitem
+> </menuchoice
+> ögesini seçin. Oluşturucu penceresinin sağ yanında yeni bir panel görünür. </para>
+<para
+>Parçacık Paneline yeni bir parçacık eklemek için panele sağ tıklayın ve bağlam menüsünden <menuchoice
+><guimenu
+>Parçacık Ekle</guimenu
+></menuchoice
+> ögesine tıklayın. Yeni metin eklenebilen ve parçacığa bir ad verilebilen bir parçacık düzenleyicisi iletişim kutusu görünür. Parçacıkla bir <guilabel
+>Kısayol</guilabel
+> de ilişkilendirilebilir. Parçacıklar, grup oluşturulup belirli bir gruba parçacık eklenerek bir araya getirilebilir. Kayıtlı koleksiyona metin parçacıkları eklemek, bunları düzenlemek veya kaldırmak için &RMB; bağlam menüsünü kullanın. </para>
+<para
+><guilabel
+>Kod Parçacıkları</guilabel
+> aracı, bir dosyaya her parçacık eklediğinizde önceden tanımlı yerlere değişken metin eklenmesini sağlar. Bunu yapmak için <guilabel
+>Kod Parçacıkları</guilabel
+>, kendi değişken düzeneğini sağlar. Değişken adlarını ayırıcılarla ( $ ) çevreleyerek parçacık metninin içine değişken ekleyebilirsiniz. Örneğin: $degiskenadi$, $faturanumarasi$, $haftano$. </para>
+<para
+>Değişken ayırıcısı, ~./config/kmailsnippetrc konumunda bulunan Metin Parçacığı yapılandırma dosyasının [SnippetPart] bölümündeki <varname
+>snippetDelimiter</varname
+> değeri değiştirilerek başka bir karakterle değiştirilebilir. <programlisting
+>snippetDelimiter=$
+</programlisting>
+
+</para>
+
+</sect2>
+<sect2 id="using-the-translator">
+  <title
+>Yerleşik Çevirmeni Kullanma</title>
+  <para
+>&kmail; 2 oluşturucusu, menü çubuğundan <menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Çevirmen</guimenuitem
+></menuchoice
+> ögesi seçilerek erişilebilen yerleşik bir çevirmen sağlar. Oluşturucu penceresinin altında yeni bir panel görünür.</para>
+    <para
+>Bir metin bölümünü çevirmek için önce çevrilmesini istediğiniz metni <guilabel
+>Çevirmek istediğiniz metni sürükleyin</guilabel
+> etiketli kutuya girin. Metnin yazıldığı dili <guilabel
+>Kaynak:</guilabel
+> açılır kutusundan seçin. Çevirmek istediğiniz dili <guilabel
+>Hedef:</guilabel
+> açılır kutusundan seçip <guibutton
+>Çevir</guibutton
+> düğmesine tıklayın. Metniniz, ücretsiz bir çevrim içi hizmet olan Google Çeviri tarafından çevrildikten sonra yandaki kutuda görünür. Diğer yönde çevirmeniz gerekirse <guibutton
+>Ters Çevir</guibutton
+> düğmesine tıklamanız yeterlidir. Tüm metni temizlemek için <guibutton
+>Temizle</guibutton
+> düğmesine tıklayın. </para>
+</sect2>
+</sect1>
+
+<sect1 id="folders">
+<title
+>İleti Klasörleri</title>
+<screenshot>
+<screeninfo
+>Klasör Kurulumu Örneği</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="folder-example.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Klasör Kurulumu Örneği</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kmail; uygulamasının varsayılan klasörleri.</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+<para
+>İleti Klasörleri, e-posta iletilerinizi düzenlemek için kullanılır. &kmail; uygulamasını ilk başlattığınızda <guilabel
+>Gelen</guilabel
+>, <guilabel
+>Giden Kutusu</guilabel
+>, <guilabel
+>Gönderilen</guilabel
+>, <guilabel
+>çöp</guilabel
+>, <guilabel
+>Taslaklar</guilabel
+> ve <guilabel
+>Şablonlar</guilabel
+> klasörlerini içeren <quote
+>Yerel Klasörler</quote
+> oluşturulur. Bu klasörlerin her birinin özel bir işlevi vardır.</para>
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Gelen:</guilabel
+></term>
+<listitem>
+<para
+>&kmail; uygulamasına postanızı denetlemesini söylediğinizde yeni iletilerinizin varsayılan olarak koyulduğu yer. </para
+><note
+><para
+>&IMAP; hesapları bu gelen kutusunu kullanmaz. &IMAP; gelen kutusu, &IMAP; sunucusunda bulunur.</para
+></note>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Giden Kutusu:</guilabel
+></term>
+<listitem>
+<para
+>İletilerin teslim edilmeyi beklerken koyulduğu yer. İletileri göndermek için buraya sürükleyip bırakmamalısınız; bunun yerine oluşturucu penceresindeki <guiicon
+><inlinemediaobject
+> <imageobject
+><imagedata fileref="mail-send.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> Gönder</guiicon
+> simgesini kullanın.</para>
+</listitem
+></varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Gönderilen:</guilabel
+></term>
+<listitem>
+<para
+>Varsayılan olarak, gönderdiğiniz her iletinin bir kopyası bu klasöre kaydedilir.</para>
+</listitem
+></varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Çöp:</guilabel
+></term>
+<listitem>
+<para
+>Varsayılan olarak, çöp olarak belirlediğiniz tüm iletiler bu klasöre taşınır.</para>
+</listitem
+></varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Taslaklar:</guilabel
+></term>
+<listitem>
+<para
+>Yazmaya başlayıp <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Taslak Olarak Kaydet</guimenuitem
+></menuchoice
+> ile bu klasöre kaydettiğiniz iletileri içerir.</para>
+</listitem
+></varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Şablonlar:</guilabel
+></term>
+<listitem>
+<para
+>Bu klasör, oluşturucu penceresinden <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Şablon Olarak Kaydet</guimenuitem
+></menuchoice
+> ile oluşturulan şablonlarınızı barındırır. Ayrıntılar için lütfen <link linkend="new-compose-from-templates"
+>Yeni Oluşturucu Şablonları</link
+> bölümüne bakın.</para>
+</listitem
+></varlistentry>
+</variablelist>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+<sect2 id="folder-details">
+<title
+>Klasör Oluşturma ve Kullanma</title>
+
+<para
+>Yeni klasörler oluşturarak e-postalarınızı (&eg; posta listeleri, fatura ve makbuzlar &etc;) düzenleyin. Yeni bir klasör oluşturmak için <menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Klasör Ekle…</guimenuitem
+></menuchoice
+> ögesini veya &RMB; bağlam menüsünden <guimenuitem
+>Klasör Ekle…</guimenuitem
+> ögesini seçin. Bir iletişim kutusu açılır. Metin kutusuna yeni klasörün adını girin. Klasörler bölmesinde değiştirmek istediğiniz klasörü ve ardından &RMB; bağlam menüsünden <guimenuitem
+>Klasör Özellikleri</guimenuitem
+> ögesini seçerek her klasörü (&ie; görünümler, yanıtlar &etc;) tümüyle özelleştirebilirsiniz. Ayrıntılar için bkz. <link linkend="folders-properties-window"
+>Klasörlerin Özellikleri</link
+>.</para>
+
+<para
+>İletileri bir klasörden diğerine taşımak için taşımak istediğiniz iletileri seçin ve <keycap
+>M</keycap
+> düğmesine basın veya <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>İletiyi Şuraya Taşı… &gt;</guimenuitem
+></menuchoice
+> ögesini seçin. Bir klasör listesi görünür; iletiyi taşımak istediğiniz klasörü bu listeden seçin. İletiler, İleti listesinden Klasör listesindeki bir klasöre sürüklenerek veya &RMB; ile çağrılan bir bağlam menüsü kullanılarak da taşınabilir.</para>
+
+<para
+>Sık eriştiğiniz klasörler varsa onları (klasör listesinin üzerindeki) sık kullanılan klasörler bölmesine ekleyebilirsiniz. Bunun için &RMB; bağlam menüsündeki <guimenuitem
+>Sık Kullanılan Klasörlere Ekle</guimenuitem
+> seçeneğini kullanın.</para>
+
+<para
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+> <guimenuitem
+>İletileri Bul…</guimenuitem
+></menuchoice
+> ögesine giderek veya <keycap
+>S</keycap
+> klavye kısayolunu kullanarak arama parametreleri olan sanal bir klasör oluşturabilirsiniz. Arama parametrelerinizi iletişim kutusuna girin. <guilabel
+>Arama klasörü adı:</guilabel
+> metin kutusuyla aramanıza bir ad verin, &eg; <replaceable
+>Blog sözcüğünü içeren e-postalar</replaceable
+>. <guibutton
+>Ara</guibutton
+> düğmesine tıklayın. Ardından <guibutton
+>Arama Klasörünü Aç</guibutton
+> düğmesini seçin. Klasör bölmesinin altında konumlanan bir sonuç klasörü açılır. (Varsayılan olarak her yeni arama “Son Arama” olarak adlandırılır. Yukarıda açıklandığı gibi özel bir ad atayarak belirli arama parametrelerini kaydedebilirsiniz.)</para>
+
+<para
+>İletileri kendiliğinden belirtilen klasörlere taşıyan süzgeçler oluşturmak, iletileri posta listesine, gönderene, konuya &etc; göre düzenlemenin harika bir yoludur. Ayrıntılar için lütfen <link linkend="filters"
+>Süzgeçler</link
+> bölümüne bakın.</para>
+
+<para
+>Güvenilir bir kaynaktan (&eg; abone olduğunuz bir Blog) &HTML; olarak biçimlendirilmiş e-postalar alıyorsanız ve yalnızca o e-postalar için &HTML; görünümünü etkinleştirmek istiyorsanız yeni bir klasör oluşturabilir, Blog’dan gelen tüm e-postaları yeni klasöre yerleştirecek bir <link linkend="filters"
+>süzgeç</link
+> ayarlayabilir, klasörü seçebilir ve ardından <menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Varsayılan İleti Biçimi &gt;</guimenuitem
+> <guimenuitem
+>&HTML;’yi Düz Metne Tercih Et</guimenuitem
+></menuchoice
+> ögesini seçebilirsiniz.</para>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+
+<para
+>Bazı yaygın klasör eylemleri şunlardır:</para>
+<variablelist>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Tüm İletileri Çöp Kutusuna Taşı</guimenuitem
+></menuchoice
+></term>
+<listitem>
+<para
+>Seçili klasördeki tüm iletileri çöp klasörüne <action
+>taşıma</action
+>.</para>
+</listitem
+></varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Klasörü Arşivle</guimenuitem
+></menuchoice
+></term>
+<listitem>
+<para
+>Klasörün <action
+>arşivini oluşturma</action
+>. Ayrıntılar için bkz. <link linkend="folder-archive"
+>Klasör Arşivleme</link
+>.</para>
+</listitem
+></varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Klasörü Sil</guimenuitem
+></menuchoice
+></term>
+<listitem>
+<para
+>Tüm iletileri ve alt klasörleriyle birlikte bir <action
+>klasörü kaldırma</action
+>.</para>
+</listitem
+></varlistentry>
+<varlistentry>
+<term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Yinelenen İletileri Kaldır</guimenuitem
+></menuchoice
+></term>
+<listitem>
+<para
+>Seçili klasörde yinelenenleri <action
+>arama</action
+> ve <action
+>silme</action
+>.</para>
+</listitem
+></varlistentry>
+</variablelist>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+</sect2>
+
+<sect2 id="folders-properties-window">
+<title
+>Klasör Özellikleri</title>
+<screenshot>
+<screeninfo
+>Klasör Özellikleri Örneği</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="folder-properties.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Klasör Özellikleri Örneği</phrase>
+    </textobject>
+    <caption>
+      <para
+>Klasör Özellikleri İletişim Kutusu</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+<para
+><guilabel
+>Klasörün Özellikleri</guilabel
+> iletişim kutusu, klasörün özelliklerini belirtmenizi sağlar. Bazı özelliklerin, <guilabel
+>Gelen</guilabel
+> &etc; gibi varsayılan klasörler için değil, yalnızca sizin oluşturduğunuz klasörler için kullanılabildiğini unutmayın. Altı varsayılan klasör yeniden adlandırılamaz.</para>
+
+<sect3 id="folders-properties-general">
+<title
+>Genel sekmesi</title>
+<para
+>Bir klasörü yeniden adlandırmak isterseniz <guilabel
+>Ad</guilabel
+> alanındaki girdiyi değiştirin.</para>
+
+<para
+><guilabel
+>Bu klasördeki yeni/okunmamış postada eylem gerçekleştir</guilabel
+>, yeni klasörlerde varsayılan olarak etkindir. Klasöre gelen yeni postalarla ilgili bildirimleri etkinleştirir. İstenmeyen posta ve çöp gibi bildirim istemediğiniz klasörlerde bu seçeneğin işaretini kaldırın.</para>
+<para
+>Bu iletilere verilen yanıtların, yapılandırılmış varsayılan gönderilen posta klasörü yerine bu klasörde depolanmasını istiyorsanız <guilabel
+>Yanıtları bu klasörde tut</guilabel
+> ögesini işaretleyin.</para>
+
+<para
+>Bu klasörün <guimenuitem
+>Klasöre Geç</guimenuitem
+> ve <guimenuitem
+>İletiyi Şuraya Taşı</guimenuitem
+> gibi klasör seçimi iletişim kutularında gösterilmesini istemiyorsanız <guilabel
+>Klasör seçim penceresinde bu klasörü gizle</guilabel
+> ögesini işaretleyin.</para>
+
+<para
+>Yeni klasörler varsayılan kimliği kullanır. Bir klasörü farklı bir kimlikle ilişkilendirmek istiyorsanız <guilabel
+>Varsayılan kimliği kullan</guilabel
+> işaretini kaldırın ve <guilabel
+>Gönderen kimliği</guilabel
+> açılır menüsünden farklı bir kimlik seçin. Kimlikler hakkında bilgi için bkz. <link linkend="configure-identity"
+>Kimlik yapılandırması</link
+>. Eşleşen bir kimlik bulunursa doğrudan size gönderilen iletilere verilen yanıtlar yine varsayılan olarak iletinin <quote
+>Kime</quote
+> adresini kullanır.</para>
+
+<!-- <para
+>If you have groupware, you can change the contents &eg; calendar, notes, &etc; of the folder in the
+<guilabel
+>Folder contents:</guilabel
+> drop down box.</para>
+
+<para
+>If you share the folder with other users, you can <guilabel
+>Share unread state with all users</guilabel
+> which will show the same unread state for all users.</para>
+<informalexample
+><para
+>For example, a ticket system that all emails must be read and multiple users are responsible for reading unread tickets.</para
+></informalexample
+> -->  <!-- I cannot find any "groupware" functionality in kmail. @dcb2020291 -->
+</sect3>
+
+<sect3 id="folders-properties-view">
+<title
+>Görünüm sekmesi</title>
+<para
+><guilabel
+>Özel simgeler kullan</guilabel
+> seçeneği, klasör listesinde varsayılanlardan farklı simgeler seçmenizi sağlar.</para>
+<para
+><guilabel
+>Sütunu Göster</guilabel
+> açılır listesiyle, üst bilgi bölmesindeki görünür sütunları Varsayılan, Gönderen veya Alıcı olarak ayarlayabilirsiniz. Kendi gönderdiğiniz iletilerin bazılarını kaydetmek için özel bir klasör kullanıyorsanız bu kullanışlı olabilir.</para>
+<para
+><guilabel
+>İleti Listesi</guilabel
+> bölümünde, bu klasör için &kmail; ayarlarında yapılandırılan varsayılandan farklı bir <guilabel
+>Toplama</guilabel
+> ve <guilabel
+>Tema</guilabel
+> seçip yapılandırabilirsiniz. Daha çok ayrıntı için <guilabel
+>Görünüş</guilabel
+> sayfasındaki <link linkend="configure-appearance-message-list"
+> İleti Listesi</link
+> sekmesine bakın.</para>
+<para
+><guilabel
+>Varsayılan İleti Biçimi</guilabel
+> bölümü, bu klasördeki iletiler için düz metin ve &HTML; görüntüleme arasında seçim yapmanızı sağlar.</para>
+</sect3>
+
+<sect3 id="folders-properties-retrieval">
+<title
+>Alım sekmesi</title>
+<para
+>Pek posta almayan bir hesabınız varsa ve &kmail; uygulamasının sunucuyu çok sık sorgulamasını istemiyorsanız <guilabel
+>Üst klasörün veya hesabın ayarlarını kullan</guilabel
+> işaretini kaldırarak <guilabel
+>Kendiliğinden eşzamanlama aralığı:</guilabel
+> döner kutusunda daha uzun bir aralık ayarlayabilirsiniz.</para>
+<para
+>Yavaş bir bağlantınız varsa <guilabel
+>Alım Seçenekleri</guilabel
+> içinde <guilabel
+>Her zaman tüm iletileri getir</guilabel
+> seçeneğini <guilabel
+>İleti gövdelerini istenildiği zaman getir</guilabel
+> olarak değiştirebilirsiniz. Döner kutuyla, iletinin yerelde ne kadar tutulacağını da ayarlayabilirsiniz. </para>
+</sect3>
+
+<sect3 id="folders-properties-templates">
+<title
+>Şablonlar sekmesi</title>
+<para
+>Bu sekmede, özel klasörleriniz için klasöre özgü şablonlar tanımlayabilirsiniz. Daha çok ayrıntı için <guilabel
+>Oluşturucu</guilabel
+> sayfasındaki <link linkend="configure-composer-standard-templates"
+> Standart Şablonlar</link
+> sekmesine bakın. </para>
+</sect3>
+
+<sect3 id="folders-properties-expiry">
+<title
+>Süre Dolumu sekmesi</title>
+<para
+>E-postaların otomatik temizlenmesini veya silinmesini ayarlayabilirsiniz. Okunmuş veya okunmamış iletilerin süresinin kendiliğinden dolmasını istiyorsanız ilgili kutuyu işaretleyin. Döner kutuda gün sayısını ayarlayın. İletileri kalıcı olarak silmek istemiyorsanız <guilabel
+>Süresi dolmuş iletileri şuraya taşı</guilabel
+> metin kutusu/klasör seçimi iletişim kutusuyla, tutulacakları bir klasör atayabilirsiniz. İletileri gözden geçirdikten sonra kalıcı olarak silmek isterseniz onları taşımayı seçtiğiniz klasörün süre dolumu seçeneklerine gidip <guilabel
+>Süresi dolmuş iletileri kalıcı olarak sil</guilabel
+> seçeneğini ayarlayabilir ve <guibutton
+>Ayarları Kaydet ve Şimdi Sürelerini Doldur</guibutton
+> düğmesine tıklayabilirsiniz. </para>
+<warning
+><para
+>Silinen iletiler geri yüklenemez; bu nedenle bu ayarda dikkatli olun.</para
+></warning>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+</sect3>
+
+<sect3 id="folders-properties-mailinglist">
+<title
+>Posta Listesi sekmesi</title>
+
+<para
+>Klasörü bir posta listesi için kullanacaksanız menüden <menuchoice
+><guimenu
+>Klasör</guimenu
+> <guimenuitem
+>E-posta Listesi Yönetimi</guimenuitem
+> </menuchoice
+> ögesiyle <guilabel
+>Posta Listesi Klasör Özellikleri</guilabel
+> iletişim kutusunu açın. Ardından bu klasörü posta listesiyle ilişkilendirmek için <guilabel
+>Klasör bir posta listesi barındırıyor</guilabel
+> ögesini işaretlemelisiniz. Sonra <guilabel
+>Kendiliğinden Algıla</guilabel
+> düğmesine tıklamalısınız. &kmail;, seçili iletiden posta listesiyle ilgili bazı bilgileri tahmin etmeye çalışır. &kmail; bazı adresleri belirleyemediyse eksik bilgileri elle ekleyebilirsiniz. Bunu yapmak için önce adres eklemek istediğiniz <guilabel
+>Adres türü</guilabel
+> ögesini seçin. Beş seçenek arasından seçim yapabilirsiniz.</para>
+<variablelist>
+<varlistentry id="folders-properties-mailinglist-post">
+<term
+><guilabel
+>Listeye Postala</guilabel
+></term>
+<listitem>
+<para
+>Bu adres, posta listesine ileti göndermek için kullanılır. Bu genellikle bir e-posta adresidir.</para>
+</listitem
+></varlistentry>
+<varlistentry id="folders-properties-mailinglist-subscribe">
+<term
+><guilabel
+>Listeye Üye Ol</guilabel
+></term>
+<listitem>
+<para
+>Bu adres, posta listesine abone olmak için kullanılır. Bu bir e-posta adresi veya bir web sayfasının adresi olabilir.</para>
+</listitem
+></varlistentry>
+<varlistentry id="folders-properties-mailinglist-unsubscribe">
+<term
+><guilabel
+>Liste Aboneliğinden Çık</guilabel
+></term>
+<listitem
+><para
+>Bu adres, posta listesi aboneliğinden çıkmak için kullanılır. Bu bir e-posta adresi veya bir web sayfasının adresi olabilir.</para>
+</listitem
+></varlistentry>
+<varlistentry id="folders-properties-mailinglist-archive">
+<term
+><guilabel
+>Liste Arşivleri</guilabel
+></term>
+<listitem
+><para
+>Bu, posta listesi arşivinin adresidir. Bu genellikle bir web sayfasının adresidir.</para>
+</listitem
+></varlistentry>
+<varlistentry id="folders-properties-mailinglist-help">
+<term
+><guilabel
+>Liste Yardımı</guilabel
+></term>
+<listitem>
+<para
+>Bu adres, bu posta listesi için yardım istemekte kullanılır. Bu genellikle bir e-posta adresidir.</para>
+</listitem
+></varlistentry>
+</variablelist>
+
+<para
+>Uygun <guilabel
+>Adres türü</guilabel
+> ögesini seçtikten sonra e-posta adresini veya web sayfasının adresini girin ve <guilabel
+>Ekle</guilabel
+> düğmesine tıklayın. <guilabel
+>Kaldır</guilabel
+> ile adresleri kaldırabilirsiniz.</para>
+
+<para
+>Tüm adresler eklendikten sonra uygun <guilabel
+>Adres türü</guilabel
+> ögesini seçip <guilabel
+>İşleyiciyi Çağır</guilabel
+> düğmesine tıklayarak bir eylem yürütebilir, &eg; liste arşivlerine gidebilirsiniz. İstenen eylem için hem bir e-posta adresi hem de bir web sayfası adresi varsa <guilabel
+>İşleyiciyi Çağır</guilabel
+> düğmesine tıklamadan önce <guilabel
+>Tercih edilen işleyici</guilabel
+> ögesini seçmeniz gerekir. E-posta adresine bir ileti göndermek istiyorsanız <guilabel
+>KMail</guilabel
+>, web sayfasına gitmek istiyorsanız <guilabel
+>Tarayıcı</guilabel
+> ögesini seçin.</para>
+
+<para
+>Posta listesine (<guilabel
+>İşleyiciyi Çağır</guilabel
+> yerine) <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>E-posta Listesine Yeni İleti…</guimenuitem
+></menuchoice
+> ile de yeni bir ileti gönderebilirsiniz.</para>
+</sect3>
+
+<sect3 id="folders-properties-shortcut">
+<title
+>Kısayol sekmesi</title>
+<para
+>Klasöre erişmek için bir klavye kısayolu tanımlayabilirsiniz.</para>
+</sect3>
+
+<sect3 id="folders-properties-maintainance">
+<title
+>Bakım sekmesi</title>
+<para
+>Bu sekme; klasör türü, boyutu ve klasördeki okunmuş ve okunmamış ileti sayısı hakkında genel bir bakış gösterir ve metin dizinlemeyi etkinleştirmenizi sağlar.</para>
+</sect3>
+
+<sect3 id="folders-properties-quota">
+<title
+>Kota sekmesi (yalnızca &IMAP;)</title>
+<para
+>Bu sekme, sunucu tarafından &IMAP; hesabınıza ne kadar alan ayrıldığını ve ayrılan alanın ne kadarını kullandığınızı gösterir. </para>
+</sect3>
+
+<sect3 id="folders-properties-acl">
+<title
+>Erişim Denetimi sekmesi (yalnızca &IMAP;)</title>
+<para
+>Burada &IMAP; klasörlerinin erişim denetim listelerini (&acl;’ler) yönetebilirsiniz.</para>
+<note
+><para
+>Bu sekmenin görünür olması için &IMAP; sunucusunda kullanıcı düzeyinde &acl; yapılandırılmış ve etkinleştirilmiş olmalıdır.</para
+></note>
+<para
+>Etkin &acl; listede gösterilir. <guilabel
+>Kullanıcı Kimliği</guilabel
+> ve o <guilabel
+>Kullanıcı Kimliği</guilabel
+> ile tanımlanan kullanıcılara verilen <guilabel
+>İzinler</guilabel
+> çiftlerinden oluşur. <footnote
+> <para
+>Tek bir <guilabel
+>Kullanıcı Kimliği</guilabel
+> değerinin birden çok kullanıcıyı belirtebileceğini unutmayın. &IMAP; sunucusuna ve yapılandırmasına bağlı olarak kullanıcı gruplarına, anonim kullanıcılara veya herhangi bir kullanıcıya karşılık gelen Kullanıcı Kimlikleri olabilir. Daha fazla bilgi için kullandığınız &IMAP; sunucusunun kılavuzuna başvurun.</para
+> </footnote
+> &acl;’ler klasör başına ayarlanabilir.</para>
+ <note
+><para
+><emphasis
+>Bağlantısız &IMAP;</emphasis
+> kullanırken her şeyde olduğu gibi, değişikliklerin sunucuya aktarılması için sunucuyla eşzamanlamanız gerekir.</para
+></note>
+<para
+>&IMAP; &acl;’leri, diğer kullanıcılara verebileceğiniz veya vermeyebileceğiniz pek çok ince ayrıntılı izin tanımlar. Açıklık sağlamak için &kmail;, bunları aralarından seçim yapabileceğiniz aşağıdaki beş kategoriyle sunar (&IMAP; &acl;’lerini hâlihazırda biliyorsanız ayrıntılar için bkz. <xref linkend="table-acl-summary"/>).</para>
+<variablelist>
+<varlistentry id="folders-properties-acl-none">
+<term
+><guilabel
+>Yok</guilabel
+></term>
+<listitem>
+<para
+><guilabel
+>Kullanıcı Kimliği</guilabel
+> ile tanımlanan kullanıcılara hiçbir hak vermez. Bu aynı zamanda &acl; içinde açıkça (veya bir grup olarak örtülü biçimde) listelenmeyen kullanıcılar için varsayılandır. Bu kullanıcılar, posta istemcilerinin kendilerine sunduğu &IMAP; klasörleri listesinde bu klasörü görmez.</para>
+</listitem
+></varlistentry>
+<varlistentry id="folders-properties-acl-read">
+<term
+><guilabel
+>Oku</guilabel
+></term>
+<listitem>
+<para
+><guilabel
+>Kullanıcı Kimliği</guilabel
+> ile tanımlanan kullanıcılara bu klasör için okuma hakkı verir. Bu, posta istemcilerinin e-postaları okundu olarak imleyip bu bilgiyi sunucuda depolayabilmesini de içerir. <footnote
+> <para
+>Her kullanıcının kendi okunmuş posta listesi vardır; bu nedenle, yalnızca başka biri okudu diye okunmamış postalarınız bir anda okundu olarak imlenmez.</para>
+</footnote>
+</para>
+<para
+>Bu kullanıcılar, posta istemcilerinin kendilerine sunduğu &IMAP; klasörleri listesinde bu klasörü görür.</para>
+<para
+>Başkalarının okuyabileceği; ancak değiştiremeyeceği paylaşılan bir klasör oluşturmak için bunu kullanın.</para>
+<informalexample>
+<para
+>Bir şirket bülteninin editörü olsaydınız bülteni dağıtmak amacıyla bir klasör oluşturabilir, herkese okuma hakkı verebilir ve bülteni, tümünü kapsayan bir adrese e-postayla göndermek yerine bu klasöre kaydedebilirdiniz.</para>
+</informalexample>
+</listitem
+></varlistentry>
+<varlistentry id="folders-properties-acl-append">
+<term
+><guilabel
+>Sonuna Ekleme</guilabel
+></term>
+<listitem>
+<para
+>(<guilabel
+>Gönderi</guilabel
+> olarak da bilinir)</para>
+<para
+><guilabel
+>Kullanıcı Kimliği</guilabel
+> ile tanımlanan kullanıcılara bu klasör için okuma (yukarıya bakın) ve gönderme hakkı verir.</para>
+<para
+>Başkalarının okuyabileceği ve ileti gönderebileceği; ancak başka türlü değiştiremeyeceği paylaşılan bir klasör oluşturmak için bunu kullanın.</para>
+<informalexample>
+<para
+>Şirket çapında bir tartışma forumu oluşturmak isteseydiniz web tabanlı bir form veya şirkete özel ayrı bir usenet sunucusu kullanmak yerine (konu başına bir tane) birkaç klasör oluşturup herkese okuma ve gönderme hakkı verebilirdiniz. Kişiler, iletilerini bir &nntp; sunucusuna göndermek veya bir web formuna yazmak yerine yalnızca e-posta yazar ve bunları iletinin konusuna uyan klasörde depolardı.</para>
+</informalexample>
+</listitem
+></varlistentry>
+<varlistentry id="folders-properties-acl-write">
+<term
+><guilabel
+>Yazma</guilabel
+></term>
+<listitem>
+<para
+><guilabel
+>Kullanıcı Kimliği</guilabel
+> ile tanımlanan kullanıcılara bu klasör için okuma, gönderme (yukarıya bakın) ve yazma hakkı verir.</para>
+<para
+>Bir klasöre yazma hakkı; iletileri silmeyi, alt klasörler oluşturmayı ve okunmuş/okunmamış dışındaki öznitelikleri sunucuda depolamayı (&eg; yanıtlanmış) içerir.</para>
+<para
+>Herkesin (neredeyse, bkz. <xref linkend="folders-properties-acl-all"/>) aynı haklara sahip olduğu paylaşılan bir klasör oluşturmak için bunu kullanın.</para>
+<informalexample>
+<para
+><xref linkend="folders-properties-acl-append"/> örneğinde, moderatörlük yapan bir gruba yazma hakkı atayabilirdiniz; bu kişiler konu dışı gönderileri kaldırabilir ve yoğun klasörler için alt konu klasörleri oluşturabilirdi.</para>
+</informalexample>
+</listitem
+></varlistentry>
+<varlistentry id="folders-properties-acl-all">
+<term
+><guilabel
+>Tümü</guilabel
+></term>
+<listitem>
+<para
+><guilabel
+>Kullanıcı Kimliği</guilabel
+> ile tanımlanan kullanıcılara okuma, gönderme, yazma (yukarıya bakın) haklarının yanı sıra yönetim haklarını, &ie; bu klasörün &acl;’sini değiştirme hakkını verir.</para>
+<para
+>Bu, bir klasörün sahibi için varsayılan hak kümesidir.</para>
+</listitem
+></varlistentry>
+</variablelist>
+<para
+><xref linkend="table-acl-summary"/> her izin düzeyiyle ilişkili &IMAP; &acl; haklarını özetler.</para>
+<table id="table-acl-summary">
+<title
+>&acl; Hakları Özeti</title>
+          <tgroup cols="6">
+            <thead>
+              <row>
+                <entry
+>&acl; hakkı</entry>
+                <entry
+><xref linkend="folders-properties-acl-none"/></entry>
+                <entry
+><xref linkend="folders-properties-acl-read"/></entry>
+                <entry
+><xref linkend="folders-properties-acl-append"/></entry>
+                <entry
+><xref linkend="folders-properties-acl-write"/></entry>
+                <entry
+><xref linkend="folders-properties-acl-all"/></entry>
+              </row>
+            </thead>
+            <!--tfoot/-->
+            <tbody>
+              <row>
+                <entry
+>Bak</entry>
+                <entry
+></entry>
+                <entry
+>x</entry>
+                <entry
+>x</entry>
+                <entry
+>x</entry>
+                <entry
+>x</entry>
+              </row>
+              <row>
+                <entry
+>Oku</entry>
+                <entry
+></entry>
+                <entry
+>x</entry>
+                <entry
+>x</entry>
+                <entry
+>x</entry>
+                <entry
+>x</entry>
+              </row>
+              <row>
+                <entry
+>Görüldü Durumunu Depola</entry>
+                <entry
+></entry>
+                <entry
+>x</entry>
+                <entry
+>x</entry>
+                <entry
+>x</entry>
+                <entry
+>x</entry>
+              </row>
+              <row>
+                <entry
+>Ekle</entry>
+                <entry
+></entry>
+                <entry
+></entry>
+                <entry
+>x</entry>
+                <entry
+>x</entry>
+                <entry
+>x</entry>
+              </row>
+              <row>
+                <entry
+>Gönder</entry>
+                <entry
+></entry>
+                <entry
+></entry>
+                <entry
+>x</entry>
+                <entry
+>x</entry>
+                <entry
+>x</entry>
+              </row>
+              <row>
+                <entry
+>İmleri Yaz</entry>
+                <entry
+></entry>
+                <entry
+></entry>
+                <entry
+></entry>
+                <entry
+>x</entry>
+                <entry
+>x</entry>
+              </row>
+              <row>
+                <entry
+>Oluştur</entry>
+                <entry
+></entry>
+                <entry
+></entry>
+                <entry
+></entry>
+                <entry
+>x</entry>
+                <entry
+>x</entry>
+              </row>
+              <row>
+                <entry
+>Sil</entry>
+                <entry
+></entry>
+                <entry
+></entry>
+                <entry
+></entry>
+                <entry
+>x</entry>
+                <entry
+>x</entry>
+              </row>
+              <row>
+                <entry
+>Yönet</entry>
+                <entry
+></entry>
+                <entry
+></entry>
+                <entry
+></entry>
+                <entry
+></entry>
+                <entry
+>x</entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </table>
+</sect3>
+
+</sect2>
+</sect1>
+
+<sect1 id="filters">
+<title
+>İleti Süzgeçleri</title>
+<anchor id="filters-id"/>
+<screenshot>
+<screeninfo
+>Süzgeç İletişim Kutusu</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="filter-dialog.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>Süzgeç İletişim Kutusu</phrase>
+    </textobject>
+    <caption>
+      <para
+>Süzgeç Oluşturma İletişim Kutusu</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+
+<para
+>&kmail; uygulamasını bir süre kullandıktan sonra gelen kutunuza ulaşan yeni iletileri ayırmakta zorlandığınızı görebilirsiniz. Süzgeçler, gelen iletilerde belirli eylemleri kendiliğinden, bir klasördeki seçili iletilerde ise elle gerçekleştirmenizi sağlar.</para>
+
+<para
+>Süzgeçler, kuralları bu süzgecin belirli bir iletiye uygulanıp uygulanmayacağını belirleyen süzgeç ölçütlerinden ve arama dizgisi eşleşirse iletiyle veya iletiye ne yapılacağını tanımlayan bir süzgeç eylemleri listesinden oluşur.</para>
+
+<note
+><para
+>Süzgeçler, listedeki ilk süzgeçten başlayarak birbiri ardına ele alınır. Dizgisi iletiyle eşleşen ilk süzgeç uygulanır; kalan süzgeçlerin de işlenmesini isteyebilirsiniz; ancak varsayılan davranış, eşleşen ilk süzgeçte işlemeyi durdurmaktır. </para
+></note>
+
+<para
+>Süzgeçler genellikle gelen iletilerde kullanılır; ancak gönderilen iletilere veya rastgele bir iletiye ya da ileti grubuna da uygulanabilir. İletileri seçerek süzmek için ileti listesinde süzmek istediğiniz iletileri seçin ve <keycombo action="simul"
+>&Ctrl;<keycap
+>J</keycap
+> </keycombo
+> yazın veya <menuchoice
+><guimenu
+>İleti</guimenu
+> <guimenuitem
+>Süzgeç Uygula</guimenuitem
+></menuchoice
+> ögesini seçin. Bu, süzgeçleri (<link linkend="filter-dialog"
+>gelişmiş süzgeç iletişim kutusunda</link
+> elle süzme için imlenmiş olanları) bu iletilere uygular.</para>
+
+<sect2 id="filter-quick">
+<title
+>Hızlı Süzgeç Oluşturma</title>
+
+<para
+>Süzgeç oluşturmanın iki yöntemi vardır; hızlı yöntem, <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Süzgeç Oluştur</guimenuitem
+></menuchoice
+> ögesini kullanıp alt menüden bir ölçüt seçmektir. Bu, süzgeç iletişim kutusunu açar ve size arama dizgisinin ilk kuralı ve ilk eylemi (<guilabel
+>Klasör İçine Taşı</guilabel
+> olarak) önceden ayarlanmış yeni bir süzgeç sunar. Çoğu durumda tek yapmanız gereken, iletinin taşınacağı klasörü seçmektir; ancak elbette süzgeci dilediğiniz gibi düzenleyebilirsiniz.</para>
+
+<para
+>Posta listesi iletileri için süzgeç oluşturulurken bu yöntem, listeden gelen iletileri benzersiz olarak tanımlayan bir ölçüt bulmaya çalışır. Başarılı olursa listenin tahmin edilen adı <menuchoice
+><guimenu
+>İleti</guimenu
+><guisubmenu
+>Süzgeç Oluştur</guisubmenu
+><guimenuitem
+>E-posta Listesine Göre Süz…</guimenuitem
+></menuchoice
+> menü girdisinde sunulur.</para>
+
+<para
+>İkinci yöntem, <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Süzgeçleri Yapılandır…</guimenuitem
+></menuchoice
+> ile süzgeç iletişim kutusunu çağırarak sıfırdan elle bir süzgeç oluşturmaktır. Süzgeç iletişim kutusu, aşağıdaki alt bölümde ayrıntılı olarak açıklanmıştır.</para>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+</sect2>
+
+<sect2 id="filter-dialog">
+<title
+>Süzgeç İletişim Kutusu</title>
+<anchor id="filter-dialog-id"/>
+
+<para
+>Bu iletişim kutusu, süzgeç listenizi yönetmenizi ve düzenlemenizi sağlar.</para>
+
+<para
+>Buna <menuchoice
+><guimenu
+>İleti</guimenu
+><guisubmenu
+>Süzgeç Oluştur</guisubmenu
+></menuchoice
+> veya <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Süzgeçleri Yapılandır…</guimenuitem
+></menuchoice
+> ile ulaşabilirsiniz.</para>
+
+<para
+>İletişim kutusu, <guilabel
+>Genel</guilabel
+> ve <guilabel
+>Gelişmiş</guilabel
+> sekmelerinde üç ana bölüme ayrılmıştır.</para>
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Kullanılabilir Süzgeçler</guilabel
+></term>
+<listitem
+><para
+>Bu grup, süzgeç listesini ve süzgeçleri değiştirmek için bazı eylem düğmelerini içerir: yeni süzgeç oluşturma, süzgeçleri listede yukarı veya aşağı taşıma, birini kopyalama, silme veya yeniden adlandırma. Listeden bir süzgeç seçerseniz özellikleri, iletişim kutusunun sağ yarısında gösterilir.</para
+></listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Süzgeç Ölçütleri</guilabel
+></term
+> <listitem
+><para
+>Bu grupta, süzgeç uygulanmadan önce iletilerin eşleşmesi gereken dizgiyi düzenleyebilirsiniz. Tanımlanan tüm kuralların mı eşleşmesi gerektiğini yoksa tek bir eşleşmenin mi yeterli olduğunu seçebilirsiniz. Her arama kuralı türünün ayrıntılı bir açıklaması için aşağıdaki <link linkend="filter-criteria"
+>Arama Dizgileri</link
+> bölümüne bakın.</para>
+
+<para
+>Daha karmaşık dizgiler tanımlamak istiyorsanız ek (başlangıçta boş) bir kural almak için <guibutton
+>&nbsp;&plus;&nbsp;</guibutton
+> düğmesine, seçili kuralı kaldırmak için <guibutton
+>&nbsp;&minus;&nbsp;</guibutton
+> düğmesine tıklayabilirsiniz. <guibutton
+>Temizle</guibutton
+>, dizgiyi temizler, &ie; bir kural dışında tüm kuralları ekrandan kaldırır ve onu sıfırlar.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Süzgeç Eylemleri</guilabel
+></term
+> <listitem
+><para
+>Bu grupta, tanımlı süzgeç ölçütleriyle eşleşen tüm iletilere uygulanan eylemlerin listesini düzenleyebilirsiniz. Her eylem türünün ayrıntılı bir açıklaması için aşağıdaki <link linkend="filter-action"
+>Süzgeç Eylemleri</link
+> bölümüne bakın.</para>
+
+<para
+>(Birden çok eylem tanımlamak istiyorsanız) yeni, boş bir eylem almak için <guibutton
+>&nbsp;&plus;&nbsp;</guibutton
+> düğmesine, seçili eylemi kaldırmak için <guibutton
+>&nbsp;&minus;&nbsp;</guibutton
+> düğmesine tıklayabilirsiniz. <guibutton
+>Temizle</guibutton
+>, listeyi temizler, &ie; bir eylem dışında tüm eylemleri kaldırır ve onu sıfırlar.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Gelişmiş Seçenekler</guilabel
+></term>
+
+<listitem>
+
+<para
+>Bu grupta, süzmenize ince ayar yapmanızı sağlayan birkaç gelişmiş seçenek tanımlayabilirsiniz.</para>
+
+<para
+>İlk onay kutusu satırını kullanarak süzgecin ne zaman uygulanacağını ayarlayabilirsiniz: <guilabel
+>Bu süzgeci gelen iletilere uygula</guilabel
+> seçeneği, süzgecin iletilere onları aldığınızda (&ie; <guiicon
+><inlinemediaobject
+><imageobject
+><imagedata fileref="mail-receive.png" format="PNG"/></imageobject
+></inlinemediaobject
+> Postayı Denetle</guiicon
+> sırasında) uygulanacağı anlamına gelir. Süzgeç tüm iletilere, çevrim içi IMAP hesapları dışındaki tüm iletilere veya belirli gelen e-posta hesaplarına uygulanabilir.</para>
+<para
+><guilabel
+>Bu süzgeci gönderilen iletilere uygula</guilabel
+> seçeneği, süzgecin iletilere onları gönderdiğinizde uygulanacağı anlamına gelir; <guilabel
+>Bu süzgeci elle süzmede uygula</guilabel
+> seçeneği ise süzme özellikle seçildiğinde (&ie; <menuchoice
+><guimenu
+>İleti</guimenu
+> <guimenuitem
+>Süzgeçleri Uygula</guimenuitem
+></menuchoice
+> ile) bu süzgecin uygulanıp uygulanmayacağını denetler.</para>
+<para
+><guilabel
+>Bu süzgeci gönderilen iletilere uygula</guilabel
+> işaretliyse süzgeç, ileti gönderildikten <emphasis
+>sonra</emphasis
+> tetiklenir ve yalnızca iletinin yerel kopyasını etkiler. Alıcının kopyasının da değiştirilmesi gerekiyorsa lütfen <guilabel
+>Bu süzgeci iletileri göndermeden önce uygula</guilabel
+> seçeneğini kullanın. </para>
+<para
+><guilabel
+>Eğer bu süzgeç eşleşirse işlemeyi burada durdur</guilabel
+> onay kutusu, geçerli süzgeç eşleştiğinde ondan sonraki süzgeçlerin işlenip işlenmeyeceğini denetler.</para>
+
+<para
+><guilabel
+>Bu süzgeci Süzgeç Uygula menüsüne ekle</guilabel
+> onay kutusu seçiliyse bu süzgeç <menuchoice
+><guimenu
+>İleti</guimenu
+> <guimenuitem
+>Süzgeç Uygula</guimenuitem
+></menuchoice
+> alt menüsüne eklenir. Ardından bu tek süzgeci bir iletiye veya ileti kümesine uygulayabilirsiniz. Bu seçeneği seçerseniz isteğe bağlı olarak bir klavye kısayolu seçebilir ve bu süzgeci araç çubuğundan çağırmak için özel bir simge ekleyebilirsiniz.</para>
+
+<para
+>Süzgeçleri uygulamanın başka bir yolu <menuchoice
+><guimenu
+>İleti</guimenu
+> <guimenuitem
+>Süzgeçleri Uygula</guimenuitem
+></menuchoice
+> menü seçeneğidir; bu, <emphasis
+>tüm</emphasis
+> süzgeçleri – birbiri ardına – hepsi kullanılana veya eşleşen süzgeçlerden biri <guilabel
+>Eğer bu süzgeç eşleşirse işlemeyi burada durdur</guilabel
+> seçeneğini belirtene kadar uygular.</para>
+
+</listitem>
+</varlistentry>
+</variablelist>
+
+<note
+><para
+>Süzgeçler, <guibutton
+><inlinemediaobject
+><imageobject
+> <imagedata fileref="document-edit.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> Yeniden Adlandır…</guibutton
+> düğmesiyle açıkça yeniden adlandırmadığınız sürece kendiliğinden adlandırılır. İletişim kutusu, süzgeç adı <quote
+>&lt;</quote
+> ile başladığı sürece süzgeci kendiliğinden adlandırmayı sürdürmesi gerektiğini varsayar. </para>
+
+<para
+>Süzgeç değişikliklerini <guibutton
+>Tamam</guibutton
+> veya <guibutton
+>Uygula</guibutton
+> ile uygularsanız iç süzgeç yöneticisine yalnızca geçerli süzgeçler kopyalanır.</para>
+
+<para
+>Benzer biçimde, süzgeç kaydedilmeden önce boş kurallar dizgiden, boş eylemler eylem listesinden kaldırılır.</para>
+</note>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+</sect2>
+
+<sect2 id="filter-criteria">
+<title
+>Arama Dizgileri</title>
+
+<para
+>Süzgeçlerin en yaygın kullanımı, iletileri gönderene göre süzmektir. Bu, <guilabel
+>Kimden</guilabel
+> seçilerek yapılabilir. Bir posta listesi için <guilabel
+>Tüm Alıcılar</guilabel
+> iyi bir seçimdir; ancak bir süzgecin arayabileceği başka ölçütler de vardır (tüm dizgilerin büyük/küçük harf ayrımı yapılmadan yorumlandığını unutmayın).</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Tüm İleti</guilabel
+></term>
+<listitem>
+<para
+>İletinin tamamını (&ie; üst bilgileri, gövdeyi ve varsa ekleri) arar.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>İletinin Gövdesi</guilabel
+></term>
+<listitem>
+<para
+>İletinin gövdesini (&ie; üst bilgiler dışında iletinin tamamını) arar.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Üst Bilgilerin Herhangi Bir Yeri</guilabel
+></term>
+<listitem>
+<para
+>İletideki tüm üst bilgileri arar.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Tüm Alıcılar</guilabel
+></term>
+<listitem>
+<para
+>İletinin <quote
+>Kime</quote
+> ve <quote
+>Kopya</quote
+> üst bilgi alanlarını arar.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Boyut (Bayt)</guilabel
+></term>
+<listitem>
+<para
+>İletinin boyutu için alt veya üst sınır koyar.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Yaş (Gün)</guilabel
+></term>
+<listitem>
+<para
+>İletinin yaşı için alt veya üst sınır koyar.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>İleti Durumu</guilabel
+></term>
+<listitem>
+<para
+>İletinin durumuna kısıtlama koyar (Önemli/Okundu/Okunmadı &etc;, bkz. <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>İletiyi İmle &gt;</guimenuitem
+></menuchoice
+>).</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>İleti Künyesi</guilabel
+></term>
+<listitem>
+<para
+>Künyelenmiş iletileri denetler. Bkz. <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>İletiyi İmle &gt;</guimenuitem
+></menuchoice
+>.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Şifreli</guilabel
+></term>
+<listitem>
+<para
+>Şifreli iletileri denetler.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+    <term
+>Başka herhangi bir değer (<guilabel
+>Kimden</guilabel
+>, <guilabel
+>Kime</guilabel
+>, <guilabel
+>Tarih</guilabel
+> &etc;)</term>
+<listitem>
+<para
+>O addaki üst bilgi alanını arar.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Olası kuralların listesi, ilk açılır kutuda seçtiğinize bağlıdır. Kullanılabilir kurallar şunlardır:</para>
+
+<informaltable>
+<tgroup cols="3">
+<thead>
+<row>
+<entry
+>Kural</entry>
+<entry
+>Şunlar için kullanılabilir</entry>
+<entry
+>Açıklama</entry>
+</row>
+</thead>
+<tbody>
+<row>
+<entry
+><guilabel
+>içerir</guilabel
+>/<guilabel
+>içermez</guilabel
+></entry>
+<entry
+>tüm metinsel arama ögeleri</entry>
+<entry
+>Aranan öge verilen metni içeriyorsa (veya içermiyorsa) eşleşir.</entry>
+</row>
+<row>
+<entry
+><guilabel
+>eşittir</guilabel
+>/<guilabel
+>eşit değil</guilabel
+></entry>
+<entry
+>çoğu metinsel arama ögesi</entry>
+<entry
+>Aranan öge verilen metne eşitse (veya eşit değilse) eşleşir.</entry>
+</row>
+<row>
+<entry
+><guilabel
+>şununla başlıyor</guilabel
+>/<guilabel
+>şununla başlamıyor</guilabel
+></entry>
+<entry
+>çoğu metinsel arama ögesi</entry>
+<entry
+>Aranan öge verilen metinle başlıyorsa (veya başlamıyorsa) eşleşir.</entry>
+</row>
+<row>
+<entry
+><guilabel
+>şununla bitiyor</guilabel
+>/<guilabel
+>şununla bitmiyor</guilabel
+></entry>
+<entry
+>çoğu metinsel arama ögesi</entry>
+<entry
+>Aranan öge verilen metinle bitiyorsa (veya bitmiyorsa) eşleşir.</entry>
+</row>
+<row>
+<entry
+><guilabel
+>düzenli ifade ile eşleşir</guilabel
+>/<guilabel
+>düzenli ifade ile eşleşmez</guilabel
+></entry>
+<entry
+>tüm metinsel arama ögeleri</entry>
+<entry
+>Aranan ögenin bir bölümü verilen düzenli ifadeyle eşleşiyorsa (veya eşleşmiyorsa) eşleşir. Düzenli ifade düzenleyicisi kuruluysa <guilabel
+>Düzenle…</guilabel
+> düğmesine tıklayarak düzenli ifadeyi düzenleyebilirsiniz.</entry>
+</row>
+<row>
+<entry
+><guilabel
+>eki var</guilabel
+>/<guilabel
+>eki yok</guilabel
+></entry>
+<entry
+><guilabel
+>Tüm İleti</guilabel
+></entry>
+<entry
+>İletinin eki varsa (veya yoksa) eşleşir.</entry>
+</row>
+<!-- <row>
+<entry
+><guilabel
+>is in address book</guilabel
+>/<guilabel
+>is not in address book</guilabel
+></entry>
+<entry
+>most textual search items</entry>
+<entry
+>Matches if the searched item contains an address that is in your address
+book (or if the searched items contains only unknown addresses). Of course,
+this rule only makes sense for address fields like From or
+<guilabel
+>&lt;recipients&gt;</guilabel
+></entry>
+</row
+> --> <!-- Can't find this anywhere. @dcb2020292. -->
+<!-- <row>
+<entry
+><guilabel
+>is in category</guilabel
+>/<guilabel
+>is not in category</guilabel
+></entry>
+<entry
+>most textual search items</entry>
+<entry
+>Matches if the searched item contains an address that is in the
+specified category in your address book (or if the searched item contains
+no address that is in the specified category). Again, this rule only makes
+sense for address fields.</entry>
+</row
+> --> <!-- Can't find this anywhere. @dcb2020292. -->
+<row>
+<entry
+><guilabel
+>eşittir</guilabel
+>/<guilabel
+>eşit değildir</guilabel
+></entry>
+<entry
+>sayısal arama ögeleri</entry>
+<entry
+>Arama ögesinin değeri belirtilen değere eşitse (veya eşit değilse) eşleşir.</entry>
+</row>
+<row>
+<entry
+><guilabel
+>küçüktür</guilabel
+></entry>
+<entry
+>sayısal arama ögeleri</entry>
+<entry
+>Arama ögesinin değeri belirtilen değerden küçükse eşleşir.</entry>
+</row>
+<row>
+<entry
+><guilabel
+>büyüktür</guilabel
+></entry>
+<entry
+>sayısal arama ögeleri</entry>
+<entry
+>Arama ögesinin değeri belirtilen değerden büyükse eşleşir.</entry>
+</row>
+<row>
+<entry
+><guilabel
+>küçük veya eşittir</guilabel
+></entry>
+<entry
+>sayısal arama ögeleri</entry>
+<entry
+>Arama ögesinin değeri belirtilen değerden küçük veya ona eşitse eşleşir.</entry>
+</row>
+<row>
+<entry
+><guilabel
+>büyük veya eşittir</guilabel
+></entry>
+<entry
+>sayısal arama ögeleri</entry>
+<entry
+>Arama ögesinin değeri belirtilen değerden büyük veya ona eşitse eşleşir.</entry>
+</row>
+<row>
+<entry
+><guilabel
+>şu</guilabel
+>/<guilabel
+>şu değil</guilabel
+></entry>
+<entry
+><guilabel
+>İleti Durumu</guilabel
+></entry>
+<entry
+>İleti belirtilen durumdaysa (veya değilse) eşleşir.</entry>
+</row>
+<row>
+<entry
+><guilabel
+>sonra</guilabel
+>/<guilabel
+>önce veya eşit</guilabel
+></entry>
+<entry
+><guilabel
+>Tarih</guilabel
+> üst bilgisi</entry>
+<entry
+>İleti belirtilen tarihten sonra gönderildiyse (gönderilmediyse) eşleşir.</entry>
+</row>
+<row>
+<entry
+><guilabel
+>önce</guilabel
+>/<guilabel
+>sonra veya eşit</guilabel
+></entry>
+<entry
+><guilabel
+>Tarih</guilabel
+> üst bilgisi</entry>
+<entry
+>İleti belirtilen tarihten önce gönderildiyse (gönderilmediyse) eşleşir.</entry>
+</row>
+</tbody>
+</tgroup>
+</informaltable>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+</sect2>
+
+<sect2 id="filter-action">
+<title
+>Süzgeç Eylemi</title>
+
+<para
+>Süzgeçlerin en yaygın kullanımı, gelen bazı iletileri belirli klasörlere yönlendirmektir; bu, <guilabel
+>Klasör İçine Taşı</guilabel
+> seçilerek yapılabilir. Tüm olası eylemlerin listesi aşağıdadır.</para>
+
+<variablelist>
+<varlistentry>
+<term
+><guilabel
+>Klasör İçine Taşı</guilabel
+></term>
+<listitem>
+<para
+>Bu, iletiyi başka bir klasöre taşır ve geçerli klasöründen kaldırır.</para>
+<!-- fixme: still correct? --><!-- This works in version 5.14.2. Tested @dcb2020293. -->
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Klasöre Kopyala</guilabel
+></term>
+<listitem>
+<para
+>Bu, iletiyi başka bir klasöre kopyalar ve geçerli klasörde de bırakır.</para>
+<!-- <note
+><para
+>You currently cannot use &IMAP;
+folders as a target.</para
+></note
+> --><!-- This works in version 5.14.2. Tested @dcb2020293. -->
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Kimliği Şuna Ayarla</guilabel
+></term>
+<listitem>
+<para
+>Bu, bu iletiyi yanıtladığınızda kullanılacak kimliği ayarlar.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Şöyle İmle</guilabel
+></term>
+<listitem>
+<para
+>Bu, iletiyi okundu veya önemli (imli) olarak imlemenizi sağlar; ancak iletildi, yanıtlandı &etc; olarak da imleyebilirsiniz.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Künye Ekle</guilabel
+></term>
+<listitem>
+<para
+>Bu, iletiye bir künye ekler. Tanımlanmış tüm künyelerin listesinden seçim yapabilirsiniz.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Sahte MDN Gönder</guilabel
+></term>
+<listitem>
+<para
+>Bu, iletinin gönderenine sahte bir ileti durumu bildirimi (&ie; okundu bilgisi) gönderir.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Taşımayı Şuna Ayarla</guilabel
+></term>
+<listitem>
+<para
+>Bu, iletiyi yanıtladığınızda kullanılacak taşıma yöntemini (&eg; &SMTP;) ayarlar. Tüm giden e-posta hesaplarınızın listesinden seçim yapabilirsiniz.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Yanıt Adresi Belirle</guilabel
+></term>
+<listitem
+><para
+>Bu, bu iletinin <guilabel
+>Yanıt Adresi</guilabel
+> alanını değiştirir. Bu, kullanmak istemediğiniz bir yanıt adresini kendiliğinden ayarlayan posta listeleri için kullanışlı olabilir.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Şuna İlet</guilabel
+></term>
+<listitem
+><para
+>Bu, iletiyi satır içi olarak (&ie; <menuchoice
+><guimenu
+>İleti</guimenu
+> <guimenuitem
+>İlet</guimenuitem
+><guimenuitem
+>Satır İçi…</guimenuitem
+></menuchoice
+> ögesini seçmişsiniz gibi) başka bir e-posta adresine iletir. Böyle bir şablon tanımlandıysa özel bir iletme şablonu seçebilirsiniz. &kaddressbook; kuruluysa <quote
+>Şuna İlet</quote
+> adresini bir açılır pencereden seçebilirsiniz.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Yönlendir</guilabel
+></term>
+<listitem
+><para
+>Bu, iletiyi olduğu gibi başka bir e-posta adresine yönlendirir. &kaddressbook; kuruluysa <quote
+>Yönlendir</quote
+> adresini bir açılır pencereden seçebilirsiniz.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Teslim Onayı</guilabel
+></term>
+<listitem
+><para
+>Gönderen istediyse gönderene, iletisinin başarıyla teslim edildiğini doğrulayan bir ileti döndürür.</para>
+<para
+>Bu eylem, sizden kimlerin teslim bilgisi alacağını seçmenizi sağlar. Teslim onaylarının gönderilmesini <guilabel
+>&kmail; Uygulamasını Yapılandır…</guilabel
+> iletişim kutusunda (<link linkend="configure-security"
+><guilabel
+>Güvenlik</guilabel
+> sayfası</link
+>) genel olarak etkinleştirebilseniz de bunları herkese göndermenizi önermiyoruz; çünkü bu, istenmeyen posta gönderenlerin iletilerini izlemesini çok kolaylaştırır.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Komutu Yürüt</guilabel
+> (yalnızca gelişmiş kullanıcılar için)</term>
+<listitem>
+<para
+>Bu, bir program yürütür; ancak iletiyi değiştirmez. Yürütmek istediğiniz programın tam yolunu belirtin; &kmail;, program geri dönene kadar bekler. &kmail; uygulamasının beklemesini istemiyorsanız komutun sonuna '&amp;' ekleyin. İletinin bölümlerini programa tek tek verebilirsiniz: <symbol
+>&percnt;0</symbol
+>, <symbol
+>&percnt;1</symbol
+> &etc;, ileti bölümlerini temsil eden dosyaları belirtir. Yaygın iletilerde <symbol
+>&percnt;0</symbol
+> düz metin iletisi, <symbol
+>&percnt;1</symbol
+> ilk ektir ve bu böyle sürer. Ayrıca iletinin tamamı programın <acronym
+>stdin</acronym
+> akışına verilir ve her <symbol
+>&percnt;{foo}</symbol
+> ifadesi, foo üst bilgisinin içeriğiyle değiştirilir. İletiyi Akonadi veri tabanındaki depolama konumuyla tanımlamanız gerekiyorsa bunun için %{itemid} veya %{itemurl} yer tutucularını kullanabilirsiniz.</para>
+
+<!-- fixme: still correct? --><!-- I think so. But not yet tested. @dcb2020293 -->
+<warning
+><para
+>Bu şu anda yalnızca iletinin <emphasis
+>en az bir</emphasis
+> eki varsa çalışır. Hayır, genel durumda <symbol
+>&percnt;0</symbol
+> bile çalışmaz!</para
+></warning>
+
+<tip
+><para
+>&kmail;, komut satırını yürütmek için bir alt kabuk kullandığından buraya istediğiniz karmaşıklıkta kabuk komutları girebilirsiniz; bu nedenle (sınırları içinde) şu komut bile çalışır: <userinput
+><command
+>uudecode</command
+> <option
+>-o</option
+> <parameter
+>$(mktemp kmail-uudecoded.XXXXXX)</parameter
+> &amp;&amp; <command
+>echo</command
+> <parameter
+>$'\a'</parameter
+></userinput
+></para
+></tip>
+<!-- fixme: is this uudecode tip useless now?? -->
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Şu Komuttan Geçir</guilabel
+></term>
+<listitem>
+<para
+>Bu, iletiyi bir programa verir: Program çıktı döndürürse iletinin tamamı (üst bilgiler dâhil) bu çıktıyla değiştirilir; program çıktı döndürmezse veya 0’dan farklı bir dönüş koduyla çıkarsa (bir hata oluştuğunu belirtir) ileti değişmez. Programın tam yolunu belirtin. Komut satırında, <guilabel
+>Komutu Yürüt</guilabel
+> eylemindeki yer değiştirmelerin (<symbol
+>&percnt;n</symbol
+>, <symbol
+>&percnt;{foo}</symbol
+>) aynısı yapılabilir.</para>
+<para
+>Hem Antispam Sihirbazı hem de Virüsten Koruma Sihirbazı, istenmeyen postayı/kötücül yazılımı denetlemek için <quote
+>Şu Komuttan Geçir</quote
+> eylemini kullanır. Yaygın olarak kullanılabilen antispam ve virüsten koruma programları iletiyi döndürür ve istenmeyen posta (veya virüs) algılanırsa ek bir üst bilgi kaydı ekler.</para>
+<warning
+><para
+>Bu eylemde dikkatli olun; süzgeç programı anlamsız veri veya fazladan satır döndürürse iletilerinize zarar verebilir.</para
+></warning>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Üst Bilgiyi Kaldır</guilabel
+></term>
+<listitem>
+<para
+>Verilen addaki tüm üst bilgi alanlarını iletiden kaldırır. Bu, esas olarak sahte <quote
+>Reply-To:</quote
+> üst bilgilerini kaldırmak için kullanışlıdır.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Üst Bilgi Ekle</guilabel
+></term>
+<listitem>
+<para
+>Böyle bir alan hâlihazırda yoksa iletiye verilen ad ve değerle yeni bir üst bilgi alanı ekler; o adda bir üst bilgi alanı hâlihazırda varsa üzerine verilen değer yazılır; verilen adda hâlihazırda birden çok üst bilgi varsa (&eg; <quote
+>Received:</quote
+> üst bilgileri) bunlardan rastgele birinin üzerine yazılır ve diğerleri değiştirilmez – bu bilinen bir sınırlamadır. İletide o adda başka üst bilgi olmadığından emin olmak için bu süzgeci yukarıdaki <guilabel
+>Üst Bilgiyi Kaldır</guilabel
+> süzgeciyle birleştirmek isteyebilirsiniz.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Üst Bilgiyi Yeniden Yaz</guilabel
+></term>
+<listitem>
+<para
+>Verilen üst bilgi alanını tarar, içeriğini değiştirir ve geri yazar. Arama dizgesi her zaman büyük/küçük harfe duyarlı bir düzenli ifade olarak yorumlanır. Değiştirme dizgesi; <userinput
+>\n</userinput
+>, <userinput
+>$n</userinput
+> ve <userinput
+>${nn}</userinput
+> ifadeleri dışında olduğu gibi eklenir; burada <userinput
+>n</userinput
+>, pozitif (üçüncü biçim dışında tek basamaklı) bir sayı veya <userinput
+>0</userinput
+> değeridir. Bu yapılar, arama dizgesinde ayraçlarla yakalanan alt dizgelere yapılan geri başvurular olarak yorumlanır.</para
+><para
+><guilabel
+>Üst Bilgi Ekle</guilabel
+> eylemindekine benzer kısıtlamalar burada da geçerlidir.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Ses Çal</guilabel
+></term>
+<listitem>
+<para
+>Belirtilen sesi çalar. Göz at düğmesi, önceden kaydedilmiş bir ses dosyası (&eg; .wav) seçmenizi sağlar.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Adres Defterine Ekle</guilabel
+></term>
+<listitem>
+<para
+>&kaddressbook; kuruluysa bu eylem, hangi üst bilginin (Kimden, Kime, Kopya veya Gizli Kopya) taranacağını, varsa hangi künyenin atanacağını ve adreslerin hangi adres defterinde depolanacağını belirtmenizi sağlar.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>İletiyi Sil</guilabel
+></term>
+<listitem>
+<para
+>Seçili iletileri siler. Bu seçeneği dikkatli kullanın. Silinen iletiler kurtarılamaz.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Durumu Kaldır</guilabel
+></term>
+<listitem>
+<para
+>Bu, yukarıdaki <guilabel
+>Şöyle İmle</guilabel
+> eyleminin tersidir. Bu eylem, seçili iletiyi önemli, okundu &etc; olarak imlemek yerine belirtilen imi temizler.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Şifrele</guilabel
+></term>
+<listitem>
+<para
+>Seçili iletileri belirtilen genel anahtarla şifreler. Anahtarlığınızda kayıtlı genel/özel anahtar çiftlerinden herhangi birini seçebilirsiniz.</para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+><guilabel
+>Şifreyi Çöz</guilabel
+></term>
+<listitem>
+<para
+>Seçili iletilerin şifresini çözer. Bu eylemi dikkatli kullanın. &kmail;, iletileri görüntülemek üzere açtığınızda şifrelerini kendiliğinden çözer; bu nedenle büyük olasılıkla bu eylemi kullanmanız gerekmez.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+</sect2>
+
+<sect2 id="filter-examples">
+<title
+>Süzgeç Örnekleri</title>
+
+<para
+>&kmail;, ek bir <replaceable
+>Priority:</replaceable
+> üst bilgisi olan postaları henüz vurgulamaz veya imlemez. Tüm <quote
+>acil</quote
+> iletileri <emphasis
+>önemli</emphasis
+> olarak imlemek istiyorsanız bir süzgeç kullanabilirsiniz:</para>
+
+<procedure>
+<title
+>Acil iletileri <emphasis
+>önemli</emphasis
+> olarak imleme</title>
+<step>
+<para
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Süzgeçleri Yapılandır…</guimenuitem
+></menuchoice
+> iletişim kutusunu açın ve <guilabel
+>Kullanılabilir süzgeçler</guilabel
+> listesinin altındaki <guiicon
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-new.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> Yeni</guiicon
+> simgesine tıklayın.</para>
+</step>
+<step>
+<para
+><guilabel
+>Süzgeç ölçütü</guilabel
+> alanında, açılır kutulardan <guilabel
+>Üst Bilgilerin Herhangi Bir Yeri</guilabel
+> ve <guilabel
+>içerir</guilabel
+> ögelerini seçin ve metin alanına <userinput
+>Priority</userinput
+> yazın. Sonraki satırda aynı ölçütü seçin ve ikinci açılır kutunun metin alanına <userinput
+>urgent</userinput
+> yazın.</para>
+<para
+>Böylece süzgeciniz, <quote
+>Priority: urgent</quote
+> üst bilgi alanını içeren tüm iletilerle eşleşir.</para>
+</step>
+<step>
+<para
+><guilabel
+>Süzgeç eylemleri</guilabel
+> alanına geçin. İlk açılır kutudan <guilabel
+>Şöyle İmle</guilabel
+> ögesini seçin. Sağda, im listesi içeren yeni bir açılır kutu gösterilir. Açılır kutudan <guilabel
+>Önemli</guilabel
+> ögesini seçin.</para>
+</step>
+<step>
+<para
+>Bu süzgecin, diğer süzgeçlerin ileti kurallarının uygulanmasını <emphasis
+>engellememesini</emphasis
+> istediğinizden <quote
+>Gelişmiş</quote
+> sekmesindeki <guilabel
+>Eğer bu süzgeç eşleşirse işlemeyi burada durdur</guilabel
+> seçeneğinin <emphasis
+>işaretini kaldırmaya</emphasis
+> dikkat edin.</para>
+</step>
+<step>
+<para
+><guibutton
+>Tamam</guibutton
+> düğmesine tıkladığınızda işlem tamamdır.</para>
+<para
+>Her yeni süzgeç eklediğinizde, geçiş sağlayan bu süzgecin her zaman ilk uygulanması için <quote
+>Priority: urgent</quote
+> süzgeç girdisini <guilabel
+>Kullanılabilir süzgeçler</guilabel
+> listesinin en başına taşımayı unutmayın.</para>
+</step>
+</procedure>
+
+<para
+>(Genel) &kde; listesine aboneyseniz liste için bir klasör oluşturabilir (adı <replaceable
+>KDE-General</replaceable
+> olsun) ve &kde; listesinden gelen yeni iletileri gelen kutunuzdan <replaceable
+>KDE-General</replaceable
+> klasörünüze kendiliğinden aktarmak için bir süzgeç kullanabilirsiniz. Bu süzgeç şöyle oluşturulur:</para>
+
+<procedure>
+<title
+>Bir posta listesini süzme</title>
+<step>
+<para
+><menuchoice
+><guimenu
+>İleti</guimenu
+><guisubmenu
+>Süzgeç Oluştur</guisubmenu
+><guimenuitem
+>E-posta Listesine Göre Süz…</guimenuitem
+></menuchoice
+> ögesinin posta listesini tanımlayıp tanımlayamadığını denetleyin (listenin adı menü ögesinde görünmelidir); bu durumda çalışır ve size <quote
+>List-Id <guilabel
+>içerir</guilabel
+> &lt;kde.kde.org&gt;</quote
+> önceden ayarlanmış bir süzgeç sunulur. Ardından <guilabel
+>Süzgeç Eylemi</guilabel
+> grubundaki klasör açılır menüsünden istediğiniz hedef klasörü seçin; hepsi bu.</para>
+
+<para
+>Bu işe yaramazsa süzmek istediğiniz iletileri benzersiz olarak tanımlamanın bir yolunu düşünün. &kde; listesi iletilerinin (neredeyse) benzersiz özelliği, <guilabel
+>Kime</guilabel
+> veya <guilabel
+>Kopya</guilabel
+> alanında her zaman <quote
+>kde@kde.org</quote
+> içermeleridir. Bu tam olarak kusursuz değildir; çünkü birden çok listeye gönderilen iletilerde işe yaramaz.</para>
+</step>
+<step>
+<para
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Süzgeçleri Yapılandır…</guimenuitem
+></menuchoice
+> ögesini seçin.</para>
+</step>
+<step>
+<para
+>Boş bir süzgeç oluşturmak için <guibutton
+><inlinemediaobject
+><imageobject
+><imagedata fileref="document-new.png" format="PNG"/></imageobject
+></inlinemediaobject
+></guibutton
+> düğmesine basın. Süzgeç, <guilabel
+>&lt;bilinmeyen&gt;</guilabel
+> olarak görünür.</para>
+</step>
+<step>
+<para
+><guilabel
+>Süzgeç ölçütü</guilabel
+> alanında ilk açılır kutudan <guilabel
+>Tüm Alıcılar</guilabel
+>, ikinci açılır kutudan <guilabel
+>içerir</guilabel
+> ögesini seçin ve metin alanına <userinput
+>kde@kde.org</userinput
+> yazın.</para>
+</step>
+<step>
+<para
+><guilabel
+>Süzgeç eylemleri</guilabel
+> bölümüne geçin. İlk açılır kutudan <guilabel
+>Klasör İçine Taşı</guilabel
+> ögesini seçin. Klasör simgesine tıklayın; klasör listesi içeren bir pencere görünür. Süzülen iletilerin aktarılmasını istediğiniz klasörü seçin. Bu örnekte <guilabel
+>KDE-General</guilabel
+> klasörünü seçersiniz.</para>
+</step>
+</procedure>
+
+<para
+>İletilerinizi düzgün süzmek için daha güçlü ölçütler kullanmanız gerektiğini görebilirsiniz; örneğin yalnızca arkadaşınız <replaceable
+>Fred Johnson &lt;fj@anywhere.com&gt;</replaceable
+> tarafından yazılan &kde; listesi iletilerini süzmek isteyebilirsiniz. Eşleşme ölçütleri bölümünün geri kalanı burada devreye girer:</para>
+
+<procedure>
+<title
+>Süzgeci genişletme</title>
+<step>
+<para
+><guilabel
+>Süzgeçleri Yapılandır…</guilabel
+> penceresini açın ve az önce oluşturduğunuz süzgeci seçin.</para>
+</step>
+<step>
+<para
+><guilabel
+>Kime</guilabel
+> veya <guilabel
+>Kopya</guilabel
+> alanında <replaceable
+>kde@kde.org</replaceable
+> bulunan <emphasis
+>ve</emphasis
+> Fred’den gelen tüm iletileri süzmek istediğinizden <guibutton
+>Aşağıdakilerin tümünü eşleştir</guibutton
+> radyo düğmesini işaretleyin.</para>
+</step>
+<step>
+<para
+>Şimdi ikinci arama kuralına gidin ve açılır menülerden şunları seçin: <guilabel
+>Kimden</guilabel
+>, <guilabel
+>içerir</guilabel
+>. Metin alanına <userinput
+>fj@anywhere.com</userinput
+> yazın.</para>
+</step>
+</procedure>
+
+<para
+>Artık <userinput
+>fj@anywhere.com</userinput
+> adresinden gelen tüm &kde; listesi iletilerini tanımlayan bir süzgeciniz var.</para>
+<para
+>&nbsp;</para
+> <!-- whitespace -->
+<!-- fixme: trigger with ctrl-j or whenever new mail arrives (unless
+<guilabel
+>Advanced Options</guilabel
+> are changed. -->
+</sect2>
+
+<sect2 id="filter-optimization">
+<title
+>Süzgeçleri En İyileme</title>
+
+<para
+>Süzgeçlerin sırasının, süzme işleminin hızını etkilediğini bilmek önemlidir. Süzgeç başarımını artırmanıza yardımcı olabilecek bazı fikirler aşağıdadır. </para>
+
+<variablelist>
+<varlistentry>
+<term
+>Süzgeç işlemeyi olabildiğince erken durdurun:</term>
+<listitem>
+<para
+>Bir süzgecin belirli bir ileti sınıfını son olarak işlediğini biliyorsanız lütfen süzgecin <guilabel
+>Eğer bu süzgeç eşleşirse işlemeyi burada durdur</guilabel
+> seçeneğini işaretlediğinizden emin olun. Bu, sonraki tüm süzgeçlerin süzgeç kurallarının değerlendirilmesini önler. (<link linkend="filter-dialog-id"
+> Süzgeç İletişim Kutusu</link
+> bölümündeki gelişmiş seçeneklere bakın).</para>
+<para
+>Buna bir örnek, posta listelerinden gelen iletileri List-Id üst bilgisiyle ayrı klasörlere süzmektir. Bir iletinin A listesinden geldiğini bulmuşsanız B listesinden gelen iletiler için olan sonraki süzgeci denetlemeyi önleyebilirsiniz. </para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+>Süzgeç kurallarını değerlendirmenin maliyetini göz önünde bulundurun:</term>
+<listitem>
+<para
+>Bir süzgeç kuralını değerlendirmek için gereken süre, kuralın oluşturulma biçimine bağlıdır. Özellikle, <guilabel
+>içerir</guilabel
+> işlemiyle bir alt dizge aramak, <guilabel
+>düzenli ifade ile eşleşir</guilabel
+> işlemiyle dizgi eşleştirmekten daha hızlıdır. </para>
+<para
+>Bir başka etken, süzgeç kuralının değerlendirilmesinde kullanılan veri miktarıdır. Kural bir ileti üst bilgisine dayanıyorsa değerlendirilmesi, normalde iletinin tamamına dayanan bir kuralın değerlendirilmesinden çok daha hızlı olmalıdır. </para>
+<para
+>Süzgeç kurallarını olabildiğince yalın tutmaya çalışın. </para>
+</listitem>
+</varlistentry>
+
+
+<varlistentry>
+<term
+>Süzgeçlerinizin sırasını denetleyin:</term>
+<listitem>
+<para
+>Çeşitli süzgeç eylemlerinin karmaşıklık dereceleri farklıdır. En maliyetli süzgeç eylemleri <guilabel
+>Şu Komuttan Geçir</guilabel
+> ve <guilabel
+>Komutu Yürüt</guilabel
+> eylemleridir; çünkü her ikisi de dış programların çalıştırılmasını gerektirir. Süzgeç mantığı izin veriyorsa bu eylemleri içeren süzgeçleri, bu karmaşık eylemlerin gerekme sayısını azaltabilecek diğer süzgeçlerin arkasına yerleştirmek yararlıdır.</para>
+<para
+>Buna bir örnek, bir posta listesinden gelen iletileri süzmek ve istenmeyen iletileri algılamaktır. İstenmeyen posta algılama için genellikle bir <guilabel
+>Şu Komuttan Geçir</guilabel
+> eylemiyle dış bir araç kullanırsınız. Posta listesi iletilerini süzme ise List-Id üst bilgisiyle yapılır. Posta listesinden gelen iletileri de istenmeyen posta için denetlemek istemiyorsanız posta listesi iletilerinin süzgecini, istenmeyen posta algılama süzgecinden önce kullanmak daha iyidir. Böylece, posta listesi iletisi olarak tanımlanan tüm iletiler için maliyetli ve yavaş istenmeyen posta denetimini önlersiniz. </para>
+</listitem>
+</varlistentry>
+</variablelist>
+</sect2>
+
+<sect2 id="filter-logging">
+<title
+>Süzgeç Günlüğü</title>
+<para
+>Süzgeçlerinizin istendiği gibi çalıştığını doğrulamak isterseniz <menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>Süzgeç Günlüğü Görüntüleyicisi…</guimenuitem
+></menuchoice
+> ile süzgeç günlüğü için bir görüntüleyici açabilirsiniz. </para>
+<para
+>Görüntüleyicide, süzme işleminin günlüğe kaydedilmesini yapılandırabilirsiniz. Kaydedilen ayrıntı düzeyini denetleyebilir, günlüğü temizleyebilir, günlüğün boyutunu sınırlayabilir ve günlüğü bir dosya olarak kaydedebilirsiniz. Günlük, süzgeç kurallarınızı iyileştirmek istediğinizde değerli bilgiler sağlayabilir. </para>
+</sect2>
+</sect1>
+
+<sect1 id="backups">
+<title
+>&kmail; Uygulamasını Yedekleme</title>
+<para
+>Bu bölüm, &kmail; içindeki çeşitli yedekleme çözümlerini açıklar.</para>
+<sect2 id="archiving">
+<title
+>Arşivleme</title>
+<variablelist>
+<varlistentry id="folder-archive">
+<term
+><menuchoice
+><guimenu
+>Klasör</guimenu
+><guimenuitem
+>Klasörü Arşivle…</guimenuitem
+></menuchoice
+></term>
+<listitem>
+<para
+>Bu özellik, &RMB; ile açılan bağlam menüsünden <guimenuitem
+>Klasörü Arşivle…</guimenuitem
+> ögesi seçilerek de kullanılabilir. Bu, seçili klasörün tek bir arşivini oluşturmanızı sağlayan bir <action
+>iletişim kutusu açar</action
+>.</para>
+<para
+><guilabel
+>Klasör</guilabel
+> alanı, seçili klasörü gösterir; arşivlenecek klasörü değiştirmek isterseniz klasör simgesine tıklayın. <guilabel
+>Biçim</guilabel
+> açılır menüsü bir biçim seçmenizi sağlar (seçenekler: zip, tar, tar.bz2 ve tar.gz). Varsayılan adı veya konumu değiştirmek isterseniz <guilabel
+>Arşiv dosyası</guilabel
+> alanının sağındaki klasör düğmesine tıklayın.</para>
+ <para
+>Dış arşiv kaydedildikten sonra arşivlediğiniz her şeyin &kmail; veri tabanından silinmesini istiyorsanız <guilabel
+>Tamamlandıktan sonra klasörü ve alt klasörleri sil</guilabel
+> düğmesini işaretleyin. Varsayılan olarak tüm alt klasörler arşivlenir. Yalnızca üst klasörü arşivlemek istiyorsanız <guilabel
+>Tüm alt klasörleri arşivle</guilabel
+> işaretini kaldırın.</para>
+</listitem
+></varlistentry>
+<varlistentry id="auto-archive">
+<term
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Kendiliğinden Arşivlemeyi Yapılandır…</guimenuitem
+></menuchoice
+></term>
+<listitem>
+<para
+>Bu, e-postanızı yedeklemeye yardımcı olmak için kullanılabilecek güçlü bir araçtır. Ayrıntılar için lütfen <ulink url="help:/akonadi_archivemail_agent"
+>Otomatik Arşivleme</ulink
+> belgesine bakın.</para>
+</listitem>
+</varlistentry>
+<!-- <varlistentry id="archive-folder">
+<term
+><menuchoice
+><guimenu
+>Settings</guimenu
+><guimenuitem
+>Configure Folder Archive Agent...</guimenuitem
+></menuchoice
+></term>
+<listitem>
+<para
+>This feature allows you to archive single emails to a specified folder.</para>
+<para
+>Folder Archive can be enabled on a per account basis to allow you to archive individual emails through the right click menu.</para>
+<screenshot>
+<screeninfo
+>Screenshot of Folder Archive</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="folderarchiveagent.png" format="PNG"/>
+    </imageobject>
+  </mediaobject>
+</screenshot>
+<para
+>Folder Archive is used to archive single emails to a specified folder. For instance, you need to archive all of
+those pesky bill receipts in one place. Folder Archive can easily accommodate those needs. <action
+>Start by
+using <menuchoice
+><guimenu
+>Settings</guimenu
+><guimenuitem
+>Configure Folder Archive Agent...</guimenuitem
+></menuchoice>
+in &kmail;'s reader window to open a dialog to set up the folder archive agent.</action>
+</para>
+
+<para
+>This dialog will have a tab for each of your configured accounts including Local Folders and you will need to configure all accounts that you wish to
+use this feature with. The first option allows you to enable/disable the folder archive agent. It is disabled by default, to enable check the <guilabel
+>Enable</guilabel>
+checkbox. You can set the location of your Archive folder by clicking the folder icon next to
+<guilabel
+>Folder:</guilabel
+> and selecting the folder you wish to use. For example, you could create
+a folder called <quote
+>bill receipts</quote
+> by clicking the <guibutton
+>New Subfolder...</guibutton
+> and typing <userinput
+>bill receipts</userinput
+> in
+the dialog. You may choose a folder location anywhere, &eg;.. a folder in your <quote
+>Local Folders</quote
+> or on your &IMAP; server.</para>
+<para>
+You have several choices on how the emails will be archived:
+</para>
+<variablelist id="archivefolder-options">
+  <varlistentry>
+  <term
+><guilabel
+>Unique folder</guilabel
+></term>
+  <listitem
+><para
+>Uses the selected folder sorted by date.</para
+></listitem>
+  </varlistentry>
+  <varlistentry>
+  <term
+><guilabel
+>Folder by months</guilabel
+></term>
+  <listitem
+><para
+>Creates new folders inside the selected folder by months.</para
+></listitem>
+  </varlistentry>
+  <varlistentry>
+  <term
+><guilabel
+>Folder by years</guilabel
+></term>
+  <listitem
+><para
+>Creates new folders inside the selected folder by years.</para
+></listitem>
+  </varlistentry>
+</variablelist>
+<para>
+Now when you receive a bill receipt, &RMB; the email and select <guimenuitem
+>Archive</guimenuitem
+> from the menu. The email will be archived
+into your configured archive folder for easy viewing later on.
+</para>
+</listitem>
+</varlistentry
+> --><!-- This feature is no longer available. @dcb2020295 -->
+</variablelist>
+</sect2>
+<sect2 id="exporting">
+<title
+>Dışa Aktarma</title>
+<variablelist>
+<varlistentry id="settingsexport">
+<term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>&kmail; Verisini İçe/Dışa Aktar…</guimenuitem
+></menuchoice
+></term>
+<listitem>
+<para
+>Bu özellik, ayarları ve yerel postayı sıkıştırılmış bir dosyaya aktarır. Ayrıntılar için lütfen <ulink url="help:/pimdataexporter"
+>PIM Verisi Dışa Aktarıcısı</ulink
+> belgesine bakın.</para>
+</listitem>
+</varlistentry>
+</variablelist>
+</sect2>
+</sect1>
+<sect1 id="import-restore">
+<title
+>&kmail; Uygulamasında Geri Yükleme ve İçe Aktarma</title>
+<para
+>Bu bölüm, yedekleri geri yüklemeyi ve &kmail; uygulamasına veri aktarmayı açıklar.</para>
+
+<sect2 id="restore">
+<title
+>Yedeklenmiş e-postayı ve ayarları geri yükleme</title>
+<variablelist>
+<varlistentry id="settingsimport">
+<term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>&kmail; Verisini Dışa Aktar…</guimenuitem
+></menuchoice
+></term>
+<listitem>
+<para
+>Yerel e-postayı ve/veya ayarları yedeklemek için PIM Verisi Dışa Aktarıcısı’nı kullandıysanız verileri &kmail; uygulamasına geri yüklemek için lütfen onu yeniden kullanın. Ayrıntılar için bkz. <ulink url="help:/pimdataexporter"
+>PIM Verisi Dışa Aktarıcısı</ulink
+>.</para>
+</listitem
+></varlistentry>
+</variablelist>
+</sect2>
+
+<sect2 id="importing-options">
+<title
+>&kmail; uygulamasındaki içe aktarma seçenekleri</title>
+
+<para
+>&kmail;, başka bir e-posta uygulamasından geçişi kolaylaştırmak için bir içe aktarma sihirbazı içerir. </para>
+
+<variablelist>
+<varlistentry id="importing-import-wizard">
+<term
+><menuchoice
+><guimenu
+>Araçlar</guimenu
+> <guimenuitem
+>Başka E-posta İstemcisinden İçe Aktar…</guimenuitem
+> </menuchoice
+></term>
+<listitem>
+<para
+>Bu, içe aktarma sihirbazını başlatır ve başka bir e-posta uygulamasının verilerini kendiliğinden algılamaya çalışır. İçe aktarmak istediğiniz posta verisi bulunamazsa <guilabel
+>Elle Seçim</guilabel
+> seçeneğini kullanın.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry id="importing-import-manual">
+<term
+><menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+><inlinemediaobject
+> <imageobject
+><imagedata fileref="document-import.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> İletileri İçe Aktar…</guimenuitem
+></menuchoice
+></term>
+<listitem>
+<para
+>İçe aktarma sihirbazını başlatır ve istediğiniz verileri elle seçmenizi sağlar.</para
+></listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Ayrıntılar için lütfen <ulink url="help:/importwizard"
+>İçe Aktarma Sihirbazı</ulink
+> belgelendirmesini okuyun. </para>
+
+</sect2>
+
+</sect1>
+<sect1 id="multiple-accounts">
+<title
+>Birden Çok Hesap Kullanma</title>
+
+<para
+>Birden çok hesap, birden çok e-posta adresindeki ve/veya posta sunucusundaki iletileri denetlemek için kullanılır. Hesap ayarlarınızı eklemek veya değiştirmek için <menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+><inlinemediaobject
+><imageobject
+><imagedata fileref="configurebutton.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> &kmail; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+> ögesini seçin ve <guilabel
+>Hesaplar</guilabel
+> sayfasına tıklayın. <guilabel
+>Hesaplar</guilabel
+> sayfasındaki ayarlar hakkında daha fazla bilgi için <link linkend="getting-started"
+>Başlarken</link
+> bölümüne bakın.</para>
+
+<para
+>Belirli bir hesaptaki iletileri denetlemek için <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+><inlinemediaobject
+> <imageobject
+><imagedata fileref="mail-receive.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> Şurada Posta Denetle</guimenuitem
+></menuchoice
+> alt menüsünü kullanarak denetlenecek hesabı seçin. Hesapların bir listesini almak için (araç çubuğundaki) <guiicon
+><inlinemediaobject
+> <imageobject
+><imagedata fileref="mail-receive.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> Postayı Denetle</guiicon
+> simgesinde &LMB; düğmesini birkaç saniye basılı da tutabilirsiniz.</para>
+
+</sect1>
+
+<sect1 id="pgp">
+<!-- This section is from Andreas Gungl, 2000-05-21, updated 2002-10-06 by Ingo Kloecker -->
+<!-- Edited and modified by D. Bryant 2020-10-22. -->
+<title
+><application
+>GnuPG</application
+> ile İletileri İmzalama ve Şifreleme</title>
+
+<!--
+<note
+><para
+>There have been major changes in the way &kmail; handles
+signing/encryption. The following introduction applies to the previous
+version of &kmail;. You can still read the introduction to get an overview
+about how to sign/encrypt messages, but the details, especially those of
+the configuration, will differ.</para
+></note>
+-->
+<para
+>Bu, &kmail; uygulamasının <application
+>GnuPG</application
+> (<application
+>&GNU; Privacy Guard</application
+>) desteğinin nasıl ayarlanacağına ilişkin kısa bir giriştir; <application
+>GnuPG</application
+> kullanımıyla ilgili bazı ipuçları da verir. Bu alana yeni başlayan kişiler için yazılmıştır; <application
+>GnuPG</application
+> kullanımına aşinaysanız adımların çoğunu atlayabilirsiniz.</para>
+
+<para
+>Lütfen <link linkend="pgp-faq"
+><application
+>GnuPG</application
+> ile ilgili &FAQ; maddesine</link
+> de göz atın.</para>
+
+<warning
+><para
+>Satır içi OpenPGP kullanıyorsanız ekler imzalanmaz/şifrelenmez. Ekleri imzalamak/şifrelemek için GnuPG ve bazı gerekli kitaplıkları kurmanız gerekir. Ardından, her ek için imzalanıp imzalanmayacağına veya şifrelenip şifrelenmeyeceğine karar verebilirsiniz. </para
+></warning>
+
+<!-- <warning
+><para
+>&kmail; has to rely on <application
+>GnuPG</application
+>'s
+output; this output is often different between different versions of
+<application
+>GnuPG</application
+>, so it is important that you test if encryption
+really works with your setup before you start using it seriously. &kmail; might
+<emphasis
+>not</emphasis
+> warn you if something fails - enable
+<guilabel
+>Show signed/encrypted text
+after composing</guilabel
+>.  </para
+></warning
+> --><!-- Removing this warning ... GnuPG is stable now. @dcb2020295 -->
+
+<para
+>&kmail; içinde <application
+>GnuPG</application
+> desteğini ayarlayıp kullanmak için <application
+>GnuPG</application
+> uygulamasının kurulu ve düzgün yapılandırılmış olması gerekir. Elbette burada size tam bir <application
+>GnuPG</application
+> tanıtımı veremeyiz. Yalnızca <application
+>GnuPG</application
+> uygulamasını çalışır duruma getirmek için atmanız gereken adımlardan söz edeceğiz. Ayrıntılar için <ulink url="https://www.gnupg.org/docs.html#guides"
+>&GNU; Gizlilik El Kitabı</ulink
+>’na bakmalısınız.</para>
+
+<para
+>GnuPG belgelendirmesini ve genel anahtarlı şifrelemeye bir girişi incelemek kesinlikle iyi bir fikirdir. Böylece temel kavramlar hakkında çok şey öğrenebilirsiniz; bu da neler olup bittiğini anlamanıza yardımcı olur. Bilmeniz gereken, güvenlikle ilgili pek çok konu da orada ele alınır.</para>
+
+<sect2 id="pgp-preconditions">
+<title
+>Ön koşullar</title>
+
+<para
+>&kmail;, <application
+>GnuPG</application
+> ikili dosyanızın adının <command
+>gpg</command
+> olmasını bekler. Sizde durum böyle değilse bir sembolik bağ oluşturmanız yeterlidir.</para>
+
+<para
+>Henüz yapmadıysanız kimliğiniz için bir anahtar çifti (gizli ve genel anahtarlar) üretmelisiniz. Bunu &kgpg; veya &kleopatra; ile ya da komut satırında yapabilirsiniz: <userinput
+><command
+>gpg</command
+> <option
+>--gen-key</option
+></userinput
+>. Veya yeni bir e-posta hesabı oluştururken &kmail; uygulamasından yeni bir anahtar çifti oluşturmasını isteyebilirsiniz. Kimlik (normalde adınız ve ardından ayraç içinde e-posta adresiniz, örneğin <userinput
+>Ayşe Yılmaz &lt;ayse@example.com&gt;</userinput
+>) ve parolanız, &kmail; ile <application
+>GnuPG</application
+> arasındaki iş birliği için önemlidir.</para>
+
+</sect2>
+
+<sect2 id="pgp-settings">
+<title
+>&kmail; Uygulamasındaki <application
+>GnuPG</application
+> ile İlgili Ayarlar</title>
+
+<para
+><guilabel
+>Güvenlik</guilabel
+> ayar sayfasında <guilabel
+>Oluşturma</guilabel
+> sekmesini seçin. Orada şu seçenekleri bulursunuz:</para>
+
+<variablelist>
+<!-- not in 2.0.96?
+<varlistentry>
+<term
+><guilabel
+>Encryption tool</guilabel
+></term>
+<listitem>
+<para
+>Here you can choose if you want to use <application
+>PGP</application
+>,
+<application
+>GnuPG</application
+> or no encryption
+software at all; of course, the program you select has to be
+installed on your system (it is also important to select the correct
+version.)</para>
+</listitem>
+</varlistentry>
+    --><!-- Gpg is used by default. @dcb2020296. -->
+
+<varlistentry>
+<term
+><guilabel
+>E-postaları şifrelerken her zaman kendi kimliğimin sertifikasıyla da şifrele</guilabel
+></term>
+<listitem>
+<para
+>Bu seçenek kapalıysa ve birine şifrelenmiş bir ileti göndermek istiyorsanız iletiyi yazıp şifreledikten sonra artık okuyamazsınız. Gönderdiğiniz şifrelenmiş iletilerin sizin için de okunabilir kalması için bu seçeneği açın.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Gönderilen iletileri şifreli olarak depola</guilabel
+></term>
+<listitem>
+<para
+>Bu kutu işaretlendiğinde gönderilen iletiler, gönderildikleri gibi şifrelenmiş olarak depolanır. Bu önerilmez; çünkü gerekli bir sertifikanın süresi dolarsa iletileri artık okuyamazsınız. (GPG anahtarlarının genel olarak süresinin dolmadığını unutmayın; bu uyarı öncelikle x.509 sertifikası kullananlar için geçerlidir.)</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Onay için şifreleme anahtarlarını her zaman göster</guilabel
+></term>
+<listitem>
+<para
+>Bu, şifrelenmiş bir ileti gönderirken her alıcı için kullanılan anahtarları seçmenizi sağlayan bir iletişim kutusunu her zaman açar. Bu seçenek kapalıysa &kmail;, iletişim kutusunu yalnızca bir alıcı için anahtar bulamadığında veya çakışan ya da ayarlanmamış şifreleme tercihleri olduğunda gösterir.</para>
+</listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Taslak olarak kaydederken her zaman belirtildiği gibi imzala/şifrele</guilabel
+></term>
+<listitem
+><para
+>Bu seçenek açıksa &kmail;, (imzalama/şifreleme belirttiğinizde) <guilabel
+>Taslaklar</guilabel
+> klasörüne kaydettiğiniz iletileri kendiliğinden şifreler (ve/veya imzalar).</para
+></listitem>
+</varlistentry>
+
+<varlistentry>
+<term
+><guilabel
+>Düzenleyicide imzalama/şifreleme göstergesini göster</guilabel
+></term>
+<listitem
+><para
+>Bu seçenek açıksa &kmail;, ileti imzalanacağında/şifreleneceğinde bunu size bildirmek için oluşturucu penceresinde bir gösterge görüntüler.</para
+></listitem>
+</varlistentry>
+
+</variablelist>
+
+<para
+>Şifreleme aracını ayarladığınıza göre artık &kmail; uygulamasına, iletileri imzalamak ve şifrelemek için hangi OpenPGP anahtarını kullanmak istediğinizi söylemelisiniz. Bunu yapmak için <link linkend="configure-identity"
+>Kimlik yapılandırması</link
+> bölümüne gidin ve kimlik yapılandırma iletişim kutusundaki <guilabel
+>Şifreleme</guilabel
+> sekmesinden kullanılması gereken anahtarı ayarlayın.</para>
+
+<para
+>Artık giden iletileri imzalayabilirsiniz. Kişilerin size şifrelenmiş iletiler gönderebilmesi ve imzanızı doğrulayabilmesi için onlara genel anahtarınızı göndermeli veya genel anahtarınızı herkese açık bir <application
+>GnuPG</application
+> anahtar sunucusuna yüklemelisiniz (böylece anahtarınızı sunucudan alabilirler). Başkalarına şifrelenmiş iletiler göndermek veya onların imzalı iletilerini doğrulamak için onların genel anahtarlarına gereksiniminiz olur. Genel anahtarları, herkese açık bir <application
+>GnuPG</application
+> anahtar sunucusunda arayabilirsiniz. Veya arkadaşlarınızdan genel anahtarlarından bir veya daha çoğunu size göndermelerini isteyebilirsiniz.</para>
+
+</sect2>
+
+<sect2 id="pgp-sign-your-messages">
+<title
+>İletilerinizi İmzalama</title>
+
+<para
+>İletinizi her zamanki gibi oluşturucu penceresinde yazın. İletiyi göndermeden önce oluşturucu penceresinin araç çubuğundaki <guibutton
+><inlinemediaobject
+> <imageobject
+><imagedata fileref="document-edit.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> İmzala</guibutton
+> simgesini işaretleyin veya <menuchoice
+> <guimenu
+>Seçenekler</guimenu
+><guimenuitem
+><inlinemediaobject
+><imageobject
+> <imagedata fileref="document-edit.png" format="PNG"/></imageobject
+> </inlinemediaobject
+> İletiyi İmzala</guimenuitem
+></menuchoice
+> ögesini seçin. Ardından iletiyi gönderebilirsiniz. Geçerli iletiyi yazmak için kullandığınız kimliğin, <guilabel
+>Yapılandır</guilabel
+> iletişim kutusunun <guilabel
+>Kimlik</guilabel
+> bölümünde bir <guilabel
+>OpenPGP anahtarı</guilabel
+> ile ilişkilendirilmiş olması gerekir. İletiyi imzalamak için &kmail; uygulamasının <application
+>GnuPG</application
+> parolanızı bilmesi gerekir. Parolayı sağlamanız istenebilir veya parolayı daha önce &kmail; uygulamasına verdiyseniz ileti kendiliğinden imzalanır.</para>
+
+</sect2>
+
+<sect2 id="pgp-encrypt-your-messages">
+<title
+>İletilerinizi Şifreleme</title>
+
+<para
+>Genel anahtarı gpg anahtarlığınızda bulunan birine şifrelenmiş ileti göndermek için iletiyi oluşturucu penceresinde yazmanız yeterlidir. İletiyi göndermeden önce oluşturucu penceresinin araç çubuğundaki <guibutton
+><inlinemediaobject
+><imageobject
+> <imagedata fileref="document-decrypt.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> Şifrele</guibutton
+> düğmesini işaretleyin (veya <menuchoice
+> <guimenu
+>Seçenekler</guimenu
+><guimenuitem
+><inlinemediaobject
+><imageobject
+> <imagedata fileref="document-decrypt.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> İletiyi Şifrele</guimenuitem
+></menuchoice
+> ögesini seçin). Ardından iletiyi gönderin.</para>
+
+<para
+><guibutton
+><inlinemediaobject
+><imageobject
+> <imagedata fileref="document-decrypt.png" format="PNG"/> </imageobject
+></inlinemediaobject
+> Şifrele</guibutton
+> düğmesini işaretlediyseniz ve &kmail; bir alıcı için eşleşen anahtar bulamazsa yeniden denemeden önce anahtarlığınızı değiştirmenize izin verir. &kmail;, bir alıcı için birden çok güvenilen anahtar bulursa o alıcıyla eşleşen tüm anahtarları içeren bir liste görüntüler. Her iki durumda da bu iletiyi söz konusu alıcı için şifrelerken kullanılacak anahtarları seçebilirsiniz.</para>
+
+<para
+>Bir anahtarı ilk kez kullanıyorsanız, çakışan Şifreleme Tercihleri varsa veya &kmail; yapılandırma iletişim kutusunun <guilabel
+>Güvenlik</guilabel
+> bölümünde <guilabel
+>Şifreleme anahtarlarını her zaman onay için göster</guilabel
+> seçiliyse <guilabel
+>Şifreleme Anahtarı Onama</guilabel
+> iletişim kutusu görünür. Alıcılar için farklı anahtarlar seçebilir ve her alıcı için <guilabel
+>Şifreleme tercihi</guilabel
+> ögesini ayarlayabilirsiniz. (<menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>&kmail; Uygulamasını Yapılandır…</guimenuitem
+> </menuchoice
+> iletişim kutusunun <guilabel
+>Şifreleme</guilabel
+> sekmesindeki) <guilabel
+>Şifreleme Olanaklıysa Şifrele</guilabel
+> seçeneği, her alıcı için güvenilen bir anahtar varsa iletinizi kendiliğinden şifreler.</para>
+
+<para
+>Yukarıda belirtildiği gibi, ayarların <guilabel
+>Güvenlik</guilabel
+> sayfasında <guilabel
+>E-postaları şifrelerken her zaman kendi kimliğimin sertifikasıyla da şifrele</guilabel
+> ögesini işaretlemezseniz gönderdiğiniz kendi şifrelenmiş iletilerinizi okuyamazsınız.</para>
+
+</sect2>
+
+<sect2 id="pgp-send-your-public-key">
+<title
+>Genel Anahtarınızı Gönderme</title>
+
+<para
+>Genel anahtarınızı göndermek istediğiniz kişiye bir ileti hazırlayın. Ardından oluşturucu penceresinin menüsünde <menuchoice
+><guimenu
+>İliştir</guimenu
+><guimenuitem
+>Genel Anahtar İliştir</guimenuitem
+></menuchoice
+> ögesini seçin. Bu, genel anahtarınızı – o anda kullandığınızı – iletiye iliştirir.</para>
+
+<para
+>Alıcının doğru anahtarı aldığından emin olmak için yalnızca iletiyi imzalamanın tümüyle güvenli olmadığını unutmayın. Bir “ortadaki adam” saldırısı olabilir: Birisi iletinizi araya girip ele geçirebilir, iliştirilen anahtarı değiştirebilir ve iletiyi o diğer anahtarla imzalayabilir. Alıcı, anahtarın parmak izini sizden güvenli bir yolla aldığı parmak iziyle karşılaştırarak iliştirilen anahtarı doğrulamalıdır. Alternatif olarak, alıcıdan aldığı anahtarı kullanarak size şifrelenmiş bir ileti yazıp göndermesini isteyebilirsiniz. Gizli anahtarınız o iletinin şifresini çözerse alıcıda genel anahtarınızın bir kopyası vardır. Daha çok ayrıntı için <application
+>GnuPG</application
+> belgelendirmesine bakın.</para>
+
+</sect2>
+
+<sect2 id="pgp-you-received-an-encrypted-message">
+<title
+>Şifrelenmiş Bir İleti Aldınız</title>
+
+<para
+>Tek yapmanız gereken, iletiyi &kmail; içinde seçmektir. Parolanız sorulabilir. Ardından, ileti genel anahtarınızla şifrelenmişse &kmail; iletinin şifresini çözer ve size düz metni gösterir. Aksi takdirde iletiyi okuyamazsınız. Varsayılan olarak &kmail;, iletileri şifrelenmiş biçimde depolar; böylece parolanızı veya en azından oturum açma parolanızı bilmeyen kimse bu iletileri okuyamaz.</para>
+
+</sect2>
+
+<sect2 id="pgp-receiving-a-public-key">
+<title
+>Genel Anahtar Alma</title>
+
+<para
+>Bir genel anahtarı ek olarak veya http, ftp ya da disket yoluyla alabilirsiniz. Bu anahtarı, anahtarın sahibine gönderilecek bir iletiyi şifrelemek için kullanmadan önce anahtarı doğrulamalısınız (parmak izini denetleyin veya güvenilen imzalar arayın); ardından komut satırına <userinput
+><command
+>gpg</command
+> <option
+>--import</option
+> <replaceable
+>dosya-adı</replaceable
+></userinput
+> yazarak bu anahtarı genel anahtarlığınıza ekleyebilirsiniz. Anahtar, hâlihazırda güvendiğiniz başka bir imzayla onaylanmamışsa anahtarı kendi anahtarınızla imzalamadığınız (onaylamadığınız) sürece iletileri şifrelemek için kullanamazsınız. </para>
+
+</sect2>
+
+</sect1>
+
+<sect1 id="the-anti-spam-wizard">
+<title
+>Antispam Sihirbazı</title>
+
+<sect2 id="spam-wizard-basics">
+<title
+>Temeller</title>
+
+<para
+>&kmail;, yerleşik bir istenmeyen posta algılama çözümü içermez: Geliştiriciler, dış ama özelleşmiş araçlar kullanmanın daha iyi bir yaklaşım olduğuna inanır. &kmail;, bu araçları esnek süzgeç mimarisi aracılığıyla kullanır. Antispam Sihirbazı, ilk süzgeç kurulumunda size yardımcı olur. </para>
+
+<variablelist>
+<varlistentry>
+<term
+>Sihirbaz size nasıl yardımcı olabilir?</term>
+<listitem>
+<para
+>İstenmeyen posta süzmenin nasıl ayarlanmasını istediğinize ilişkin bazı seçenekler sunar. Ardından uygun süzgeç kurallarını kendiliğinden oluşturur. </para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+>Sihirbazın sınırlamaları nelerdir?</term>
+<listitem>
+<para
+>Yapabildiği tek şey, süzgeçleri sizin için ayarlamaktır; standart bir kurulum sağlar. Var olan antispam süzgeçlerinde elle yapılan değişiklikler tanınmaz. Bunun yerine sihirbaz, bu tür süzgeçlerin üzerine yazar. </para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Sihirbazı <menuchoice
+><guimenu
+>Araçlar</guimenu
+> <guisubmenu
+>İstenmeyen Posta Sihirbazı…</guisubmenu
+></menuchoice
+> ile etkinleştirebilirsiniz. Bu seçenek kullanılamıyorsa <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+>&kmail; Uygulamasını Yapılandır…</guisubmenu
+><guimenuitem
+>Eklentiler</guimenuitem
+></menuchoice
+> ögesine tıklayın ve <guilabel
+>Antispam</guilabel
+> yanındaki kutuyu işaretleyin. &kmail; uygulamasını yeniden başlatmanız istenir; bunu yaptığınızda sihirbaz <guilabel
+>Araçlar</guilabel
+> menüsünde görünür.</para>
+
+<para
+>Sihirbaz, bilgisayarınızda bilinen antispam araçlarını tarar. İletilere eklenmiş üst bilgileri değerlendirerek hizmet sağlayıcınızın yaptığı istenmeyen posta denetimlerinin sonuçlarını kullanmak da olanaklıdır. Sihirbazın, &kmail; uygulamasını bunlardan bir veya daha çoğunu koşut olarak kullanmaya hazırlamasını sağlayabilirsiniz. Ancak antispam aracı işlemlerinin olağan dışı ölçüde zaman aldığını unutmayın. İletiler istenmeyen posta için taranırken &kmail; donmuş gibi görünebilir; bu nedenle &kmail; uygulamasının yanıt verebilirliğiyle ilgili sorunlar yaşayabilirsiniz. Süzme sizin için pek yavaşlarsa lütfen sihirbazın oluşturduğu süzgeç kurallarını silmeyi değerlendirin. (Bu, eski donanımlarda bir sorundu. Büyük olasılıkla daha yeni makineleri etkilemez.)</para>
+<para
+>Birkaç antispam aracı hakkında bazı gözlemler aşağıdadır.</para>
+
+<variablelist>
+<varlistentry>
+  <term
+>Bogofilter</term>
+<listitem>
+<para
+>Bogofilter, Bayesci bir süzgeçtir. İstenmeyen posta algılama yeteneği bir başlangıç eğitimi evresine dayanır. Öte yandan oldukça hızlı bir araçtır. Bu nedenle, istenmeyen postayı hızlı algılamak isteyen ve algılama oranı belirgin biçimde artmadan önce başlangıç eğitimine biraz çaba harcamayı dert etmeyen kişiler için önerilir. </para>
+</listitem>
+</varlistentry>
+<varlistentry>
+  <term
+>SpamAssassin</term>
+<listitem>
+<para
+>SpamAssassin, istenmeyen postaya karşı kullanılan oldukça karmaşık bir araçtır. Davranışı büyük ölçüde yapılandırmasına bağlı olsa da istenmeyen postayı hiç eğitim olmadan oldukça iyi algılayabilir. Ancak bir iletiyi taramak, salt Bayesci süzgeçlere göre biraz daha uzun sürer. SpamAssassin uygulamasının yetenekleri hakkında ön bilgisi olmayanlar için ilk tercih edilecek araç olmadığını söyleyebiliriz. </para>
+</listitem>
+</varlistentry>
+<varlistentry>
+  <term
+>Annoyance Filter</term>
+<listitem>
+<para
+>Daha çok dağıtım onu benimseyene kadar belki pek sık kullanılmaz. Kesinlikle uzmanlara yönelik bir araçtır. </para>
+</listitem>
+</varlistentry>
+<varlistentry>
+  <term
+>GMX İstenmeyen Posta Süzgeci</term>
+<listitem>
+<para
+>Postanızı ücretsiz GMX e-posta sağlayıcısından alıyorsanız iletileriniz istenmeyen posta için hâlihazırda taranmıştır. Bu işlemin sonucu, her iletideki özel bir üst bilgi alanında belirtilir. İstenmeyen postayı süzmek için bu üst bilgi alanının içeriğini kullanmak olanaklıdır. İletiler dış e-posta sunucusu tarafından hâlihazırda işlendiğinden bu araç kullanıldığında süzme çok az yavaşlar. </para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+
+</sect2>
+
+<sect2 id="spam-wizard-advanced">
+<title
+>Gelişmiş</title>
+
+<para
+>&kmail;, istenmeyen iletileri algılamak için birkaç dış araç kullanabilir; sisteminizde hangi araçların kurulu olduğunu kendiliğinden bulmaya çalışır ve bunların tümünü bir listede görüntüler. Liste, araçların süzme işleminin ortalama hızına göre sıralanır. &kmail; uygulamasının istenmeyen postayı algılamak için yararlanmasını istediğiniz araçları imleyebilirsiniz. Daha çok seçenek istiyorsanız sihirbazı kapatabilir, yeni bir araç kurabilir ve sihirbazı yeniden başlatabilirsiniz. </para>
+
+<para
+>En az bir araç imlediyseniz &kmail;, iletilerin istenmeyen veya istenmeyen değil olarak sınıflandırılmasını sağlayan süzgeçler sunabilir. İletileri elle sınıflandırmanızı sağlayan eylemler de sunar. Bu eylemler, <menuchoice
+><guimenu
+>İleti</guimenu
+><guisubmenu
+>Süzgeç Uygula &gt;</guisubmenu
+></menuchoice
+> menü ögesinde ve araç çubuğundaki bir çift simgeyle kullanılabilir. Seçtiğiniz araçlardan herhangi biri Bayesci süzmeyi (&ie; istenmeyen postayı iletilerin istatistiksel çözümlemesine dayanarak algılama yöntemini) destekliyorsa bu iletiler yalnızca imlenmez, ayrıca öğrenmelerine yardımcı olmak için araçlardan geçirilir; böylece araçların algılama oranı artar. </para>
+
+<para
+>İkinci sayfada, istenmeyen iletilerle ilgili olarak &kmail; içinde gerçekleştirilecek bazı ek eylemler seçebilirsiniz: İstenmeyen olarak algılanan iletilerin belirli bir klasöre taşınmasını istiyorsanız uygun klasörü seçin ve <guilabel
+>Bilinen istenmeyen postayı şuraya taşı</guilabel
+> seçeneğini imleyin; istenmeyen olarak algılanan iletilerin ayrıca okundu olarak imlenmesi gerekiyorsa <guilabel
+>Algılanan istenmeyen iletileri okundu olarak imle</guilabel
+> seçeneğini imleyin. </para>
+
+<para
+>Kullanılabilir araçlardan en az birini seçmek, sihirbazın süzgeç kurulumunu bitirmesini sağlar. Sihirbaz, daha önce kendisinin oluşturduğu var olan süzgeçlerdeki değişiklikleri göz önünde bulundurmaz; ya yeni süzgeçler ekler ya da var olan süzgeçleri değiştirir. Her durumda bu sürecin sonucunu <link linkend="filter-dialog"
+>Süzgeç İletişim Kutusunda</link
+> incelemek isteyebilirsiniz. Sihirbaz, iletileri istenmeyen veya istenen olarak imlemek için araç çubuğu düğmeleri de oluşturur. <quote
+>İstenmeyen</quote
+> seçeneğini seçtiğinizde iletileri istenmeyen olarak sınıflandırmanın, onları istenmeyen iletiler için belirttiğiniz klasöre de taşıyacağını unutmayın. </para>
+
+</sect2>
+
+<sect2 id="spam-wizard-details">
+<title
+>Uzmanlar İçin Biraz Daha Ayrıntı</title>
+
+<para
+>Sihirbaz, (genel veya yerel &kde; yapılandırma dizininde depolanan) <filename
+>kmail.antispamrc</filename
+> adlı özel bir yapılandırma dosyasındaki bilgileri kullanır. Önce genel, ardından yerel yapılandırma dosyasını denetler. Yerel yapılandırma dosyası daha yüksek (daha yeni) sürüm numaralı bir girdi içeriyorsa (o araç için) yerel dosyadaki yapılandırma verileri kullanılır; böylece hem yöneticiler hem de kullanıcılar sihirbazın yapılandırmasını güncelleyebilir. </para>
+
+<para
+>İstenmeyen iletilerin yerelde algılanması, özel bir süzgeç içinde araç başına <guilabel
+>şu komuttan geçir</guilabel
+> eylemleri oluşturularak sağlanır. Başka bir süzgeç, algılanan istenmeyen iletileri denetleyen kuralları ve onları imleyen ve (isteğe bağlı olarak, sihirbazdaki seçime göre) bir klasöre taşıyan eylemleri içerir. Her iki süzgeç de gelen iletilere ve elle süzmede uygulanacak biçimde yapılandırılır. </para>
+
+<para
+>İstenen ve istenmeyen postayı sınıflandırmak için iki süzgeç gerekir. Bunlar, iletileri uygun biçimde imleyen eylemler içerir. Yukarıda belirtildiği gibi, istenmeyen olarak sınıflandırma süzgecinin, iletileri önceden tanımlı bir klasöre taşıyan ek bir eylemi olabilir. Seçilen araçlar Bayesci süzmeyi destekliyorsa sihirbaz, iletileri uygun öğrenme kipinde (<guilabel
+>Komutu Yürüt</guilabel
+> eylemleriyle) araçlara aktarmak için ek süzgeç eylemleri oluşturur. </para>
+
+<para
+>Süzme işlemine ince ayar yapmak istiyorsanız <link linkend="filter-optimization"
+>Süzgeçleri En İyileme</link
+> bölümü ilginizi çekebilir.</para>
+
+</sect2>
+
+</sect1>
+
+<sect1 id="the-anti-virus-wizard">
+<title
+>Virüsten Koruma Sihirbazı</title>
+
+<sect2 id="virus-wizard-basics">
+<title
+>Temeller</title>
+
+<para
+>&kmail;, yerleşik bir virüs algılama çözümü içermez: Geliştiriciler, dış ama özelleşmiş araçlar kullanmanın daha iyi bir yaklaşım olduğuna inanır. &kmail;, bu araçları esnek süzgeç mimarisi aracılığıyla kullanır. Virüsten Koruma Sihirbazı, ilk süzgeç kurulumunda size yardımcı olur. </para>
+
+<variablelist>
+<varlistentry>
+<term
+>Sihirbaz size nasıl yardımcı olabilir?</term>
+<listitem>
+<para
+>Virüs süzmenin nasıl ayarlanmasını istediğinize ilişkin bazı seçenekler sunar. Ardından uygun süzgeç kurallarını kendiliğinden oluşturur. </para>
+</listitem>
+</varlistentry>
+<varlistentry>
+<term
+>Sihirbazın sınırlamaları nelerdir?</term>
+<listitem>
+<para
+>Yapabildiği tek şey, süzgeçleri sizin için ayarlamaktır; standart bir kurulum sağlar. Var olan virüsten koruma süzgeçlerinde elle yapılan değişiklikler tanınmaz. Bunun yerine sihirbaz, bu tür süzgeçlerin üzerine yazar. </para>
+</listitem>
+</varlistentry>
+</variablelist>
+
+<para
+>Sihirbazı <menuchoice
+><guimenu
+>Araçlar</guimenu
+> <guisubmenu
+>Antivirüs Sihirbazı…</guisubmenu
+></menuchoice
+> ile etkinleştirebilirsiniz. Bu seçenek kullanılamıyorsa <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+>&kmail; Uygulamasını Yapılandır…</guisubmenu
+><guimenuitem
+>Eklentiler</guimenuitem
+></menuchoice
+> ögesine tıklayın ve <guilabel
+>Antivirüs</guilabel
+> yanındaki kutuyu işaretleyin. &kmail; uygulamasını yeniden başlatmanız istenir; bunu yaptığınızda sihirbaz <guilabel
+>Araçlar</guilabel
+> menüsünde görünür.</para>
+
+</sect2>
+
+<sect2 id="virus-wizard-advanced">
+<title
+>Gelişmiş</title>
+
+<para
+>Virüsten Koruma Sihirbazı, temelde <link linkend="the-anti-spam-wizard"
+>Antispam Sihirbazı</link
+> ile aynı biçimde çalışır. &kmail;, virüs içeren iletileri algılamak için birkaç dış araç kullanabilir. Bu araçlardan hangilerinin sisteminizde kurulu olduğunu belirler ve aramanın sonuçlarını size gösterir. &kmail; uygulamasının virüs algılama için kullanmasını istediğiniz araçları imleyebilirsiniz. Daha çok seçenek istiyorsanız sihirbazı kapatabilir, yeni bir araç kurabilir ve sihirbazı yeniden başlatabilirsiniz. </para>
+
+<para
+>En az bir araç seçtiyseniz &kmail; uygulamasının virüs içeren iletilerde gerçekleştireceği eylemleri seçebilirsiniz. &kmail; uygulamasının virüs içeren iletileri algılaması için <guilabel
+>İletileri antivirüs araçlarıyla denetle</guilabel
+> seçeneğini imlemelisiniz. Virüs bulaşmış iletilerin belirli bir klasöre taşınmasını istiyorsanız uygun klasörü seçin ve <guilabel
+>Algılanan virüslü iletileri seçilen klasöre taşı</guilabel
+> seçeneğini imleyin. Bu tür iletilerin okundu olarak da imlenmesi gerekiyorsa <guilabel
+>Ek olarak, virüslü iletileri okundu olarak imle</guilabel
+> seçeneğini seçin. </para>
+
+<para
+>Bu seçeneklerden en az birini seçmek, sihirbazın süzgeç kurulumunu bitirmesini sağlar. Sihirbaz, var olan süzgeç kurallarını göz önünde bulundurmaz; yeni kurallar ekler. Her durumda bu sürecin sonucunu <link linkend="filter-dialog"
+>Süzgeç İletişim Kutusunda</link
+> incelemek isteyebilirsiniz. </para>
+
+</sect2>
+
+<sect2 id="virus-wizard-details">
+<title
+>Ayrıntılar</title>
+
+<para
+>Sihirbaz, (genel veya yerel &kde; yapılandırma dizininde depolanan) <filename
+>kmail.antivirusrc</filename
+> adlı özel bir yapılandırma dosyasındaki bilgileri kullanır. Yerel yapılandırma dosyası daha yüksek (daha yeni) sürüm numaralı bir girdi içeriyorsa (o araç için) yerel dosyadaki yapılandırma verileri kullanılır; böylece hem yöneticiler hem de kullanıcılar sihirbazın yapılandırmasını güncelleyebilir. </para>
+
+<para
+>Virüs içeren iletilerin algılanması, özel bir süzgeç içinde araç başına <guilabel
+>şu komuttan geçir</guilabel
+> eylemleri oluşturularak sağlanır. Başka bir süzgeç, virüs bulaşmış iletileri denetleyen kuralları ve onları imleyen ve (isteğe bağlı olarak, sihirbazdaki seçime göre) bir klasöre taşıyan eylemleri içerir. Her iki süzgeç de gelen iletilere ve elle süzmede uygulanacak biçimde yapılandırılır. </para>
+
+</sect2>
+
+</sect1>
+
+</chapter>

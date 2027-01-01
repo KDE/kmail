@@ -1,0 +1,1483 @@
+<chapter id="faq">
+
+<chapterinfo>
+<authorgroup>
+<author
+>&Daniel.Naber; &Daniel.Naber.mail;</author>
+<author
+>&David.Rugge; &David.Rugge.mail;</author>
+<author
+>&David.Bryant; &David.Bryant.mail;</author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<date
+>2021‒04‒09</date>
+<releaseinfo
+>5.14.2 (Uygulamalar 20.04.2)</releaseinfo>
+</chapterinfo>
+
+<title
+>Sık Sorulan Sorular (&FAQ;)</title>
+<!-- TODO: split into categories? unfortunately this will produce several files, eg. with <section
+> -->
+
+<qandaset id="faq-set">
+
+<qandaentry>
+  <question
+><para
+>Firefox’u varsayılan tarayıcım olarak nasıl ayarlarım?</para
+></question>
+  <answer>
+    <para
+><emphasis
+>Sorun:</emphasis
+> &kmail; içindeki bir bağlantıya tıkladığınızda bağlantının <application
+>Firefox</application
+> ile açılmasını istiyorsunuz. Şu anda başka bir tarayıcı kullanılıyor. Bunu değiştirmek istiyorsunuz.</para>
+    <para
+><emphasis
+>Çözüm:</emphasis
+> Bu değişiklik yalnızca &kmail; uygulamasını değil, tüm &kde;’yi etkiler. <menuchoice
+> <guimenu
+>&systemsettings;</guimenu
+><guisubmenu
+>Varsayılan Uygulamalar</guisubmenu
+><guimenuitem
+>Web Tarayıcısı</guimenuitem
+><guimenuitem
+>Mozilla Firefox</guimenuitem
+></menuchoice
+> ögesini seçin.</para>
+
+    <para
+>Bir yöneticiyseniz ve bu ayarı kullanıcılarınız için kendiliğinden yapmak istiyorsanız şunu yapın.</para>
+    <itemizedlist>
+      <listitem>
+        <para
+>Bir uçbirimde <screen
+># qtpaths --paths ConfigLocation</screen
+> komutunu çalıştırın. Bu, sisteminizdeki KDE programlarının yapılandırma dosyalarına götüren yolları görüntüler. Her kullanıcının ev dizininde başlayan yolu kullanıp <filename
+>kdeglobals</filename
+> adlı dosyayı bulun ve <guilabel
+>[General]</guilabel
+> kategorisinin altına şu satırı ekleyin:</para>
+        <para
+><userinput
+>BrowserApplication[$e]=firefox.desktop</userinput>
+        </para>
+      </listitem>
+    </itemizedlist>
+    <para
+><ulink url="https://userbase.kde.org/Special:myLanguage/Tutorials/Modify_KDE_Software_Defaults"
+>Tutorials/ Modify_KDE_Software_Defaults</ulink
+> sayfasındaki betiği de deneyebilirsiniz</para>
+    <note
+><para
+>Yapılandırma değişkenlerinin gerçek fiziksel konumu dağıtıma bağlıdır. &kde; vikisinde belgelenen, yapılandırma değişkenlerini değiştirmeyle ilgili yönergelerin bazıları sizde işe yaramazsa şaşırmayın. Dağıtımınızın (çevrim içi) herkese açık forumu, yardım aramak için iyi bir yerdir.</para
+></note>
+    <para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>Gezici profilimin bağlantısını nasıl denetlerim?</para
+></question>
+  <answer>
+    <para
+><emphasis
+>Sorun:</emphasis
+> Yoldayken ev sunucunuza erişebilmek için bir <emphasis
+>Gezici profil</emphasis
+> ayarladınız; ancak evdeyken bile bağlanmaya çalışıyor. Otomatik bağlantı, ayar ekranlarında devre dışı.</para>
+    <para
+><emphasis
+>Çözüm:</emphasis
+> <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+>KMail Uygulamasını Yapılandır</guisubmenu
+><guimenuitem
+>Hesaplar</guimenuitem
+><guimenuitem
+>Alım (sekme)</guimenuitem
+> <guimenuitem
+>(dışlanacak hesabı seçin)</guimenuitem
+><guimenuitem
+>Alım Seçenekleri</guimenuitem
+> </menuchoice
+> yolunu izleyin ve <guilabel
+>Elle posta denetimini etkinleştir</guilabel
+> ögesinin işaretini kaldırın. Bu, indirme simgesine bastığınızda o profili dışlar; ancak hesap açılır listede kullanılabilir kalır. Böylece evden uzaktayken postanızı almak kolay olur.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>Gönderilen iletileri özel bir klasörde nasıl depolarım?</para
+></question>
+  <answer>
+    <para
+><emphasis
+>Sorun:</emphasis
+> Gönderdiğiniz iletileri özel bir klasörde depolamak istiyorsunuz. Belki bir &IMAP; sunucusu kullanıyorsunuz ve gönderilen postalarınızı yerel bir klasörde değil, sunucuda depolamak istiyorsunuz.</para>
+    <para
+><emphasis
+>Çözüm:</emphasis
+> &kmail; içinde <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+>KMail Uygulamasını Yapılandır</guisubmenu
+><guimenuitem
+>Kimlikler</guimenuitem
+><guimenuitem
+>(Bir kimlik seçin)</guimenuitem
+><guimenuitem
+>Değiştir</guimenuitem
+><guimenuitem
+>Gelişmiş</guimenuitem
+><guimenuitem
+>Gönderilen klasörü</guimenuitem
+></menuchoice
+> yolunu izleyin ve kullanmak istediğiniz klasörü seçin.</para>
+    <para
+>Bunun yerine, belirli bir ileti için varsayılan gönderilen posta klasörünü geçersiz kılmak üzere <guilabel
+>Gönderilen klasörü</guilabel
+> alanını (oluşturucu penceresindeki <guimenu
+>Görünüm</guimenu
+> menüsünden erişilebilir) kullanabilirsiniz.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>Çöpe atılan e-posta iletilerini özel bir klasöre nasıl taşırım?</para
+></question>
+  <answer>
+    <para
+><emphasis
+>Sorun:</emphasis
+> Çöpü özel bir klasörde depolamak istiyorsunuz. Belki bir &IMAP; sunucusu kullanıyorsunuz ve çöpe atılan e-posta iletilerinin yerel olarak değil, sunucuda depolanmasını istiyorsunuz.</para>
+    <para
+><emphasis
+>Çözüm:</emphasis
+> Ayarlar iletişim kutusunda, <guilabel
+>Hesaplar</guilabel
+> sayfasında bir &IMAP; hesabı seçin. <guibutton
+>Değiştir</guibutton
+> ögesine tıklayın ve <guilabel
+>Gelişmiş</guilabel
+> sekmesinden çöp klasörünün konumunu değiştirin.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<!-- FAQ #5 -->
+<qandaentry>
+  <question
+><para
+>Şifrelenmiş iletileri şifrelenmemiş biçimde nasıl depolayabilirim?</para
+></question>
+  <answer>
+    <para
+><emphasis
+>Sorun:</emphasis
+> Bir arkadaşınızla şifreli posta alışverişi yapıyorsunuz; ancak iletiyi açtıktan sonra kendi kopyanızı şifrelenmemiş olarak depolamak istiyorsunuz.</para>
+    <para
+><emphasis
+>Çözüm:</emphasis
+> Şifresi bir kez çözülen e-postaları bundan sonra şifrelenmemiş biçimde depolamak için <filename
+>kmail2rc</filename
+> yapılandırma dosyanıza, [Reader] bölümüne şu ögeyi ekleyin:</para>
+    <para
+><userinput
+>store-displayed-messages-unencrypted=true</userinput
+>.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>Bir &IMAP; sunucusunda istenmeyen postayı nasıl süzerim?</para
+></question>
+  <!--FIXME replace this with a link to the sieve section?-->
+  <answer>
+    <para
+><emphasis
+>Sorun:</emphasis
+> Postanızı bir &IMAP; sunucusundan okumayı düşünüyor ve süzme ile istenmeyen posta işlemenin nasıl olacağını merak ediyorsunuz.</para>
+    <para
+><emphasis
+>Çözüm:</emphasis
+> Postanızın hâlihazırda bulunduğu makine, &IMAP; sunucunuz olabilir. Bir sunucu uygulaması yapılandırmanız gerekir. <application
+>Dovecot</application
+> bunlardan biridir ve projenin web sayfalarındaki yönlendirmeler kurulumu oldukça kolaylaştırır. Geriye süzme sorunu kalır; çünkü bunu sunucuda yapmak anlamlıdır (&kmail; uygulamasını sunucuya yönelttiğinizde o sistemde oluşturulmuş klasörleri görürsünüz). Birkaç seçenek vardır. En iyi bilinenlerden biri <application
+>Procmail</application
+>’dir. Bir diğeri <application
+>Imapfilter</application
+>’dır. İnternet’te bunların kurulumuyla ilgili bolca bilgi vardır. Bu açık kaynaklı paketlerin daha ayrıntılı ele alınması, &kmail; belgelendirmesinin kapsamı dışındadır.</para>
+    <para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>&kmail; içinde nasıl daha çok ekran alanı elde edebilirim?</para
+></question>
+  <answer>
+    <para
+><emphasis
+>Sorun:</emphasis
+> &kmail; uygulamasını bir dizüstü bilgisayarda kullanıyorsunuz ve yeni <emphasis
+>Toplama</emphasis
+> görünümünün size pek az ekran alanı bıraktığını düşünüyorsunuz.</para>
+
+    <para
+><emphasis
+>Çözüm:</emphasis
+> İleti listesini, her ileti iki satır yerine tek satır kullanacak biçimde değiştirmek istiyorsanız <menuchoice
+><guimenu
+>Görünüm</guimenu
+><guisubmenu
+>İleti Listesi</guisubmenu
+> <guimenuitem
+>Tema</guimenuitem
+></menuchoice
+> menüsüne gidin ve temayı <guilabel
+>Klasik</guilabel
+> olarak değiştirin. Tarihe göre gruplandırmayı devre dışı bırakmak istiyorsanız <menuchoice
+><guimenu
+>Görünüm</guimenu
+> <guisubmenu
+>İleti Listesi</guisubmenu
+><guimenuitem
+>Toplama</guimenuitem
+></menuchoice
+> ögesini kullanarak toplama biçimini <guilabel
+>Standart e-posta listesi</guilabel
+> olarak değiştirin. Artık &kmail;, tam olarak programın ilk sürümlerindeki gibi görünür.</para>
+
+    <para
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+>&kmail; Uygulamasını Yapılandır</guisubmenu
+> <guimenuitem
+>Görünüş</guimenuitem
+><guimenuitem
+>Yazı Tipleri</guimenuitem
+></menuchoice
+> sayfasında, ileti listesinin ayarını değiştirmek için <guilabel
+>Özel yazı tipi kullan</guilabel
+> ögesini seçebilirsiniz. Yazı tipi puntosunu da <guilabel
+>Özel yazı tipi kullan</guilabel
+> iletişim kutusunda ayarlayabilirsiniz.</para>
+    <para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>&kmail; klasör araç ipuçlarını nasıl kapatabilirim?</para
+></question>
+  <answer>
+    <para
+><emphasis
+>Sorun:</emphasis
+> &kmail; uygulamasını bir dizüstü bilgisayarda kullanıyorsunuz ve açılan <emphasis
+>araç ipuçlarının</emphasis
+> pek çok klasör adını gizlediğini görüyorsunuz</para>
+    <para
+><emphasis
+>Çözüm:</emphasis
+> <guilabel
+>Klasör listesi</guilabel
+> üzerindeki “Ad” başlığına sağ tıklayın ve <guilabel
+>Araç İpuçlarını Göster</guilabel
+> altında <guilabel
+>Asla</guilabel
+> ögesini işaretleyin.</para>
+    <para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>İleti listesi araç ipuçlarını nasıl gizleyebilirim?</para
+></question>
+  <answer>
+    <para
+>&kmail; içinde <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+>KMail Uygulamasını Yapılandır</guisubmenu
+><guimenuitem
+>Görünüş</guimenuitem
+><guimenuitem
+>İleti Listesi</guimenuitem
+> </menuchoice
+> sekmesinde <menuchoice
+><guimenu
+>Genel</guimenu
+><guimenuitem
+>İleti ve grup başlıkları için ipuçlarını göster</guimenuitem
+></menuchoice
+> ögesinin işaretini kaldırın</para>
+    <para
+>Bunun yerine, ileti listesinin üzerindeki başlıklardan birine sağ tıklayın ve <guilabel
+>Araç İpuçlarını Göster</guilabel
+> etiketli onay kutusunu temizleyin.</para>
+    <note
+><para
+>“Akıllı” temayı seçtiyseniz ileti listesinin üzerindeki başlıklar görünmez.</para
+></note>
+    <para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<!-- <qandaentry>
+<question
+><para
+>How can I remove alternate line colorings?</para
+></question>
+<answer>
+<para
+>In <menuchoice
+><guimenu
+>&systemsettings;</guimenu
+><guisubmenu
+>Application
+Appearance</guisubmenu
+><guimenuitem
+>Colors</guimenuitem
+><guimenuitem
+>Colors</guimenuitem
+></menuchoice
+>, for each color
+set except <guilabel
+>Common Colors</guilabel
+> (which doesn't have it), change the <guilabel
+>Alternate
+Background</guilabel
+> to be the same as the <guilabel
+>Normal Background</guilabel
+>.</para>
+<para
+><emphasis
+>Mandriva</emphasis
+> and <emphasis
+>Mageia</emphasis
+> doesn't use the name <guilabel
+>System
+Settings</guilabel
+>.  As in <guilabel
+>KControl</guilabel
+>, the KDE 3 control centre, they name it <quote
+>Configure your
+Desktop</quote
+> to distinguish it from <quote
+>Configure your Computer</quote
+>, a.k.a. the Mandriva/Mageia Control
+Center (MCC). Other than this name change, the method is as described above.</para>
+</answer>
+</qandaentry
+> --><!-- This trick hasn't worked in a long time. @dcb2021101. -->
+
+<!-- FAQ #10 -->
+<qandaentry id="transfer-mail-and-settings">
+  <question>
+    <para
+>Postamı ve ayarlarımı başka bir bilgisayara (veya aynı makinede başka bir kullanıcı hesabına) nasıl aktarırım?</para>
+  </question>
+  <answer>
+    <para
+>Ayarları ve verileri içe ve dışa aktarmak için <menuchoice
+><guimenu
+>Araçlar</guimenu
+><guimenuitem
+>&kmail; Verisini İçe/Dışa Aktar…</guimenuitem
+></menuchoice
+> ögesini kullanın. Ayrıntılar için lütfen <ulink url="help:/pimsettingexporter"
+>PIM Ayarları Dışa Aktarıcısı</ulink
+> belgesine bakın.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>E-posta klasörlerimi neden bir USB belleğe kopyalayamıyorum?</para
+></question>
+  <answer>
+    <para
+><emphasis
+>Sorun:</emphasis
+> Yeni bir bilgisayar kuruyorsunuz ve tüm postanızı aktarmak istiyorsunuz. Her şeyi bir USB belleğe kopyalamaya karar veriyorsunuz. İş başlıyor, ardından bir hata iletisi alıyorsunuz:</para>
+    <screen
+>............ kopyalanamıyor. Geçersiz argüman</screen>
+
+    <para
+><emphasis
+>Çözüm:</emphasis
+> USB belleğiniz <ulink url="http://wiki.linuxquestions.org/wiki/VFAT"
+>VFAT</ulink
+> olarak biçimlendirilmiştir; bu nedenle <emphasis
+>maildir</emphasis
+> klasör adlarını işleyemez (<emphasis
+>izinleri</emphasis
+> de işleyemez; bu, başka pek çok soruna neden olabilir). İki seçeneğiniz var. Ya <acronym
+>USB</acronym
+> belleğinizi ext2 (veya ext3/4; bu durumda ek yazılım kurulmadan &Windows; tarafından okunamayacağını bilmelisiniz) olarak biçimlendirin ya da postanızın bir .tar veya .zip dosyasını oluşturun, bunu belleğe kopyalayın ve arşivi yeni makinede ayıklayın.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>Süzgeçlerim, &IMAP; hesaplarından gelen iletilere neden uygulanmıyor?</para
+></question>
+  <answer>
+    <para
+>Normal &IMAP; kipi süzmeyi desteklemez; ancak yeni bağlantısız &IMAP; hesap türü destekler. &IMAP;, e-postanızı <emphasis
+>sunucuda</emphasis
+> yönetmekle ilgili olduğundan sunucu tarafında süzmeyi deneyebilirsiniz (süzgeçlerin sunucuya nasıl ve hangi biçimde kurulacağını yöneticinize sorun). Bkz. <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guisubmenu
+>&kmail; Uygulamasını Yapılandır…</guisubmenu
+><guimenuitem
+>Alım</guimenuitem
+><guimenuitem
+>(bir &IMAP; hesabı)</guimenuitem
+></menuchoice
+>; ardından, &IMAP; sunucunuz destekliyorsa <ulink url="http://sieve.info/"
+>Sieve</ulink
+> programlama dilini kullanarak sunucu tarafında süzmeyi yapılandırmak için <guilabel
+>Değiştir…</guilabel
+> düğmesine ve <guilabel
+>Süzme</guilabel
+> sekmesine tıklayın.</para>
+    <para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry id="pgp-faq">
+<question
+><para
+>&kmail; ile <application
+>PGP</application
+>/<application
+>GnuPG</application
+> kullanmak istiyorsam ne bilmeliyim?</para
+></question>
+
+  <answer>
+    <para
+>&kmail;, bu programların temel işlevleri için yalın ve kullanımı kolay bir arayüz sağlar; yine de bu programların nasıl çalıştığını ve kullanımlarını neyin güvensiz yapabileceğini anlamanız gerekir. Bazı önemli konular:</para>
+
+    <itemizedlist>
+      <listitem>
+        <para
+>Şifrelemeyi kullanmadan önce çalışıp çalışmadığını <emphasis
+>gerçekten</emphasis
+> sınamalısınız. &kmail;, kısmen <application
+>PGP</application
+>/<application
+>GnuPG</application
+> hata dizgelerine dayanır ve bunlar sürümden sürüme sıkça değişir.</para>
+      </listitem>
+
+      <listitem>
+        <para
+>&kmail;, iletileri güvenilmeyen (imzalanmamış) bir genel anahtarla şifrelemez. Böyle bir anahtarla şifrelemek istiyorsanız anahtar sahibinin kimliğini denetlemeli ve ancak ondan sonra anahtarı gizli anahtarınızla imzalamalısınız. Anahtar sahibinin kimliğini denetlemek istemiyor veya denetleyemiyor; ancak yine de iletiyi şifrelemek istiyorsanız lütfen anahtarı <userinput
+><command
+>gpg</command
+> <option
+>--lsign</option
+> <replaceable
+>anahtarKimliği</replaceable
+></userinput
+> ile yerel olarak imzalayın.</para>
+      </listitem>
+
+      <listitem>
+        <para
+>Yabancı bir genel anahtara, onu denetlemeden güvenmek iyi bir düşünce değildir.</para>
+      </listitem>
+
+      <listitem>
+        <para
+>GnuPG 1.0.7’den başlayarak kendi anahtarınızı en üst sahip güvenine ayarlamanız gerekir: Bu artık sizin yerinize örtülü olarak yapılmamaktadır.</para>
+      </listitem>
+    </itemizedlist>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>&kmail;, ayarlarımı ve postamı nereye kaydeder?</para
+></question>
+  <answer>
+    <para
+>Çoğu &kmail; ayarı <filename
+>~/.config/kmail2rc</filename
+>&nbsp; dosyasında depolanır.</para>
+    <para
+><emphasis
+>Akonadi</emphasis
+> tarafından denetlenen girdiler şu klasörlerde depolanır:</para>
+      <itemizedlist>
+        <listitem
+><para
+><filename class="directory"
+>~/.local/share/</filename
+>.</para
+></listitem>
+        <listitem
+><para
+><filename class="directory"
+>~/.config/akonadi/</filename
+>.</para
+></listitem>
+      </itemizedlist>
+    <para
+>Dosyaların bazılarının gizli olduğunu unutmayın: Postalarınızı yedeklemek veya arşivlemek istiyorsanız onları da kopyalamayı unutmayın. İşi sağlama almak için postanızı ve ayarlarınızı yedeklerken <ulink url="help:/pimdataexporter"
+>PIM Verisi Dışa Aktarıcısı</ulink
+> uygulamasını kullanın.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<!-- FAQ #15 -->
+<qandaentry id="faq-index-regeneration">
+  <question
+><para
+>&kmail; neden bir klasörün dizinini yeniden üretti?</para
+></question>
+  <answer>
+    <para
+>&kmail;, bir klasörün dizini güncelliğini yitirmiş göründüğünde, &ie; klasörün içeriği dizinden daha yeni olduğunda dizini yeniden üretir. &kmail; bu durumda, iletilerin yitirilmesini veya bozulmasını önlemek için dizini yeniden üretir.</para>
+    <para
+>Güncelliğini yitirmiş bir dizinin birkaç nedeni olabilir; en yaygınları şunlardır. <itemizedlist>
+        <listitem
+><para
+>Başka bir program, klasörün içeriğini değiştirmiştir. &kmail; uygulamasını procmail ile birlikte kullanmak istiyorsanız lütfen <link linkend="faq-procmail"
+>bu &FAQ;</link
+> maddesini okuyun. &kmail; uygulamasını başka bir e-posta istemcisiyle birlikte kullanmak istiyorsanız lütfen <link linkend="faq-other-muas"
+>bu &FAQ;</link
+> maddesini okuyun.</para
+></listitem>
+        <listitem
+><para
+>Posta klasörünüz NFS ile bağlanmış bir birimdeyse ve NFS sunucusunun saati bilgisayarınızın saatinden gerideyse NFS sunucusu bazen dizin dosyası için yanlış dosya tarihi bildirir. Bu durumda &kmail;, gerçekte öyle olmadığı hâlde dizinin güncelliğini yitirdiği sonucuna varır. Bu sorunu düzeltmek için sizin (veya sistem yöneticinizin), NFS sunucusunun saati ile bilgisayarınızın saatinin her zaman eşzamanlı olduğundan emin olması gerekir. Bunu sağlamanın bir yolu, ntp art alan sürecini kullanmaktır.</para
+></listitem>
+      </itemizedlist>
+    </para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>&kmail; neden başlamıyor?</para
+></question>
+  <answer>
+    <para
+><emphasis
+>Sorun:</emphasis
+> &kmail; uygulamasını <ulink url="https://en.wikipedia.org/wiki/Fvwm2"
+>fvwm2</ulink
+> gibi küçük bir masaüstü ortamından başlatmak istiyorsunuz. Başlamıyor.</para>
+    <para
+><emphasis
+>Çözüm:</emphasis
+> Bu, <emphasis
+>dbus</emphasis
+> işlevselliği eksik olduğu için olur. &kmail; uygulamasını bir uçbirim penceresinden dbus-launch kullanarak şöyle başlatın:</para>
+    <screen
+># dbus-launch kmail</screen
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry id="faq-other-muas">
+  <question
+><para
+>&kmail; uygulamasını &eg; <application
+>mutt</application
+> gibi farklı bir e-posta istemcisiyle birlikte kullanabilir miyim?</para
+></question>
+  <answer>
+    <para
+>Klasörleriniz için mbox biçimini kullanıyorsanız &kmail; çalışırken farklı bir e-posta istemcisi kullanmanız olanaklı değildir. <application
+>mutt</application
+> ile, iki program aynı anda çalışmasa bile sorunlar olabilir. mutt uygulamasını &kmail; ile kullanmak istiyorsanız maildir biçimini kullanmanızı öneririz.</para>
+    <para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry
+><!-- Valid for 4.12-->
+  <question
+><para
+>Posta kutularımı mbox’tan maildir’e nasıl dönüştürebilirim?</para
+></question>
+  <answer>
+    <para
+>Bunu yapmanın otomatik bir yolu yoktur. maildir biçiminde yeni bir klasör oluşturmalı ve iletileri mbox klasöründen bu yeni klasöre kopyalamalısınız. Eski klasörü silmeden önce onunla bağlantılı süzgeç kurallarını uyarlamayı unutmayın.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>İletinin kendisini kaldırmadan ekleri bir iletiden nasıl kaldırabilirim?</para
+></question>
+  <answer>
+    <para
+>Bir eke &RMB; ile tıklayarak bağlam menüsünü açın ve <guimenuitem
+>Eki Sil</guimenuitem
+> ögesini seçin.</para>
+    <para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<!-- FAQ #20 -->
+<qandaentry>
+  <question
+><para
+>&kmail; uygulamasının başlangıçta yeni ileti olup olmadığını denetlemesini nasıl sağlayabilirim?</para
+></question>
+  <answer>
+    <para
+>&kmail; başlangıçta her zaman yeni ileti olup olmadığını denetlesin istiyorsanız <link linkend="configure-accounts-receiving"
+>Hesaplar yapılandırma sayfasında</link
+> <guilabel
+>Açılışta posta denetimi yap</guilabel
+> ögesini etkinleştirin. Bunun yerine &kmail; uygulamasını <command
+>kmail <option
+>--check</option
+></command
+> ile başlatabilirsiniz.</para>
+    <para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>Bir &kmail; sürümü ile sonraki arasındaki değişikliklerin listesini nerede bulabilirim?</para
+></question>
+  <answer>
+    <para
+>Karşılama ekranı, sürümünüzdeki tüm önemli değişiklikleri listeler. <menuchoice
+><guimenu
+>Yardım</guimenu
+><guimenuitem
+>&kmail; Tanıtımı</guimenuitem
+></menuchoice
+> ögesini seçtiğinizde görüntülenir.</para>
+    <para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>İletileri 100 satır alıntı ve kendi yazdığı bir satırdan oluşan kişilerdenim. Nedense bu, başkalarını rahatsız ediyor. &kmail; bana yardımcı olup herkesin yaşamını güzelleştirebilir mi?</para
+></question>
+  <answer>
+    <para
+>Elbette. “Yanıtla” ögesine tıklamadan önce özgün iletinin kısa ve ilgili bir bölümünü fareyle seçin. Oluşturucu, özgün iletinin yalnızca bu bölümünü alıntılar.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>Bazı iletilerin <guilabel
+>Tarih</guilabel
+> alanında neden “bilinmiyor” değeri görünüyor? Tarih neden bazen yanlış?</para
+></question>
+  <answer>
+    <para
+>Büyük olasılıkla bu iletilerin “Date:” üst bilgisi bozuktur ve &kmail; onu yorumlayamaz. Bu, &kmail; içindeki değil, postayı gönderen yazılımdaki bir hatadır.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>İmzamın üzerinde iki tire var. Nedir bu?</para
+></question>
+  <answer>
+    <para
+>İmzayı ileti gövdesinden, tek bir satırda iki tire ve bir boşlukla ayırmak yaygın bir kullanımdır. Bu simgeler, onları tanıyan posta istemcilerinin imzayı yanıttan kırpmasını sağlar. İmzanız bu ayracı içermiyorsa &kmail; onu kendiliğinden ekler.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<!-- FAQ #25 -->
+<qandaentry>
+  <question
+><para
+>&kmail; uygulamasında bilinen hatalar var mı?</para
+></question>
+  <answer>
+    <para
+>&kmail; <ulink url="https://bugs.kde.org/buglist.cgi?quicksearch=kmail2"
+>Bugzilla sayfasını</ulink
+> sorgulayarak görebileceğiniz gibi epeyce var. Bunların yazıldığı sırada (Nisan 2021), bildirilen hataların yaklaşık %​70’i doğrulanmamış veya yeniden üretilememiştir. Genel olarak &kmail; uygulamasının sağlam bir yazılım olduğunu düşünüyoruz.</para>
+    <warning
+><para
+>Başka bir e-posta istemcisi posta dizinindeki dosyalara hâlihazırda erişirken &kmail; uygulamasını çalıştırmamalısınız; çalıştırırsanız ileti yitirebilirsiniz. İletilerinizin (ve tüm önemli verilerinizin) düzenli olarak yedeğini almanız gerektiğini unutmayın. Bu, iyi bir dijital hijyendir.</para
+></warning
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>&kmail;, &HTML; postasını neden düzgün görüntülemiyor?</para
+></question>
+  <answer>
+    <para
+>Görseller gibi dış içeriklere yapılan başvurular varsayılan olarak devre dışıdır; çünkü istenmeyen posta gönderenler bunları, bir iletiyi okuyup okumadığınızı ve ne zaman okuduğunuzu izlemek için kullanabilir. Dış başvuruların yüklenmesi, &kmail; yapılandırma iletişim kutusunun <guilabel
+>Güvenlik</guilabel
+> sekmesinden etkinleştirilebilir. Eklentiler (<trademark class="registered"
+>Adobe</trademark
+> <application
+>Flash</application
+> gibi), &Java; ve JavaScript güvenlik nedeniyle &kmail; içinde görüntülenmez ve bunları etkinleştirmenin bir yolu yoktur.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>Aynı anda iki farklı &kmail; sürümü kullanabilir miyim? Güncel bir &kmail; sürümünden eski bir sürüme dönebilir miyim?</para
+></question>
+  <answer>
+    <para
+>Aynı anda yalnızca bir &kmail; örneği çalıştırmalısınız. Ayrıca belirli bir sürümde kalmanızı ve farklı sürümler arasında gidip gelmemenizi öneririz. Daha eski bir sürüme dönmek işe yarayabilir; ancak örneğin dizin dosyası biçimleri değiştiği için büyük olasılıkla sorunlara neden olur. Yükseltme hiçbir zaman sorun olmamalıdır.</para>
+    <para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>&kmail;, uuencode ile kodlanmış dosyaları destekler mi?</para
+></question>
+  <answer>
+    <para
+>uuencode ile kodlanmış ekler desteklenmez. uuencode ile kodlanmış eklerin bulunduğu postayı kaydedin ve ardından ek kodlamasını çözmek için <command
+>uudecode</command
+> komutunu kullanın.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>&kmail;, ben ileti yazarken çöktü. O ileti yitip gitti mi?</para
+></question>
+  <answer>
+    <para
+>&kmail;, bir çökme durumunda postanızı <filename class="directory"
+>~/.local/share/kmail2/autosave/</filename
+> konumuna kaydetmeye çalışır. &kmail; bir sonraki başlatılışında posta oluşturucu, iletinizle birlikte yeniden görünmelidir. Görünmezse <filename class="directory"
+>~/.local/share/kmail2/autosave/</filename
+> içindeki dosyaları bir düzenleyiciyle açmayı deneyin. O klasörde dosya yoksa çökme, &kmail; iletinizi kaydedemeyecek kadar kötü olmuştur.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<!-- FAQ #30 -->
+<qandaentry>
+  <question
+><para
+>Bir klasörü posta listesi tanıyacak biçimde ayarladım; ancak listeden gelen iletiler o klasöre kaydedilmiyor. Sorun ne?</para
+></question>
+  <answer>
+    <para
+>Bir klasörü bir posta listesiyle ilişkilendirmenin, posta listesi iletilerini süzmekle bir ilgisi yoktur &mdash; yeni bir süzgeç kuralını elle eklemeniz gerekir. Ancak bir klasörü bir posta listesiyle ilişkilendirdikten sonra <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>E-posta Listesini Yanıtla…</guimenuitem
+></menuchoice
+> veya <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>E-posta Listesine Yeni İleti…</guimenuitem
+></menuchoice
+> ögesini kullanabilirsiniz; posta listesinin adresi <guilabel
+>Kime</guilabel
+> alanına ayarlanır.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>SMTP sunucum kimlik doğrulaması gerektiriyor. &kmail; bunu destekliyor mu?</para
+></question>
+  <answer>
+    <para
+><guilabel
+>Kimlik doğrulaması</guilabel
+>, <link linkend="configure-accounts-sending"
+>SMTP yapılandırma iletişim kutusunun</link
+> <guilabel
+>Gelişmiş</guilabel
+> sekmesinde ayarlanabilir.</para>
+    <para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry id="faq-procmail">
+  <question
+><para
+>&kmail; ile <application
+>procmail</application
+> kullanabilir miyim?</para
+></question>
+  <answer>
+    <para
+>Evet; ancak bunu doğru biçimde yapmak önemlidir, yoksa posta yitirebilirsiniz. <application
+>procmail</application
+> ve &kmail; kullanmak için &kmail; uygulamasını, yeni postayı <application
+>procmail</application
+> uygulamasının postanızı bıraktığı kuyruk dosyalarından alacak biçimde ayarlamalısınız. procmail uygulamasını postayı bir &kmail; klasörüne teslim edecek biçimde <emphasis
+>ayarlamayın</emphasis
+>. Bu çalışmaz.</para>
+
+    <para
+>Ardından her procmail kuyruk dosyası için, &kmail; uygulamasının yeni postayı alacağı bir hesap oluşturmalısınız. Bu hesap için doğru kilit dosyası adını da belirtmeniz gerekir. Bir hesap ayarlanırken &kmail;, <filename
+>.procmail</filename
+> dosyanızı en az düzeyde ayrıştırır ve bulduğu her kuyruk dosyasını, ayrıca <guilabel
+>Procmail kilit dosyası</guilabel
+> ögesinin yanında kilit dosyalarını listelemeye çalışır. Procmail, kullanıcının kilit dosyalarını üç farklı yolla belirtmesine izin verir; bu nedenle kuyruk dosyaları ile kilit dosyaları arasında bir karşılık kurmanın yolu yoktur. Her kuyruk dosyası için doğru kilit dosyasının belirtildiğinden emin olmak gerçekten size kalmıştır.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>Yazım denetimi, İngilizce olmayan karakterleri tanımıyor. Neden?</para
+></question>
+  <answer>
+    <para
+>Yazım denetimini kullanabilmeniz için önce onu yapılandırmanız gerekir. Bunu oluşturucu penceresinde, <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Yazım Denetleyicisi…</guimenuitem
+> </menuchoice
+> altında yapabilirsiniz. Orada bir sözlük seçebilirsiniz.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+><application
+>Eudora</application
+>/&Netscape;/<application
+>Outlook</application
+>/… posta klasörlerimi &kmail; içinde nasıl kullanırım?</para
+></question>
+  <answer>
+    <para
+><link linkend="importing-options"
+>&kmail; Uygulamasında Geri Yükleme ve İçe Aktarma</link
+> bölümüne bakın.</para>
+    <para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<!-- FAQ #35 -->
+<qandaentry>
+  <question
+><para
+>Normal (<acronym
+>SSL</acronym
+> olmayan) POP3 hesabımla şifreleme kullanabilir miyim?</para
+></question>
+  <answer>
+    <para
+>POP3 sunucunuz bir <application
+>ssh</application
+> art alan süreci çalıştırıyorsa şu komutla POP3 bağlantınızı ssh üzerinden tünelleyebilirsiniz:</para>
+
+    <para
+><userinput
+><command
+>ssh</command
+> <option
+>-L 11000:127.0.0.1:110 user@host</option
+></userinput
+></para>
+
+    <para
+>&kmail; yapılandırmanızı, postayı <userinput
+>localhost</userinput
+> üzerinden POP3 ile alacak biçimde değiştirin; ssh, bağlantıyı sizin için tüneller. </para>
+
+    <note
+><para
+>İletiler hâlihazırda internet üzerinden şifrelenmemiş olarak gönderilmişse <application
+>ssh</application
+> kullanmanın tek üstünlüğü, <emphasis
+>parolanızın</emphasis
+> POP3 sunucusuna şifreli gönderilmesidir.</para
+></note>
+
+    <para
+>ssh kurulumuyla ilgili daha çok ayrıntı için <ulink url="http://www.faqs.org/docs/Linux-mini/Secure-POP+SSH.html"
+>bu web sayfasına</ulink
+> bakın.</para>
+    <para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry id="faq-file-locking">
+  <question
+><para
+>&kmail;, kullandığı klasörleri kilitler mi?</para
+></question>
+  <answer>
+    <para
+>&kmail;, <filename class="directory"
+>~.local/share</filename
+> içindeki dosyaları kilitlemez.</para>
+    <para
+><emphasis
+>Yerel bir hesap kullanırken</emphasis
+> posta yitirme riskinden kaçınmak için &kmail; uygulamasının, posta teslim aracınızla aynı kilitleme düzeneğini kullandığından emin olmak gerekir.</para>
+
+    <para
+>Kullanabileceğiniz beş farklı kilitleme seçeneği vardır:</para>
+
+      <itemizedlist>
+        <listitem
+><para
+><guilabel
+>Procmail kilit dosyası</guilabel
+></para
+></listitem>
+        <listitem
+><para
+><guilabel
+>Mutt dotlock</guilabel
+></para
+></listitem>
+        <listitem
+><para
+><guilabel
+>Mutt dotlock ayrıcalıklı</guilabel
+></para
+></listitem>
+        <listitem
+><para
+><guilabel
+>FCNTL</guilabel
+> (varsayılan)</para
+></listitem>
+        <listitem
+><para
+><guilabel
+>yok (dikkatli kullanın)</guilabel
+></para
+></listitem>
+      </itemizedlist>
+
+    <para
+><guilabel
+>Procmail kilit dosyası</guilabel
+>, <application
+>procmail</application
+> ile birlikte gelen <command
+>lockfile</command
+> adlı küçük bir izlence kullanır. Posta klasörünüz, yazma izninizin olduğu bir klasördeyse bunu kullanabilirsiniz. Çoğu durumda <filename class="directory"
+>/var/spool/mail/user</filename
+> dosyanızda çalışmaz. &kmail; yeni posta denetlerken hesabınızda <filename
+>.lock</filename
+> dosyaları oluşturur. Bunun yalnızca sisteminizde <application
+>procmail</application
+> kuruluysa çalışacağını lütfen unutmayın.</para>
+
+    <para
+><guilabel
+>Mutt dotlock</guilabel
+> ve <guilabel
+>Mutt dotlock ayrıcalıklı</guilabel
+> seçeneklerinin ikisi de <application
+>mutt</application
+> ile birlikte gelen <command
+>mutt_dotlock</command
+> adlı küçük bir izlence kullanır. <guilabel
+>Mutt dotlock</guilabel
+>, <filename class="directory"
+>/var/spool/mail/</filename
+> klasörleriyle ilgili aynı sınırlama geçerli olmak üzere <guilabel
+>Procmail kilit dosyası</guilabel
+> seçeneğiyle aynı biçimde kullanılabilir. <guilabel
+>Mutt dotlock ayrıcalıklı</guilabel
+> seçeneği, <filename class="directory"
+>/var/spool/mail</filename
+> klasöründe kilit dosyaları oluşturabilir. <command
+>mutt_dotlock</command
+> bir setgid programıdır ve bu seçenek onu setgid kipinde çalıştırır. Bu seçeneklerin yalnızca sisteminizde <application
+>mutt</application
+> kuruluysa çalışacağını lütfen unutmayın.</para>
+
+    <para
+><guilabel
+>FCNTL</guilabel
+>, <function
+>fcntl()</function
+> sistem çağrısını kullanır.</para>
+
+    <warning
+><para
+>FCNTL kilitlemesini kullanmak, posta kuyruk dosyası NFS ile bağlanmış bir aygıttaysa sistem kilitlenmelerine neden olabilir.</para
+></warning>
+
+    <para
+>Hiç kilitleme kullanmak istemiyorsanız <guilabel
+>Yok</guilabel
+> seçeneği kullanılabilir. Ancak kilitleme kullanılmadığında posta yitirme riskleri vardır.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>İletileri POP3 sunucusunda nasıl bırakırım?</para
+></question>
+  <answer>
+    <para
+>Tüm iletileri sunucuda bırakmak istiyorsanız <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>&kmail; Uygulamasını Yapılandır…</guimenuitem
+> </menuchoice
+> penceresini açın. <guilabel
+>Hesaplar</guilabel
+> sayfasına tıklayın. Hesap listesinden hesabınızı seçin ve <guibutton
+>Değiştir…</guibutton
+> düğmesine tıklayın. Bu iletişim kutusu, etkinleştirebileceğiniz <guilabel
+>Alınan iletileri sunucuda bırak</guilabel
+> ayarını (Gelişmiş sekmesi) içerir.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>İletilerime kendiliğinden nasıl bir alt bilgi metni eklerim?</para
+></question>
+  <answer>
+    <para
+>Alt bilgi metnine imza da denir (şifreleme imzasıyla karıştırılmamalıdır). <menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>&kmail; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+> ögesini seçin. <guilabel
+>İmza</guilabel
+> sekmesi için <guilabel
+>Kimlik</guilabel
+> sayfasına bakın ve imzanızı oraya ekleyin. Ardından <guilabel
+>Oluşturucu</guilabel
+> sayfasının <guilabel
+>Genel</guilabel
+> sekmesine gidin ve <xref linkend="configure-composer-general-append-signature"/> ögesini etkinleştirin.</para>
+    <para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>Çevirmeli bir bağlantım varsa &Sendmail; uygulamasını &kmail; ile çalışacak biçimde nasıl ayarlarım?</para
+></question>
+  <answer>
+    <para
+>Önce, dağıtımınızın bunu sizin yerinize yapıp yapamayacağına bakmalısınız. Büyük olasılıkla kurulum sırasında hâlihazırda ayarlanmıştır.</para>
+
+    <para
+>Durum böyle değilse <ulink url="https://www.tldp.org/HOWTO/Mail-Queue.html"
+>Mail Queue HOWTO</ulink
+> belgesine bakmak isteyebilirsiniz.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<!-- FAQ #40 -->
+<qandaentry>
+  <question
+><para
+>&kmail; uygulamasının uzaktan denetlendiği gösterimler gördüm. Kullanılabilir arayüzlerle ilgili belgelendirme var mı?</para
+></question>
+  <answer>
+    <para
+>Bir kabukta şu komutu kullanarak işlevlerin bir listesini alabilirsiniz: <userinput
+><command
+>qdbus</command
+><option
+>org.kde.kmail /KMail</option
+></userinput
+>. Ardından &kmail; uygulamasını şöyle denetleyebilirsiniz: <userinput
+><command
+>qdbus</command
+> <option
+>org.kde.kmail /KMail org.kde.kmail.kmail.folderList</option
+></userinput
+>. Kullanılabilir yöntemlere grafik arayüzde göz atmak için <application
+>qdbusviewer</application
+> da kullanabilirsiniz.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>Bir iletiyi yanıtladığımda iletinin yalnızca bir bölümü alıntılanıyor. Neden?</para
+></question>
+  <answer>
+    <para
+>Bu, ileti tek bir satırda iki tire ve bir boşluk içerdiğinde olabilir. Bu, bir imzanın başlangıcı olarak görülür. İletinin geri kalanı alıntılanmaz; çünkü bir iletiyi yanıtladığınızda &kmail; imzayı çıkarır.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>Yalnızca &IMAP; kullanıyorum. Klasör listesindeki Yerel Klasörlerden kurtulabilir veya en azından onları her zaman daraltılmış tutabilir miyim?</para
+></question>
+  <answer>
+    <para
+>Hayır, onlardan kurtulamazsınız. Yerel klasörler, &IMAP; sunucusuna ulaşılamadığında yedek görevi görür. Yalnızca &IMAP; kullansanız da &kmail;, iletileri göndermek için giden kutusunu kullanır. Tüm yerel klasörleri gizlersek giden kutusundaki, bir nedenle gönderilemeyen iletileri düzeltemezsiniz. Ancak yerel klasörleri daraltılmış tutmak olanaklıdır. Bunun için <menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>&kmail; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+> ögesine ve oradan Çeşitli bölümüne gidin. Orada başlangıçtaki klasörü ayarlayabilirsiniz. Bunu &IMAP; hesabındaki bir klasör olarak değiştirirseniz &kmail; başladığında Yerel Klasörler daraltılmış kalır.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>Belirli bir konuyu nasıl izleyebilirim?</para
+></question>
+  <answer>
+    <para
+>Bir konuyu takip etmek istiyorsanız sağ tıklayın ve <menuchoice
+><guimenu
+>Konuyu İmle</guimenu
+> <guimenuitem
+>Konuyu İzle</guimenuitem
+></menuchoice
+> ögesini seçin.</para>
+    <para
+>Bu noktadan sonra, bu iletiyle başlayan konudaki tüm iletiler <guilabel
+>İzlenen</guilabel
+> olarak imlenir.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+<qandaentry>
+  <question
+><para
+>Kendi konularımı nasıl izleyebilirim?</para
+></question>
+  <answer>
+    <para
+>Bu, kdepim-users@kde.org gibi bir posta listesine kayıtlıysanız ve katıldığınız konuları süzmek istiyorsanız kullanışlıdır.</para>
+      <itemizedlist>
+        <listitem>
+          <para
+>Bir posta listesine gelen tüm iletilerinizi İzlenen olarak imleyecek bir süzgeç oluşturun</para>
+          <para
+>Bir süzgeç oluşturmak için şuraya gidin:</para>
+          <para
+><menuchoice
+><guimenu
+>Ayarlar</guimenu
+><guimenuitem
+>Süzgeçleri Yapılandır</guimenuitem
+></menuchoice
+></para>
+            <itemizedlist>
+              <listitem>
+	            <para
+><guilabel
+>Şunların tümünü eşleştir</guilabel
+> ögesini seçin</para>
+              </listitem>
+              <listitem>
+	            <para
+>Şu koşulları ekleyin: <itemizedlist>
+	                <listitem>
+	                  <para
+><menuchoice
+><guimenu
+>Kimden</guimenu
+><guisubmenu
+>İçerir</guisubmenu
+><guimenuitem
+> </guimenuitem
+></menuchoice
+> <replaceable
+>postaniz@postaalanadi</replaceable
+> <footnote
+><para
+><replaceable
+>postaniz@postaalanadi</replaceable
+>&nbsp;yerine giden posta adresinizi yazın</para
+></footnote
+></para>
+	                </listitem>
+	                <listitem>
+	                  <para
+><menuchoice
+><guimenu
+>Liste Kimliği</guimenu
+><guimenuitem
+>İçerir</guimenuitem
+></menuchoice
+> <replaceable
+>listeKimliği</replaceable
+><footnote
+><para
+><replaceable
+>listeKimliği</replaceable
+> yerine belirli bir posta listesi kimliği (&eg; &lt;kdepim-users.kde.org&gt;) veya kimliğinde <quote
+>.</quote
+> bulunan tüm posta listelerine (temel olarak hepsine) giden postayı katmak için yalnızca bir <quote
+>.</quote
+> yazın.</para
+></footnote
+></para>
+	                </listitem>
+	              </itemizedlist>
+	            </para>
+              </listitem>
+              <listitem>
+	            <para
+><guilabel
+>Süzgeç eylemleri</guilabel
+> altında <menuchoice
+><guimenu
+>Şöyle İmle</guimenu
+> <guimenuitem
+>İzlenen</guimenuitem
+></menuchoice
+> ögesini seçin.</para>
+              </listitem>
+            </itemizedlist>
+          </listitem>
+          <listitem>
+            <para
+><guilabel
+>Gelişmiş</guilabel
+> sekmesinde:</para>
+              <itemizedlist>
+                <listitem>
+	              <para
+>Gelen iletileri posta listesinden alt klasörlere ayırmak gibi diğer süzgeçlerin de yürütülmesi için <guilabel
+>Eğer bu süzgeç eşleşirse işlemeyi burada durdur</guilabel
+> ögesinin işaretini kaldırın.</para>
+                </listitem>
+                <listitem>
+	              <para
+>Bu süzgeci, süzme işlemini durdurabilecek diğer süzgeçlerin önüne veya doğrudan en başa yerleştirin. (Süzgeçlerin sırası, <guilabel
+>Kullanılabilir süzgeçler</guilabel
+> listesinin altındaki yukarı ve aşağı iki ok kullanılarak değiştirilir.)</para>
+                </listitem>
+              </itemizedlist>
+            </listitem>
+            <listitem>
+              <para
+>Posta listesi iletileri üzerinde bir arama oluşturun.</para>
+              <para
+>Posta listesi iletilerinizin depolandığı klasöre (&eg; Yerel Klasörler/KDE-PIM-USERS) gidin ve <keycap
+>S</keycap
+> düğmesine basın veya menüden <menuchoice
+><guimenu
+>Düzen</guimenu
+><guimenuitem
+>İletileri Bul</guimenuitem
+></menuchoice
+> ögesini seçin:</para>
+                <itemizedlist>
+                  <listitem>
+	                <para
+><guilabel
+>Şunların tümünü eşleştir</guilabel
+> ögesini seçin.<footnote
+><para
+><guilabel
+>Alt klasörleri içer</guilabel
+> seçeneğine dikkat edin.</para
+></footnote
+></para>
+                  </listitem>
+                  <listitem>
+	                <para
+>Şu koşulu ekleyin: <menuchoice
+><guimenu
+>İleti Durumu</guimenu
+><guisubmenu
+>şu</guisubmenu
+> <guimenuitem
+>İzlenen</guimenuitem
+></menuchoice
+>.</para>
+                  </listitem>
+                  <listitem>
+	                <para
+>Aramaya <replaceable
+>İzlenen-KDE-PIM-Kullanıcıları</replaceable
+> gibi bilgilendirici bir ad (<guilabel
+>Arama klasörü adı</guilabel
+>) verin.</para>
+                  </listitem>
+                  <listitem>
+	                <para
+>Aramayı yapın. Tamamlandıktan sonra arama penceresini kapatabilirsiniz.</para>
+                  </listitem>
+                </itemizedlist>
+              <para
+>Artık bir konu başlattığınızda veya bir konuya katıldığınızda konu <guilabel
+>İzlenen</guilabel
+> olur.</para>
+        </listitem>
+      </itemizedlist>
+  </answer>
+</qandaentry>
+
+<!-- FAQ #45 -->
+<qandaentry>
+  <question
+><para
+>E-posta çevirisini nasıl kullanabilirim?</para
+></question>
+  <answer>
+    <para
+>Oluşturucu penceresindeki metni çevirmek için <link linkend="using-the-translator"
+>Yerleşik Çevirmeni Kullanma</link
+> bölümünü okuyun</para>
+    <para
+>İleti ön izleme bölmesinde, çevirmek istediğiniz metni vurgulayın ve &RMB; bağlam menüsünden <guimenuitem
+>Çevir</guimenuitem
+> (<keycombo action="simul"
+>&Ctrl;&Alt;<keycap
+>T</keycap
+></keycombo
+>) ögesini seçin.</para
+><para
+>&nbsp;</para>
+  </answer>
+</qandaentry>
+
+</qandaset>
+
+</chapter>

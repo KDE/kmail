@@ -1,0 +1,1141 @@
+<chapter id="troubleshooting">
+
+<chapterinfo>
+<authorgroup>
+<author>
+  <personname>
+  <firstname
+>Bu bölümün bazı kısımları, 2012’de KDE UserBase <ulink url="https://userbase.kde.org/Special:MyLanguage/KMail/FAQs_Hints_and_Tips"
+>KMail/FAQs Hints and Tips</ulink
+> sayfasından dönüştürülmüştür.</firstname>
+  </personname>
+</author>
+<author
+>&David.Bryant; &David.Bryant.mail; </author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+<date
+>2021‒08‒08</date>
+<releaseinfo
+>5.14.2 (Uygulamalar 20.04.2)</releaseinfo>
+</chapterinfo>
+
+<title
+>&kmail; Sorun Giderme</title>
+
+<sect1 id="introduction-to-akonadi">
+<title
+>&akonadi; Uygulamasına Giriş</title>
+
+  <para
+>&kmail;, 1997’den beri etkin olarak geliştirilmektedir. Yıllar içinde pek çok hata ortaya çıkmış, bunların çoğu çözülmüştür. O eski hatalardan herhangi birini merak ediyorsanız lütfen &kde; UserBase Vikisi’ndeki <ulink url="https://userbase.kde.org/Special:MyLanguage/KMail/FAQs_Hints_and_Tips"
+>KMail/FAQs Hints and Tips</ulink
+> sayfasına bakın. Veya daha yeni hatalar hakkında bilgi edinmek için <ulink url="https://bugs.kde.org"
+>&kde; ana hata izleme sayfasını</ulink
+> ziyaret edin.</para>
+
+  <para
+>Şu anda (2021), kişilerin &kmail; ile yaşadığı sorunların çoğu &akonadi; sunucusuyla ilgilidir. &akonadi;, &kmail; (ve diğer tüm &PIM; uygulamaları) ile genel amaçlı bir veri tabanı art alan süreci (en yaygın olarak “mysqld”) arasında aracılık yapan yardımcı bir programdır. Ayrıca &PIM; uygulamalarının çeşitli parçaları arasında süreçler arası iletişimi kolaylaştırır. Sisteminizin yapılandırma biçimine bağlı olarak &akonadi;, önyükleme/oturum açma sürecinde başlatılabilir. Veya siz bir &PIM; uygulama programını (&kmail;, &kaddressbook; veya &kontact; gibi) çağırana kadar başlamayabilir.</para>
+
+  <para
+>&akonadi; sunucusuyla doğrudan etkileşmeyi sağlayan iki uygulama programı vardır: <code
+>akonadictl</code
+> (uçbirime yönelik bir denetim programı) ve <code
+>akonadiconsole</code
+> (bir grafik arayüz uygulaması). Bu iki program hakkında kısa bilgiler aşağıdadır.</para>
+  <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <sect2 id="intro-to-akonadictl">
+    <title
+>Akonadictl Denetim Programı</title>
+    <screenshot>
+      <screeninfo
+>&akonadi; durum raporu</screeninfo>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="akonadictl.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>&akonadi; durum raporu</phrase>
+          </textobject>
+          <caption>
+              <para
+>Akonadictl Durum Raporu, 32 Aracı Çalışıyor</para>
+          </caption>
+        </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <para
+>Yukarıdaki ekran görüntüsü, <code
+>akonadictl</code
+> programıyla kullanılabilecek komutlardan birini gösterir. <code
+>akonadictl</code
+> programının tanıdığı tüm komutlar şunlardır.</para>
+
+    <para
+><screen
+>~$ akonadictl start</screen
+>&akonadi; sunucusunu başlatır.</para>
+    <para
+><screen
+>~$ akonadictl stop</screen
+>&akonadi; sunucusunu durdurur.</para>
+    <para
+><screen
+>~$ akonadictl restart</screen
+>&akonadi; sunucusunu durdurur, ardından yeniden başlatır.</para>
+    <para
+><screen
+>~$ akonadictl status</screen
+>Yukarıdaki ekran görüntüsünde gösterilen durum raporunu üretir.</para>
+    <para
+><screen
+>~$ akonadictl instances</screen
+>&akonadi; sunucu örneklerini listeler (aynı anda birden çoğu çalışıyor olabilir).</para>
+    <para
+><screen
+>~$ akonadictl vacuum</screen
+>&akonadi; depolamasını temizler veya en azından temizlemeyi dener.</para>
+    <para
+><screen
+>~$ akonadictl fsck</screen
+>Bir dosya tutarlılık denetimi yapar. Bu komutun çıktısı, özellikle &kmail; içine kendi klasörlerinizi eklediyseniz epey uzun olabilir. Pek çok gereksiz çıktı üretmeden &akonadi; veri tabanınızın sağlıklı olduğunu doğrulamak için komutun bu biçimini (çıktıyı grep’ten geçirerek) kullanın.</para>
+    <para>
+
+<screen
+>~ $ akonadictl fsck 2
+>&amp;1 | grep ^Found
+Found 0 external files.
+Found 0 external parts.
+Found no unreferenced external files.
+Found 0 parts to be moved to external files
+Found 0 parts to be moved to database
+Found 6 collections without RID.
+Found 0 items without RID.
+Found 0 dirty items.</screen
+>RID, mysql veri tabanı tablolarındaki adlandırılmış bir alan olan RemoteId’nin kısaltmasıdır. RID’si olmayan 0’dan çok öge varsa düzeltilmesi gereken küçük bir sorununuz vardır. 0’dan çok kirli öge varsa <emphasis
+>mutlaka</emphasis
+> düzeltilmesi gereken büyük bir sorununuz olabilir. Aşağıdaki <link linkend="resource-conflict-error"
+>“Öge Alınamıyor…”</link
+> ve <link linkend="dealing-with-dirt"
+>&kmail; Uygulamasının “Kirli” Ögelerini Düzeltme</link
+> bölümlerine bakın. </para>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+    </sect2>
+
+    <sect2 id="intro-to-akonadiconsole">
+    <title
+>Akonadiconsole Programı</title>
+    <screenshot>
+      <screeninfo
+>akonadiconsole nasıl görünür</screeninfo>
+        <mediaobject>
+          <imageobject>
+            <imagedata fileref="akonadiconsole.png" format="PNG"/>
+          </imageobject>
+          <textobject>
+            <phrase
+>akonadiconsole nasıl görünür</phrase>
+          </textobject>
+          <caption>
+              <para
+>akonadiconsole iş başında</para>
+          </caption>
+        </mediaobject>
+    </screenshot>
+    <para
+>&nbsp;</para
+><!-- add whitespace -->
+
+    <para
+><code
+>akonadiconsole</code
+> programı, &PIM; uygulamalarının iç işleyişine açılan on iki farklı “pencere” sağlar. Kullanılabilir görünümlerin kısa bir özeti aşağıdadır.</para>
+
+    <variablelist>
+      <varlistentry id="ak-console-agents">
+        <term
+><guilabel
+>Aracılar</guilabel
+> sekmesi.</term>
+        <listitem
+><para
+>Burada kullanıcı aracılarının (işleyicilerin) bir listesini görebilirsiniz.</para
+></listitem>
+      </varlistentry>
+
+      <varlistentry id="ak-console-browser">
+        <term
+><guilabel
+>Göz At</guilabel
+> sekmesi.</term>
+        <listitem
+><para
+>Bu sekme, &akonadi; tarafından tutulan çeşitli veri koleksiyonlarına, her koleksiyonda kaç öge bulunduğunu gösteren sıradüzensel bir ağaç olarak düzenlenmiş genel bir bakış sağlar.</para
+></listitem>
+      </varlistentry>
+
+      <varlistentry id="ak-console-debugger">
+        <term
+><guilabel
+>Hata Ayıklayıcısı</guilabel
+> sekmesi.</term>
+        <listitem
+><para
+>Burada hata ayıklamayı açıp kapatabilir ve hata ayıklama ileti günlüğünü görüntüleyebilirsiniz.</para
+></listitem>
+      </varlistentry>
+
+      <varlistentry id="ak-console-logging">
+        <term
+><guilabel
+>Günlükleme</guilabel
+> sekmesi.</term>
+        <listitem
+><para
+>Bu sekme, çeşitli &akonadi; bileşenlerinin ürettiği iletileri görüntülemenizi sağlar.</para
+></listitem>
+      </varlistentry>
+
+      <varlistentry id="ak-console-db-browser">
+        <term
+><guilabel
+>DB Tarayıcısı</guilabel
+> sekmesi.</term>
+        <listitem
+><para
+>mysql veri tabanının içine göz atmak için bu sekmeyi kullanın. Pek çok farklı tablo vardır.</para
+></listitem>
+      </varlistentry>
+
+      <varlistentry id="ak-console-db-console">
+        <term
+><guilabel
+>DB Konsolu</guilabel
+> sekmesi.</term>
+        <listitem
+><para
+>Burada mysql veri tabanını sorgulayabilirsiniz.</para
+></listitem>
+      </varlistentry>
+
+      <varlistentry id="ak-console-query">
+        <term
+><guilabel
+>Sorgu Hata Ayıklayıcısı</guilabel
+> sekmesi.</term>
+        <listitem
+><para
+>Veri tabanı sorgusu hata ayıklamasını açıp kapatmak için bu sekmeyi kullanın. &kmail;, mysql veri tabanını yalnızca birkaç saniyede pek çok kez sorgular; çıktı çok uzun olabilir.</para
+></listitem>
+      </varlistentry>
+
+      <varlistentry id="ak-console-tracker">
+        <term
+><guilabel
+>İş İzleyici</guilabel
+> sekmesi.</term>
+        <listitem
+><para
+>&PIM; uygulamaları, “işler” başlatarak çeşitli işlevler yerine getirir. İş izlemeyi açıp kapatmak için bu sekmeyi kullanın.</para
+></listitem>
+      </varlistentry>
+
+      <varlistentry id="ak-console-scheduler">
+        <term
+><guilabel
+>Kaynak Zamanlayıcılar</guilabel
+> sekmesi.</term>
+        <listitem
+><para
+>Burada belirli bir &PIM; işlevi çağrıldığında hangi kaynakların gerektiğini görebilirsiniz. Sisteminizdeki tüm &akonadi; kaynaklarının bir listesini <filename
+>~/.config/akonadi/</filename
+> dizininde görebilirsiniz.</para
+></listitem>
+      </varlistentry>
+
+      <varlistentry id="ak-console-notif-monitor">
+        <term
+><guilabel
+>Bildirim Monitörü</guilabel
+> sekmesi.</term>
+        <listitem
+><para
+>Çeşitli &akonadi; kaynaklarının gönderdiği bildirimleri izlemek için bu sekmeyi kullanın.</para
+></listitem>
+      </varlistentry>
+
+      <varlistentry id="ak-console-search">
+        <term
+><guilabel
+>Öge Arama</guilabel
+> sekmesi.</term>
+        <listitem
+><para
+>Bu sekme, genel bir arama işlevi sağlar. Aramalar Takvim, Kişi, E-posta veya Not ile sınırlandırılabilir.</para
+></listitem>
+      </varlistentry>
+
+      <varlistentry id="ak-console-monitors">
+        <term
+><guilabel
+>Monitörler</guilabel
+> sekmesi.</term>
+        <listitem
+><para
+>Burada &akonadi; altında çalışan tüm monitörlerin bir listesini görebilir ve özelliklerini görüntüleyebilirsiniz. Aracılar, kaynaklar ve hatta bazı uygulama programları izlenir.</para
+></listitem>
+      </varlistentry>
+    </variablelist>
+
+    </sect2>
+
+</sect1>
+
+<!-- <sect1 id="kmail2-doesnt-send-mail">
+<title
+>KMail doesn't send mail</title>
+  <para
+>Some users find that mail does not go out, and it appears that &SMTP; is missing, even though the
+  <guilabel
+>Settings</guilabel
+> page looks correct.  It has been reported that this is cured by opening
+  <application
+>akonadiconsole</application
+> and adding Mail Dispatcher Agent.</para
+>ttps://bugs.kde.org/show_bug.cgi?id=283682
+  <para
+>If the computer was suddenly turned off in suspend mode (&eg; by a power cut) sometimes e-mails simply
+  stay in the outbox without being sent, but no error message is generated either. This may be due to the fact
+  that the Mail Dispatcher Agent is set to <quote
+>offline</quote
+> in the configuration file during suspend and
+  is not changed back due to the crash. Edit the following file:</para>
+  <para
+><filename
+>~/.config/akonadi/agent_config_akonadi_maildispatcher_agent</filename
+> and change</para>
+  <para
+><screen
+>[Agent] Online=false</screen
+></para>
+  <para
+>to</para>
+  <para
+><screen
+>[Agent] Online=true</screen
+></para>
+</sect1
+> --> <!-- This section removed 8/8/2021. -->
+
+<!-- <sect1 id="clean-start-after-a-failed-migration"
+><title
+>Clean start after a failed migration</title>
+<para
+>In case migration from &kmail; 1 to &kmail; 2 fails or you have weird problems after it, you can try to do a clean import of your data, instead of migrating the existing settings. Be warned, this needs more manual setup, so do only if you are confident of setting up your &kmail; accounts again; it can generate a large amount of network traffic for &IMAP; resources.
+</para>
+<orderedlist>
+<listitem
+><para
+>Stop Akonadi and related applications</para>
+<para
+>quit &kmail;/&kontact;/&korganizer;, and issue this command:
+</para>
+<para
+><userinput
+><command
+>akonadictl stop</command
+></userinput>
+</para>
+<para
+>Make sure no <application
+>Akonadi</application
+> or <application
+>MySQL</application
+> process is running:
+</para>
+<para
+><userinput
+><command
+>ps ux | grep mysql</command
+></userinput>
+</para>
+<para
+><userinput
+><command
+>ps ux | grep akonadi</command
+></userinput>
+</para>
+<para
+>They should not show anything else but the <application
+>grep</application
+> process itself.
+</para>
+</listitem>
+<listitem
+><para
+>Remove old Akonadi database and config</para>
+<para
+>Delete the following folders
+</para>
+<itemizedlist>
+  <listitem>
+    <para>
+      <filename role="directory"
+>~/.local/share/akonadi</filename>
+    </para>
+  </listitem>
+  <listitem>
+    <para>
+      <filename role="directory"
+>~/.config/akonadi</filename>
+    </para>
+  </listitem>
+</itemizedlist>
+<para
+>Delete also the files starting with <emphasis
+>akonadi</emphasis
+> from <filename role="directory"
+>~/.kde4/share/config</filename>
+</para>
+</listitem>
+<listitem
+>ttps://bugs.kde.org/show_bug.cgi?id=283682
+<para
+>Restart Akonadi server
+</para>
+<para
+><userinput
+><command
+>akonadictl start</command
+></userinput>
+</para>
+</listitem>
+<listitem>
+<para
+>Add back the accounts
+</para>
+<para
+>Now it is time to add your account back. You can use &kmail; (&kontact;) for it, or you can use the <application
+>akonadiconsole</application
+> tool.
+</para>
+<para
+>In &kmail;: <menuchoice
+><guimenu
+>Settings</guimenu
+><guisubmenu
+>Configure KMail</guisubmenu
+><guimenuitem
+>Accounts</guimenuitem
+></menuchoice
+> and use <guilabel
+>Add</guilabel
+>.
+</para>
+<para
+>If you use &IMAP;, add a new <guimenuitem
+>&IMAP; E-Mail server</guimenuitem
+>. If you want disconnected mode (so you can read the mails offline), enable it on the <guilabel
+>Advanced</guilabel
+> tab. Be sure to check that you are subscribed to all your important folders.
+</para>
+<para
+>You might already see a <guilabel
+>Local folder</guilabel
+> resource. This points to a local maildir folder. You can either modify this to point to your existing maildir folders or you can add a new resource for local mails.
+</para>
+<para
+>When adding a maildir resource you can choose between <guilabel
+>&kmail; Mail Folder</guilabel
+> or <guilabel
+>Maildir</guilabel
+>. Unless you have a mixed folder containing <emphasis
+>both</emphasis
+> maildir folders and mbox files, you should choose <guilabel
+>Maildir</guilabel
+>. For independent mbox files, like the one in the <filename role="directory"
+>/var/spool/mail</filename
+>, you can set up a new <emphasis
+>MBox</emphasis
+>  folder.
+</para>
+<para
+>Add the POP3 accounts as well. If you have multiple Local Folders set up, on the <guilabel
+>Advanced</guilabel
+> tab, choose the destination folder where the newly downloaded mails are put.
+</para>
+<para
+>For all accounts, configure the mail check interval. For Local folders disable interval checking and also disable <guilabel
+>Include in manual mail check</guilabel
+> in the <guilabel
+>Retrieval options</guilabel
+>.
+</para>
+<para
+>Add the sending (SMTP) accounts.
+</para>
+</listitem>
+<listitem>
+<para
+>Fix your filters, identities and favorite folders
+</para>
+<para
+>If you have client side filtering (common with POP3 mails), go to <menuchoice
+><guimenu
+>Settings</guimenu
+><guimenuitem
+>Configure Filters</guimenuitem
+></menuchoice
+> and fix the destination folder for the filters, they most probably are wrong. Otherwise mails will end up in folders you don't expect.
+</para>
+<para
+>Spam filter (at least in version 4.7.3 and earlier) does not work as expected in that the rule that the wizard creates does not send spam to the folder you have defined.
+</para>
+<para
+>The workaround for this is to change the <quote
+>spam</quote
+> and <quote
+>spam unsure</quote
+> (if the spam filter you use supports that) from looking at Status-fields in the header <literal
+>X-Spam-Status</literal
+> to look <guimenuitem
+>Anywhere in headers</guimenuitem
+> for X-<replaceable
+>your spam filter</replaceable
+>-Classification: <quote
+>SPAM or unsure</quote
+>. Look at the filters the wizard creates and copy the <quote
+>contains</quote
+> part. Example for <application
+>Spambayes</application
+>: <quote
+>X-Spambayes-Classification: spam</quote
+> and <quote
+>X-Spambayes-Classification: unsure</quote
+>.
+</para>
+<para
+>You also need to verify the identity settings and set the sent-mail, drafts and templates folders to point to the right folders. To do that go to <menuchoice
+><guimenu
+>Settings</guimenu
+><guisubmenu
+>Configure KMail</guisubmenu
+><guimenuitem
+>Identities</guimenuitem
+></menuchoice
+>, modify the identity, go to the  <guilabel
+>Advanced</guilabel
+> tab and modify the above mentioned folder settings.
+</para>
+<para
+>Check also that your <guilabel
+>Favorite Folders</guilabel
+> are the ones you have chosen before.
+</para>
+</listitem>
+<listitem>
+<para
+>Initiate a mail check
+</para>
+<para
+>Start a mail check for your accounts. It is suggested doing it per account.
+</para>
+<para
+>First check for &IMAP;, if you have it.
+</para>
+<para
+>Next check (import) your local mails. One solution is to do a full check in one go <menuchoice
+><guimenu
+>File</guimenu
+><guimenuitem
+>Check Mail In</guimenuitem
+></menuchoice
+> and select the local account; the other is to click one by one on the folders, that should initiate the check for that folder (alternatively right click on the folder name and select <guilabel
+>Update Folder</guilabel
+>).
+</para>
+<para
+>The initial import might be slow and could use a lot of memory, especially if you have folders with a large amount of mail. In that case per-folder check is preferred. If the check (complete or for one folder) is finished and the memory usage is still high, you could restart the Akonadi server &mdash; as seen above &mdash; or just the maildir agent, if you use <varname
+>akonadiconsole</varname
+>. Do not worry, this high memory usage is <emphasis
+>only</emphasis
+> for initial import.
+</para>
+<para
+>Initiate a check mail for POP3 resources.
+</para>
+</listitem>
+</orderedlist>
+<para
+>Hopefully after these steps, you will have a much nicer &kmail; experience.
+</para>
+</sect1
+> --> <!-- This section removed 8/8/2021. -->
+
+<!-- <sect1 id="local-folders-is-added-over-and-over"
+><title
+>Local Folders is added over and over</title>
+<para
+>In some cases you might end up with a maildir account pointing to a certain place (like <filename
+>$HOME/Mail</filename
+>), but you still see a <guilabel
+>Local Folders</guilabel
+> folder in the folder list with Inbox/Outbox/Trash/Drafts/&etc; subfolders and &kmail; keeps putting mails there, especially sent mails.
+</para>
+<para
+>The problem is that certain folders are marked as special folders (system folders) and if you don't have them, &kmail; cannot operate correctly. That is the reason why it keeps re-creating that folder.
+</para>
+<para
+>At this time there is no easy way to change this in the UI for all types of special folders. Here is what you can do:
+</para>
+<orderedlist>
+<listitem
+><para
+>The <emphasis
+>Sent-Mail, Drafts and Templates</emphasis
+> folder is configurable for each identity. Go to  <menuchoice
+><guimenu
+>Settings</guimenu
+><guisubmenu
+>Configure KMail</guisubmenu
+><guimenuitem
+>Identities</guimenuitem
+></menuchoice
+>, select your identity, click on <guilabel
+>Modify</guilabel
+>, go to the <guilabel
+>Advanced</guilabel
+> tab and set the folders to point to the right place.</para
+></listitem>
+<listitem
+><para
+>The default <emphasis
+>Inbox</emphasis
+> is configurable for each POP3 account. Go to  <menuchoice
+><guimenu
+>Settings</guimenu
+><guisubmenu
+>Configure KMail</guisubmenu
+><guimenuitem
+>Account</guimenuitem
+></menuchoice
+>, select your POP3 account, click on <guilabel
+>Modify</guilabel
+> go to the <guilabel
+>Advanced</guilabel
+> tab and set the <guilabel
+>Destination folder</guilabel
+>.</para
+></listitem>
+<listitem
+><para
+>For IMAP accounts you can configure the <emphasis
+>Trash</emphasis
+> folder. Do as above. The setting name is <emphasis
+>Trash folder</emphasis
+>.</para
+></listitem>
+<listitem
+><para
+>The most problematic part is the <emphasis
+>Outbox</emphasis
+>. First, locate <filename
+>specialmailcollectionsrc</filename
+> in your &kde; configuration directory (<filename
+>$HOME/.kde4/share/config</filename
+> or similar). It contains something like this:</para
+></listitem>
+</orderedlist>
+<para
+><userinput>
+[SpecialCollections]
+DefaultResourceId=akonadi_maildir_resource_0</userinput>
+</para>
+<para
+>Now start <application
+>akonadiconsole</application
+>, on the <guilabel
+>Agents</guilabel
+> tab locate your local account for your <emphasis
+>Outbox</emphasis
+> folder, click on it and note the identifier that appears in the lower part (<replaceable
+>akonadi_maildir_resource_XXX</replaceable
+> or similar). Put this identifier in the above shown <filename
+>specialmailcollectionsrc</filename
+>, by replacing the existing one.
+</para>
+<para
+>After that restart <application
+>akonadi</application
+> (you can do from the <application
+>akonadiconsole</application
+>, <menuchoice
+><guimenu
+>Server</guimenu
+><guimenuitem
+>Restart Server</guimenuitem
+></menuchoice
+> or from command line with:
+</para>
+<para
+><userinput
+>akonadictl restart</userinput>
+</para>
+<para
+>Now remove the <guilabel
+>Local Folders</guilabel
+> that you don't want to use anymore.
+</para>
+<para
+>If it keeps reappearing and the <guilabel
+>Mail Dispatcher Agent</guilabel
+> still crashes, you need to do one more thing in <application
+>akonadiconsole</application
+>. Go to the <guilabel
+>Browser</guilabel
+> tab, find the outbox you <emphasis
+>want</emphasis
+> to use, right click on it, select <guilabel
+>Folder Properties</guilabel
+>, <guilabel
+>Attributes</guilabel
+> tab, enter <userinput
+>SpecialCollectionAttribute</userinput
+> then click <guilabel
+>Add</guilabel
+>, double click on the <guilabel
+>Value</guilabel
+> near the <guilabel
+>SpecialCollectionAttribute</guilabel
+> and enter <userinput
+>outbox</userinput
+>. Add also another attribute, the attribute name has to be <guilabel
+>ENTITYDISPLAY</guilabel
+> and the value <userinput
+>("outbox" "mail-folder-outbox" "" ())</userinput
+> (just copy paste from here). Restart <application
+>akonadi</application
+> and now you should be able to remove completely the unneeded local folder account.
+</para>
+</sect1
+> --> <!-- This section removed 8/8/2021. -->
+
+<sect1 id="unable-to-fetch-item-from-backend">
+<title
+>&IMAP; Klasörüne Girerken “Arka Uçtan Öge Alınamıyor”</title>
+
+  <para
+>Bunun en az iki olası nedeni vardır. Bazı geçici çözümler aşağıdadır.</para>
+
+  <variablelist>
+    <varlistentry>
+      <term
+>1. geçici çözüm</term>
+      <listitem>
+        <itemizedlist>
+          <listitem
+><para
+><filename
+>~/.local/share/akonadi/mysql.conf</filename
+> dosyasını düzenleyin</para
+></listitem>
+          <listitem
+><para
+><guilabel
+>[mysql]</guilabel
+> bölümünün altına şunu ekleyin: <userinput
+>binlog_format=row</userinput
+></para
+></listitem>
+        </itemizedlist>
+        <para
+>Bu işe yaramazsa (aşağıdaki) 2. geçici çözümü deneyin.</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term
+>2. geçici çözüm</term>
+      <listitem>
+        <para
+>Bu, &kmail; uygulamasının o inatçı ögeleri alabilmesi için yeniden başlatmayla ilgilidir. Olası bazı adımlar şunlardır:</para>
+        <para
+><keycombo
+>&Alt;<keycap
+>F2</keycap
+></keycombo
+> (&krunner;) veya &konsole; kullanarak <userinput
+><command
+>kquitapp kmail</command
+></userinput
+> yazın, bir dakika bekleyin ve <userinput
+><command
+>akonadictl stop</command
+></userinput
+> yazın. Bir dakika bekleyip <userinput
+><command
+>akonadictl start</command
+></userinput
+> yazın, bir dakika daha bekleyip <userinput
+> <command
+>kmail</command
+></userinput
+> yazın. Bu, &kmail; uygulamasını durdurur (<emphasis
+>tüm</emphasis
+> pencereleri kapatarak), &kmail; arka ucunu durdurur, &kmail; arka ucunu yeniden başlatır ve &kmail; uygulamasını yeniden başlatır. Çalışan bir internet bağlantısı, başarı olasılığını artırır. Bazen yalnızca <userinput
+><command
+>kquitapp kmail</command
+></userinput
+> yazıp bir dakika bekledikten sonra &kmail; uygulamasını yeniden başlatmanız da yeterli olabilir. Çoğunlukla birkaç yeniden başlatma gerekir. Bu hataya neyin neden olduğu belli değildir; ancak kötü ağ bağlantılarında ortaya çıkma olasılığı daha yüksektir. </para>
+      </listitem>
+    </varlistentry>
+  </variablelist>
+  <para
+><application
+>akonadiconsole</application
+> uygulamasının nasıl yardımcı olabileceğini öğrenmek için ayrıca <link linkend="your-mails-are-not-being-sent"
+>bir sonraki konuya</link
+> bakın.</para>
+</sect1>
+
+<sect1 id="your-mails-are-not-being-sent">
+<title
+>E-postalarınız Hata İletisi Olmadan Gönderilmiyor</title>
+
+  <para
+>&kmail; hiçbir şey söylemeden posta göndermiyorsa iletileri göndermekten sorumlu <quote
+>aracı</quote
+> takılmış olabilir. Elbette önce postanın gönderilebilmesi için ağ bağlantınızın düzgün olduğunu doğrulamalısınız!</para>
+
+  <para
+>Bunu gidermek için geçerli eylemi iptal edip yeniden başlatmak yardımcı olabilir. Önce &krunner; (<keycombo
+>&Alt;<keycap
+>F2</keycap
+></keycombo
+>) veya &konsole; kullanıp <userinput
+><command
+>kquitapp kmail</command
+></userinput
+> yazarak &kmail; uygulamasından çıkın. Normal bir <keycombo
+>&Alt;<keycap
+>F4</keycap
+></keycombo
+> veya <menuchoice
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Çık</guimenuitem
+> </menuchoice
+> işleminin işe <emphasis
+>yaramadığını</emphasis
+> unutmayın! Bir dakika bekleyin ve &kmail; uygulamasını yeniden başlatın. Şimdi &krunner; (<keycombo
+>&Alt;<keycap
+>F2</keycap
+></keycombo
+>) veya &konsole; kullanarak <application
+>akonadiconsole</application
+> uygulamasını başlatın. (<guilabel
+>Aracılar</guilabel
+> sekmesi altındaki) <guilabel
+>E-posta Yönetim Aracı</guilabel
+> ögesine gidin, sağ tıklayın ve geçerli eylemi iptal edin. Büyük olasılıkla birkaç hata iletisi açılır. Şimdi &kmail; uygulamasına dönün ve <menuchoice
+><guimenu
+>Dosya</guimenu
+> <guimenuitem
+>Kuyruktaki İletileri Gönder</guimenuitem
+></menuchoice
+> ögesini seçin. Artık çalışabilir. Çalışmazsa geçerli eylemi iptal etmek yerine <guilabel
+>E-posta Yönetim Aracı</guilabel
+> ögesinin çevrim dışı/çevrim içi durumunu değiştirmeyi (aynı bağlam menüsü) veya <link linkend="unable-to-fetch-item-from-backend"
+> önceki konunun</link
+> 2. geçici çözümünde belirtildiği gibi yeniden başlatmayı deneyin.</para>
+
+  <para
+><note
+><para
+>akonadiconsole, &kmail; arka ucunun ayrı bileşenleri olan tüm <quote
+>aracıları</quote
+> gösterdiğinden pek çok durumda oldukça yardımcı olabilir. Onları durdurup başlatabilir, çevrim dışı kipe geçirebilir, sürmekte olan eylemleri iptal edebilirsiniz &etc;. &kmail; huysuzluk ettiğinde çok yardımcı olabilir.</para
+></note
+></para>
+
+  <para
+>Bazen <guilabel
+>E-posta Yönetim Aracı</guilabel
+>, dbus art alan süreci (süreçler arası iletişim için sistem düzeyinde bir olanak) doğru çalışmadığından çalışamaz. Bu durumda en iyisi sistemi yeniden başlatmaktır. dbus art alan süreci, &kde; masaüstünde oturum açtığınızda başlatılan ilk süreçlerden biridir; bu nedenle kolayca durdurulup yeniden başlatılamaz. Tüm &plasma; ortamı ona bağlıdır.</para>
+
+</sect1>
+
+<sect1 id="resource-conflict-error">
+<title
+>“Arka Uçtan Öge Alınamıyor… [LRCONFLICT]”</title>
+
+  <para
+>Bu sorun, Ekim 2011’den beri &kmail; için baş belası olan <ulink url="https://bugs.kde.org/show_bug.cgi?id=283682"
+>283682 numaralı &akonadi; hatasıyla</ulink
+> doğrudan ilgilidir. İleti süzgeçlerinin eş zamansız işlenmesinde bir zamanlama/eş güdüm sorunu vardır. Arada bir, iletileri farklı bir klasöre taşıyan bir süzgeç kuralı “tekler” ve taşınmış bir ileti için birden çok veri tabanı girdisi üretir. Böyle bir iletinin ikinci kopyasını açmayı denediğinizde “Arka uçtan öge alınamıyor… [LRCONFLICT]” hata iletisi görünür. Bu tür hayalet iletiler, &kmail; uygulamasının yerleşik işlevleriyle silinemez veya çöpe taşınamaz. Ancak onlardan <emphasis
+>kurtulabilirsiniz</emphasis
+>. Bunu şöyle yaparsınız.</para>
+
+<procedure>
+  <step
+><para
+>Önce &kmail; programından çıkın. Bu gerekli olmayabilir; ancak tedbirli olmak iyidir.</para
+></step>
+
+  <step
+><para
+><code
+>akonadictl</code
+> kullanarak kaç bozuk ileti olduğunu öğrenebilirsiniz. <screen
+>~ $ akonadictl fsck 2
+>&amp;1 | grep ^Found
+Found 6 external files.
+Found 6 external parts.
+Found no unreferenced external files.
+Found 0 parts to be moved to external files
+Found 0 parts to be moved to database
+Found 6 collections without RID.
+Found 9 items without RID.
+Found 0 dirty items.</screen
+> Bu örnekte (RID’si olmayan) dokuz yinelenmiş ileti vardır.</para>
+<para
+>&nbsp;</para
+><!-- add whitespace --></step>
+
+  <step
+><para
+>mysql sunucusuna doğrudan nasıl bağlanacağınızı bilmeniz gerekir. Bunun için <code
+>ps</code
+> ve <code
+>grep</code
+> komutlarını kullanın. <screen
+>~ $ ps ux | grep mysql
+david     8788  0.2  0.9 3736292 153936 ?      Sl   06:45   0:16 /usr/sbin/mysqld
+--defaults-file=/home/david/.local/share/akonadi/mysql.conf
+--datadir=/home/david/.local/share/akonadi/db_data/
+--socket=/run/user/1000/akonadi/mysql.socket
+--pid-file=/run/user/1000/akonadi/mysql.pid
+david    24275  0.0  0.0   8056  2144 pts/1    S+   08:24   0:00 grep --colour=auto mysql</screen
+></para>
+<para
+>&nbsp;</para
+><!-- add whitespace --></step>
+
+  <step
+><para
+>3. adımdaki soket bilgisini kullanarak mysql sunucu programını çağırın ve aşağıda gösterildiği gibi üç mysql komutu verin. <screen
+>~ $ mysql --socket=/run/user/1000/akonadi/mysql.socket                 &lt;==
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MariaDB connection id is 114
+Server version: 10.5.10-MariaDB Source distribution
+
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+MariaDB [(none)]> use akonadi;                                         &lt;==
+Reading table information for completion of table and column names
+You can turn off this feature to get a quicker startup with -A
+
+Database changed
+MariaDB [akonadi]> delete from pimitemtable where remoteid is NULL;    &lt;==
+Query OK, 9 rows affected (0.003 sec)
+
+MariaDB [akonadi]> \q                                                  &lt;==
+Bye</screen
+> Üç mysql komutu şunlardır: “use akonadi;”, “delete from pimitemtable where remoteid is NULL;” ve “\q”. “mysql --socket= ...” komutundan sonra, bir &gt; istemi sağlayan mysql sunucusuyla (diğer adıyla “MariaDB”) bir etkileşim içinde olursunuz. Açıklık sağlamak için etkileşimin tamamı burada verilmiştir. Yukarıdaki örnekte kullanıcı girdisi satırları &lt;== ile imlenmiştir.</para
+></step>
+
+</procedure>
+
+  <para
+>&kmail; uygulamasını yeniden başlattığınızda o can sıkıcı yinelenmiş iletiler gitmiş olur. Bunlar yalnızca, mysql veri tabanı tablolarındaki NULL işaretçilerinin neden olduğu hayaletlerdi.</para>
+
+</sect1>
+
+<sect1 id="cleaning-aux-storage">
+<title
+>&kmail; Yardımcı Depolama Alanlarını Temiz Tutma</title>
+
+  <para
+>&kmail;, verileri makinenizde birkaç farklı yerde depolar. Bu yerlerin çoğu, <filename
+>~/.local/share/</filename
+> dizininin içindedir. Örneğin çoğu Linux dağıtımında <guilabel
+>Yerel Klasörler</guilabel
+>, <filename
+>~/.local/share/local-mail/</filename
+> içindedir. &akonadi;, verilerinin çoğunu <filename
+>~/.local/share/akonadi/</filename
+> içinde depolar. <screen
+>~ $ cd .local/share/akonadi
+~/.local/share/akonadi $ ls
+Akonadi.error      db_data  file_db_data     mysql.conf  socket-localhost-default
+Akonadi.error.old  db_misc  file_lost+found  search_db
+</screen
+></para>
+
+  <para
+><filename
+>Akonadi.error</filename
+> ve <filename
+>Akonadi.error.old</filename
+>, &akonadi; durup yeniden başladığında oluşturulan günlük dosyalarıdır. <filename
+>mysql.conf</filename
+> metin dosyası, &akonadi; arka ucu olarak hizmet veren mysqld art alan sürecinin yapılandırma dosyasıdır. <filename
+>db_data</filename
+> ve <filename
+>search_db</filename
+> dizinleri, gerçek mysql veri tabanı tablolarını içerir. <filename
+>db_data</filename
+> içinde, &akonadi; sorun çıkarırsa yardımcı olabilecek birkaç mysql günlük dosyası da bulunur.</para>
+
+  <para
+><filename
+>file_db_data</filename
+> ve <filename
+>file_lost+found</filename
+> dizinleri, eş zamansız işlemeyle ilişkili yardımcı verileri içerir. &akonadi;, <filename
+>file_lost+found</filename
+> dizinini kendiliğinden temizlemez; bu nedenle o dosyaları zaman zaman elle (&eg; &dolphin; ile) temizlemek isteyebilirsiniz. &akonadi;, her şeyi ana veri tabanı dosyalarıyla birleştirdikten sonra <filename
+>file_db_data</filename
+> dizinini temizlemeye çalışır; ancak bazen orada gereksiz dosyalar birikir. Bu olduğunda düzeltmek için <screen
+>find .local/share/akonadi/file_db_data/ -type f | xargs rm</screen
+> komutunu kullanın. (<filename
+>file_db_data</filename
+> dizini hâlihazırda temizse yukarıda gösterilen “find” komutu bir hata döndürür.)</para>
+
+</sect1>
+
+<sect1 id="dealing-with-dirt">
+<title
+>&kmail; Uygulamasının “Kirli” Ögelerini Düzeltme</title>
+
+  <para
+>Bu sorun, Nisan 2021’de bildirilen <ulink url="https://bugs.kde.org/show_bug.cgi?id=436550"
+>436550 numaralı &akonadi; hatasıyla</ulink
+> doğrudan ilgilidir. <code
+>akonadictl fsck</code
+> tarafından arada bir bulunan “kirli” ögelerden kaynaklanır. <screen
+>~ $ akonadictl fsck 2
+>&amp;1 | grep ^Found
+Found 5 external files.
+Found 5 external parts.
+Found no unreferenced external files.
+Found 0 parts to be moved to external files
+Found 0 parts to be moved to database
+Found 6 collections without RID.
+Found 0 items without RID.
+Found 750 dirty items.</screen
+> <!-- Can't indent here ... messes up the output.  -->
+  </para>
+
+  <para
+>(&akonadi; veri tabanındaki tablolardan biri olan) pimitemtable içindeki bir ögenin “kirli” imi, eş zamansız işlemenin belirli yönlerini denetlemek için kullanılır. Belirli bir e-posta iletisi için bekleyen işlemler olduğunda doğru olarak ayarlanır. Çoğu zaman “kirli” imi, bekleyen işlem tamamlandığında bir veya iki saniye sonra temizlenir.</para>
+
+  <para
+>Arada bir, tümüyle belli olmayan nedenlerle, yukarıda gösterildiği gibi “kirli” imi bir anda düzinelerce, hatta yüzlerce iletide ayarlanabilir. Bu olduğunda otomatik temizleme düzeneği takılır ve kendini onaramaz. Bu durumda bir ögenin “kirli” olmasının birincil nedeni, “remoteid” alanının doğru ayarlanmamış olmasıdır; bu da “kirli” bir iletinin &kmail; içinde alınmasını olanaksız kılar. İleti hâlâ diskte vardır; ancak &kmail; onu bulamaz.</para>
+
+  <para
+>Bu sorunu düzeltmenin daha iyi bir yolu olmalıdır. Daha iyi bir yol düşünürseniz bu belgelendirmenin iyileştirilebilmesi için lütfen yazarlara bildirin. Aşağıdaki yordam en azından veri tabanı hatalarını düzeltir. Ancak epey iş gerektirir.</para>
+
+  <procedure>
+    <step
+><para
+>&kmail; uygulamasından çıkın ve &akonadi; sunucusunu bir uçbirim komutuyla durdurun: <code
+>akonadictl stop</code
+>.</para
+></step>
+
+    <step
+><para
+>Tüm e-posta iletilerinizin yedek bir kopyasını oluşturun. Bunun için <ulink url="help:/pimdataexporter"
+>PIM Verisi Dışa Aktarıcısı</ulink
+> uygulamasını kullanabilirsiniz. Veya bir arşiv oluşturmak için &ark;, sabit diskinizin başka bir yerinde <filename
+>~/.local/share/local-mail/</filename
+> dizininin ikinci bir kopyasını oluşturmak için &dolphin; kullanabilirsiniz. Macera seviyorsanız yerel klasörler dizininizi <filename
+>local-mail-save</filename
+> gibi bir şeyle yeniden adlandırmanız da yeterli olabilir. Ancak ilerlemeden önce iletilerinizin yedek bir kopyası olduğundan emin olmak daha güvenlidir.</para
+></step>
+
+    <step
+><para
+>Oluşturduğunuz süzgeçlerin de yedek bir kopyasını oluşturmalı ve &kmail; kimliklerinizle ilişkili özel <guilabel
+>Gönderilen posta klasörü</guilabel
+>, <guilabel
+>Taslaklar klasörü</guilabel
+> veya <guilabel
+>Şablon klasörü</guilabel
+> girdilerini nasıl geri yükleyeceğinizi bildiğinizden emin olmalısınız. Sonraki adım, kişisel olarak özelleştirdiğiniz tüm posta klasörlerini kaldırır ve &akonadi;, veri tabanı tablolarını yeniden oluşturduktan sonra bazı şeyleri düzeltmeniz gerekir.</para
+></step>
+
+    <step
+><para
+>Şimdi <filename
+>local-mail</filename
+> dizininin içindeki tüm klasörleri silin veya o dizini <filename
+>local-mail-save</filename
+> gibi bir şeyle yeniden adlandırın. Ardından &kmail; programını başlatın. Bu, &akonadi; uygulamasını e-posta iletileriyle ilişkili tüm veri tabanı tablosu girdilerini silmeye zorlar. Eski klasör adlarınızı kısa bir süre görürsünüz; ancak &akonadi;, tüm “kirli” ögeleri (ve tüm temizleri de) silmeyi bitirdiğinde bunlar kaybolur.</para
+></step>
+
+    <step
+><para
+>1. adımda açıklandığı gibi &kmail; uygulamasından çıkıp &akonadi; sunucusunu durdurun, ardından iletilerinizin (2. adımda oluşturulan) yedek kopyasını <filename
+>~/.local/share/local-mail/</filename
+> dizinine geri yükleyin.</para
+></step>
+
+    <step
+><para
+>&kmail; uygulamasını yeniden başlatın ve &akonadi; uygulamasını veri tabanını yeniden eşzamanlamaya zorlayın. Bunu yapmanın en kolay yolu <menuchoice
+> <shortcut
+><keycombo action="simul"
+>&Ctrl;<keycap
+>L</keycap
+></keycombo
+></shortcut
+><guimenu
+>Dosya</guimenu
+><guimenuitem
+>Postayı Denetle</guimenuitem
+></menuchoice
+> işlemidir; &akonadi;, posta alırken tüm klasörleri kendiliğinden yeniden eşzamanlar. &kmail; klasörlerinizde kaç ileti kayıtlı olduğuna bağlı olarak bunun tamamlanması birkaç dakika sürer. Ancak süreç tamamlandığında tüm “kirli” ögeler gitmiş olur.</para
+></step>
+
+    <step
+><para
+>Son olarak, 3. adımda yedeklediğiniz posta süzgeci kurallarını geri yüklemek ve kimliklerinizin tüm özel klasör ögelerinin (<guilabel
+>Gönderilen posta klasörü</guilabel
+> &etc;) istediğiniz gibi ayarlandığını denetlemek istersiniz. Ayarladığınız özel klasör özelliklerini de sıfırlamanız gerekir ve büyük olasılıkla uğraşmanız gereken bir sürü asılsız “Okunmamış İleti” bildirimi olur. Ancak &akonadi; veri tabanı tablolarınız yeniden tertemiz ve pırıl pırıl olur!</para
+></step>
+
+  </procedure>
+
+
+</sect1>
+
+
+</chapter>

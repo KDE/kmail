@@ -1,0 +1,135 @@
+<chapter id="intro">
+
+<chapterinfo>
+<authorgroup>
+<author
+>&Daniel.Naber; &Daniel.Naber.mail; </author>
+<author
+>&Scarlett.Clark; &Scarlett.Clark.mail; </author>
+<author
+>&David.Bryant; &David.Bryant.mail; </author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+<date
+>2020‒08‒16</date>
+<releaseinfo
+>5.14.2 (Uygulamalar 20.04.2)</releaseinfo>
+</chapterinfo>
+
+
+<title
+>Giriş</title>
+
+<screenshot>
+<screeninfo
+>&kmail; Karşılama Ekranı</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="kmailwelcome.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&kmail; Karşılama Ekranı</phrase>
+    </textobject>
+    <caption>
+      <para
+>&kmail; Karşılama Ekranı</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+
+<para
+>&kmail; Takımı sizi, &kde; tarafından geliştirilen kullanıcı dostu e-posta istemcisi &kmail; uygulamasına hoş geldiniz diyerek karşılar. Amacımız, &kmail; uygulamasını güçten ödün vermeden hem güzel hem de sezgisel bir program yapmaktır. </para>
+
+<para
+>Bir &UNIX; sisteminde daha önce hiç e-posta istemcisi kurmadıysanız önce <link linkend="getting-started"
+>Başlarken</link
+> bölümünü okumanızı öneririz.</para>
+<sect1 id="features">
+<title
+>Bazı &kmail; Özellikleri</title>
+<para
+>&kmail; içinde bulunan harika özelliklerden bazılarına ilişkin kısa bir kılavuz aşağıdadır</para>
+<itemizedlist>
+<listitem>
+<para
+>&kmail; ile çalışırken farenizi kullanmanız gerekmez. Her şey <link linkend="keyboard-shortcuts"
+>Klavye Kısayolları</link
+> ile yapılabilir.</para>
+</listitem>
+<listitem>
+<para
+>&kmail; çok güvenilir olsa da iletilerinizin yedeklerini tutmalısınız, &ie; ayarlarınızı ve e-postanızı düzenli olarak yedeklemek için <link linkend="backups"
+>Yedekleme Seçenekleri</link
+> bölümünde listelenen dışa aktarma/arşivleme seçeneklerinden birini kullanın.</para>
+</listitem>
+<listitem>
+<para
+>&kmail;, pek çok farklı e-posta uygulamasından e-posta içe aktarmayı kolaylaştırır. Seçenekler, <link linkend="import-restore"
+>&kmail; Uygulamasında Geri Yükleme ve İçe Aktarma</link
+> bölümünde açıklanmıştır.</para>
+</listitem>
+<listitem>
+<para
+>&kmail; uygulamasının kapsamlı <link linkend="folders"
+>Klasör</link
+> seçeneklerini kullanarak iletilerinizi farklı kategorilere ayırabilirsiniz. Özellikler arasında belirtilen klasörler için özel işleme bulunur: posta listeleri, acl (yalnızca &IMAP;) ve arşivleme.</para
+> <!-- todo: start a glossary -->
+</listitem>
+<listitem>
+<para
+>Klasör düzeninizi, geniş biçimde yapılandırılabilen <link linkend="filters"
+>süzgeçlerle</link
+> tamamlayabilirsiniz.</para>
+</listitem>
+<listitem>
+<para
+>&kmail;, varsayılan olarak yaygın e-posta <link linkend="configure-security-email-scams"
+>dolandırıcılıklarını</link
+> algılar. E-postayı geldikçe tarayan dış programlarla çalışan süzgeçler oluşturarak istenmeyen postalarla ve virüslerle de savaşabilirsiniz. Ayrıntılar için bkz. <link linkend="the-anti-spam-wizard"
+>Antispam</link
+> ve <link linkend="the-anti-virus-wizard"
+>Virüsten Koruma</link
+>.</para>
+</listitem>
+<listitem>
+<para
+>Farklı <link linkend="configure-identity"
+>kimlikler</link
+> kullanarak birkaç e-posta hesabını yönetmek kolaydır.</para>
+</listitem>
+</itemizedlist>
+<para
+>&kmail; uygulamasını beğeneceğinizi umuyoruz!</para>
+<sect2 id="getting-help">
+<title
+>Yardım Almak</title>
+
+<para
+>&kmail; ana sayfası <ulink url="https://apps.kde.org/kmail2/"
+>https://apps.kde.org/kmail2/</ulink
+> adresindedir. Orada kullanışlı bağlantılar (&eg; kullanıcı ve geliştirici posta listelerine ve topluluk viki sayfalarına) bulursunuz. Lütfen &kmail; hatalarını <menuchoice
+><guimenu
+>Yardım</guimenu
+><guimenuitem
+>Hata Bildir…</guimenuitem
+></menuchoice
+> ögesini kullanarak bildirin.</para>
+</sect2>
+
+</sect1>
+</chapter>

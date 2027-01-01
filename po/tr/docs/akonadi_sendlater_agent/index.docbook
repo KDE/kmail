@@ -1,0 +1,194 @@
+<?xml version="1.0" ?>
+<!DOCTYPE article PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN"
+"dtd/kdedbx45.dtd" [
+  <!ENTITY i18n-sendlateragent "<application
+>Sonra Gönder Aracısı</application
+>">
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE">
+]>
+
+<article id="sendlateragent" lang="&language;">
+<articleinfo>
+<title
+>&i18n-sendlateragent; El Kitabı</title>
+<authorgroup>
+<author
+><personname
+> <firstname
+>Laurent</firstname
+> <surname
+>Montel</surname
+> </personname
+> &Laurent.Montel.mail; </author>
+<author
+><firstname
+>Scarlett</firstname
+> <surname
+>Clark</surname
+> <affiliation
+><address
+>&Scarlett.Clark.mail; </address
+></affiliation>
+</author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2013</year>
+<holder
+>&Laurent.Montel;</holder>
+</copyright>
+
+<date
+>2019‒09‒21</date>
+<releaseinfo
+>5.13 (Uygulamalar 19.12)</releaseinfo>
+
+</articleinfo>
+
+<sect1 id="introduction">
+<title
+>Giriş</title>
+
+<para
+>&i18n-sendlateragent;, zamanlanmış postaları bir kez veya yinelemeli olarak göndermenizi sağlayan bir Akonadi aracısıdır. </para>
+
+<sect2 id="using-kapp">
+<title
+>&i18n-sendlateragent; Kullanımı</title>
+
+<para
+>E-postalarınızı belirli bir tarih ve saatte gönderilmek üzere zamanlamanızı sağlayan bir iletişim kutusu açmak için &kmail; oluşturucu penceresinde <menuchoice
+><guimenu
+>İleti</guimenu
+><guimenuitem
+>Sonra Gönder</guimenuitem
+></menuchoice
+> ögesini kullanın.</para>
+
+<screenshot>
+<screeninfo
+>&i18n-sendlateragent; İletişim Kutusu</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="sendlateragent-dialog.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&i18n-sendlateragent; İletişim Kutusu</phrase>
+    </textobject>
+    <caption>
+      <para
+>&i18n-sendlateragent; İletişim Kutusu</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+
+<para
+>Diyelim ki siz konferanstayken çalışanlarınızın tamamlamasını istediğiniz görevleri özetleyen harika bir e-posta hazırladınız; ancak e-postanın gönderilmesini istediğiniz sırada uçakta olacaksınız. E-postayı tam istediğiniz tarih ve saatte göndermek için bu özelliği kullanın. E-postanın sonra gönderilmesini zamanlamak için önce <guilabel
+>Gecikme</guilabel
+> kutusunu işaretleyin ve ardından <guilabel
+>Şurada gönder</guilabel
+> menüsünden tarih ve saati seçin.</para>
+<para
+>Çalışanlarınıza haftalık bir anımsatma e-postası göndermeniz gerekiyorsa <guilabel
+>Yineleme aralığı</guilabel
+> onay kutusunu işaretleyip istediğiniz aralıkları seçerek iletiyi yinelemeli gönderilecek biçimde yapılandırabilirsiniz.</para>
+<para
+>İletiyi hemen zamanlamak için <guibutton
+>Sonra Gönder</guibutton
+> düğmesini seçerek kuyruktaki iletilerinize koyabilirsiniz. </para>
+<para
+>Bu aracı &kmail; uygulamasından bağımsız çalışır; zamanlanmış e-postaları göndermek için çalışan bir &kmail; örneğine veya &kmail; uygulamasının çevrim içi kipte olmasına gerek duymaz.</para>
+<para
+>Zamanlanmış bir iletinin gönderilmesi gerektiğinde ağ bağlantınız yoksa aracı bir hata bildirir ve iletiyi sonradan yeniden göndermek isteyip istemediğinizi sorar.</para>
+<para
+>Bir &kde; oturumu açıldığında aracı, zamanlanmış iletileri denetler ve gerekirse son oturum kapatmadan bu yana gecikmiş tüm iletileri gönderir. </para>
+<para
+>Sonra gönderilmek üzere zamanladığınız e-postaların seçeneklerini değiştirmek için &kmail; içinde <menuchoice
+><guimenu
+>Ayarlar</guimenu
+> <guimenuitem
+>&kmail; Uygulamasını Yapılandır…</guimenuitem
+></menuchoice
+> ögesini kullanın, <guilabel
+>Eklentiler</guilabel
+> sayfasını seçin ve <guilabel
+>Sonra gönder aracısı</guilabel
+> ögesinin karşısındaki yapılandırma düğmesine basın. </para>
+
+<screenshot>
+<screeninfo
+>&i18n-sendlateragent; Yapılandırması</screeninfo>
+  <mediaobject>
+    <imageobject>
+      <imagedata fileref="sendlateragent-configure.png" format="PNG"/>
+    </imageobject>
+    <textobject>
+      <phrase
+>&i18n-sendlateragent; Yapılandırması</phrase>
+    </textobject>
+    <caption>
+      <para
+>&i18n-sendlateragent; Yapılandırması</para>
+    </caption>
+  </mediaobject>
+</screenshot>
+
+<para
+><action
+>Bu; zamanlamayı değiştirmenizi ve sonra gönder özelliği kullanılarak gönderilmiş e-postaları kaldırmanızı sağlayan bir iletişim kutusu açar.</action>
+</para>
+<para
+>Zamanlanmış bir iletinin içeriğini (gövde, üst bilgiler &etc;) değiştirmek olanaklı değildir. </para>
+</sect2>
+
+<sect2 id="credits">
+
+<title
+>Emeği Geçenler ve Lisans</title>
+
+<para
+>&i18n-sendlateragent;</para>
+<para
+>Program telif hakkı 2013–2019 &Laurent.Montel; &Laurent.Montel.mail; </para>
+<para
+>Belgelendirme telif hakkı &copy; 2013–2019 &Laurent.Montel; &Laurent.Montel.mail; </para>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </sect2>
+
+</sect1>
+
+</article>
+<!--
+Local Variables:
+mode: xml
+sgml-minimize-attributes:nil
+sgml-general-insert-case:lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+
+vim:tabstop=2:shiftwidth=2:expandtab
+kate: space-indent on; indent-width 2; tab-width 2; indent-mode none;
+-->
