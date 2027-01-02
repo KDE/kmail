@@ -1,5 +1,5 @@
 /*
-   SPDX-FileCopyrightText: 2021-2026 Laurent Montel <montel@kde.org>
+   SPDX-FileCopyrightText: 2021-2027 Laurent Montel <montel@kde.org>
 
    SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -50,7 +50,7 @@ MailMergeConfigureDialog::MailMergeConfigureDialog(QWidget *parent)
                                       QStringLiteral(KDEPIM_VERSION),
                                       i18n("Merge email addresses agent."),
                                       KAboutLicense::GPL_V2,
-                                      i18n("© 2021–%1 Laurent Montel", u"2025"_s));
+                                      i18n("© 2021–%1 Laurent Montel", u"2027"_s));
 
     aboutData.addAuthor(i18nc("@info:credit", "Laurent Montel"), i18n("Maintainer"), u"montel@kde.org"_s);
     aboutData.setProductName("Akonadi/MailMergeAgent"_ba);

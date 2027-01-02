@@ -196,7 +196,7 @@ AboutData::AboutData()
                  QStringLiteral(KDEPIM_VERSION),
                  i18n("KDE Email Client"),
                  KAboutLicense::GPL,
-                 i18n("Copyright © %1, KMail authors", u"2026"_s),
+                 i18n("Copyright © %1, KMail authors", u"2027"_s),
                  QString(),
                  u"https://apps.kde.org/kmail2/"_s)
 {
