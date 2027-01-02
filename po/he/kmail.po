@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: kmail\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2027-01-01 01:03+0000\n"
-"PO-Revision-Date: 2026-12-31 09:20+0200\n"
+"PO-Revision-Date: 2027-01-01 09:59+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -3782,6 +3782,8 @@ msgid ""
 "Use this requester to specify a text file that contains your signature. It "
 "will be read every time you create a new mail or append a new signature."
 msgstr ""
+"אפשר להשתמש במבקש הזה כדי לציין קובץ טקסט שמכיל את החתימה שלך. הוא ייקרא עם "
+"כל יצירה של הודעה חדשה או הוספה של חתימה חדשה."
 
 #: identity/signatureconfigurator.cpp:224
 #, kde-format
